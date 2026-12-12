@@ -1,0 +1,10 @@
+{
+"file": "web/m.html",
+"static": [
+"手机中控需要打开 JavaScript。"
+],
+"patterns": [],
+"runs": [
+"手机中控需要打开"
+]
+}

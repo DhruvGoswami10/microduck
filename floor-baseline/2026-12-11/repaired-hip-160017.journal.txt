@@ -1,0 +1,1 @@
+Dec 11 20:00:56 duck-7c42 robotd[981]: 2026-12-11T12:00:56.374559Z  WARN robotd: bus read failed error=bus transaction failed: IMU not ready or stale (invalid reading / Feetech counter / DXL2 repeated core bytes) consecutive=1 also=9

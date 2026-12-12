@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="dance-token" content="__DANCE_TOKEN__">
+  <title>Toca Toca · Microduck</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --surface: #201e2a;
+      --edge: #3a354a;
+      --ink: #f8f3ff;
+      --muted: #c0b9cd;
+      --accent: #d9c7ff;
+      --danger: #ffb3c0;
+      --radius: 22px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--ink);
+      background: radial-gradient(ellipse at 25% 0%, #352946, transparent 53%), #15131d;
+      font: 1rem/1.55 system-ui, sans-serif;
+    }
+
+    main { width: min(72rem, 100% - 3rem); margin: 0 auto; padding: 4rem 0; }
+    h1, h2, p { margin: 0; }
+    h1 { margin: .15rem 0 .35rem; font-size: clamp(3.3rem, 9vw, 6.6rem); letter-spacing: -.085em; line-height: .95; }
+    h2 { font-size: 1.2rem; line-height: 1.2; }
+    .artist { color: var(--accent); font-size: .82rem; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; }
+    .subtitle, .note, .status, .track { color: var(--muted); }
+    .subtitle { max-width: 34rem; }
+    .track { margin-top: 1rem; font-size: .9rem; }
+    .layout { display: grid; grid-template-columns: minmax(0, 1.9fr) minmax(17rem, 1fr); gap: 1.15rem; margin-top: 2.25rem; align-items: start; }
+    .card { overflow: hidden; background: var(--surface); border: 1px solid var(--edge); border-radius: var(--radius); }
+    .card-header { display: flex; gap: .8rem; align-items: center; justify-content: space-between; padding: 1.15rem 1.3rem; }
+    .badge { color: var(--accent); border: 1px solid var(--edge); border-radius: 999px; padding: .2rem .65rem; font-size: .75rem; font-weight: 700; white-space: nowrap; }
+    .stage { position: relative; width: 100%; aspect-ratio: 16 / 9; display: grid; place-items: center; background: #111019; }
+    video { display: block; width: 100%; height: 100%; }
+    video[hidden], [hidden] { display: none; }
+    .placeholder { color: var(--muted); text-align: center; padding: 1.3rem; }
+    .preview-foot { display: flex; justify-content: space-between; align-items: center; gap: .85rem; padding: .9rem 1.3rem; min-height: 4.25rem; }
+    .live { padding: 1.3rem; }
+    .live .card-header { padding: 0; margin-bottom: 1rem; }
+    .note, .status { font-size: .91rem; }
+    .status { display: flex; align-items: baseline; gap: .55rem; margin: 1.3rem 0; border-top: 1px solid var(--edge); padding-top: 1rem; }
+    .status::before { content: ''; display: inline-block; width: .55rem; height: .55rem; flex-shrink: 0; border-radius: 50%; background: var(--accent); }
+    .status[data-phase="error"], .status[data-phase="offline"] { color: var(--danger); }
+    .status[data-phase="error"]::before, .status[data-phase="offline"]::before { background: var(--danger); }
+    .action-error { color: var(--danger); margin-top: .75rem; }
+    .actions { display: grid; gap: .6rem; }
+
+    button {
+      appearance: none;
+      min-height: 2.75rem;
+      padding: .52rem .86rem;
+      border-radius: 11px;
+      border: 1px solid transparent;
+      background: var(--accent);
+      color: #201436;
+      font: inherit;
+      font-weight: 750;
+      cursor: pointer;
+    }
+
+    button:hover:not(:disabled) { background: #eee3ff; }
+    button:disabled { color: var(--muted); background: #353043; cursor: default; }
+    .quiet, .stop { background: transparent; color: var(--accent); border-color: var(--edge); }
+    .quiet:hover:not(:disabled), .stop:hover:not(:disabled) { color: var(--ink); background: #392f49; }
+    .stop:not(:disabled) { color: var(--danger); border-color: #9c5a69; }
+    a { color: var(--accent); text-underline-offset: .18em; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+    @media (max-width: 740px) {
+      main { width: min(100% - 2rem, 38rem); padding: 2rem 0; }
+      .layout { grid-template-columns: 1fr; margin-top: 1.35rem; }
+      .preview-foot { padding: .65rem 1rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="artist">Microduck</p>
+      <h1>Toca Toca</h1>
+      <p class="subtitle">Watch the digital twin rehearse, then run the same choreography on the duck.</p>
+      <p class="track">126 BPM. Film the take and line up the track in editing. <a href="https://www.youtube.com/watch?v=L5GwTfI_PD8" target="_blank" rel="noopener noreferrer">Official track</a></p>
+    </header>
+
+    <div class="layout">
+      <section class="card" aria-labelledby="preview-heading">
+        <div class="card-header">
+          <h2 id="preview-heading">Digital twin</h2>
+          <span class="badge">Simulation</span>
+        </div>
+        <div class="stage">
+          <p class="placeholder" id="placeholder">Waiting for the preview video.</p>
+          <video id="preview" controls playsinline preload="metadata" aria-label="Toca Toca choreography simulation at 126 BPM" hidden></video>
+        </div>
+        <div class="preview-foot">
+          <p class="note" id="preview-note" role="status">Connecting to the dance controller.</p>
+          <button id="replay" class="quiet" type="button" hidden>Replay</button>
+          <button id="reload" class="quiet" type="button" hidden>Retry video</button>
+        </div>
+      </section>
+
+      <section class="card live" aria-labelledby="live-heading">
+        <div class="card-header">
+          <h2 id="live-heading">Run on the duck</h2>
+          <span class="badge">Live robot</span>
+        </div>
+        <p class="note">Set the duck upright on a clear, level floor and step back. The dance starts after a four-beat count-in.</p>
+        <p class="status" id="live-status" role="status">Checking the controller.</p>
+        <div class="actions">
+          <button id="start" type="button" disabled>Run on the duck</button>
+          <button id="stop" class="stop" type="button" disabled>Stop</button>
+        </div>
+        <p id="action-error" class="note action-error" role="alert" hidden></p>
+      </section>
+    </div>
+  </main>
+
+  <script>
+    const token = document.querySelector('meta[name="dance-token"]').content;
+    const video = document.querySelector('#preview');
+    const placeholder = document.querySelector('#placeholder');
+    const previewNote = document.querySelector('#preview-note');
+    const liveStatus = document.querySelector('#live-status');
+    const actionError = document.querySelector('#action-error');
+    const replay = document.querySelector('#replay');
+    const reload = document.querySelector('#reload');
+    const start = document.querySelector('#start');
+    const stop = document.querySelector('#stop');
+    const phaseLabels = {
+      idle: 'Ready.',
+      waiting: 'Checking the duck and preparing the count-in.',
+      running: 'The duck is dancing.',
+      complete: 'The take is complete.',
+      error: 'The controller reported a problem.'
+    };
+
+    let state = {};
+    let connected;
+    let previewFinished = false;
+    let previewLoading = false;
+    let previewFailed = false;
+    let pendingAction = '';
+    let statusTimer;
+    let statusRequest;
+
+    function showText(element, text) {
+      if (element.textContent !== text) {
+        element.textContent = text;
+      }
+    }
+
+    function render() {
+      const active = state.phase === 'waiting' || state.phase === 'running';
+      const controllerReady = connected && state.live_ready && state.preview_ready && !active;
+      start.disabled = !controllerReady || !previewFinished || Boolean(pendingAction);
+      stop.disabled = (!active && pendingAction !== 'start') || pendingAction === 'stop';
+      replay.hidden = (!previewFinished && !video.ended) || previewFailed;
+      reload.hidden = !previewFailed;
+
+      if (previewFailed) {
+        showText(previewNote, 'The video could not load. Retry when ready.');
+      } else if (previewLoading) {
+        showText(previewNote, 'Loading the preview video.');
+      } else if (previewFinished) {
+        showText(previewNote, 'Preview complete.');
+      } else if (video.hasAttribute('src')) {
+        showText(previewNote, 'Play the preview through to the end to unlock the live run.');
+      } else if (connected) {
+        showText(previewNote, 'Waiting for the preview video.');
+      } else {
+        showText(previewNote, 'Waiting for the local controller.');
+      }
+
+      liveStatus.dataset.phase = connected === false ? 'offline' : state.phase || '';
+      let message = 'Checking the controller.';
+      if (pendingAction) {
+        message = pendingAction === 'start' ? 'Requesting a live take.' : 'Requesting a stop.';
+      } else if (connected === false) {
+        message = 'The local controller is unreachable. Retrying.';
+      } else if (connected) {
+        const defaultMessage = state.live_ready ? phaseLabels[state.phase] : 'Waiting for the live controller to be ready.';
+        message = state.message || defaultMessage;
+        if (state.phase === 'idle' && controllerReady && !previewFinished) message = 'Watch the full preview to unlock the live run.';
+      }
+      showText(liveStatus, message);
+    }
+
+    function loadPreview() {
+      previewLoading = true;
+      previewFailed = false;
+      video.hidden = false;
+      placeholder.hidden = true;
+      video.src = '/preview.mp4';
+      video.load();
+      render();
+    }
+
+    async function readStatus() {
+      try {
+        const response = await fetch('/status', {
+          cache: 'no-store',
+          signal: AbortSignal.timeout(3500)
+        });
+        if (!response.ok) throw new Error('Status unavailable');
+        state = await response.json();
+        connected = true;
+        if (state.preview_ready && !video.hasAttribute('src')) loadPreview();
+      } catch {
+        connected = false;
+      }
+      render();
+    }
+
+    function refreshStatus() {
+      clearTimeout(statusTimer);
+      if (!statusRequest) {
+        statusRequest = readStatus().finally(() => {
+          statusRequest = undefined;
+          statusTimer = setTimeout(refreshStatus, 900);
+        });
+      }
+      return statusRequest;
+    }
+
+    async function requestAction(action) {
+      pendingAction = action;
+      actionError.hidden = true;
+      render();
+      try {
+        const response = await fetch(`/${action}`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'X-Dance-Token': token },
+          body: '{}',
+          signal: AbortSignal.timeout(5000)
+        });
+        if (!response.ok) {
+          const result = await response.json().catch(() => ({}));
+          throw new Error(result.message || result.error || 'The controller declined the request.');
+        }
+      } catch (error) {
+        showText(actionError, error.name === 'TimeoutError' ? 'The request timed out. Check the controller status.' : error.message);
+        actionError.hidden = false;
+      } finally {
+        await statusRequest;
+        await refreshStatus();
+        if (pendingAction === action) pendingAction = '';
+        render();
+      }
+    }
+
+    video.addEventListener('loadedmetadata', () => {
+      previewLoading = false;
+      render();
+    });
+
+    video.addEventListener('error', () => {
+      previewLoading = false;
+      previewFailed = true;
+      render();
+    });
+
+    video.addEventListener('ended', () => {
+      let playedSeconds = 0;
+      for (let i = 0; i < video.played.length; i += 1) {
+        playedSeconds += video.played.end(i) - video.played.start(i);
+      }
+      if (playedSeconds >= video.duration - Math.min(.5, video.duration * .05)) {
+        previewFinished = true;
+      }
+      render();
+      if (!previewFinished) showText(previewNote, 'Play the entire preview to unlock the live run.');
+    });
+
+    replay.addEventListener('click', () => {
+      video.currentTime = 0;
+      video.play().catch(() => showText(previewNote, 'Press Play on the video to replay.'));
+    });
+    reload.addEventListener('click', loadPreview);
+    start.addEventListener('click', () => requestAction('start'));
+    stop.addEventListener('click', () => requestAction('stop'));
+
+    render();
+    refreshStatus();
+  </script>
+</body>
+</html>

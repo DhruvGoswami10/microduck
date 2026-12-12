@@ -1,0 +1,17 @@
+imu-poses-141941.jsonl: GOOD
+  seconds                487.5
+  frames                 15353
+  rate_hz                31.5
+  gaps                   0
+  max_gap_s              0.055
+  missed_ticks           7
+  missed_pct             0.03
+  policy_s               {'held': 483.5, 'homing': 2.0, 'walk': 1.9}
+  falls                  2
+  lean_first10s_deg      -89.7
+  lean_by_policy_deg     {'held': -4.0, 'homing': -6.7, 'walk': 1.1}
+  odom_path_m            2.77
+  odom_yaw_change_deg    188.5
+  cpu_max_c              85.6
+  cpu_min_mhz            408
+  cpu_throttled_pct      23

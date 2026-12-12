@@ -1,0 +1,6683 @@
+[
+{
+"id": "s1867",
+"kind": "static",
+"zh": "先要静止那一步合格",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1868",
+"kind": "static",
+"zh": "前",
+"files": [
+"studio/imu_calib.py",
+"web/imu.js"
+]
+},
+{
+"id": "s1869",
+"kind": "static",
+"zh": "前倾",
+"files": [
+"studio/imu_calib.py",
+"web/imu.js"
+]
+},
+{
+"id": "s1870",
+"kind": "static",
+"zh": "前倾、后倾做反了：头那边往下是前倾",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1871",
+"kind": "static",
+"zh": "前后、左右里有一对做反了：前倾是头那边往下；左右以鸭子自己的为准（鸭子面对你时，它的左边在你右手边）",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1872",
+"kind": "static",
+"zh": "前后和左右不垂直（差了",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1873",
+"kind": "static",
+"zh": "只有确实把 IMU 模块转着装过，才照这个写",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1874",
+"kind": "static",
+"zh": "右",
+"files": [
+"studio/imu_calib.py",
+"web/imu.js",
+"web/pad.js"
+]
+},
+{
+"id": "s1875",
+"kind": "static",
+"zh": "右倾",
+"files": [
+"studio/imu_calib.py",
+"web/imu.js"
+]
+},
+{
+"id": "s1876",
+"kind": "static",
+"zh": "后",
+"files": [
+"studio/imu_calib.py",
+"web/imu.js"
+]
+},
+{
+"id": "s1877",
+"kind": "static",
+"zh": "后倾",
+"files": [
+"studio/imu_calib.py",
+"web/imu.js"
+]
+},
+{
+"id": "s1878",
+"kind": "static",
+"zh": "和",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1879",
+"kind": "static",
+"zh": "四元数要 4 个有限的数",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1880",
+"kind": "static",
+"zh": "四元数长度是 0",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1881",
+"kind": "static",
+"zh": "多半是腿的零位没校好、桌子不平，或者静止那 3 秒手碰着鸭子了。确认是模块装歪了再写",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1882",
+"kind": "static",
+"zh": "对照模块实际装法，确认现在这次是对的再写",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1883",
+"kind": "static",
+"zh": "左",
+"files": [
+"studio/imu_calib.py",
+"web/imu.js",
+"web/pad.js"
+]
+},
+{
+"id": "s1884",
+"kind": "static",
+"zh": "左倾",
+"files": [
+"studio/imu_calib.py",
+"web/imu.js"
+]
+},
+{
+"id": "s1885",
+"kind": "static",
+"zh": "左倾、右倾做反了：左右以鸭子自己的为准（鸭子面对你时，它的左边在你右手边）",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1886",
+"kind": "static",
+"zh": "新方向离最近的标准装法（",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1887",
+"kind": "static",
+"zh": "方）：",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1888",
+"kind": "static",
+"zh": "是不是两次往同一边倾了？",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1889",
+"kind": "static",
+"zh": "朝",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1890",
+"kind": "static",
+"zh": "朝向要改",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1891",
+"kind": "static",
+"zh": "桌上静止",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1892",
+"kind": "static",
+"zh": "没给旧的安装方向，只能给出修正量，算不出新方向",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1893",
+"kind": "static",
+"zh": "照 3D 上箭头指的方向倾，手别拧",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1894",
+"kind": "static",
+"zh": "的方向对不上（差了",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1895",
+"kind": "static",
+"zh": "稳",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1896",
+"kind": "static",
+"zh": "站着时读数比官方 HOME 前倾",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1897",
+"kind": "static",
+"zh": "站着时读数离官方 HOME 差",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1898",
+"kind": "static",
+"zh": "端平那一下",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1899",
+"kind": "static",
+"zh": "粗校算出来：",
+"files": [
+"studio/imu_calib.py",
+"web/imu.js"
+]
+},
+{
+"id": "s1900",
+"kind": "static",
+"zh": "粗校：只用了静止和前倾，左右没验；托着做的，站姿补偿不准。能站以后再站着精校一次",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1901",
+"kind": "static",
+"zh": "芯片",
+"files": [
+"studio/imu_calib.py",
+"web/imu.js",
+"web/communication-health.js"
+]
+},
+{
+"id": "s1902",
+"kind": "static",
+"zh": "跟现在的方向差了",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1903",
+"kind": "static",
+"zh": "静止时读数晃了",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1904",
+"kind": "static",
+"zh": "静止的读数加起来是 0，算不出方向",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1905",
+"kind": "static",
+"zh": "静止的读数只有",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1906",
+"kind": "static",
+"zh": "静止站好",
+"files": [
+"studio/imu_calib.py",
+"web/imu.js"
+]
+},
+{
+"id": "s1907",
+"kind": "static",
+"zh": "（光靠 IMU 分不清是模块装歪还是腿让机身歪了；腿的零位先校好）",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1908",
+"kind": "static",
+"zh": "（再偏",
+"files": [
+"studio/imu_calib.py",
+"web/imu.js"
+]
+},
+{
+"id": "s1909",
+"kind": "static",
+"zh": "）也差",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "p1910",
+"kind": "pattern",
+"zh": "{0}和{1}的方向对不上（差了 {2}°，应该正好相反）：",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "p1911",
+"kind": "pattern",
+"zh": "「{0}」倾了 {1}°，太多了（最多 {2}°）：脚会滑，读数也不稳",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "p1912",
+"kind": "pattern",
+"zh": "「{0}」倾到位以后没停住（停住的读数只有 {1} 个）：倾到位停 1 秒",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "p1913",
+"kind": "pattern",
+"zh": "「{0}」倾的方向算不出来：重做这一步",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "p1914",
+"kind": "pattern",
+"zh": "「{0}」只倾了 {1}°，至少要 {2}°",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "p1915",
+"kind": "pattern",
+"zh": "「{0}」斜了 {1}°（应该正{2}方）：",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "p1916",
+"kind": "pattern",
+"zh": "「{0}」没有读数",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "p1917",
+"kind": "pattern",
+"zh": "倾了 {0}°",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "p1918",
+"kind": "pattern",
+"zh": "前后和左右不垂直（差了 {0}°，朝向会错一半那么多）：",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "p1919",
+"kind": "pattern",
+"zh": "新方向离最近的标准装法（{0}）也差 {1}°：模块是斜着装的？",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "p1920",
+"kind": "pattern",
+"zh": "朝向要改 {0}°。多半是前后、左右都做反了（相当于鸭子转了个身）。",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "p1921",
+"kind": "pattern",
+"zh": "朝向要改 {0}°：上次粗校可能做反了（那次只验了「前」，没验左右）。",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "p1922",
+"kind": "pattern",
+"zh": "站着时读数比官方 HOME 前倾 {0}°、左倾 {1}°，会一起折进安装方向",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "p1923",
+"kind": "pattern",
+"zh": "站着时读数离官方 HOME 差 {0}°（主程序自己验方向时直立只放 {1}°）：",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "p1924",
+"kind": "pattern",
+"zh": "粗校算出来：{0}",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "p1925",
+"kind": "pattern",
+"zh": "芯片 {0} 朝{1}",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "p1926",
+"kind": "pattern",
+"zh": "跟现在的方向差了 {0}°，比较多：模块是不是装歪了、换过装法？确认了再写",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "p1927",
+"kind": "pattern",
+"zh": "静止时读数晃了 {0}°（最多 {1}°）：扶稳、别碰桌子，再来",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "p1928",
+"kind": "pattern",
+"zh": "静止的读数只有 {0} 个（至少 {1} 个）：数据断了，或者采得太短",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "p1929",
+"kind": "pattern",
+"zh": "（再偏 {0}°）",
+"files": [
+"studio/imu_calib.py",
+"web/imu.js"
+]
+},
+{
+"id": "r1930",
+"kind": "run",
+"zh": "、左倾",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "r1931",
+"kind": "run",
+"zh": "。多半是前后、左右都做反了（相当于鸭子转了个身）。",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "r1932",
+"kind": "run",
+"zh": "上的箭头，正前、正后、正左、正右",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "r1933",
+"kind": "run",
+"zh": "上箭头指的方向倾，手别拧",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "r1934",
+"kind": "run",
+"zh": "个有限的数",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "r1935",
+"kind": "run",
+"zh": "个）：倾到位停",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "r1936",
+"kind": "run",
+"zh": "倾的时候手拧着了？照",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "r1937",
+"kind": "run",
+"zh": "分不清是模块装歪还是腿让机身歪了；腿的零位先校好）",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "r1938",
+"kind": "run",
+"zh": "只有确实把",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "r1939",
+"kind": "run",
+"zh": "四元数要",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "r1940",
+"kind": "run",
+"zh": "四元数长度是",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "r1941",
+"kind": "run",
+"zh": "多半是腿的零位没校好、桌子不平，或者静止那",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "r1942",
+"kind": "run",
+"zh": "是零向量",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "r1943",
+"kind": "run",
+"zh": "模块转着装过，才照这个写",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "r1944",
+"kind": "run",
+"zh": "照",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "r1945",
+"kind": "run",
+"zh": "秒手碰着鸭子了。确认是模块装歪了再写",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "r1946",
+"kind": "run",
+"zh": "站着时读数比官方",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "r1947",
+"kind": "run",
+"zh": "站着时读数离官方",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "r1948",
+"kind": "run",
+"zh": "静止的读数加起来是",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "r1949",
+"kind": "run",
+"zh": "（主程序自己验方向时直立只放",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "r1950",
+"kind": "run",
+"zh": "（光靠",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "r1951",
+"kind": "run",
+"zh": "（应该正",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "r1952",
+"kind": "run",
+"zh": "（最多",
+"files": [
+"studio/imu_calib.py",
+"studio/pad_combo.py"
+]
+},
+{
+"id": "r1953",
+"kind": "run",
+"zh": "）：扶稳、别碰桌子，再来",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "r1954",
+"kind": "run",
+"zh": "）：脚会滑，读数也不稳",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "r1955",
+"kind": "run",
+"zh": "，会一起折进安装方向",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "r1956",
+"kind": "run",
+"zh": "，太多了（最多",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "r1957",
+"kind": "run",
+"zh": "，应该正好相反）：",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "r1958",
+"kind": "run",
+"zh": "，朝向会错一半那么多）：",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "r1959",
+"kind": "run",
+"zh": "，比较多：模块是不是装歪了、换过装法？确认了再写",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "r1960",
+"kind": "run",
+"zh": "，算不出方向",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "r1961",
+"kind": "run",
+"zh": "，至少要",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "r1962",
+"kind": "run",
+"zh": "：上次粗校可能做反了（那次只验了「前」，没验左右）。",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "r1963",
+"kind": "run",
+"zh": "：模块是斜着装的？",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1964",
+"kind": "static",
+"zh": "\">往",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s1965",
+"kind": "static",
+"zh": "+ = 左倾",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s1966",
+"kind": "static",
+"zh": "+ = 站着时读数前倾",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s1967",
+"kind": "static",
+"zh": "+ = 静止时读数前倾",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s1968",
+"kind": "static",
+"zh": "/> 静音",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s1969",
+"kind": "static",
+"zh": "3D 模型没加载：",
+"files": [
+"web/imu.js",
+"web/app.js",
+"web/pad.js"
+]
+},
+{
+"id": "s1970",
+"kind": "static",
+"zh": ">交给主程序验证",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s1971",
+"kind": "static",
+"zh": ">先扶稳并点「失能（卸力）」，已采集和求解的结果会保留。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s1972",
+"kind": "static",
+"zh": ">去上手清单",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s1973",
+"kind": "static",
+"zh": ">去上手清单第 3 步",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s1974",
+"kind": "static",
+"zh": ">接着采",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s1975",
+"kind": "static",
+"zh": ">补做",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s1976",
+"kind": "static",
+"zh": ">重做",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s1977",
+"kind": "static",
+"zh": ">重新标定方向",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s1978",
+"kind": "static",
+"zh": ">重来",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s1979",
+"kind": "static",
+"zh": ">重采静止",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s1980",
+"kind": "static",
+"zh": "IMU 协议 / 类型待确认",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s1981",
+"kind": "static",
+"zh": "IMU 告诉策略「机身往哪边歪」。大家装的都不一样，装歪几度站着看不出来，一走就往前冲（一号鸭 10-12 装歪 8.5° 就是这样），所以要重新校一下。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s1982",
+"kind": "static",
+"zh": "IMU 安装方向",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s1983",
+"kind": "static",
+"zh": "IMU 类型无法确认",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s1984",
+"kind": "static",
+"zh": "IMU 读数不正常，先查线",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s1985",
+"kind": "static",
+"zh": "IMU 验证中",
+"files": [
+"web/imu.js",
+"web/app.js"
+]
+},
+{
+"id": "s1986",
+"kind": "static",
+"zh": "I²C 模块要在第一次开机前接好。之后才接的，用 SSH 在鸭子上运行",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s1987",
+"kind": "static",
+"zh": "Qinmo · Feetech · 原始值 ÷ 16.4 °/s",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s1988",
+"kind": "static",
+"zh": "Qinmo 没有文档可验证的唯一身份，需在这里选择一次。保存后以后开机会沿用此类型与单位；页面显示「已配置」，不会把兼容布局当成厂商认证。换板或装法改变后，必须重新验证安装方向。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s1989",
+"kind": "static",
+"zh": "Qinmo（已配置）",
+"files": [
+"web/imu.js",
+"web/startup-status.js"
+]
+},
+{
+"id": "s1990",
+"kind": "static",
+"zh": "busyLabel=\"正在保存类型并重连…\" />",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s1991",
+"kind": "static",
+"zh": "busyLabel=\"正在恢复…\" />",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s1992",
+"kind": "static",
+"zh": "busyLabel=\"正在进入标定模式…\" />",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s1993",
+"kind": "static",
+"zh": "title=\"跟顶上的「卸力」同一条路：15 颗舵机全部卸力\">失能（卸力）",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s1994",
+"kind": "static",
+"zh": "° 以内",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s1995",
+"kind": "static",
+"zh": "° 以内才让走",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s1996",
+"kind": "static",
+"zh": "° 判失败）",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s1997",
+"kind": "static",
+"zh": "° 或两对差 >",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s1998",
+"kind": "static",
+"zh": "° 评「好」， 斜 >",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s1999",
+"kind": "static",
+"zh": "°、 最斜的一步",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2000",
+"kind": "static",
+"zh": "°、两对差 ≤",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2001",
+"kind": "static",
+"zh": "°、前后和左右差",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2002",
+"kind": "static",
+"zh": "°、左右两次差",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2003",
+"kind": "static",
+"zh": "°（越小越好；每步斜 ≤",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2004",
+"kind": "static",
+"zh": "°）。站起来时腿会突然用力：确定托好了吗？",
+"files": [
+"web/imu.js",
+"web/pad.js"
+]
+},
+{
+"id": "s2005",
+"kind": "static",
+"zh": "°：站姿不准，补偿也会跟着不准。先把舵机零位校好",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2006",
+"kind": "static",
+"zh": "· 主程序在运动模式时才有",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2007",
+"kind": "static",
+"zh": "· 已验证",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2008",
+"kind": "static",
+"zh": "· 没验证",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2009",
+"kind": "static",
+"zh": "→ 校准后",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2010",
+"kind": "static",
+"zh": "① 扶住鸭子，摆正，别动",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2011",
+"kind": "static",
+"zh": "② 往前低头 15–30°，停住",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2012",
+"kind": "static",
+"zh": "✓ 跟主程序现在用的方向只差",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2013",
+"kind": "static",
+"zh": "。 两只鸭子都是现在的实时读数，虚线是竖直方向；",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2014",
+"kind": "static",
+"zh": "。 这次只采静止和前倾，左右还没验；之后再做下面的「站着校准」精校一次。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2015",
+"kind": "static",
+"zh": "一",
+"files": [
+"web/imu.js",
+"web/pad.js"
+]
+},
+{
+"id": "s2016",
+"kind": "static",
+"zh": "一共",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2017",
+"kind": "static",
+"zh": "上一项操作还没结束",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2018",
+"kind": "static",
+"zh": "上次站着校准：",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2019",
+"kind": "static",
+"zh": "下一个",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2020",
+"kind": "static",
+"zh": "下一个：",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2021",
+"kind": "static",
+"zh": "不支持的类型（需确认）",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2022",
+"kind": "static",
+"zh": "不知道",
+"files": [
+"web/imu.js",
+"web/app.js",
+"studio/tune.py"
+]
+},
+{
+"id": "s2023",
+"kind": "static",
+"zh": "个读数。现在往前低头 15–30°，停住再点下一步。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2024",
+"kind": "static",
+"zh": "临时方向",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2025",
+"kind": "static",
+"zh": "主程序不让进运动模式（站不起来）：先粗校一次",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2026",
+"kind": "static",
+"zh": "主程序在启动",
+"files": [
+"web/imu.js",
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s2027",
+"kind": "static",
+"zh": "主程序报告了不支持的 IMU 类型",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2028",
+"kind": "static",
+"zh": "主程序没在跑",
+"files": [
+"web/imu.js",
+"web/app.js",
+"studio/state.py"
+]
+},
+{
+"id": "s2029",
+"kind": "static",
+"zh": "主程序没通过验证",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2030",
+"kind": "static",
+"zh": "主程序还在启动",
+"files": [
+"web/imu.js",
+"studio/onboard.py",
+"studio/pad.py"
+]
+},
+{
+"id": "s2031",
+"kind": "static",
+"zh": "主程序还在启动：等它起来",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2032",
+"kind": "static",
+"zh": "主程序验证通过，安装方向已经保存。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2033",
+"kind": "static",
+"zh": "主程序验证通过，方向已经写进标定文件。下面「站着校准」还可以再精校一次。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2034",
+"kind": "static",
+"zh": "主程序验过「哪边朝上、哪边朝前」；还没站着校过站姿",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2035",
+"kind": "static",
+"zh": "从侧面看（这次主要是前后歪）",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2036",
+"kind": "static",
+"zh": "从正面看（这次主要是左右歪）",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2037",
+"kind": "static",
+"zh": "份方向：请用只含一份方向的文件",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2038",
+"kind": "static",
+"zh": "保存类型并重新连接",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2039",
+"kind": "static",
+"zh": "保持 HOME 站姿，扶稳后可以采数、验证并保存。先停下模型，采前倾时托住整个躯干。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2040",
+"kind": "static",
+"zh": "保持 HOME、模型不要接管，直接采静止；再托住整个躯干前倾采数。采数不卸力、不切换模式。最后验证写入前，再扶稳并卸力。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2041",
+"kind": "static",
+"zh": "保持 HOME。先把实物回正并停住，再点验证。按提示在 20 秒内托住躯干前倾 15–30°，通过后直接保存。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2042",
+"kind": "static",
+"zh": "保持 HOME，先停下模型。扶稳后采静止，托住整个躯干采前倾。验证通过后会在当前站姿下保存并应用方向。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2043",
+"kind": "static",
+"zh": "保持 HOME，确认采集安装方向？",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2044",
+"kind": "static",
+"zh": "保持双手托住。主程序会先检查摆正，再检查前倾；验证成功后会保存，重标定会话还需等原模式恢复完毕。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2045",
+"kind": "static",
+"zh": "保留舵机零位、方向和限位；验证通过才采用新方向。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2046",
+"kind": "static",
+"zh": "俯仰",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2047",
+"kind": "static",
+"zh": "倾</text>",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2048",
+"kind": "static",
+"zh": "倾角",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2049",
+"kind": "static",
+"zh": "倾（",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2050",
+"kind": "static",
+"zh": "做够一个方向时响一声",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2051",
+"kind": "static",
+"zh": "做够一个方向那个点就亮、响一声；四个都亮了自动结束、自动算。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2052",
+"kind": "static",
+"zh": "做过的都留着。点「接着采」把",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2053",
+"kind": "static",
+"zh": "先扶稳并卸力。保存后主程序会重启进入标定模式，旧安装方向失效；验证通过后才完成。取消可恢复原参数；启动失败恢复时会停留标定模式。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2054",
+"kind": "static",
+"zh": "先把整个鸭子摆正、别动，采 3 秒；再让整个躯干前倾 15–30° 停住，采 3 秒；电脑算出方向，再交给主程序自己验一遍。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2055",
+"kind": "static",
+"zh": "先端平停一下",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2056",
+"kind": "static",
+"zh": "先采静止和前倾，计算安装方向（四元数），再由主程序验证。装法改了或上次没调对，都可以重新做。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2057",
+"kind": "static",
+"zh": "再停一下就记下了",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2058",
+"kind": "static",
+"zh": "写好了",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2059",
+"kind": "static",
+"zh": "几",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2060",
+"kind": "static",
+"zh": "别的几步留着，只重做这",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2061",
+"kind": "static",
+"zh": "别碰它 3 秒",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2062",
+"kind": "static",
+"zh": "前、后、左、右各倾一次",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2063",
+"kind": "static",
+"zh": "前后",
+"files": [
+"web/imu.js",
+"web/pad.js"
+]
+},
+{
+"id": "s2064",
+"kind": "static",
+"zh": "动了一下，重新数",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2065",
+"kind": "static",
+"zh": "卸力发出去了：鸭子会软下来，扶住",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2066",
+"kind": "static",
+"zh": "卸力没发出去：用手柄 − 或关电源",
+"files": [
+"web/imu.js",
+"web/pad.js"
+]
+},
+{
+"id": "s2067",
+"kind": "static",
+"zh": "原始值 × 0.0175 °/s",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2068",
+"kind": "static",
+"zh": "原始值 ÷ 16.4 °/s",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2069",
+"kind": "static",
+"zh": "原文：",
+"files": [
+"web/imu.js",
+"studio/startup.py",
+"web/startup-status.js"
+]
+},
+{
+"id": "s2070",
+"kind": "static",
+"zh": "双手扶住躯干，让实物站直、脚朝下，保持不动；已站姿使能的先等站稳。屏幕仍按旧方向显示，先以实物摆正为准。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2071",
+"kind": "static",
+"zh": "双手扶稳，可卸力托住，也可站姿使能后等站稳，再重新采集。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2072",
+"kind": "static",
+"zh": "双手捏住躯干两侧提起来一点（脚离桌 2–3 cm），端平停半秒，再往",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2073",
+"kind": "static",
+"zh": "取消并恢复原参数",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2074",
+"kind": "static",
+"zh": "只认了哪边朝上，朝前没验过：能站，别走",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2075",
+"kind": "static",
+"zh": "可以采静止；开始走路前仍需到 HOME",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2076",
+"kind": "static",
+"zh": "在做",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2077",
+"kind": "static",
+"zh": "在走",
+"files": [
+"web/imu.js",
+"web/app.js",
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s2078",
+"kind": "static",
+"zh": "坐着",
+"files": [
+"web/imu.js",
+"web/app.js",
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s2079",
+"kind": "static",
+"zh": "坐着：先点上面的「站姿使能」让它站起来",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2080",
+"kind": "static",
+"zh": "够近，但没记上（看日志）",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2081",
+"kind": "static",
+"zh": "太多了，回一点",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2082",
+"kind": "static",
+"zh": "头那边往下",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2083",
+"kind": "static",
+"zh": "好",
+"files": [
+"web/imu.js",
+"web/app.js"
+]
+},
+{
+"id": "s2084",
+"kind": "static",
+"zh": "好了",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2085",
+"kind": "static",
+"zh": "姿态不更新，别走路",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2086",
+"kind": "static",
+"zh": "它会重新检测 IMU 并补上启动配置；跑完重启一次主程序。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2087",
+"kind": "static",
+"zh": "它现在是躺着的（倾斜",
+"files": [
+"web/imu.js",
+"web/pad.js"
+]
+},
+{
+"id": "s2088",
+"kind": "static",
+"zh": "安装方向已保存",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2089",
+"kind": "static",
+"zh": "安装方向（四元数 w, x, y, z）",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2090",
+"kind": "static",
+"zh": "实时 ·",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2091",
+"kind": "static",
+"zh": "实时 · 机身跟着 IMU 倾",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2092",
+"kind": "static",
+"zh": "实际连接",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2093",
+"kind": "static",
+"zh": "导入 IMU 方向",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2094",
+"kind": "static",
+"zh": "导入 IMU 方向…",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2095",
+"kind": "static",
+"zh": "导入好了",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2096",
+"kind": "static",
+"zh": "尚未连接",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2097",
+"kind": "static",
+"zh": "屁股那边往下",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2098",
+"kind": "static",
+"zh": "左右",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2099",
+"kind": "static",
+"zh": "已保存",
+"files": [
+"web/imu.js",
+"web/wifi.js"
+]
+},
+{
+"id": "s2100",
+"kind": "static",
+"zh": "已保存，可重新校验",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2101",
+"kind": "static",
+"zh": "已做：",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2102",
+"kind": "static",
+"zh": "已取消，原来的安装方向和模式已恢复。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2103",
+"kind": "static",
+"zh": "已回到标定模式。可先点「站姿使能」，等站稳后扶住采集；也可卸力托住采集。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2104",
+"kind": "static",
+"zh": "已经有方向文件时用，不用再站着校",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2105",
+"kind": "static",
+"zh": "已经站着了",
+"files": [
+"web/imu.js",
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s2106",
+"kind": "static",
+"zh": "已经记下了",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2107",
+"kind": "static",
+"zh": "开始采集",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2108",
+"kind": "static",
+"zh": "当前总线协议 / 类型与已存的安装方向不匹配：在下面重新标定，并交给主程序验证",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2109",
+"kind": "static",
+"zh": "待确认（诊断数据不受支持）",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2110",
+"kind": "static",
+"zh": "总改变量",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2111",
+"kind": "static",
+"zh": "总线 IMU 只读诊断",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2112",
+"kind": "static",
+"zh": "总线 IMU 类型",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2113",
+"kind": "static",
+"zh": "总线协议与已存安装方向不匹配：需要重新标定；主程序验证通过后才确认这份方向。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2114",
+"kind": "static",
+"zh": "托住整个躯干往前倾，头那边往下，慢慢低到 15–30°，保持不动 3 秒。不要只转头，也不要往左右歪。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2115",
+"kind": "static",
+"zh": "扶好并已卸力，确认重启并进入标定模式？",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2116",
+"kind": "static",
+"zh": "扶好鸭子，确认重新采集？",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2117",
+"kind": "static",
+"zh": "按下面的具体原因处理；重标定会话可以取消并恢复原参数。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2118",
+"kind": "static",
+"zh": "按主程序提示，在 20 秒内往前倾 15–30°",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2119",
+"kind": "static",
+"zh": "按新方向 · 还没写",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2120",
+"kind": "static",
+"zh": "控制与安装方向",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2121",
+"kind": "static",
+"zh": "操作没完成：查看当前状态后重试",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2122",
+"kind": "static",
+"zh": "放回端平，做",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2123",
+"kind": "static",
+"zh": "放在平桌上，",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2124",
+"kind": "static",
+"zh": "放在平桌上，松手，别碰它",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2125",
+"kind": "static",
+"zh": "文件内容不是方向文件",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2126",
+"kind": "static",
+"zh": "文件太大：不像是方向文件",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2127",
+"kind": "static",
+"zh": "文件读不出来：不是 json",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2128",
+"kind": "static",
+"zh": "文件里有",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2129",
+"kind": "static",
+"zh": "文件里没找到 IMU 方向",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2130",
+"kind": "static",
+"zh": "文件里的方向要是这只鸭子、这种装法的；装法不一样，写进去站起来会往一边倒。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2131",
+"kind": "static",
+"zh": "斜了",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2132",
+"kind": "static",
+"zh": "新安装方向（四元数 w, x, y, z）",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2133",
+"kind": "static",
+"zh": "新方向：",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2134",
+"kind": "static",
+"zh": "方向已确认",
+"files": [
+"web/imu.js",
+"web/app.js"
+]
+},
+{
+"id": "s2135",
+"kind": "static",
+"zh": "方向已算出",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2136",
+"kind": "static",
+"zh": "方向没确认",
+"files": [
+"web/imu.js",
+"web/app.js"
+]
+},
+{
+"id": "s2137",
+"kind": "static",
+"zh": "方向算出来了：对照模块实际装法勾一下，再交给主程序验证。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2138",
+"kind": "static",
+"zh": "方向还没确认过：先做上面的「粗校」",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2139",
+"kind": "static",
+"zh": "方向需要四个有限数",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2140",
+"kind": "static",
+"zh": "方向需重新标定",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2141",
+"kind": "static",
+"zh": "晃",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2142",
+"kind": "static",
+"zh": "暂时不能返回标定模式：先卸力并等待读数更新",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2143",
+"kind": "static",
+"zh": "朝向",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2144",
+"kind": "static",
+"zh": "本次重标定可先点「站姿使能」，等站稳后扶住采集；也可失能（卸力）后托住采集。交给主程序验证或取消前，再先失能（卸力）。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2145",
+"kind": "static",
+"zh": "本次重标定可先站姿使能、站稳后扶住采集，也可卸力托住采集。验证通过后恢复原模式；验证或取消前先失能（卸力）。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2146",
+"kind": "static",
+"zh": "机身倾角（跟竖直比）",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2147",
+"kind": "static",
+"zh": "板卡应答独立于舵机；不代表已确认安装方向、可采集标定或可运动。姿态和标定仍使用主程序的控制读数。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2148",
+"kind": "static",
+"zh": "标定模式不管平衡，站起来以后要扶着点；方向用舵机页设的（没设过的沿用主程序文件里的）。 双手扶好鸭子，确定吗？",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2149",
+"kind": "static",
+"zh": "标定模式也能站：站姿使能 = 15 颗一起转到站姿锁住（不管平衡，扶着点）；失能 = 顶上的「卸力」，鸭子会软下来，扶住。站住以后就能做下面的「站着校准」。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2150",
+"kind": "static",
+"zh": "标定模式站姿使能：15 颗舵机会在 3 秒内一起转到站姿并锁住。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2151",
+"kind": "static",
+"zh": "标定模式软着：先点上面的「站姿使能」让它站起来（双手扶着）",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2152",
+"kind": "static",
+"zh": "标定模式（正在站起来）",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2153",
+"kind": "static",
+"zh": "标定模式（站着）",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2154",
+"kind": "static",
+"zh": "标定模式（软着）",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2155",
+"kind": "static",
+"zh": "校准前",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2156",
+"kind": "static",
+"zh": "校准后",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2157",
+"kind": "static",
+"zh": "检查模块接线，或者在下面重新识别芯片",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2158",
+"kind": "static",
+"zh": "横滚",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2159",
+"kind": "static",
+"zh": "次",
+"files": [
+"web/imu.js",
+"studio/auth.py",
+"studio/pad_combo.py"
+]
+},
+{
+"id": "s2160",
+"kind": "static",
+"zh": "正在切换或恢复标定会话，请等当前操作结束；如未能恢复，可以取消并恢复原参数。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2161",
+"kind": "static",
+"zh": "正在导入…",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2162",
+"kind": "static",
+"zh": "正在核验…",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2163",
+"kind": "static",
+"zh": "正在用：",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2164",
+"kind": "static",
+"zh": "正在站起来",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2165",
+"kind": "static",
+"zh": "正在站起来：等它站稳",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2166",
+"kind": "static",
+"zh": "正在算…",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2167",
+"kind": "static",
+"zh": "正在走：先停下",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2168",
+"kind": "static",
+"zh": "正在重新标定安装方向：先完成主程序验证，或取消并恢复原参数",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2169",
+"kind": "static",
+"zh": "正在验证，保持双手托稳",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2170",
+"kind": "static",
+"zh": "步骤",
+"files": [
+"web/imu.js",
+"web/app.js"
+]
+},
+{
+"id": "s2171",
+"kind": "static",
+"zh": "没写成",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2172",
+"kind": "static",
+"zh": "没导入：",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2173",
+"kind": "static",
+"zh": "没成：",
+"files": [
+"web/imu.js",
+"studio/app.py"
+]
+},
+{
+"id": "s2174",
+"kind": "static",
+"zh": "没有",
+"files": [
+"web/imu.js",
+"studio/pad.py"
+]
+},
+{
+"id": "s2175",
+"kind": "static",
+"zh": "没有姿态数据",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2176",
+"kind": "static",
+"zh": "没有实时姿态数据",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2177",
+"kind": "static",
+"zh": "没校成，原因和要补做哪步在下面「结果」里。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2178",
+"kind": "static",
+"zh": "没站起来",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2179",
+"kind": "static",
+"zh": "没算出来",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2180",
+"kind": "static",
+"zh": "没算成",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2181",
+"kind": "static",
+"zh": "没说原因",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2182",
+"kind": "static",
+"zh": "没过",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2183",
+"kind": "static",
+"zh": "没采到读数",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2184",
+"kind": "static",
+"zh": "点了以后，再按提示在 20 秒内往前倾 15–30° 并停住。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2185",
+"kind": "static",
+"zh": "点击验证前，先把实物回正并停住。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2186",
+"kind": "static",
+"zh": "点击验证后才备份原方向并切换模式；",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2187",
+"kind": "static",
+"zh": "现在可保持 HOME 站姿，直接采静止和前倾，不用先卸力，也不重启主程序。最后验证写入前再扶稳并卸力，采好的结果会保留。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2188",
+"kind": "static",
+"zh": "现在存的方向",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2189",
+"kind": "static",
+"zh": "现在：",
+"files": [
+"web/imu.js",
+"web/app.js",
+"studio/battery.py"
+]
+},
+{
+"id": "s2190",
+"kind": "static",
+"zh": "现有板卡自动识别",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2191",
+"kind": "static",
+"zh": "现有板卡（旧版主程序）",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2192",
+"kind": "static",
+"zh": "现有自动识别支持 FT6、IMU-to-DXL（Feetech）；SFLP 124/12（Dynamixel 2.0）。FT6 和自家小板按已知身份识别；通用 DXL2 只确认兼容布局。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2193",
+"kind": "static",
+"zh": "相对原安装方向",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2194",
+"kind": "static",
+"zh": "相对现在的方向",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2195",
+"kind": "static",
+"zh": "离 HOME 最多差",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2196",
+"kind": "static",
+"zh": "离端平那一下",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2197",
+"kind": "static",
+"zh": "秒前",
+"files": [
+"web/imu.js",
+"web/app.js",
+"studio/battery.py"
+]
+},
+{
+"id": "s2198",
+"kind": "static",
+"zh": "秒没更新",
+"files": [
+"web/imu.js",
+"studio/state.py"
+]
+},
+{
+"id": "s2199",
+"kind": "static",
+"zh": "站住了：双手扶住，现在可以做初次安装方向标定或「站着校准」；做完点「失能」或顶上「卸力」",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2200",
+"kind": "static",
+"zh": "站到鸭子后面（跟它朝一个方向，它的左就是你的左），双手捏住躯干两侧提起来，",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2201",
+"kind": "static",
+"zh": "站姿使能 = 遥控卡上的「站起来」（双手托着它）；失能 = 顶上的「卸力」，鸭子会软下来，扶住。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2202",
+"kind": "static",
+"zh": "站姿已停稳",
+"files": [
+"web/imu.js",
+"web/app.js"
+]
+},
+{
+"id": "s2203",
+"kind": "static",
+"zh": "站姿已停稳，可以标定",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2204",
+"kind": "static",
+"zh": "站姿已停稳，可标定。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2205",
+"kind": "static",
+"zh": "站着",
+"files": [
+"web/imu.js",
+"web/app.js"
+]
+},
+{
+"id": "s2206",
+"kind": "static",
+"zh": "站着校准",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2207",
+"kind": "static",
+"zh": "站着校准要它先站住",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2208",
+"kind": "static",
+"zh": "站着的时候：校准前倾",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2209",
+"kind": "static",
+"zh": "站着（策略在跑）",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2210",
+"kind": "static",
+"zh": "站起来发出去了：双手托着它，站稳了再开始站着校准",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2211",
+"kind": "static",
+"zh": "第一次标定",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2212",
+"kind": "static",
+"zh": "等关节停稳",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2213",
+"kind": "static",
+"zh": "等关节停稳，再采静止或前倾",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2214",
+"kind": "static",
+"zh": "等它回话…",
+"files": [
+"web/imu.js",
+"web/pad.js"
+]
+},
+{
+"id": "s2215",
+"kind": "static",
+"zh": "等站姿关节停稳",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2216",
+"kind": "static",
+"zh": "策略在跑，一提起来它会迈腿：按一下手柄 +，回到「站好」再做",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2217",
+"kind": "static",
+"zh": "算不出新方向（不知道现在的方向），不能写",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2218",
+"kind": "static",
+"zh": "算不出方向",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2219",
+"kind": "static",
+"zh": "类型已保存，正在重连标定模式。双手扶稳并保持卸力，完成上面的安装方向采集与主程序验证。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2220",
+"kind": "static",
+"zh": "类型选择未完成：查看会话状态，可取消并恢复原参数",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2221",
+"kind": "static",
+"zh": "粗校",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2222",
+"kind": "static",
+"zh": "粗校在标定模式做：可先点「站姿使能」，等站稳后双手扶住；也可失能（卸力）后双手托住。站姿使能只锁住关节，需要一直扶稳。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2223",
+"kind": "static",
+"zh": "约 1 分钟 · 两只手",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2224",
+"kind": "static",
+"zh": "结果",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2225",
+"kind": "static",
+"zh": "绕竖直轴，站着看不出",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2226",
+"kind": "static",
+"zh": "能用",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2227",
+"kind": "static",
+"zh": "腿离 HOME 还差",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2228",
+"kind": "static",
+"zh": "自动识别（现有板卡）",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2229",
+"kind": "static",
+"zh": "自检：前后两次差",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2230",
+"kind": "static",
+"zh": "舵机页还占着总线（有舵机保持着时不会自动交还）：点顶上的「交还主程序」",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2231",
+"kind": "static",
+"zh": "舵机页还占着总线：点顶上的「交还主程序」",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2232",
+"kind": "static",
+"zh": "补上；不想要这一遍就「重来」。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2233",
+"kind": "static",
+"zh": "装歪了走路会往前冲：先校准",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2234",
+"kind": "static",
+"zh": "装法改了或上次没调对，可以在下面「IMU 安装方向」重新标定、重新验证。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2235",
+"kind": "static",
+"zh": "角速度单位",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2236",
+"kind": "static",
+"zh": "记下了「核对过」（总览上手清单第 2 步）",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2237",
+"kind": "static",
+"zh": "详细数据",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2238",
+"kind": "static",
+"zh": "读不出",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2239",
+"kind": "static",
+"zh": "读不出它现在的姿势",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2240",
+"kind": "static",
+"zh": "读不到 IMU",
+"files": [
+"web/imu.js",
+"studio/state.py"
+]
+},
+{
+"id": "s2241",
+"kind": "static",
+"zh": "读数冻住了",
+"files": [
+"web/imu.js",
+"web/app.js"
+]
+},
+{
+"id": "s2242",
+"kind": "static",
+"zh": "读数断了，等它回来（已采的不丢）",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2243",
+"kind": "static",
+"zh": "读数旧了，不是现在的样子",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2244",
+"kind": "static",
+"zh": "读错",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2245",
+"kind": "static",
+"zh": "走路要求",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2246",
+"kind": "static",
+"zh": "跟竖直比；主程序",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2247",
+"kind": "static",
+"zh": "跟遥控卡上的「站起来」同一条路",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2248",
+"kind": "static",
+"zh": "跟顶上的「卸力」同一条路：15 颗舵机全部卸力",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2249",
+"kind": "static",
+"zh": "软着",
+"files": [
+"web/imu.js",
+"web/app.js",
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s2250",
+"kind": "static",
+"zh": "软着：先点上面的「站姿使能」让它站起来（双手托着）",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2251",
+"kind": "static",
+"zh": "还差：",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2252",
+"kind": "static",
+"zh": "还没读到主程序存的安装方向",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2253",
+"kind": "static",
+"zh": "还没连上",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2254",
+"kind": "static",
+"zh": "还没连上鸭子",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2255",
+"kind": "static",
+"zh": "这次不算「核对过」：",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2256",
+"kind": "static",
+"zh": "这次的方向已经记在 Studio 里：去上手清单第 3 步点「写进主程序」。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2257",
+"kind": "static",
+"zh": "这类板卡不提供采样序号、状态位和传感器读数年龄；主程序按主机接收新鲜度和原始字节是否冻结检查读数。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2258",
+"kind": "static",
+"zh": "这里只记下方向；第 3 步「写进主程序」才会重启主程序、切到运动模式",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2259",
+"kind": "static",
+"zh": "连不上鸭子",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2260",
+"kind": "static",
+"zh": "连不上鸭子：等它回来",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2261",
+"kind": "static",
+"zh": "连接后显示",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2262",
+"kind": "static",
+"zh": "都齐了",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2263",
+"kind": "static",
+"zh": "配置类型",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2264",
+"kind": "static",
+"zh": "采前倾（3 秒）",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2265",
+"kind": "static",
+"zh": "采完了，正在算…",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2266",
+"kind": "static",
+"zh": "采集 / 计算中…",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2267",
+"kind": "static",
+"zh": "采集中…",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2268",
+"kind": "static",
+"zh": "采集中…（点这里结束）",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2269",
+"kind": "static",
+"zh": "采静止（3 秒）",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2270",
+"kind": "static",
+"zh": "重新标定前先点「失能（卸力）」并扶住鸭子。进入和完成时会重启主程序，并备份原 IMU 方向。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2271",
+"kind": "static",
+"zh": "重新标定方向",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2272",
+"kind": "static",
+"zh": "重新标定模式正在切换或恢复：等当前操作结束再站姿使能",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2273",
+"kind": "static",
+"zh": "重新采集",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2274",
+"kind": "static",
+"zh": "重标定未结束",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2275",
+"kind": "static",
+"zh": "零点没记上：每次倾之前，端平停半秒",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2276",
+"kind": "static",
+"zh": "零点：",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2277",
+"kind": "static",
+"zh": "静止",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2278",
+"kind": "static",
+"zh": "静止 3 秒：别碰它",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2279",
+"kind": "static",
+"zh": "静止时躯干姿态的偏差也会折入安装方向；这些修正量同时包含参考姿态偏差和安装偏差，采静止时要以实物摆正为准。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2280",
+"kind": "static",
+"zh": "静止进度",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2281",
+"kind": "static",
+"zh": "静止采到",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2282",
+"kind": "static",
+"zh": "验证并保存 IMU 方向",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2283",
+"kind": "static",
+"zh": "验证未通过",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2284",
+"kind": "static",
+"zh": "验证通过后恢复原运行模式。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2285",
+"kind": "static",
+"zh": "鸭子主程序没在跑",
+"files": [
+"web/imu.js",
+"web/app.js",
+"studio/state.py"
+]
+},
+{
+"id": "s2286",
+"kind": "static",
+"zh": "鸭子站好（点上面的「站姿使能」或者按手柄 +，别开走路），点「开始采集」。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2287",
+"kind": "static",
+"zh": "鸭子自己的右边往下（站在它后面看，就是你的右边）",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2288",
+"kind": "static",
+"zh": "鸭子自己的左边往下（站在它后面看，就是你的左边）",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2289",
+"kind": "static",
+"zh": "鸭子自己站着的这 3 秒就是「官方站姿」的参照 · 还要",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2290",
+"kind": "static",
+"zh": "（姿态读数：",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2291",
+"kind": "static",
+"zh": "（离桌上静止",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2292",
+"kind": "static",
+"zh": "（顺序随便）",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2293",
+"kind": "static",
+"zh": "）15° 左右，停 1 秒。顺序随便",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2294",
+"kind": "static",
+"zh": "，还没生效：去总览上手清单第 3 步点「写进主程序」。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2295",
+"kind": "static",
+"zh": "： 每次先端平停半秒，再倾 15° 左右停 1 秒。顺序随便，3D 上的箭头会示范。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2296",
+"kind": "static",
+"zh": "：停住…",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "p2297",
+"kind": "pattern",
+"zh": "3D 模型没加载：{0}",
+"files": [
+"web/imu.js",
+"web/app.js",
+"web/pad.js"
+]
+},
+{
+"id": "p2298",
+"kind": "pattern",
+"zh": "<text class=\"lbl\" x=\"{0}\" y=\"{1}\">往{2}倾</text>",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "p2299",
+"kind": "pattern",
+"zh": "{0} 秒没更新",
+"files": [
+"web/imu.js",
+"studio/state.py"
+]
+},
+{
+"id": "p2300",
+"kind": "pattern",
+"zh": "{0}已经记下了",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "p2301",
+"kind": "pattern",
+"zh": "{0}没成：{1}",
+"files": [
+"web/imu.js",
+"studio/app.py"
+]
+},
+{
+"id": "p2302",
+"kind": "pattern",
+"zh": "{0}：停住…",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "p2303",
+"kind": "pattern",
+"zh": "✓ 跟主程序现在用的方向只差 {0}°、站姿倾斜 {1}°：{2}",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "p2304",
+"kind": "pattern",
+"zh": "上次站着校准：{0}",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "p2305",
+"kind": "pattern",
+"zh": "下一个：{0}",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "p2306",
+"kind": "pattern",
+"zh": "下一个：{0}（顺序随便）",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "p2307",
+"kind": "pattern",
+"zh": "主程序还在启动{0}",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "p2308",
+"kind": "pattern",
+"zh": "双手捏住躯干两侧提起来一点（脚离桌 2–3 cm），端平停半秒，再往{0}倾（{1}）15° 左右，停 1 秒。顺序随便",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "p2309",
+"kind": "pattern",
+"zh": "它现在是躺着的（倾斜 {0}°）。站起来时腿会突然用力：确定托好了吗？",
+"files": [
+"web/imu.js",
+"web/pad.js"
+]
+},
+{
+"id": "p2310",
+"kind": "pattern",
+"zh": "实时 · {0} 秒前",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "p2311",
+"kind": "pattern",
+"zh": "导入好了{0}，还没生效：去总览上手清单第 3 步点「写进主程序」。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "p2312",
+"kind": "pattern",
+"zh": "已做：{0}",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "p2313",
+"kind": "pattern",
+"zh": "放回端平，做{0}",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "p2314",
+"kind": "pattern",
+"zh": "文件里有 {0} 份方向：请用只含一份方向的文件",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "p2315",
+"kind": "pattern",
+"zh": "没导入：{0}",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "p2316",
+"kind": "pattern",
+"zh": "这次不算「核对过」：{0}",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "p2317",
+"kind": "pattern",
+"zh": "零点：{0}{1}",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "p2318",
+"kind": "pattern",
+"zh": "静止采到 {0} 个读数。现在往前低头 15–30°，停住再点下一步。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "p2319",
+"kind": "pattern",
+"zh": "鸭子自己站着的这 3 秒就是「官方站姿」的参照 · 还要 {0} 秒",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "p2320",
+"kind": "pattern",
+"zh": "（离桌上静止 {0}°）",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2321",
+"kind": "run",
+"zh": "、两对差",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2322",
+"kind": "run",
+"zh": "、前后和左右差",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2323",
+"kind": "run",
+"zh": "、左右两次差",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2324",
+"kind": "run",
+"zh": "、模型不要接管，直接采静止；再托住整个躯干前倾采数。采数不卸力、不切换模式。最后验证写入前，再扶稳并卸力。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2325",
+"kind": "run",
+"zh": "。先把实物回正并停住，再点验证。按提示在",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2326",
+"kind": "run",
+"zh": "上的箭头会示范。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2327",
+"kind": "run",
+"zh": "两只手",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2328",
+"kind": "run",
+"zh": "两只鸭子都是现在的实时读数，虚线是竖直方向；",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2329",
+"kind": "run",
+"zh": "个读数。现在往前低头",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2330",
+"kind": "run",
+"zh": "主程序在运动模式时才有",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2331",
+"kind": "run",
+"zh": "以内",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2332",
+"kind": "run",
+"zh": "以内才让走",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2333",
+"kind": "run",
+"zh": "倾",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2334",
+"kind": "run",
+"zh": "停住，采",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2335",
+"kind": "run",
+"zh": "先扶稳并点「失能（卸力）」，已采集和求解的结果会保留。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2336",
+"kind": "run",
+"zh": "先把整个鸭子摆正、别动，采",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2337",
+"kind": "run",
+"zh": "判失败）",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2338",
+"kind": "run",
+"zh": "别碰它",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2339",
+"kind": "run",
+"zh": "卸力没发出去：用手柄",
+"files": [
+"web/imu.js",
+"web/pad.js"
+]
+},
+{
+"id": "r2340",
+"kind": "run",
+"zh": "原始值",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2341",
+"kind": "run",
+"zh": "去上手清单",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2342",
+"kind": "run",
+"zh": "去上手清单第",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2343",
+"kind": "run",
+"zh": "双手扶好鸭子，确定吗？",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2344",
+"kind": "run",
+"zh": "双手捏住躯干两侧提起来一点（脚离桌",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2345",
+"kind": "run",
+"zh": "只确认兼容布局。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2346",
+"kind": "run",
+"zh": "只读诊断",
+"files": [
+"web/imu.js",
+"web/app.js"
+]
+},
+{
+"id": "r2347",
+"kind": "run",
+"zh": "可以采静止；开始走路前仍需到",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2348",
+"kind": "run",
+"zh": "告诉策略「机身往哪边歪」。大家装的都不一样，装歪几度站着看不出来，一走就往前冲（一号鸭",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2349",
+"kind": "run",
+"zh": "和自家小板按已知身份识别；通用",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2350",
+"kind": "run",
+"zh": "在鸭子上运行",
+"files": [
+"web/imu.js",
+"studio/pad.py"
+]
+},
+{
+"id": "r2351",
+"kind": "run",
+"zh": "失能（卸力）",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2352",
+"kind": "run",
+"zh": "它会重新检测",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2353",
+"kind": "run",
+"zh": "安装方向",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2354",
+"kind": "run",
+"zh": "安装方向」重新标定、重新验证。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2355",
+"kind": "run",
+"zh": "安装方向（四元数",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2356",
+"kind": "run",
+"zh": "就是这样），所以要重新校一下。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2357",
+"kind": "run",
+"zh": "左右停",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2358",
+"kind": "run",
+"zh": "左右，停",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2359",
+"kind": "run",
+"zh": "已扶稳，确认重连并重新标定",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2360",
+"kind": "run",
+"zh": "并停住。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2361",
+"kind": "run",
+"zh": "并补上启动配置；跑完重启一次主程序。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2362",
+"kind": "run",
+"zh": "当前总线协议",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2363",
+"kind": "run",
+"zh": "往",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2364",
+"kind": "run",
+"zh": "或两对差",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2365",
+"kind": "run",
+"zh": "托住整个躯干往前倾，头那边往下，慢慢低到",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2366",
+"kind": "run",
+"zh": "扶住鸭子，摆正，别动",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2367",
+"kind": "run",
+"zh": "扶好鸭子，确认恢复原方向和模式？",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2368",
+"kind": "run",
+"zh": "按主程序提示，在",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2369",
+"kind": "run",
+"zh": "按新方向",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2370",
+"kind": "run",
+"zh": "接着采",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2371",
+"kind": "run",
+"zh": "文件读不出来：不是",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2372",
+"kind": "run",
+"zh": "文件里没找到",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2373",
+"kind": "run",
+"zh": "斜",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2374",
+"kind": "run",
+"zh": "新安装方向（四元数",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2375",
+"kind": "run",
+"zh": "方向…",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2376",
+"kind": "run",
+"zh": "方向。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2377",
+"kind": "run",
+"zh": "最多差",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2378",
+"kind": "run",
+"zh": "最斜的一步",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2379",
+"kind": "run",
+"zh": "机身跟着",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2380",
+"kind": "run",
+"zh": "标定模式不管平衡，站起来以后要扶着点；方向用舵机页设的（没设过的沿用主程序文件里的）。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2381",
+"kind": "run",
+"zh": "标定模式也能站：站姿使能",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2382",
+"kind": "run",
+"zh": "标定模式站姿使能：",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2383",
+"kind": "run",
+"zh": "模块要在第一次开机前接好。之后才接的，用",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2384",
+"kind": "run",
+"zh": "模型没加载：",
+"files": [
+"web/imu.js",
+"web/app.js",
+"web/pad.js"
+]
+},
+{
+"id": "r2385",
+"kind": "run",
+"zh": "正在保存类型并重连…",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2386",
+"kind": "run",
+"zh": "正在恢复…",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2387",
+"kind": "run",
+"zh": "正在进入标定模式…",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2388",
+"kind": "run",
+"zh": "步「写进主程序」才会重启主程序、切到运动模式",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2389",
+"kind": "run",
+"zh": "步点「写进主程序」。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2390",
+"kind": "run",
+"zh": "步）",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2391",
+"kind": "run",
+"zh": "每次先端平停半秒，再倾",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2392",
+"kind": "run",
+"zh": "没有文档可验证的唯一身份，需在这里选择一次。保存后以后开机会沿用此类型与单位；页面显示「已配置」，不会把兼容布局当成厂商认证。换板或装法改变后，必须重新验证安装方向。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2393",
+"kind": "run",
+"zh": "没验证",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2394",
+"kind": "run",
+"zh": "点了以后，再按提示在",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2395",
+"kind": "run",
+"zh": "现在可保持",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2396",
+"kind": "run",
+"zh": "现有自动识别支持",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2397",
+"kind": "run",
+"zh": "离",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2398",
+"kind": "run",
+"zh": "秒。不要只转头，也不要往左右歪。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2399",
+"kind": "run",
+"zh": "秒。顺序随便",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2400",
+"kind": "run",
+"zh": "秒。顺序随便，",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2401",
+"kind": "run",
+"zh": "秒内一起转到站姿并锁住。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2402",
+"kind": "run",
+"zh": "秒内往前倾",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2403",
+"kind": "run",
+"zh": "秒内托住躯干前倾",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2404",
+"kind": "run",
+"zh": "秒就是「官方站姿」的参照",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2405",
+"kind": "run",
+"zh": "秒：别碰它",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2406",
+"kind": "run",
+"zh": "秒；再让整个躯干前倾",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2407",
+"kind": "run",
+"zh": "秒；电脑算出方向，再交给主程序自己验一遍。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2408",
+"kind": "run",
+"zh": "站姿，扶稳后可以采数、验证并保存。先停下模型，采前倾时托住整个躯干。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2409",
+"kind": "run",
+"zh": "站姿，直接采静止和前倾，不用先卸力，也不重启主程序。最后验证写入前再扶稳并卸力，采好的结果会保留。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2410",
+"kind": "run",
+"zh": "站着时读数前倾",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2411",
+"kind": "run",
+"zh": "策略在跑，一提起来它会迈腿：按一下手柄",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2412",
+"kind": "run",
+"zh": "类型",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2413",
+"kind": "run",
+"zh": "类型与已存的安装方向不匹配：在下面重新标定，并交给主程序验证",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2414",
+"kind": "run",
+"zh": "类型待确认",
+"files": [
+"web/imu.js",
+"web/startup-status.js"
+]
+},
+{
+"id": "r2415",
+"kind": "run",
+"zh": "类型无法确认",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2416",
+"kind": "run",
+"zh": "腿离",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2417",
+"kind": "run",
+"zh": "补做",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2418",
+"kind": "run",
+"zh": "装歪",
+"files": [
+"web/imu.js",
+"studio/onboard.py"
+]
+},
+{
+"id": "r2419",
+"kind": "run",
+"zh": "装法改了或上次没调对，可以在下面「",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2420",
+"kind": "run",
+"zh": "计算中…",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2421",
+"kind": "run",
+"zh": "记下了「核对过」（总览上手清单第",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2422",
+"kind": "run",
+"zh": "评「好」，",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2423",
+"kind": "run",
+"zh": "读数不正常，先查线",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2424",
+"kind": "run",
+"zh": "跟主程序现在用的方向只差",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2425",
+"kind": "run",
+"zh": "跟顶上的「卸力」同一条路：",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2426",
+"kind": "run",
+"zh": "还没写",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2427",
+"kind": "run",
+"zh": "还要",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2428",
+"kind": "run",
+"zh": "这次只采静止和前倾，左右还没验；之后再做下面的「站着校准」精校一次。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2429",
+"kind": "run",
+"zh": "这次的方向已经记在",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2430",
+"kind": "run",
+"zh": "这里只记下方向；第",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2431",
+"kind": "run",
+"zh": "遥控卡上的「站起来」（双手托着它）；失能",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2432",
+"kind": "run",
+"zh": "采前倾（",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2433",
+"kind": "run",
+"zh": "采集",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2434",
+"kind": "run",
+"zh": "采静止（",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2435",
+"kind": "run",
+"zh": "里：去上手清单第",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2436",
+"kind": "run",
+"zh": "重做",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2437",
+"kind": "run",
+"zh": "重新标定前先点「失能（卸力）」并扶住鸭子。进入和完成时会重启主程序，并备份原",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2438",
+"kind": "run",
+"zh": "重来",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2439",
+"kind": "run",
+"zh": "重采静止",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2440",
+"kind": "run",
+"zh": "静止时读数前倾",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2441",
+"kind": "run",
+"zh": "静音",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2442",
+"kind": "run",
+"zh": "顶上的「卸力」，鸭子会软下来，扶住。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2443",
+"kind": "run",
+"zh": "顶上的「卸力」，鸭子会软下来，扶住。站住以后就能做下面的「站着校准」。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2444",
+"kind": "run",
+"zh": "颗一起转到站姿锁住（不管平衡，扶着点）；失能",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2445",
+"kind": "run",
+"zh": "颗舵机会在",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2446",
+"kind": "run",
+"zh": "颗舵机全部卸力",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2447",
+"kind": "run",
+"zh": "验证中",
+"files": [
+"web/imu.js",
+"web/app.js"
+]
+},
+{
+"id": "r2448",
+"kind": "run",
+"zh": "验证并保存",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2449",
+"kind": "run",
+"zh": "鸭子站好（点上面的「站姿使能」或者按手柄",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2450",
+"kind": "run",
+"zh": "鸭子自己站着的这",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2451",
+"kind": "run",
+"zh": "（已配置）",
+"files": [
+"web/imu.js",
+"web/startup-status.js"
+]
+},
+{
+"id": "r2452",
+"kind": "run",
+"zh": "（越小越好；每步斜",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2453",
+"kind": "run",
+"zh": "）。站起来时腿会突然用力：确定托好了吗？",
+"files": [
+"web/imu.js",
+"web/pad.js"
+]
+},
+{
+"id": "r2454",
+"kind": "run",
+"zh": "），端平停半秒，再往",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2455",
+"kind": "run",
+"zh": "，保持不动",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2456",
+"kind": "run",
+"zh": "，停住",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2457",
+"kind": "run",
+"zh": "，停住再点下一步。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2458",
+"kind": "run",
+"zh": "，先停下模型。扶稳后采静止，托住整个躯干采前倾。验证通过后会在当前站姿下保存并应用方向。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2459",
+"kind": "run",
+"zh": "，别开走路），点「开始采集」。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2460",
+"kind": "run",
+"zh": "，回到「站好」再做",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2461",
+"kind": "run",
+"zh": "，确认采集安装方向？",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2462",
+"kind": "run",
+"zh": "，还没生效：去总览上手清单第",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2463",
+"kind": "run",
+"zh": "，通过后直接保存。",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "r2464",
+"kind": "run",
+"zh": "：站姿不准，补偿也会跟着不准。先把舵机零位校好",
+"files": [
+"web/imu.js"
+]
+},
+{
+"id": "s2465",
+"kind": "static",
+"zh": "G50 Pro 先拨到 S 档",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2466",
+"kind": "static",
+"zh": "IMU 方向（或芯片）",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2467",
+"kind": "static",
+"zh": "IMU 页站着核过：跟主程序用的方向差",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2468",
+"kind": "static",
+"zh": "Studio 判这一步时出错：",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2469",
+"kind": "static",
+"zh": "padd 看到",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2470",
+"kind": "static",
+"zh": "state 目录满了或者没权限；不影响站和走，下次再试",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2471",
+"kind": "static",
+"zh": "{v}会沿用每颗舵机原有的中位，请确认与这只鸭子相符",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2472",
+"kind": "static",
+"zh": "{what}：Studio 先记下，读到以后再核对",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2473",
+"kind": "static",
+"zh": "°：{v}走路也会往前冲（一号鸭 10-12 就是装歪 8.5°）",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2474",
+"kind": "static",
+"zh": "· 没连（打开手柄就会自己连上）",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2475",
+"kind": "static",
+"zh": "· 连着",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2476",
+"kind": "static",
+"zh": "。只用网页的话：空格就是急停，跟顶上红按钮同一条路，不用测；可以跳过这步",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2477",
+"kind": "static",
+"zh": "。确认是这只鸭子的标定后，可沿用原中位",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2478",
+"kind": "static",
+"zh": "「已完成」",
+"files": [
+"studio/onboard.py",
+"studio/app.py"
+]
+},
+{
+"id": "s2479",
+"kind": "static",
+"zh": "」格式不对，这一条不用了",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2480",
+"kind": "static",
+"zh": "上手清单判的时候出错，清单先写「?」",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2481",
+"kind": "static",
+"zh": "上手清单的记录「",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2482",
+"kind": "static",
+"zh": "上手清单的记录文件读不出来，当成空的重新记",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2483",
+"kind": "static",
+"zh": "上手清单的记录没存进去",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2484",
+"kind": "static",
+"zh": "上手清单：",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2485",
+"kind": "static",
+"zh": "上手清单：已核对并沿用 15 颗舵机原有的中位（",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2486",
+"kind": "static",
+"zh": "上手清单：舵机页的标定记录跟主程序文件对上了（15 颗都是 2048）",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2487",
+"kind": "static",
+"zh": "上手清单：记下 IMU 核对（差",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2488",
+"kind": "static",
+"zh": "上手清单：记下「测急停过了」（",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2489",
+"kind": "static",
+"zh": "上手清单：记下「站起来过」",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2490",
+"kind": "static",
+"zh": "上手清单：记下「走过」",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2491",
+"kind": "static",
+"zh": "上次站着核对：主程序用的方向跟算出来的差",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2492",
+"kind": "static",
+"zh": "不是对象（",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2493",
+"kind": "static",
+"zh": "不算了",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2494",
+"kind": "static",
+"zh": "不管用",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2495",
+"kind": "static",
+"zh": "不认识的标法：",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2496",
+"kind": "static",
+"zh": "不认识的步骤：",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2497",
+"kind": "static",
+"zh": "主程序一直报「启动中」，超过",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2498",
+"kind": "static",
+"zh": "主程序不让上力（标定或 IMU 方向没过）：{v}鸭子也站不起来",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2499",
+"kind": "static",
+"zh": "主程序不让上力：标定或 IMU 方向没过",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2500",
+"kind": "static",
+"zh": "主程序不让上力：标定或 IMU 方向没过（它报的是同一句话，分不出是哪个）",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2501",
+"kind": "static",
+"zh": "主程序升级过：再测一次",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2502",
+"kind": "static",
+"zh": "主程序存的 IMU 方向还没确认（verified 不是 true）：fork 上没确认连站都不让",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2503",
+"kind": "static",
+"zh": "主程序文件里",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2504",
+"kind": "static",
+"zh": "主程序文件里写着标过（可能是随包的一号鸭数值或手改的），Studio 这边没有记录：",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2505",
+"kind": "static",
+"zh": "主程序文件里的舵机 ID 和这 15 颗关节对不上",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2506",
+"kind": "static",
+"zh": "主程序没在跑：连不上 robotd",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2507",
+"kind": "static",
+"zh": "主程序没确认 IMU 方向：{v}鸭子也站不起来",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2508",
+"kind": "static",
+"zh": "主程序说",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2509",
+"kind": "static",
+"zh": "主程序说 IMU 的安装方向还没确认：装歪了走路会往前冲",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2510",
+"kind": "static",
+"zh": "主程序说标定没做完：{v}鸭子也站不起来",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2511",
+"kind": "static",
+"zh": "主程序说还有没标的关节：去舵机页标",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2512",
+"kind": "static",
+"zh": "主程序里有",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2513",
+"kind": "static",
+"zh": "之前",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2514",
+"kind": "static",
+"zh": "以前用 Studio 的舵机页校过就点「已完成」",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2515",
+"kind": "static",
+"zh": "以后",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2516",
+"kind": "static",
+"zh": "作废（",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2517",
+"kind": "static",
+"zh": "你标了已完成",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2518",
+"kind": "static",
+"zh": "写的时候主程序会先卸力：扶好鸭子，别让它摔了",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2519",
+"kind": "static",
+"zh": "写进主程序",
+"files": [
+"studio/onboard.py",
+"web/app.js"
+]
+},
+{
+"id": "s2520",
+"kind": "static",
+"zh": "写进主程序了：15 颗都标好、IMU 方向也确认了，开机直接就能站、能走",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2521",
+"kind": "static",
+"zh": "准备齐了：点「写进主程序」一次写好，写完主程序重启",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2522",
+"kind": "static",
+"zh": "去修复",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2523",
+"kind": "static",
+"zh": "去写进主程序",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2524",
+"kind": "static",
+"zh": "去测急停",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2525",
+"kind": "static",
+"zh": "去看看",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2526",
+"kind": "static",
+"zh": "去遥控",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2527",
+"kind": "static",
+"zh": "取消已完成",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2528",
+"kind": "static",
+"zh": "取消跳过",
+"files": [
+"studio/onboard.py",
+"web/app.js",
+"studio/app.py"
+]
+},
+{
+"id": "s2529",
+"kind": "static",
+"zh": "只手柄、现在都没连：先连上一只手柄再测",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2530",
+"kind": "static",
+"zh": "只手柄、现在都没连：先连上一只手柄再测）",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2531",
+"kind": "static",
+"zh": "台架模式：不连主程序，清单不检查",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2532",
+"kind": "static",
+"zh": "台架模式：清单现在不判，也不用标",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2533",
+"kind": "static",
+"zh": "在舵机页调舵机（主程序按计划停着）：清单先停在调之前的样子",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2534",
+"kind": "static",
+"zh": "坏文件改名也没成功，看看 state 目录的权限",
+"files": [
+"studio/onboard.py",
+"studio/battery.py"
+]
+},
+{
+"id": "s2535",
+"kind": "static",
+"zh": "坏文件留在",
+"files": [
+"studio/onboard.py",
+"studio/battery.py"
+]
+},
+{
+"id": "s2536",
+"kind": "static",
+"zh": "多半是手改过或者旧版本写的；那一步会按「没做」重新判，做一次就会重新记",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2537",
+"kind": "static",
+"zh": "已有标定可标已完成或跳过，沿用原中位。需要重新调零时去舵机页操作",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2538",
+"kind": "static",
+"zh": "已核对主程序文件里每颗舵机的中位和方向",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2539",
+"kind": "static",
+"zh": "已经标了已完成",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2540",
+"kind": "static",
+"zh": "已经跳过了",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2541",
+"kind": "static",
+"zh": "手柄",
+"files": [
+"studio/onboard.py",
+"web/app.js",
+"studio/app.py"
+]
+},
+{
+"id": "s2542",
+"kind": "static",
+"zh": "手柄（或主程序版本）",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2543",
+"kind": "static",
+"zh": "把舵机零位、方向、IMU 方向写进主程序。出厂镜像是标定模式；写完会切到运动模式并重启（约 20 秒），以后开机直接就能站、能走，不开网页也行。",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2544",
+"kind": "static",
+"zh": "换了手柄：再测一次",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2545",
+"kind": "static",
+"zh": "改过了：",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2546",
+"kind": "static",
+"zh": "文件里写着已确认；装歪 8.5° 也会显示已确认：去 IMU 页站着核一次",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2547",
+"kind": "static",
+"zh": "无实体手柄",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2548",
+"kind": "static",
+"zh": "有新改动",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2549",
+"kind": "static",
+"zh": "有新改动还没写进主程序：",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2550",
+"kind": "static",
+"zh": "本来就没标已完成",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2551",
+"kind": "static",
+"zh": "本来就没跳过",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2552",
+"kind": "static",
+"zh": "标了已完成",
+"files": [
+"studio/onboard.py",
+"web/app.js"
+]
+},
+{
+"id": "s2553",
+"kind": "static",
+"zh": "标定改过以后还没",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2554",
+"kind": "static",
+"zh": "标定模式下主程序说 IMU 方向没确认",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2555",
+"kind": "static",
+"zh": "标定模式下主程序说标定没做完",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2556",
+"kind": "static",
+"zh": "标定模式：主程序起来了，但读舵机出错（看舵机电源和线）",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2557",
+"kind": "static",
+"zh": "标定模式：做完 IMU 粗校，第 3 步写完会自动切运动模式",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2558",
+"kind": "static",
+"zh": "标成已完成",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2559",
+"kind": "static",
+"zh": "标的时候读不到指纹，现在读到了、绑上",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2560",
+"kind": "static",
+"zh": "核对以后 IMU 方向（或芯片）改过了：去 IMU 页站着再核一次",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2561",
+"kind": "static",
+"zh": "核对以后主程序的标定文件改过了：确实校过就点「已完成」，或者在舵机页标一遍",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2562",
+"kind": "static",
+"zh": "正在连主程序…",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2563",
+"kind": "static",
+"zh": "每次换手柄都测一次",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2564",
+"kind": "static",
+"zh": "测急停",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2565",
+"kind": "static",
+"zh": "测过",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2566",
+"kind": "static",
+"zh": "测过，但现在急停不管用（",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2567",
+"kind": "static",
+"zh": "测过，但现在急停不管用：",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2568",
+"kind": "static",
+"zh": "测过，现在核对不了：",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2569",
+"kind": "static",
+"zh": "测过：松开 Select 到卸力",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2570",
+"kind": "static",
+"zh": "清单判的时候出错（看日志里「系统」那几行）",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2571",
+"kind": "static",
+"zh": "点过跳过",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2572",
+"kind": "static",
+"zh": "的",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2573",
+"kind": "static",
+"zh": "确定{q}？",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2574",
+"kind": "static",
+"zh": "确定{q}？主程序升级过：升级以后 Select 没测过",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2575",
+"kind": "static",
+"zh": "确定{q}？只用网页的话急停是空格 / 顶上红按钮，以后配了手柄要再测",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2576",
+"kind": "static",
+"zh": "确定{q}？在调舵机：清单停在调之前的样子，{v}要等交还主程序以后才显示",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2577",
+"kind": "static",
+"zh": "确定{q}？急停现在不管用（{why}）：{v}也不会变好用",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2578",
+"kind": "static",
+"zh": "确定{q}？换了手柄：这只手柄的 Select 没测过",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2579",
+"kind": "static",
+"zh": "确定{q}？没测过：手柄 Select 能不能停住它没验过",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2580",
+"kind": "static",
+"zh": "确定取消？在调舵机：清单停在调之前的样子，取消了要等交还主程序以后才显示",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2581",
+"kind": "static",
+"zh": "秒了：",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2582",
+"kind": "static",
+"zh": "站着核过，方向差",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2583",
+"kind": "static",
+"zh": "站起来、走几步",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2584",
+"kind": "static",
+"zh": "站起来过",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2585",
+"kind": "static",
+"zh": "站起来过、走过",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2586",
+"kind": "static",
+"zh": "站起来过，还没走过：点「开始走」，推左摇杆",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2587",
+"kind": "static",
+"zh": "站过、走过",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2588",
+"kind": "static",
+"zh": "算主板温度的回差时出错",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2589",
+"kind": "static",
+"zh": "舵机页标过以后，主程序的标定文件改过了：确实校过就点「已完成」，或者在舵机页再标一遍",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2590",
+"kind": "static",
+"zh": "舵机页标过；主程序文件里 15 颗都是 2048",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2591",
+"kind": "static",
+"zh": "装歪 8.5° 一走就往前冲（一号鸭 10-12）",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2592",
+"kind": "static",
+"zh": "要点两次确认：",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2593",
+"kind": "static",
+"zh": "读不到 configd 的手柄状态（有的鸭子关着它）",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2594",
+"kind": "static",
+"zh": "读不到主程序存的 IMU 方向",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2595",
+"kind": "static",
+"zh": "读不到主程序版本",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2596",
+"kind": "static",
+"zh": "读不到主程序的标定文件",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2597",
+"kind": "static",
+"zh": "读不到标定",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2598",
+"kind": "static",
+"zh": "读不到现在连的是哪只手柄",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2599",
+"kind": "static",
+"zh": "读不到现在连的是哪只手柄（或主程序版本）",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2600",
+"kind": "static",
+"zh": "走过",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2601",
+"kind": "static",
+"zh": "跳过",
+"files": [
+"studio/onboard.py",
+"web/app.js",
+"studio/app.py"
+]
+},
+{
+"id": "s2602",
+"kind": "static",
+"zh": "跳过了",
+"files": [
+"studio/onboard.py",
+"web/app.js"
+]
+},
+{
+"id": "s2603",
+"kind": "static",
+"zh": "跳过了（先不做）",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2604",
+"kind": "static",
+"zh": "近）",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2605",
+"kind": "static",
+"zh": "还没写进主程序：照下面的清单补齐再来",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2606",
+"kind": "static",
+"zh": "还没写进主程序：等 Studio 把准备情况读出来",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2607",
+"kind": "static",
+"zh": "还没真按一次 Select 测过",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2608",
+"kind": "static",
+"zh": "还没站起来过：托着它，点「站起来」，再点「开始走」、推左摇杆",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2609",
+"kind": "static",
+"zh": "还没配手柄（也可以先用下面的网页手柄）",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2610",
+"kind": "static",
+"zh": "这一步已经完成了（Studio 有记录），不用再标",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2611",
+"kind": "static",
+"zh": "这一步已经跳过了：先点「取消跳过」",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2612",
+"kind": "static",
+"zh": "这一步标了已完成：先点「取消」",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2613",
+"kind": "static",
+"zh": "这一步现在读不到（{text}）：Studio 核对不了，就按你说的算",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2614",
+"kind": "static",
+"zh": "这只鸭子没开手柄的后端（台架模式）",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2615",
+"kind": "static",
+"zh": "这是 Studio 的问题，导出诊断包发出来；不影响站和走",
+"files": [
+"studio/onboard.py",
+"studio/app.py",
+"studio/battery_svc.py"
+]
+},
+{
+"id": "s2616",
+"kind": "static",
+"zh": "这次连上以后还没读到主程序存的 IMU 方向（calibration-status）",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2617",
+"kind": "static",
+"zh": "这次连上以后还没读到主程序的标定文件（calibration-status）",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2618",
+"kind": "static",
+"zh": "这次连上以后还没读到主程序的标定文件：等几秒再点",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2619",
+"kind": "static",
+"zh": "这次连上以后还没读到主程序的标定文件：等几秒再试",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2620",
+"kind": "static",
+"zh": "连上主程序才判得出",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2621",
+"kind": "static",
+"zh": "连上了",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2622",
+"kind": "static",
+"zh": "连着",
+"files": [
+"studio/onboard.py",
+"web/pad.js"
+]
+},
+{
+"id": "s2623",
+"kind": "static",
+"zh": "配上了但没「信任」：重启鸭子以后不会自己回连，点「修复」",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2624",
+"kind": "static",
+"zh": "配对手柄",
+"files": [
+"studio/onboard.py",
+"web/pad.js"
+]
+},
+{
+"id": "s2625",
+"kind": "static",
+"zh": "配手柄",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2626",
+"kind": "static",
+"zh": "配过",
+"files": [
+"studio/onboard.py",
+"web/pad.js"
+]
+},
+{
+"id": "s2627",
+"kind": "static",
+"zh": "重新写",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2628",
+"kind": "static",
+"zh": "顶层不是对象（",
+"files": [
+"studio/onboard.py",
+"studio/battery.py"
+]
+},
+{
+"id": "s2629",
+"kind": "static",
+"zh": "颗使用自定义中位：",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2630",
+"kind": "static",
+"zh": "颗没标：",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2631",
+"kind": "static",
+"zh": "颗的中位无效或尚未标定，请到舵机页核对",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2632",
+"kind": "static",
+"zh": "颗还没标：",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2633",
+"kind": "static",
+"zh": "（configd 读不到）",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2634",
+"kind": "static",
+"zh": "（差",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2635",
+"kind": "static",
+"zh": "（现在测不了：",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2636",
+"kind": "static",
+"zh": "（要差 < 2°、倾斜 ≤ 5°）",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2637",
+"kind": "static",
+"zh": "（配过",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2638",
+"kind": "static",
+"zh": "）：{v}也不会变好用，先把它弄好",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2639",
+"kind": "static",
+"zh": "，主程序",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2640",
+"kind": "static",
+"zh": "，但现在主程序明说这一步不行：",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2641",
+"kind": "static",
+"zh": "；以前配过",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2642",
+"kind": "static",
+"zh": "；标定读不到，没法核对改没改过",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2643",
+"kind": "static",
+"zh": "；测出了问题以后",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2644",
+"kind": "static",
+"zh": "；点了两次确认：",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "p2645",
+"kind": "pattern",
+"zh": "IMU 页站着核过：跟主程序用的方向差 {0}°",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "p2646",
+"kind": "pattern",
+"zh": "Studio 判这一步时出错：{0}",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "p2647",
+"kind": "pattern",
+"zh": "padd 看到 {0} 连着",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "p2648",
+"kind": "pattern",
+"zh": "{0} · 连着",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "p2649",
+"kind": "pattern",
+"zh": "{0} 测过",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "p2650",
+"kind": "pattern",
+"zh": "{0} 测过，现在核对不了：{1}",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "p2651",
+"kind": "pattern",
+"zh": "{0} 测过：松开 Select 到卸力 {1} ms",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "p2652",
+"kind": "pattern",
+"zh": "{0}以后{1}改过了：{2}",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "p2653",
+"kind": "pattern",
+"zh": "{0}的{1}作废（{2}）",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "p2654",
+"kind": "pattern",
+"zh": "上手清单的记录「{0}」格式不对，这一条不用了",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "p2655",
+"kind": "pattern",
+"zh": "上手清单：{0} {1}（{2}）",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "p2656",
+"kind": "pattern",
+"zh": "上手清单：{0}的{1}标的时候读不到指纹，现在读到了、绑上",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "p2657",
+"kind": "pattern",
+"zh": "上手清单：已核对并沿用 15 颗舵机原有的中位（{0}）",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "p2658",
+"kind": "pattern",
+"zh": "上手清单：记下 IMU 核对（差 {0}°，{1}近）",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "p2659",
+"kind": "pattern",
+"zh": "上手清单：记下「测急停过了」（{0}，主程序 {1}）",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "p2660",
+"kind": "pattern",
+"zh": "上次站着核对：主程序用的方向跟算出来的差 {0}°、站姿倾斜 {1}°",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "p2661",
+"kind": "pattern",
+"zh": "不是对象（{0}）",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "p2662",
+"kind": "pattern",
+"zh": "不认识的标法：{0}",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "p2663",
+"kind": "pattern",
+"zh": "不认识的步骤：{0}",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "p2664",
+"kind": "pattern",
+"zh": "主程序一直报「启动中」，超过 {0} 秒了：{1}",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "p2665",
+"kind": "pattern",
+"zh": "主程序文件里 {0} 颗没标：{1}",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "p2666",
+"kind": "pattern",
+"zh": "主程序说 {0} 颗还没标：{1}",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "p2667",
+"kind": "pattern",
+"zh": "主程序里有 {0} 颗使用自定义中位：",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "p2668",
+"kind": "pattern",
+"zh": "之前{0}，但现在主程序明说这一步不行：{1}不管用",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "p2669",
+"kind": "pattern",
+"zh": "之前{0}；测出了问题以后{1}不算了",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "p2670",
+"kind": "pattern",
+"zh": "坏文件留在 {0}",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "p2671",
+"kind": "pattern",
+"zh": "有 {0} 颗的中位无效或尚未标定，请到舵机页核对",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "p2672",
+"kind": "pattern",
+"zh": "有新改动还没写进主程序：{0}",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "p2673",
+"kind": "pattern",
+"zh": "测过，但现在急停不管用（{0}）：{v}也不会变好用，先把它弄好",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "p2674",
+"kind": "pattern",
+"zh": "测过，但现在急停不管用：{0}",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "p2675",
+"kind": "pattern",
+"zh": "站着核过，方向差 {0}°：{v}走路也会往前冲（一号鸭 10-12 就是装歪 8.5°）",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "p2676",
+"kind": "pattern",
+"zh": "要点两次确认：{0}",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "p2677",
+"kind": "pattern",
+"zh": "读不到 configd 的手柄状态（有的鸭子关着它）{0}",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "p2678",
+"kind": "pattern",
+"zh": "还差{0}：{1}",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "p2679",
+"kind": "pattern",
+"zh": "配过 {0} · 没连（打开手柄就会自己连上）",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "p2680",
+"kind": "pattern",
+"zh": "配过 {0} 只手柄、现在都没连：先连上一只手柄再测",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "p2681",
+"kind": "pattern",
+"zh": "顶层不是对象（{0}）",
+"files": [
+"studio/onboard.py",
+"studio/battery.py"
+]
+},
+{
+"id": "p2682",
+"kind": "pattern",
+"zh": "（差 {0}°）",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "p2683",
+"kind": "pattern",
+"zh": "（现在测不了：{0}）",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "p2684",
+"kind": "pattern",
+"zh": "（配过 {0} 只手柄、现在都没连：先连上一只手柄再测）",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "p2685",
+"kind": "pattern",
+"zh": "；以前配过 {0}",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "p2686",
+"kind": "pattern",
+"zh": "；点了两次确认：{0}",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2687",
+"kind": "run",
+"zh": "、倾斜",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2688",
+"kind": "run",
+"zh": "一走就往前冲（一号鸭",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2689",
+"kind": "run",
+"zh": "上手清单判的时候出错，清单先写「",
+"files": [
+"studio/onboard.py"
+]
+}
+]

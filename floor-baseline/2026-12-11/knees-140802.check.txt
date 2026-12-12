@@ -1,0 +1,17 @@
+knees-140802.jsonl: GOOD
+  seconds                600.0
+  frames                 18880
+  rate_hz                31.5
+  gaps                   0
+  max_gap_s              0.056
+  missed_ticks           10
+  missed_pct             0.03
+  policy_s               {'held': 599.4}
+  falls                  1
+  lean_first10s_deg      -92.3
+  lean_by_policy_deg     {'held': -17.9}
+  odom_path_m            2.1
+  odom_yaw_change_deg    -64.2
+  cpu_max_c              85.6
+  cpu_min_mhz            408
+  cpu_throttled_pct      19

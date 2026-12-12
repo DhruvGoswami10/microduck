@@ -1,0 +1,10 @@
+hold baseline robot_t=886.533 mode=held pitch=+2.5 roll=-0.1 fallen=False
+enable: {'accepted': True, 'reason': 'enabled — driving'}
+long forward 0.20 m/s start robot_t=888.616 mode=walk pitch=+1.2 roll=+0.0 fallen=False
+release reason: course or travel limit (yaw=-43.2°, odom displacement=0.42 m)
+long forward release robot_t=894.255 mode=walk pitch=+0.9 roll=-0.6 fallen=False
+pose cutoff robot_t=894.415 mode=walk pitch=-1.7 roll=-10.4 fallen=False
+ended early: Pose limit
+zero intent: {'accepted': True}
+post-run current state robot_t=894.435 mode=walk pitch=-1.7 roll=-10.7 fallen=False
+return to hold: {'accepted': True, 'reason': 'disabled — returning to the home pose'}

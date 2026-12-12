@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our Duck</title>
+<meta name="claude:search" content="Status page for a small walking duck robot project. It shows where each move really stands (simulator or real robot), with short proof videos of a headstand, a one-leg pose, a seated scoot and a real walk replay, plus the open problems and the order of work. Dark, single page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{ /* layout: one column, status board first, proof videos second, problems and plan last */
+  --bg:#0e1420; --panel:#161e2e; --line:#263248; --ink:#e8edf6; --soft:#9aa8c0; --duck:#ff8a1f;
+  --real:#3ecf8e; --sim:#5aa9ff; --onduck:#e7c14a; --none:#7d8aa3; --bad:#ff6b6b;
+  --display:"Outfit","Avenir Next",system-ui,sans-serif; --body:"IBM Plex Sans","Helvetica Neue",system-ui,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box} html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5}
+main{max-width:1080px;margin:0 auto;padding:28px 20px 64px;display:flex;flex-direction:column;gap:36px}
+h1{font-family:var(--display);font-size:34px;margin:0;letter-spacing:-.01em} h1 span{color:var(--duck)}
+h2{font-family:var(--display);font-size:21px;margin:0 0 12px;text-wrap:balance}
+p{margin:0 0 10px;max-width:68ch} .soft{color:var(--soft)} small{color:var(--soft)}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;align-items:baseline}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;font-size:13px;font-weight:600;white-space:nowrap;border:1px solid}
+.real{color:var(--real);border-color:var(--real)} .sim{color:var(--sim);border-color:var(--sim)} .onduck{color:var(--onduck);border-color:var(--onduck)} .none{color:var(--none);border-color:var(--none)}
+.board{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+table{border-collapse:collapse;width:100%;min-width:640px} th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top;font-size:15px}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--soft);font-weight:600} tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600;white-space:nowrap} .num{font-variant-numeric:tabular-nums}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+video{width:100%;display:block;background:#0a0f18;aspect-ratio:4/3} figcaption{padding:12px 14px;font-size:14.5px}
+figcaption b{display:block;font-size:15.5px;margin-bottom:2px} .tag{font-size:12px;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.tag.s{color:var(--sim)} .tag.r{color:var(--real)} .tag.w{color:var(--bad)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px} .card h3{margin:0 0 6px;font-size:16px;font-family:var(--display)}
+.card p{font-size:14.5px;margin:0 0 6px} .card p:last-child{margin:0} .fix{color:var(--real)}
+ol{margin:0;padding-left:22px;max-width:70ch} li{margin:0 0 8px}
+.wrong{border-left:3px solid var(--bad);padding:4px 0 4px 14px}
+a{color:var(--sim)} a:focus-visible,video:focus-visible{outline:2px solid var(--duck);outline-offset:2px}
+</style>
+</head>
+<body>
+<main>
+<div class="top"><h1>Our <span>Duck</span></h1><small>Updated 12 Dec 2026, 17:50 UAE. One page for the whole project.</small></div>
+
+<section>
+<h2>Where each move really is</h2>
+<div class="legend"><span class="pill real">Worked on the real duck</span><span class="pill onduck">On the duck, not proven</span><span class="pill sim">Works in the simulator</span><span class="pill none">Not built</span></div>
+<div class="board"><table>
+<tr><th>Move</th><th>Stage</th><th>What that rests on</th></tr>
+<tr><td>Forward roll</td><td><span class="pill real">Real duck</span></td><td>3 clean rolls by your own keyboard, 11 Dec 16:40. On the old driver. Not run on the new driver yet.</td></tr>
+<tr><td>Sit and stand</td><td><span class="pill real">Real duck</span></td><td>Every try on 11 Dec. Old driver.</td></tr>
+<tr><td>Idle bob, crouch</td><td><span class="pill real">Real duck</span></td><td>11 Dec 16:06 and 16:08. Old driver.</td></tr>
+<tr><td>Head and beak dance</td><td><span class="pill real">Real duck</span></td><td>12 steps, 12 Dec 01:44. Only the head moves.</td></tr>
+<tr><td>Scoot</td><td><span class="pill sim">Simulator</span></td><td>Backs up seated, stops clean. The author's page shows it on a real official duck (different servos). Not on yours yet.</td></tr>
+<tr><td>Headstand from standing</td><td><span class="pill sim">Simulator</span></td><td class="num">Public files, your servos, your weight: 4 of 4 with no joint limits, 2 of 4 with your duck's real ankle and knee limits. Stage switching uses only tilt and joint angles, so no extra sensor is needed. Never run on any real duck.</td></tr>
+<tr><td>One-leg pose</td><td><span class="pill sim">Simulator</span></td><td class="num">Public file: 10 of 12, right foot down 6 of 6. Not yet re-run with the real joint limits. Never run on any real duck.</td></tr>
+<tr><td>Headstand placed by hand</td><td><span class="pill onduck">On the duck</span></td><td>The designer's balance move. One 2 second try in your hands showed nothing and was not recorded.</td></tr>
+<tr><td>Jump</td><td><span class="pill onduck">On the duck?</span></td><td>Ships in the designer's new package. Not checked yet whether it is switched on.</td></tr>
+<tr><td>Body dance</td><td><span class="pill none">Not built</span></td><td>Pieces that exist: idle bob, fast left and right turn bursts, 13 emotions with body movement (untested on your servos).</td></tr>
+</table></div>
+</section>
+
+<section>
+<h2>Proof</h2>
+<p class="soft">Simulator clips are my simulator of your duck: your servos, 823 g, the public move files. Real clips are a replay of the duck's own recording (its joint angles, its tilt, its own position estimate). They are not camera footage.</p>
+<div class="grid">
+<figure style="grid-column:1/-1"><video controls muted playsinline preload="metadata" src="v/side-by-side-right-turn-real-vs-simulator.mp4" style="aspect-ratio:1280/500"></video><figcaption><span class="tag w">The gap</span><b>Same key presses: real duck (left, green bar) and simulator (right, blue bar)</b>Your right turn and release from 11 Dec 16:35, played through the simulator with the same timing. The real duck keeps stepping back. The simulator duck stops. Until these two match, the simulator cannot be used to fix the walk.</figcaption></figure>
+<figure><video controls muted playsinline preload="metadata" src="v/sim-headstand-cad-weight.mp4"></video><figcaption><span class="tag s">Simulator</span><b>Headstand from standing, your duck's weight</b>Stands, folds onto its head, kicks up, holds 2 s, rolls back onto its feet. No joint limits in this run.</figcaption></figure>
+<figure><video controls muted playsinline preload="metadata" src="v/sim-headstand-weight-3cm-back.mp4"></video><figcaption><span class="tag w">Simulator, wrong body</span><b>Same files, weight pushed 3 cm back</b>Falls. This was my guess of your duck since 8 Dec, and the kind of body Codex tested. Your standing data shows it is not your duck.</figcaption></figure>
+<figure><video controls muted playsinline preload="metadata" src="v/sim-oneleg-right-foot-cad-weight.mp4"></video><figcaption><span class="tag s">Simulator</span><b>One-leg, right foot down</b>Lifts the left leg, holds 6 s, comes back onto two feet.</figcaption></figure>
+<figure><video controls muted playsinline preload="metadata" src="v/sim-oneleg-left-foot-cad-weight.mp4"></video><figcaption><span class="tag s">Simulator</span><b>One-leg, left foot down</b>Works here. This side fails more often when the delay is long.</figcaption></figure>
+<figure><video controls muted playsinline preload="metadata" src="v/sim-scoot-cad-weight.mp4"></video><figcaption><span class="tag s">Simulator</span><b>Scoot</b>Sits, backs up for 6 s, stops. The camera follows the duck.</figcaption></figure>
+<figure><video controls muted playsinline preload="metadata" src="v/real-stepback-after-right-turn-11dec-1635.mp4"></video><figcaption><span class="tag r">Real duck, replay</span><b>The step-back, 11 Dec 16:35</b>Your keyboard: a right turn, then release. It keeps stepping back about 71 cm. Fixed camera.</figcaption></figure>
+<figure><video controls muted playsinline preload="metadata" src="v/real-forward-walk-clean-stop-11dec-1634.mp4"></video><figcaption><span class="tag r">Real duck, replay</span><b>A good one, 11 Dec 16:34</b>15 s forward at full key speed and a clean stop, after the left hip was re-screwed.</figcaption></figure>
+</div>
+</section>
+
+<section>
+<h2>What I got wrong</h2>
+<div class="wrong">
+<p>Since 8 Dec I told you the duck's weight probably sits 3 cm back. That was a guess to explain the step-back, and Antigravity and Codex tested on the same kind of body.</p>
+<p>Your duck's own standing data says no. In 20 standing periods it leans 4° nose-down, the knees sag 2.4° and 2.1°, ankles and hips hold. The simulator duck with the weight where the CAD puts it does the same (2.4° lean, knees 2.5°). The weight-back one leans the other way, and at 3 cm it falls over in a second. Your real duck stands for minutes.</p>
+<p>So the weight is where the CAD puts it, within a few millimetres. The tilt test I asked you for is not needed.</p>
+</div>
+</section>
+
+<section>
+<h2>What is in the way</h2>
+<div class="cards">
+<div class="card"><h3>The simulator walks better than the duck</h3><p>It matches your duck standing. Walking, with your own key presses: real duck stepped back after 2 of 8 forward stops and backed up 96% of the time after the right turn; simulator 0 of 9 and 3%. Side-by-side video above.</p><p class="fix">Removes it: test delay, gear play, grip and heat stalls one at a time until the two videos match.</p></div>
+<div class="card"><h3>Your ankles stop near 65°</h3><p>The public headstand asks the ankles for up to 100°. With your real limits half the simulator runs still pass.</p><p class="fix">Removes it: train the kick-up for your duck's limits on the Spark.</p></div>
+<div class="card"><h3>Every trick ends by handing back to the walk</h3><p>That is where the real falls came on 11 Dec: after the kicks and after Ground Pick.</p><p class="fix">Removes it: run each trick in the simulator with your walk at both ends, and soften the stop.</p></div>
+<div class="card"><h3>The new driver has never walked on record</h3><p>It was installed on 12 Dec at 02:10. All my measurements are on the old one.</p><p class="fix">Removes it: the first 60 s after power-on, recorded.</p></div>
+<div class="card"><h3>Our app sits on the old app</h3><p>The built version is on 2026.12.3. The duck runs 2026.12.9. Merge onto 2026.12.9 is done (12 Dec): 6 files overlapped, 4 conflicts, all resolved, files load.</p><p class="fix">Still to do: translate about 2,200 new text pieces, run both test suites, build the install file.</p></div>
+<div class="card"><h3>Plastic hip horns, last head shell</h3><p>Both hip horns have slipped once. The headstand loads the head.</p><p class="fix">Removes it: the metal horns when they arrive. First headstand tries on something soft.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Order of work</h2>
+<ol>
+<li><b>Our software on the duck.</b> Rebuild on 2026.12.9, install over Wi-Fi, our own update key. New moves arrive as one file over Wi-Fi. The card never comes out.</li>
+<li><b>Simulator that matches the walk.</b> Side-by-side videos of your real run and the simulator until they agree.</li>
+<li><b>Stops and turns.</b> A slow stop on key release, tested 10 against 10 on the real duck.</li>
+<li><b>Tricks.</b> Scoot, then one-leg, then headstand, then the dance. Each one moves along the board above with a video.</li>
+<li><b>Website and release.</b> Same design as the TARS page, on your personal GitHub, published on your yes.</li>
+</ol>
+</section>
+
+<section>
+<h2>Measurements of your duck</h2>
+<div class="cards">
+<div class="card"><h3>Have</h3><p>Total weight 823 g. Servo model for your servo type. Soft gains and filters. Level sensor (0.4° off). Front-to-back weight position (from standing, 12 Dec). How far every joint misses its target standing and walking. Ankle and knee end stops.</p></div>
+<div class="card"><h3>Do not have</h3><p>Height of the weight. Left-to-right weight. The real delay between command and movement. Gear play. Foot grip on your floor. The exact joint limits stored on the duck (I have what the joints reached, not the stored numbers).</p></div>
+</div>
+</section>
+</main>
+</body>
+</html>

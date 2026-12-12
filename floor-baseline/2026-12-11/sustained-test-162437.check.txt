@@ -1,0 +1,18 @@
+sustained-test-162437.jsonl: GOOD
+  seconds                125.0
+  frames                 3910
+  rate_hz                31.3
+  gaps                   0
+  max_gap_s              0.055
+  missed_ticks           9
+  missed_pct             0.14
+  policy_s               {'held': 122.7, 'homing': 2.2}
+  falls                  0
+  lean_first10s_deg      -87.5
+  lean_by_policy_deg     {'held': -87.5, 'homing': 8.8}
+  odom_path_m            0.61
+  odom_yaw_change_deg    6.0
+  cpu_max_c              85.6
+  cpu_min_mhz            408
+  cpu_throttled_pct      47
+  note: CPU below full clock 47 % of the time

@@ -1,0 +1,54 @@
+{
+  "stock_studio_source": "9b4accc",
+  "source_importer": "studio.model_package.extract_action_package",
+  "source_service": "studio.models.Models",
+  "native_runtime": "simulated RPC fixture",
+  "onnx_graph_preflight": "ONNX Runtime CPU, 61 float observations, 14 finite output actions in neutral and on both sides",
+  "coexistence": "two manual imports at different IDs and paths, both skills retained by fixture after registration",
+  "actions": [
+    {
+      "name": "flamingo_left_support_bench",
+      "duration": 4.5,
+      "command": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "unwind": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "unwind_s": 3.0,
+      "chain": false,
+      "action_scale": 1.0,
+      "gain_ratio": 1.0
+    },
+    {
+      "name": "flamingo_right_support_bench",
+      "duration": 4.5,
+      "command": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "unwind": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "unwind_s": 3.0,
+      "chain": false,
+      "action_scale": 1.0,
+      "gain_ratio": 1.0
+    }
+  ],
+  "native_preflight_source": "Microduck-kissqy robotd 0.15.1, local source a6e9f1a9c4e24005063b69708931c0c03ec29787",
+  "native_preflight_runs": 4,
+  "native_preflight_output": {
+    "actions": 14,
+    "input": "obs",
+    "observations": 61,
+    "valid": true
+  }
+}

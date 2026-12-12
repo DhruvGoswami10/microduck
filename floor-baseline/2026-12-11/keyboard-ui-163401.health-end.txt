@@ -1,0 +1,25 @@
+warning: robotd speaks API v43 and this robotctl speaks v37, so they were not built together. Carrying on — a call that cannot be served will name itself. `/usr/local/bin/robotctl` follows the installed release: older than the daemon means this is a copy from somewhere else, newer means the few seconds after an update.
+robot     healthy
+  loop      50.0 of 50.0 Hz · 47971 ticks · 82 missed · last 13 ms ago
+  bus       ok
+  imu       ready, 1 stale reads — 1 in 47971
+  battery   7.90 V (81%)
+  motors    44 °C max (right_knee) · 36 °C mean
+  cpu       85 °C · throttled to 1416 of 1800 MHz (level 2 of 6)
+
+software
+  updaterd  unavailable — cannot reach updaterd at /run/updaterd.sock: No such file or directory (os error 2)
+  robotd    0.15.1 (rev unknown)
+  configd   0.15.1 (rev 1fa8438)
+
+units
+  updaterd  stopped
+  robotd    active · 0.15.1 (not a release)
+  configd   active · 0.15.1-dev.local.1791003732.g1fa8438 (rev 1fa8438)
+  btd       active · 0.15.1-dev.local.1791003732.g1fa8438 (rev 1fa8438)
+  padd      active · 0.15.1 (not a release) (rev 665613a)
+  mediad    stopped
+  tofd      stopped
+
+! updaterd could not be asked what it is running: cannot reach updaterd at /run/updaterd.sock: No such file or directory (os error 2)
+Nothing is listening at that path. Is the service running, and is this the socket it was told to use?  systemctl status updaterd

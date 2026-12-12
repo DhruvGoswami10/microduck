@@ -1,0 +1,3562 @@
+[
+{
+"id": "ms0",
+"kind": "static",
+"zh": "不认识这个动作",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "ms1",
+"kind": "static",
+"zh": "主程序停着，站走用不了。",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "ms2",
+"kind": "static",
+"zh": "主程序没连上，去桌面版看看。",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "ms3",
+"kind": "static",
+"zh": "停下，站好",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "ms4",
+"kind": "static",
+"zh": "先站起来，现在开始走：推左摇杆",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "ms5",
+"kind": "static",
+"zh": "别碰它，等它站稳。",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "ms6",
+"kind": "static",
+"zh": "前进指令没发出去。",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "ms7",
+"kind": "static",
+"zh": "去桌面版 Studio 走一遍上手流程。",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "ms8",
+"kind": "static",
+"zh": "坐下一直没排上队，再点一次试试",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "ms9",
+"kind": "static",
+"zh": "坐下与技能",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "ms10",
+"kind": "static",
+"zh": "声音",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "ms11",
+"kind": "static",
+"zh": "已站起来，并发送短步指令",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "ms12",
+"kind": "static",
+"zh": "已经在走着了，推左摇杆就会动",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "ms13",
+"kind": "static",
+"zh": "开始走一直没排上队，等一下再点",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "ms14",
+"kind": "static",
+"zh": "开始走了：推左摇杆就会动",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "ms15",
+"kind": "static",
+"zh": "开始走没成功",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "ms16",
+"kind": "static",
+"zh": "按「站起来」，或者说一句「站起来」。",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "ms17",
+"kind": "static",
+"zh": "按「走一小步」，或者去手柄页推摇杆。",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "ms18",
+"kind": "static",
+"zh": "摇摇头",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "ms19",
+"kind": "static",
+"zh": "松着劲儿",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "ms20",
+"kind": "static",
+"zh": "正在回中",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "ms21",
+"kind": "static",
+"zh": "正在起来",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "ms22",
+"kind": "static",
+"zh": "歪歪头",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "ms23",
+"kind": "static",
+"zh": "没找到",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "ms24",
+"kind": "static",
+"zh": "没确认停止指令发出。",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "ms25",
+"kind": "static",
+"zh": "点点头",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "ms26",
+"kind": "static",
+"zh": "短步已取消。",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "ms27",
+"kind": "static",
+"zh": "站不起来",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "ms28",
+"kind": "static",
+"zh": "站住与走路",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "ms29",
+"kind": "static",
+"zh": "站着，随时能走",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "ms30",
+"kind": "static",
+"zh": "等它回中完成。",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "ms31",
+"kind": "static",
+"zh": "舵机卸力了。想让它动，先点「站起来」。",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "ms32",
+"kind": "static",
+"zh": "舵机没劲儿，先站起来。",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "ms33",
+"kind": "static",
+"zh": "还没收到鸭子的状态。",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "ms34",
+"kind": "static",
+"zh": "还没标定",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "ms35",
+"kind": "static",
+"zh": "还没确认走路策略在运行，等站稳后再试。",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "ms36",
+"kind": "static",
+"zh": "鸭子的监听开关没切换成功",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "mp37",
+"kind": "pattern",
+"zh": "{0}松着劲儿",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "mp38",
+"kind": "pattern",
+"zh": "{0}正在回中",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "mp39",
+"kind": "pattern",
+"zh": "{0}正在起来",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "mp40",
+"kind": "pattern",
+"zh": "{0}站着，随时能走",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "mp41",
+"kind": "pattern",
+"zh": "{0}还没标定",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "mp42",
+"kind": "pattern",
+"zh": "没找到{0}",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "mr43",
+"kind": "run",
+"zh": "去桌面版",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "mr44",
+"kind": "run",
+"zh": "走一遍上手流程。",
+"files": [
+"web/m/actions.js"
+]
+},
+{
+"id": "ms45",
+"kind": "static",
+"zh": "aria-label=\"卸力：让所有舵机松掉力气\">卸力",
+"files": [
+"web/m/app.js"
+]
+},
+{
+"id": "ms46",
+"kind": "static",
+"zh": "卸力没发出去",
+"files": [
+"web/m/app.js"
+]
+},
+{
+"id": "ms47",
+"kind": "static",
+"zh": "卸力：让所有舵机松掉力气",
+"files": [
+"web/m/app.js"
+]
+},
+{
+"id": "ms48",
+"kind": "static",
+"zh": "和鸭子的连接断了",
+"files": [
+"web/m/app.js"
+]
+},
+{
+"id": "ms49",
+"kind": "static",
+"zh": "它设了网页密码。输一次，这台手机会记 30 天。",
+"files": [
+"web/m/app.js"
+]
+},
+{
+"id": "ms50",
+"kind": "static",
+"zh": "已卸力，舵机松开了",
+"files": [
+"web/m/app.js"
+]
+},
+{
+"id": "ms51",
+"kind": "static",
+"zh": "未处理的异步错误",
+"files": [
+"web/m/app.js"
+]
+},
+{
+"id": "ms52",
+"kind": "static",
+"zh": "正在登录…",
+"files": [
+"web/m/app.js"
+]
+},
+{
+"id": "ms53",
+"kind": "static",
+"zh": "正在连",
+"files": [
+"web/m/app.js"
+]
+},
+{
+"id": "ms54",
+"kind": "static",
+"zh": "正在连鸭子…",
+"files": [
+"web/m/app.js"
+]
+},
+{
+"id": "ms55",
+"kind": "static",
+"zh": "登录",
+"files": [
+"web/m/app.js"
+]
+},
+{
+"id": "ms56",
+"kind": "static",
+"zh": "登录这只鸭子",
+"files": [
+"web/m/app.js"
+]
+},
+{
+"id": "ms57",
+"kind": "static",
+"zh": "秒没收到状态",
+"files": [
+"web/m/app.js"
+]
+},
+{
+"id": "ms58",
+"kind": "static",
+"zh": "网页密码",
+"files": [
+"web/m/app.js"
+]
+},
+{
+"id": "ms59",
+"kind": "static",
+"zh": "还没收到状态",
+"files": [
+"web/m/app.js"
+]
+},
+{
+"id": "ms60",
+"kind": "static",
+"zh": "，站着走的鸭子会自己停下。",
+"files": [
+"web/m/app.js"
+]
+},
+{
+"id": "mr61",
+"kind": "run",
+"zh": "天。",
+"files": [
+"web/m/app.js"
+]
+},
+{
+"id": "mr62",
+"kind": "run",
+"zh": "它设了网页密码。输一次，这台手机会记",
+"files": [
+"web/m/app.js"
+]
+},
+{
+"id": "ms63",
+"kind": "static",
+"zh": "信令端口",
+"files": [
+"web/m/camera.js"
+]
+},
+{
+"id": "ms64",
+"kind": "static",
+"zh": "出错了",
+"files": [
+"web/m/camera.js"
+]
+},
+{
+"id": "ms65",
+"kind": "static",
+"zh": "分辨率",
+"files": [
+"web/m/camera.js"
+]
+},
+{
+"id": "ms66",
+"kind": "static",
+"zh": "协商视频中",
+"files": [
+"web/m/camera.js"
+]
+},
+{
+"id": "ms67",
+"kind": "static",
+"zh": "后端没给信令端口。",
+"files": [
+"web/m/camera.js"
+]
+},
+{
+"id": "ms68",
+"kind": "static",
+"zh": "打开的（不是隧道转发的地址）。",
+"files": [
+"web/m/camera.js"
+]
+},
+{
+"id": "ms69",
+"kind": "static",
+"zh": "摄像头已关闭，视频服务没开。到电脑版的摄像头页打开。",
+"files": [
+"web/m/camera.js"
+]
+},
+{
+"id": "ms70",
+"kind": "static",
+"zh": "收到画面了",
+"files": [
+"web/m/camera.js"
+]
+},
+{
+"id": "ms71",
+"kind": "static",
+"zh": "正在和摄像头打招呼",
+"files": [
+"web/m/camera.js"
+]
+},
+{
+"id": "ms72",
+"kind": "static",
+"zh": "正在连鸭子的摄像头…",
+"files": [
+"web/m/camera.js"
+]
+},
+{
+"id": "ms73",
+"kind": "static",
+"zh": "没开",
+"files": [
+"web/m/camera.js"
+]
+},
+{
+"id": "ms74",
+"kind": "static",
+"zh": "没扫到摄像头，视频服务没开。接好后重启。",
+"files": [
+"web/m/camera.js"
+]
+},
+{
+"id": "ms75",
+"kind": "static",
+"zh": "现在是 https 打开的：信令走同域的 /media-ws 转发，不会被浏览器当混合内容挡掉。",
+"files": [
+"web/m/camera.js"
+]
+},
+{
+"id": "ms76",
+"kind": "static",
+"zh": "画面",
+"files": [
+"web/m/camera.js"
+]
+},
+{
+"id": "ms77",
+"kind": "static",
+"zh": "画面直接从鸭子的 mediad 过来，不经过 Studio，所以延迟低、也不占主程序的 CPU。 连不上时先确认：手机和鸭子在同一个 WiFi、并且是用",
+"files": [
+"web/m/camera.js"
+]
+},
+{
+"id": "ms78",
+"kind": "static",
+"zh": "登录过期了，回上一页重新登录。",
+"files": [
+"web/m/camera.js"
+]
+},
+{
+"id": "ms79",
+"kind": "static",
+"zh": "累计帧",
+"files": [
+"web/m/camera.js"
+]
+},
+{
+"id": "ms80",
+"kind": "static",
+"zh": "视频来源",
+"files": [
+"web/m/camera.js"
+]
+},
+{
+"id": "ms81",
+"kind": "static",
+"zh": "读不到摄像头配置：",
+"files": [
+"web/m/camera.js"
+]
+},
+{
+"id": "ms82",
+"kind": "static",
+"zh": "还没开始",
+"files": [
+"web/m/camera.js"
+]
+},
+{
+"id": "ms83",
+"kind": "static",
+"zh": "连接中…",
+"files": [
+"web/m/camera.js"
+]
+},
+{
+"id": "ms84",
+"kind": "static",
+"zh": "重新连接",
+"files": [
+"web/m/camera.js"
+]
+},
+{
+"id": "mp85",
+"kind": "pattern",
+"zh": "读不到摄像头配置：{0}",
+"files": [
+"web/m/camera.js"
+]
+},
+{
+"id": "mr86",
+"kind": "run",
+"zh": "、并且是用",
+"files": [
+"web/m/camera.js"
+]
+},
+{
+"id": "mr87",
+"kind": "run",
+"zh": "打开的：信令走同域的",
+"files": [
+"web/m/camera.js"
+]
+},
+{
+"id": "mr88",
+"kind": "run",
+"zh": "画面直接从鸭子的",
+"files": [
+"web/m/camera.js"
+]
+},
+{
+"id": "mr89",
+"kind": "run",
+"zh": "转发，不会被浏览器当混合内容挡掉。",
+"files": [
+"web/m/camera.js"
+]
+},
+{
+"id": "mr90",
+"kind": "run",
+"zh": "过来，不经过",
+"files": [
+"web/m/camera.js"
+]
+},
+{
+"id": "mr91",
+"kind": "run",
+"zh": "连不上时先确认：手机和鸭子在同一个",
+"files": [
+"web/m/camera.js"
+]
+},
+{
+"id": "mr92",
+"kind": "run",
+"zh": "，所以延迟低、也不占主程序的",
+"files": [
+"web/m/camera.js"
+]
+},
+{
+"id": "ms93",
+"kind": "static",
+"zh": "> 停止策略",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "ms94",
+"kind": "static",
+"zh": "> 开始走",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "ms95",
+"kind": "static",
+"zh": "start 策略",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "ms96",
+"kind": "static",
+"zh": "stop 策略",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "ms97",
+"kind": "static",
+"zh": "「停止策略 stop 策略」",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "ms98",
+"kind": "static",
+"zh": "主程序没连上，摇杆发了也没人接",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "ms99",
+"kind": "static",
+"zh": "准备好走了：推左摇杆就走",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "ms100",
+"kind": "static",
+"zh": "右摇杆 · 歪头",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "ms101",
+"kind": "static",
+"zh": "右摇杆 · 转身",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "ms102",
+"kind": "static",
+"zh": "坐着：先点「站起来」，再点「开始走 start 策略」，摇杆才有反应",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "ms103",
+"kind": "static",
+"zh": "它坐着呢：先点「站起来」，再点「开始走」",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "ms104",
+"kind": "static",
+"zh": "左摇杆 · 抬头低头",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "ms105",
+"kind": "static",
+"zh": "左摇杆 · 走",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "ms106",
+"kind": "static",
+"zh": "左摇杆前后走、左右平移；右摇杆左右转身",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "ms107",
+"kind": "static",
+"zh": "左摇杆抬头低头，右摇杆左右歪头",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "ms108",
+"kind": "static",
+"zh": "已发送：",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "ms109",
+"kind": "static",
+"zh": "怎么动",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "ms110",
+"kind": "static",
+"zh": "摇杆模式",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "ms111",
+"kind": "static",
+"zh": "是按它现在的姿势、下一步最该按的。",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "ms112",
+"kind": "static",
+"zh": "正在回中，等它稳住",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "ms113",
+"kind": "static",
+"zh": "正在调舵机：站起和走路这会儿都用不了",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "ms114",
+"kind": "static",
+"zh": "正在调舵机：这会儿摇杆用不了",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "ms115",
+"kind": "static",
+"zh": "正在走：松开摇杆它会停下、继续站着",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "ms116",
+"kind": "static",
+"zh": "正在起来，等它站稳",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "ms117",
+"kind": "static",
+"zh": "站着，但还没「开始走」——摇杆推了不动。点摇杆下面黄色的「开始走 start 策略」（推一下左摇杆也会自动帮你开）",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "ms118",
+"kind": "static",
+"zh": "绿框那个键",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "ms119",
+"kind": "static",
+"zh": "舵机卸力了：先点「站起来」上力",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "ms120",
+"kind": "static",
+"zh": "舵机卸力了：先点「站起来」上力，再走",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "ms121",
+"kind": "static",
+"zh": "舵机没劲儿：先点「站起来」",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "ms122",
+"kind": "static",
+"zh": "舵机没劲儿：先点「站起来」上力",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "ms123",
+"kind": "static",
+"zh": "还没收到鸭子的状态，摇杆可以推，但可能不动。",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "ms124",
+"kind": "static",
+"zh": "还没标定：先去电脑上的 Studio 走一遍上手流程",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "ms125",
+"kind": "static",
+"zh": "黄色「开始走 start 策略」只是把走路策略打开",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "ms126",
+"kind": "static",
+"zh": "，它会站住并关掉策略，之后推摇杆也没反应，再点「开始走」才行。 松手就停，断线也停（后端 0.5 秒收不到摇杆帧会自己刹车）。按住摇杆的时候别切模式，松手再切。",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "ms127",
+"kind": "static",
+"zh": "，鸭子不会自己迈步——要迈步就推左摇杆， 或者点「走一小步」（它会自动先开策略再走一步）。 走完了点旁边的",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "mp128",
+"kind": "pattern",
+"zh": "{0}没发出去",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "mp129",
+"kind": "pattern",
+"zh": "已发送：{0}",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "mr130",
+"kind": "run",
+"zh": "「停止策略",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "mr131",
+"kind": "run",
+"zh": "停止策略",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "mr132",
+"kind": "run",
+"zh": "坐着：先点「站起来」，再点「开始走",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "mr133",
+"kind": "run",
+"zh": "或者点「走一小步」（它会自动先开策略再走一步）。",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "mr134",
+"kind": "run",
+"zh": "抬头低头",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "mr135",
+"kind": "run",
+"zh": "松手就停，断线也停（后端",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "mr136",
+"kind": "run",
+"zh": "秒收不到摇杆帧会自己刹车）。按住摇杆的时候别切模式，松手再切。",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "mr137",
+"kind": "run",
+"zh": "站着，但还没「开始走」——摇杆推了不动。点摇杆下面黄色的「开始走",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "mr138",
+"kind": "run",
+"zh": "策略",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "mr139",
+"kind": "run",
+"zh": "策略」",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "mr140",
+"kind": "run",
+"zh": "策略」只是把走路策略打开",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "mr141",
+"kind": "run",
+"zh": "策略」（推一下左摇杆也会自动帮你开）",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "mr142",
+"kind": "run",
+"zh": "策略」，摇杆才有反应",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "mr143",
+"kind": "run",
+"zh": "走",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "mr144",
+"kind": "run",
+"zh": "走一遍上手流程",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "mr145",
+"kind": "run",
+"zh": "走完了点旁边的",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "mr146",
+"kind": "run",
+"zh": "转身",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "mr147",
+"kind": "run",
+"zh": "还没标定：先去电脑上的",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "mr148",
+"kind": "run",
+"zh": "黄色「开始走",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "mr149",
+"kind": "run",
+"zh": "，它会站住并关掉策略，之后推摇杆也没反应，再点「开始走」才行。",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "mr150",
+"kind": "run",
+"zh": "，鸭子不会自己迈步——要迈步就推左摇杆，",
+"files": [
+"web/m/gamepad.js"
+]
+},
+{
+"id": "ms151",
+"kind": "static",
+"zh": "登录没生效",
+"files": [
+"web/m/link.js"
+]
+},
+{
+"id": "ms152",
+"kind": "static",
+"zh": "15 颗的位置和温度",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms153",
+"kind": "static",
+"zh": "8×8 距离网格",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms154",
+"kind": "static",
+"zh": ">关热点，回家里 WiFi",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms155",
+"kind": "static",
+"zh": ">开热点（当前连接会断开）",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms156",
+"kind": "static",
+"zh": ">确认，开热点",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms157",
+"kind": "static",
+"zh": "Android：设置 → 安全 → 加密与凭据 → 安装证书 → CA 证书，选刚下载的文件。",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms158",
+"kind": "static",
+"zh": "Studio 最近干了什么",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms159",
+"kind": "static",
+"zh": "Studio 版本",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms160",
+"kind": "static",
+"zh": "ToF 测距",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms161",
+"kind": "static",
+"zh": "iPhone：点下载 → 设置 → 已下载描述文件 → 安装；再到 设置 → 通用 → 关于本机 → 证书信任设置，打开 Microduck Local CA。",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms162",
+"kind": "static",
+"zh": "「摄像头」是手机版页面；其余是桌面版 Studio 的页面，手机上也能用，只是没按手机重新排过。",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms163",
+"kind": "static",
+"zh": "」。名字存在这台手机上，换个手机要重新起。",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms164",
+"kind": "static",
+"zh": "」（密码",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms165",
+"kind": "static",
+"zh": "以后就叫它「",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms166",
+"kind": "static",
+"zh": "保存",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms167",
+"kind": "static",
+"zh": "关掉热点后，鸭子会自动连回保存过的家庭 WiFi；手机也要重新连回家里的 WiFi。",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms168",
+"kind": "static",
+"zh": "卸力在每一页的右上角；卸力之后舵机是松的，鸭子会趴下，点「站起来」才会重新上劲。",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms169",
+"kind": "static",
+"zh": "名字恢复成默认的「鸭鸭」",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms170",
+"kind": "static",
+"zh": "姿势",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms171",
+"kind": "static",
+"zh": "姿态与倾斜",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms172",
+"kind": "static",
+"zh": "密码、WiFi、软件更新、AI",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms173",
+"kind": "static",
+"zh": "已经在处理",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms174",
+"kind": "static",
+"zh": "已连上",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms175",
+"kind": "static",
+"zh": "户外演示前先在「设置 → 登录密码」设网页密码：热点密码是公开的默认值，不设密码同一热点下的人都能操作。",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms176",
+"kind": "static",
+"zh": "户外（没有路由器）",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms177",
+"kind": "static",
+"zh": "手机打开",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms178",
+"kind": "static",
+"zh": "手机版实时画面",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms179",
+"kind": "static",
+"zh": "手机现在连的是鸭子自己的热点。",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms180",
+"kind": "static",
+"zh": "手机能收音就用手机，否则用鸭子的麦克风",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms181",
+"kind": "static",
+"zh": "手机麦克风",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms182",
+"kind": "static",
+"zh": "手机麦克风证书",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms183",
+"kind": "static",
+"zh": "打开手机 WiFi 列表，连「",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms184",
+"kind": "static",
+"zh": "打开桌面版",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms185",
+"kind": "static",
+"zh": "接下来手机会断线，按这三步重连：",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms186",
+"kind": "static",
+"zh": "提示「无互联网」时选「保持连接」，并临时关掉移动数据",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms187",
+"kind": "static",
+"zh": "断了",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms188",
+"kind": "static",
+"zh": "新名字，留空恢复「鸭鸭」",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms189",
+"kind": "static",
+"zh": "昵称",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms190",
+"kind": "static",
+"zh": "本页地址",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms191",
+"kind": "static",
+"zh": "没有路由器时，鸭子自己开热点：手机连它，「手机说话」走板载 Vosk，不需要互联网。实体手柄走蓝牙，跟 WiFi 无关。",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms192",
+"kind": "static",
+"zh": "浏览器打开",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms193",
+"kind": "static",
+"zh": "热点名",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms194",
+"kind": "static",
+"zh": "现在叫「",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms195",
+"kind": "static",
+"zh": "现在是 http 打开，浏览器不给麦克风。先按下面「手机麦克风证书」装好证书，再用 https 地址打开本页； 在那之前可以用鸭子的麦克风或打字。",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms196",
+"kind": "static",
+"zh": "第一次用「手机说话」前，让手机信任鸭子自己的 https 证书。鸭子的麦克风和实体手柄无需安装证书。",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms197",
+"kind": "static",
+"zh": "给它起个名字",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms198",
+"kind": "static",
+"zh": "装完刷新本页，再试「手机说话」。",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms199",
+"kind": "static",
+"zh": "设备名",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms200",
+"kind": "static",
+"zh": "语音方式",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms201",
+"kind": "static",
+"zh": "语音方式已切到「",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms202",
+"kind": "static",
+"zh": "这一版没重做的页",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms203",
+"kind": "static",
+"zh": "这只鸭子",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms204",
+"kind": "static",
+"zh": "连接已经断开，热点应该正在开。按下面三步连上去。",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms205",
+"kind": "static",
+"zh": "连接断了，热点应该正在关。稍后手机重新连回家里的 WiFi。",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms206",
+"kind": "static",
+"zh": "需要 https 打开本页",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms207",
+"kind": "static",
+"zh": "鸭子现在没有连 WiFi。",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms208",
+"kind": "static",
+"zh": "鸭子现在连着家里的 WiFi",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms209",
+"kind": "static",
+"zh": "鸭子自己听，离线识别",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms210",
+"kind": "static",
+"zh": "鸭子麦克风",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "mp211",
+"kind": "pattern",
+"zh": "以后就叫它「{0}」",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "mp212",
+"kind": "pattern",
+"zh": "语音方式已切到「{0}」",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "mp213",
+"kind": "pattern",
+"zh": "鸭子现在连着家里的 WiFi{0}。",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "mr214",
+"kind": "run",
+"zh": "、软件更新、",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "mr215",
+"kind": "run",
+"zh": "「摄像头」是手机版页面；其余是桌面版",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "mr216",
+"kind": "run",
+"zh": "关于本机",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "mr217",
+"kind": "run",
+"zh": "关掉热点后，鸭子会自动连回保存过的家庭",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "mr218",
+"kind": "run",
+"zh": "关热点，回家里",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "mr219",
+"kind": "run",
+"zh": "列表，连「",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "mr220",
+"kind": "run",
+"zh": "加密与凭据",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "mr221",
+"kind": "run",
+"zh": "在那之前可以用鸭子的麦克风或打字。",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "mr222",
+"kind": "run",
+"zh": "地址打开本页；",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "mr223",
+"kind": "run",
+"zh": "安装证书",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "mr224",
+"kind": "run",
+"zh": "安装；再到",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "mr225",
+"kind": "run",
+"zh": "密码、",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "mr226",
+"kind": "run",
+"zh": "已下载描述文件",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "mr227",
+"kind": "run",
+"zh": "开热点（当前连接会断开）",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "mr228",
+"kind": "run",
+"zh": "户外演示前先在「设置",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "mr229",
+"kind": "run",
+"zh": "打开手机",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "mr230",
+"kind": "run",
+"zh": "打开本页",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "mr231",
+"kind": "run",
+"zh": "打开，浏览器不给麦克风。先按下面「手机麦克风证书」装好证书，再用",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "mr232",
+"kind": "run",
+"zh": "无关。",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "mr233",
+"kind": "run",
+"zh": "最近干了什么",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "mr234",
+"kind": "run",
+"zh": "没有路由器时，鸭子自己开热点：手机连它，「手机说话」走板载",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "mr235",
+"kind": "run",
+"zh": "测距",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "mr236",
+"kind": "run",
+"zh": "登录密码」设网页密码：热点密码是公开的默认值，不设密码同一热点下的人都能操作。",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "mr237",
+"kind": "run",
+"zh": "的页面，手机上也能用，只是没按手机重新排过。",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "mr238",
+"kind": "run",
+"zh": "确认，开热点",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "mr239",
+"kind": "run",
+"zh": "第一次用「手机说话」前，让手机信任鸭子自己的",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "mr240",
+"kind": "run",
+"zh": "证书。鸭子的麦克风和实体手柄无需安装证书。",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "mr241",
+"kind": "run",
+"zh": "证书信任设置，打开",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "mr242",
+"kind": "run",
+"zh": "证书，选刚下载的文件。",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "mr243",
+"kind": "run",
+"zh": "距离网格",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "mr244",
+"kind": "run",
+"zh": "连接断了，热点应该正在关。稍后手机重新连回家里的",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "mr245",
+"kind": "run",
+"zh": "通用",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "mr246",
+"kind": "run",
+"zh": "颗的位置和温度",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "mr247",
+"kind": "run",
+"zh": "鸭子现在没有连",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "mr248",
+"kind": "run",
+"zh": "鸭子现在连着家里的",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "mr249",
+"kind": "run",
+"zh": "，不需要互联网。实体手柄走蓝牙，跟",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "mr250",
+"kind": "run",
+"zh": "：点下载",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "mr251",
+"kind": "run",
+"zh": "：设置",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "mr252",
+"kind": "run",
+"zh": "；手机也要重新连回家里的",
+"files": [
+"web/m/more.js"
+]
+},
+{
+"id": "ms253",
+"kind": "static",
+"zh": "3D 起不来：",
+"files": [
+"web/m/overview.js"
+]
+},
+{
+"id": "ms254",
+"kind": "static",
+"zh": "IMU 没有读数",
+"files": [
+"web/m/overview.js"
+]
+},
+{
+"id": "ms255",
+"kind": "static",
+"zh": "」。 任何时刻点右上角",
+"files": [
+"web/m/overview.js"
+]
+},
+{
+"id": "ms256",
+"kind": "static",
+"zh": "主程序没报阶段",
+"files": [
+"web/m/overview.js"
+]
+},
+{
+"id": "ms257",
+"kind": "static",
+"zh": "倾斜",
+"files": [
+"web/m/overview.js"
+]
+},
+{
+"id": "ms258",
+"kind": "static",
+"zh": "姿态传感器",
+"files": [
+"web/m/overview.js"
+]
+},
+{
+"id": "ms259",
+"kind": "static",
+"zh": "它现在怎么样",
+"files": [
+"web/m/overview.js"
+]
+},
+{
+"id": "ms260",
+"kind": "static",
+"zh": "想让它动，去",
+"files": [
+"web/m/overview.js"
+]
+},
+{
+"id": "ms261",
+"kind": "static",
+"zh": "旧数据",
+"files": [
+"web/m/overview.js"
+]
+},
+{
+"id": "ms262",
+"kind": "static",
+"zh": "舵机在线",
+"files": [
+"web/m/overview.js"
+]
+},
+{
+"id": "ms263",
+"kind": "static",
+"zh": "读不到温度",
+"files": [
+"web/m/overview.js"
+]
+},
+{
+"id": "ms264",
+"kind": "static",
+"zh": "页点「站起来」「开始走」，或在",
+"files": [
+"web/m/overview.js"
+]
+},
+{
+"id": "ms265",
+"kind": "static",
+"zh": "页用手机麦克风说「",
+"files": [
+"web/m/overview.js"
+]
+},
+{
+"id": "ms266",
+"kind": "static",
+"zh": "鸭子自己说要先处理这些",
+"files": [
+"web/m/overview.js"
+]
+},
+{
+"id": "ms267",
+"kind": "static",
+"zh": "，舵机会立刻松掉力气（鸭子会趴下去，这是正常的）。",
+"files": [
+"web/m/overview.js"
+]
+},
+{
+"id": "mp268",
+"kind": "pattern",
+"zh": "3D 起不来：{0}",
+"files": [
+"web/m/overview.js"
+]
+},
+{
+"id": "mp269",
+"kind": "pattern",
+"zh": "倾斜 {0}°",
+"files": [
+"web/m/overview.js"
+]
+},
+{
+"id": "mp270",
+"kind": "pattern",
+"zh": "最热 {0} °C",
+"files": [
+"web/m/overview.js"
+]
+},
+{
+"id": "mp271",
+"kind": "pattern",
+"zh": "阶段 {0}",
+"files": [
+"web/m/overview.js"
+]
+},
+{
+"id": "mr272",
+"kind": "run",
+"zh": "任何时刻点右上角",
+"files": [
+"web/m/overview.js"
+]
+},
+{
+"id": "mr273",
+"kind": "run",
+"zh": "没有读数",
+"files": [
+"web/m/overview.js"
+]
+},
+{
+"id": "mr274",
+"kind": "run",
+"zh": "起不来：",
+"files": [
+"web/m/overview.js"
+]
+},
+{
+"id": "ms275",
+"kind": "static",
+"zh": "> 手机说话",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms276",
+"kind": "static",
+"zh": "> 鸭子麦克风",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms277",
+"kind": "static",
+"zh": ">停止策略",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms278",
+"kind": "static",
+"zh": ">允许麦克风",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms279",
+"kind": "static",
+"zh": ">关掉鸭子麦克风",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms280",
+"kind": "static",
+"zh": ">再要一次",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms281",
+"kind": "static",
+"zh": ">开始走",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms282",
+"kind": "static",
+"zh": "aria-label=\"按住说话，松开发送\"> <",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms283",
+"kind": "static",
+"zh": "duck-echo 没在跑",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms284",
+"kind": "static",
+"zh": "· 听",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms285",
+"kind": "static",
+"zh": "。先点右边给它，长按才录得到声音。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms286",
+"kind": "static",
+"zh": "。先用「手机说话」或打字。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms287",
+"kind": "static",
+"zh": "。安卓 Chrome：点地址栏左边的锁 → 权限 → 麦克风 → 允许，再回来长按。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms288",
+"kind": "static",
+"zh": "「站起来」「点头」「停下」。说完点一下关掉，省电。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms289",
+"kind": "static",
+"zh": "」再开口，说完松开（识别在板子上做，不联网）。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms290",
+"kind": "static",
+"zh": "」还不会做。试试：",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms291",
+"kind": "static",
+"zh": "」这一步：",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms292",
+"kind": "static",
+"zh": "一个音都没采到",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms293",
+"kind": "static",
+"zh": "也可以打字：站起来",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms294",
+"kind": "static",
+"zh": "传回去了",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms295",
+"kind": "static",
+"zh": "使用鸭子「麦克风」页里选的输入。安静的时候最准，吵起来就换「手机说话」。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms296",
+"kind": "static",
+"zh": "先别说话",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms297",
+"kind": "static",
+"zh": "先把这个标签页关掉重开，**第一次长按稍微按久一点**（要按满一秒）；",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms298",
+"kind": "static",
+"zh": "关闭鸭子监听",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms299",
+"kind": "static",
+"zh": "再点一下关掉",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms300",
+"kind": "static",
+"zh": "准备录音（兼容模式）…",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms301",
+"kind": "static",
+"zh": "切换中…",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms302",
+"kind": "static",
+"zh": "刚刚",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms303",
+"kind": "static",
+"zh": "别松手",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms304",
+"kind": "static",
+"zh": "加载录音脚本",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms305",
+"kind": "static",
+"zh": "发指令没成功",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms306",
+"kind": "static",
+"zh": "只录到",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms307",
+"kind": "static",
+"zh": "可以在下面的输入框用",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms308",
+"kind": "static",
+"zh": "可以用输入法听写，或打开鸭子的麦克风。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms309",
+"kind": "static",
+"zh": "听写，也可以切换到鸭子麦克风。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms310",
+"kind": "static",
+"zh": "听到你说",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms311",
+"kind": "static",
+"zh": "唤醒音频",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms312",
+"kind": "static",
+"zh": "它听到",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms313",
+"kind": "static",
+"zh": "它在听：",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms314",
+"kind": "static",
+"zh": "它认这些",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms315",
+"kind": "static",
+"zh": "已经允许",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms316",
+"kind": "static",
+"zh": "录到的声音太小了",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms317",
+"kind": "static",
+"zh": "录音收尾失败：",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms318",
+"kind": "static",
+"zh": "打开鸭子监听",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms319",
+"kind": "static",
+"zh": "打开麦克风",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms320",
+"kind": "static",
+"zh": "打开麦克风…",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms321",
+"kind": "static",
+"zh": "按住",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms322",
+"kind": "static",
+"zh": "按住别松手，说完再松。中间有错字也能认出来（「站起」= 站起来）。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms323",
+"kind": "static",
+"zh": "按住对着手机说口令，说完松手就发过去。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms324",
+"kind": "static",
+"zh": "按住说话",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms325",
+"kind": "static",
+"zh": "按住说话，松开发送",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms326",
+"kind": "static",
+"zh": "板子在认… 已经",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms327",
+"kind": "static",
+"zh": "板子没认出来（HTTP",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms328",
+"kind": "static",
+"zh": "板子没认出来，再说一次？",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms329",
+"kind": "static",
+"zh": "板载识别只认这几个口令，说话时离鸭子近一点、慢一点；它动着的时候噪声大，先让它站好再说。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms330",
+"kind": "static",
+"zh": "正在认…",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms331",
+"kind": "static",
+"zh": "永远在右上角。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms332",
+"kind": "static",
+"zh": "没听清，再说一遍？",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms333",
+"kind": "static",
+"zh": "没认出来，再说一次？",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms334",
+"kind": "static",
+"zh": "点了之后直接说话",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms335",
+"kind": "static",
+"zh": "现在说",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms336",
+"kind": "static",
+"zh": "直接对着",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms337",
+"kind": "static",
+"zh": "直接说",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms338",
+"kind": "static",
+"zh": "离手机近一点、说慢一点，一次只说一个口令（比如「点头」）。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms339",
+"kind": "static",
+"zh": "秒声音，板子没认出词。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms340",
+"kind": "static",
+"zh": "秒都没动。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms341",
+"kind": "static",
+"zh": "秒：按住的时候说话，说完整句再松开。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms342",
+"kind": "static",
+"zh": "站起来 · 坐下 · 停下 · 前滚翻 · 低头捡东西 · 叫一声 · 打招呼 · 点头 · 摇头 · 歪头",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms343",
+"kind": "static",
+"zh": "被拒绝了",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms344",
+"kind": "static",
+"zh": "要是地址栏写着「不安全」，说明是自签证书被浏览器当可疑站点，先按页面里的提示装一下证书。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms345",
+"kind": "static",
+"zh": "语音只在你说完那一刻下发一次指令；识别不到就什么都不做，不会让鸭子乱动。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms346",
+"kind": "static",
+"zh": "语音通道",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms347",
+"kind": "static",
+"zh": "说完松开",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms348",
+"kind": "static",
+"zh": "说话就行，说什么就是什么。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms349",
+"kind": "static",
+"zh": "走一小步 ·",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms350",
+"kind": "static",
+"zh": "输入法的话筒键",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms351",
+"kind": "static",
+"zh": "还是不行就打开 /diag 做一次自检。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms352",
+"kind": "static",
+"zh": "还没有指令",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms353",
+"kind": "static",
+"zh": "还没问过（第一次长按会弹）",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms354",
+"kind": "static",
+"zh": "还这样的话就用系统 Chrome 打开这个地址，小米浏览器对网页录音支持不稳。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms355",
+"kind": "static",
+"zh": "这个浏览器不支持网页录音（AudioContext 都没有）。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms356",
+"kind": "static",
+"zh": "这个浏览器压根没给网页录音的接口。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms357",
+"kind": "static",
+"zh": "这个浏览器既没有 AudioWorklet 也没有 ScriptProcessor，录不了。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms358",
+"kind": "static",
+"zh": "这个页面拿不到麦克风接口：确认地址是 https 开头，且不是微信/QQ 内置浏览器。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms359",
+"kind": "static",
+"zh": "这个页面是 http 打开的，手机浏览器不给网页用麦克风（要 https 才行）。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms360",
+"kind": "static",
+"zh": "这台手机没找到可用的麦克风。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms361",
+"kind": "static",
+"zh": "这台手机的浏览器不给网页用麦克风。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms362",
+"kind": "static",
+"zh": "这段太长了，说短一点。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms363",
+"kind": "static",
+"zh": "长按还是没反应？点这里做一次自检 →",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms364",
+"kind": "static",
+"zh": "音频引擎=",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms365",
+"kind": "static",
+"zh": "鸭子在听",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms366",
+"kind": "static",
+"zh": "鸭子的语音服务报错（",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms367",
+"kind": "static",
+"zh": "鸭子的语音服务没连上。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms368",
+"kind": "static",
+"zh": "鸭子的语音识别还没准备好",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms369",
+"kind": "static",
+"zh": "鸭子的麦克风关了",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms370",
+"kind": "static",
+"zh": "鸭子的麦克风开了，直接对它说话",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms371",
+"kind": "static",
+"zh": "鸭子的麦克风还开着。两路一起听，同一句话可能执行两次。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms372",
+"kind": "static",
+"zh": "麦克风一直没起来（18 秒）。先点上面的「允许麦克风」再长按；",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms373",
+"kind": "static",
+"zh": "麦克风权限：",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms374",
+"kind": "static",
+"zh": "麦克风没给权限",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms375",
+"kind": "static",
+"zh": "麦克风被别的程序占着",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms376",
+"kind": "static",
+"zh": "麦克风被浏览器拒绝了：地址栏左边的锁 → 权限 → 麦克风 → 允许。改完点右边再要一次。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms377",
+"kind": "static",
+"zh": "麦克风起不来：",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms378",
+"kind": "static",
+"zh": "（模型加载中，稍等十几秒，仍未就绪时请查看 duck-echo 日志）",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms379",
+"kind": "static",
+"zh": "（没成功）",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms380",
+"kind": "static",
+"zh": "（没成功：",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms381",
+"kind": "static",
+"zh": "（第一次要先把模型读进内存，慢一次，之后快）",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms382",
+"kind": "static",
+"zh": "，听我说",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms383",
+"kind": "static",
+"zh": "，等按钮变成「",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms384",
+"kind": "static",
+"zh": "，采样率=",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms385",
+"kind": "static",
+"zh": "，采集=",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms386",
+"kind": "static",
+"zh": "：关掉录音机、微信语音这些再试。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms387",
+"kind": "static",
+"zh": "：离手机近一点，按住的时候再说。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "ms388",
+"kind": "static",
+"zh": "：麦克风给了但音频引擎没跑起来。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mp389",
+"kind": "pattern",
+"zh": "{0}可以用输入法听写，或打开鸭子的麦克风。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mp390",
+"kind": "pattern",
+"zh": "「{0}」还不会做。试试：{1}",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mp391",
+"kind": "pattern",
+"zh": "一个音都没采到{0}：麦克风给了但音频引擎没跑起来。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mp392",
+"kind": "pattern",
+"zh": "传回去了 {0} 秒声音，板子没认出词。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mp393",
+"kind": "pattern",
+"zh": "卡在「{0}」这一步：{1} 秒都没动。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mp394",
+"kind": "pattern",
+"zh": "只录到 {0} 秒：按住的时候说话，说完整句再松开。{1}",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mp395",
+"kind": "pattern",
+"zh": "录到的声音太小了{0}：离手机近一点，按住的时候再说。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mp396",
+"kind": "pattern",
+"zh": "录音收尾失败：{0}",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mp397",
+"kind": "pattern",
+"zh": "板子没认出来（HTTP {0}）",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mp398",
+"kind": "pattern",
+"zh": "走一小步 · {0}",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mp399",
+"kind": "pattern",
+"zh": "音频引擎={0}，采集={1}，采样率={2}",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mp400",
+"kind": "pattern",
+"zh": "麦克风没给权限{0}。安卓 Chrome：点地址栏左边的锁 → 权限 → 麦克风 → 允许，再回来长按。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mp401",
+"kind": "pattern",
+"zh": "麦克风被别的程序占着{0}：关掉录音机、微信语音这些再试。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mp402",
+"kind": "pattern",
+"zh": "麦克风起不来：{0}{1}",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mp403",
+"kind": "pattern",
+"zh": "（没成功：{0}）",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mr404",
+"kind": "run",
+"zh": "。安卓",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mr405",
+"kind": "run",
+"zh": "也没有",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mr406",
+"kind": "run",
+"zh": "做一次自检。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mr407",
+"kind": "run",
+"zh": "允许。改完点右边再要一次。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mr408",
+"kind": "run",
+"zh": "允许麦克风",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mr409",
+"kind": "run",
+"zh": "允许，再回来长按。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mr410",
+"kind": "run",
+"zh": "先把这个标签页关掉重开，",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mr411",
+"kind": "run",
+"zh": "关掉鸭子麦克风",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mr412",
+"kind": "run",
+"zh": "内置浏览器。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mr413",
+"kind": "run",
+"zh": "再要一次",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mr414",
+"kind": "run",
+"zh": "听",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mr415",
+"kind": "run",
+"zh": "开头，且不是微信",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mr416",
+"kind": "run",
+"zh": "手机说话",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mr417",
+"kind": "run",
+"zh": "才行）。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mr418",
+"kind": "run",
+"zh": "打开的，手机浏览器不给网页用麦克风（要",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mr419",
+"kind": "run",
+"zh": "打开这个地址，小米浏览器对网页录音支持不稳。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mr420",
+"kind": "run",
+"zh": "按住别松手，说完再松。中间有错字也能认出来（「站起」",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mr421",
+"kind": "run",
+"zh": "日志）",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mr422",
+"kind": "run",
+"zh": "权限",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mr423",
+"kind": "run",
+"zh": "板子在认…",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mr424",
+"kind": "run",
+"zh": "板子没认出来（",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mr425",
+"kind": "run",
+"zh": "秒）。先点上面的「允许麦克风」再长按；",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mr426",
+"kind": "run",
+"zh": "站起来）。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mr427",
+"kind": "run",
+"zh": "第一次长按稍微按久一点",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mr428",
+"kind": "run",
+"zh": "还是不行就打开",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mr429",
+"kind": "run",
+"zh": "还这样的话就用系统",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mr430",
+"kind": "run",
+"zh": "这个浏览器不支持网页录音（",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mr431",
+"kind": "run",
+"zh": "这个浏览器既没有",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mr432",
+"kind": "run",
+"zh": "这个页面拿不到麦克风接口：确认地址是",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mr433",
+"kind": "run",
+"zh": "这个页面是",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mr434",
+"kind": "run",
+"zh": "都没有）。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mr435",
+"kind": "run",
+"zh": "长按还是没反应？点这里做一次自检",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mr436",
+"kind": "run",
+"zh": "音频引擎",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mr437",
+"kind": "run",
+"zh": "麦克风一直没起来（",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mr438",
+"kind": "run",
+"zh": "麦克风被浏览器拒绝了：地址栏左边的锁",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mr439",
+"kind": "run",
+"zh": "（模型加载中，稍等十几秒，仍未就绪时请查看",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mr440",
+"kind": "run",
+"zh": "（要按满一秒）；",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mr441",
+"kind": "run",
+"zh": "，录不了。",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mr442",
+"kind": "run",
+"zh": "，采样率",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mr443",
+"kind": "run",
+"zh": "，采集",
+"files": [
+"web/m/voice.js"
+]
+},
+{
+"id": "mr444",
+"kind": "run",
+"zh": "：点地址栏左边的锁",
+"files": [
+"web/m/voice.js"
+]
+}
+]

@@ -1,0 +1,111 @@
+/* Our Duck Studio ui2: the frame and the shared parts every page uses (added 2026-12-08 per Dhruv: his
+   "Pad redesign" canvas). Colours only through tokens.css. The rewriter in theme.js skips ours/ui2/ sheets. */
+
+/* ---------------------------------------------------------------- page basics */
+html, body { background: var(--ui2-bg); }
+body { margin: 0; color: var(--ui2-text); font-family: var(--ui2-font); font-size: 14px; line-height: 1.45; }
+button { font: inherit; }
+button:disabled { cursor: not-allowed; }
+:where(button, a, [role="switch"]):focus-visible { outline: 2px solid var(--ui2-accent-ink); outline-offset: 2px; }
+kbd, .ui2-kbd { font: 600 11px var(--ui2-font); padding: 2px 6px; border-radius: 5px; border: 1px solid var(--ui2-line-3); background: var(--ui2-card); color: var(--ui2-muted); }
+.ui2-i { width: 18px; height: 18px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+.shell { display: flex; flex-wrap: wrap; min-height: 100vh; background: var(--ui2-bg); }
+.main { flex: 999 1 560px; min-width: 0; box-sizing: border-box; padding: 0 24px 40px; display: flex; flex-direction: column; gap: 16px; }
+
+/* ---------------------------------------------------------------- side menu */
+.ui2-nav { flex: 1 1 200px; max-width: 240px; box-sizing: border-box; padding: 18px 12px; display: flex; flex-direction: column; gap: 18px;
+  background: var(--ui2-side); border-right: 1px solid var(--ui2-line); position: sticky; top: 0; height: 100vh; overflow-y: auto; }
+.ui2-brand { display: flex; align-items: center; gap: 10px; padding: 0 8px; }
+.ui2-brand img { width: 32px; height: 32px; border-radius: 8px; object-fit: cover; }
+.ui2-brand span { font-family: var(--ui2-display); font-weight: 600; font-size: 16px; }
+.ui2-nav-list, .ui2-nav-foot { display: flex; flex-direction: column; gap: 2px; }
+.ui2-nav-foot { margin-top: auto; padding-top: 12px; border-top: 1px solid var(--ui2-line); }
+.ui2-nav-item { display: flex; align-items: center; gap: 10px; min-height: var(--ui2-touch); padding: 0 12px; border-radius: var(--ui2-r-nav);
+  text-decoration: none; font-weight: 500; color: var(--ui2-muted); border: 0; background: transparent; width: 100%; text-align: left; cursor: pointer; box-sizing: border-box; }
+.ui2-nav-item:hover { color: var(--ui2-text); }
+.ui2-nav-item[aria-current="page"] { background: var(--ui2-nav-on); color: var(--ui2-text); font-weight: 600; }
+.ui2-nav-item[aria-current="page"] .ui2-i { color: var(--ui2-accent-ink); }
+
+/* ---------------------------------------------------------------- top bar (the designer's TopBar, new look) */
+.topbar { position: sticky; top: 0; z-index: 30; height: auto; min-height: 69px; margin: 0; padding: 12px 0; box-sizing: border-box;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 12px; background: var(--ui2-bg); border-bottom: 1px solid var(--ui2-line); }
+.topbar .top-acts { display: contents; }
+.topbar .duckid { order: 0; flex: 1 1 260px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; min-width: 0; }
+.topbar .duckid .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--ui2-dim) !important; }
+.topbar .duckid.ui2-live .dot { background: var(--ui2-ok) !important; }
+.topbar .duckid.ui2-stale .dot { background: var(--ui2-warn-dot) !important; }
+.topbar .duckid .name { font-family: var(--ui2-display); font-weight: 600; font-size: 16px; color: var(--ui2-text); }
+.topbar .duckid .meta { font-size: 14px; color: var(--ui2-muted); }
+.topbar .auto-wrap { order: 1; display: inline-flex; align-items: center; gap: 8px; }
+.topbar > span:has(> .shutdown-button) { order: 2; }
+.topbar .top-acts > span:last-child { order: 3; }   /* the span around EStop (class estop-hidden on the Servos page) */
+.topbar .why { font-size: 12px; color: var(--ui2-muted); }
+.topbar .auto-dot:not(.on):not(.unk) { display: none; }
+
+/* buttons: plain, primary, disabled, danger */
+.ui2-btn, .topbar .auto-btn, .topbar .shutdown-button {
+  min-height: var(--ui2-touch) !important; padding: 0 16px !important; border-radius: var(--ui2-r-btn) !important; box-sizing: border-box;
+  border: 1px solid var(--ui2-line-2) !important; background: var(--ui2-raised) !important; color: var(--ui2-text) !important;
+  font: 500 14px var(--ui2-font) !important; display: inline-flex; align-items: center; justify-content: center; gap: 8px; cursor: pointer; text-decoration: none; }
+.topbar .auto-btn { padding: 0 14px !important; }
+.ui2-btn.primary { background: var(--ui2-accent) !important; border-color: var(--ui2-accent) !important; color: var(--ui2-on-accent) !important; font-weight: 600 !important; }
+.ui2-btn:disabled, .topbar .auto-btn:disabled, .topbar .shutdown-button:disabled {
+  background: var(--ui2-card) !important; border-color: var(--ui2-line) !important; color: var(--ui2-dim) !important; }
+.topbar .estop { min-height: var(--ui2-touch); height: auto; padding: 0 16px; border-radius: var(--ui2-r-btn); border: 1px solid var(--ui2-danger);
+  background: var(--ui2-danger); color: #FFFFFF; font: 600 14px var(--ui2-font); display: inline-flex; align-items: center; gap: 10px; }
+.topbar .estop .kbd { font: 600 11px var(--ui2-font); padding: 2px 6px; border-radius: 5px; border: 1px solid var(--ui2-danger-kbd-line);
+  background: var(--ui2-danger-kbd); color: #FFFFFF; }
+.topbar .estop.unavailable { background: var(--ui2-card); color: var(--ui2-muted); border-color: var(--ui2-danger); }
+.topbar .estop.done { background: var(--ui2-raised); color: var(--ui2-ok); border-color: var(--ui2-ok-line); }
+
+/* ---------------------------------------------------------------- shared parts for the pages */
+/* progress bar (desktop and phone Overview checklists; moved here from pages.css 2026-12-08 per Dhruv) */
+.ui2-progress { height: 6px; border-radius: 3px; background: var(--ui2-line); }
+.ui2-progress > div { height: 6px; border-radius: 3px; background: var(--ui2-accent); transition: width .3s; }
+.ui2-pill { font-size: 12px; font-weight: 500; padding: 3px 10px; border-radius: 999px; border: 1px solid var(--ui2-line-2); color: var(--ui2-muted); white-space: nowrap; }
+.ui2-pill.ok { border-color: var(--ui2-ok-line); color: var(--ui2-ok); }
+.ui2-pill.warn { border-color: var(--ui2-warn-line); color: var(--ui2-warn); }
+.ui2-pill.accent { border-color: var(--ui2-accent-ink); color: var(--ui2-text); font-weight: 600; }
+
+.ui2-page-head { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px; margin-top: 8px; }
+.ui2-page-head > div { flex: 1 1 320px; }
+.ui2-h1 { margin: 0; font-family: var(--ui2-display); font-size: 30px; font-weight: 600; letter-spacing: -0.01em; line-height: 1.15; }
+.ui2-page-head p { margin: 6px 0 0; color: var(--ui2-muted); }
+.ui2-h2 { margin: 0; flex: 1 1 auto; font-family: var(--ui2-display); font-size: 18px; font-weight: 600; }
+.ui2-muted { color: var(--ui2-muted); }
+.ui2-small { font-size: 12px; color: var(--ui2-muted); }
+.ui2-p { margin: 0; color: var(--ui2-muted); }
+
+.ui2-cols { display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start; }
+.ui2-col-main { flex: 3 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 16px; }
+.ui2-col-side { flex: 2 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 16px; }
+.ui2-card { box-sizing: border-box; background: var(--ui2-card); border: 1px solid var(--ui2-line); border-radius: var(--ui2-r-card); padding: 20px;
+  display: flex; flex-direction: column; gap: 12px; }
+.ui2-card-head { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+
+.ui2-banner { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 14px 16px; border-radius: var(--ui2-r-banner);
+  border: 1px solid var(--ui2-warn-line); background: var(--ui2-warn-bg); }
+.ui2-banner > .ui2-i { color: var(--ui2-warn); }
+.ui2-banner > div { flex: 1 1 320px; }
+.ui2-banner b { display: block; font-weight: 600; }
+.ui2-banner span { font-size: 13px; color: var(--ui2-muted); }
+
+.ui2-rows { display: flex; flex-direction: column; }
+.ui2-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; padding: 10px 0; border-bottom: 1px solid var(--ui2-line); }
+.ui2-row > :first-child { flex: 1 1 120px; color: var(--ui2-muted); }
+.ui2-row > :last-child { display: flex; align-items: center; gap: 8px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.ui2-dot { width: 8px; height: 8px; border-radius: 50%; box-sizing: border-box; border: 2px solid var(--ui2-dim); background: transparent; flex: none; }
+.ui2-dot.ok { background: var(--ui2-ok); border-color: var(--ui2-ok); }
+.ui2-dot.warn { background: var(--ui2-warn-dot); border-color: var(--ui2-warn); }
+.ui2-dot.bad { background: var(--ui2-danger); border-color: var(--ui2-danger); }   /* 9 Dec: health tiles */
+
+.ui2-switch { min-height: var(--ui2-touch); display: inline-flex; align-items: center; gap: 8px; padding: 0 4px; border: 0; background: transparent;
+  color: var(--ui2-text); font-weight: 500; cursor: pointer; }
+.ui2-switch .track { width: 36px; height: 20px; box-sizing: border-box; border-radius: 10px; padding: 2px; display: flex; justify-content: flex-start;
+  background: var(--ui2-switch-off); }
+.ui2-switch .track::after { content: ""; width: 16px; height: 16px; border-radius: 50%; background: #FFFFFF; }
+.ui2-switch[aria-checked="true"] .track { justify-content: flex-end; background: var(--ui2-accent-ink); }
+:root:not([data-ui2-theme="light"]) .ui2-switch[aria-checked="true"] .track { background: var(--ui2-accent); }
+.ui2-switch:disabled { color: var(--ui2-dim); }
+.ui2-switch:disabled .track { opacity: .5; }

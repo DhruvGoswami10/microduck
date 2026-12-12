@@ -1,0 +1,44 @@
+MEASUREMENT 1: 14:42:09 to 14:42:19 UAE, 312 frames
+  motors ON, mode 'held'; MOVED during the window (a joint changed by 69.9 deg): redo
+  joint          LEFT   RIGHT*    R-L   asked  L off  R off  current L/R      (* right mirrored)
+  hip yaw        -0.2     -0.0   +0.1    -0.0   -0.2   -0.0     12/1    
+  hip tilt       -4.2     -8.8   -4.6    -4.9   +0.7   -2.6     22/54   
+  hip pitch     -27.6    -25.9   +1.7   -27.0   -0.5   +0.1     13/7    
+  knee           -4.3     -0.9   +3.4    -4.0   -0.3   +0.1     61/32   
+  ankle         +26.3    +26.2   -0.1   +26.0   +0.3   +0.1     17/21   
+  body tilt (IMU): -2.1 nose-down, -1.5 right side down
+  legs say the body should tilt: left foot -3.1 / -0.8, right foot -1.2 / -3.8 (nose-down / right-down); the two feet disagree by 3.0 deg
+
+MEASUREMENT 1: 14:42:39 to 14:42:49 UAE, 319 frames
+  motors ON, mode 'held'; STILL
+  joint          LEFT   RIGHT*    R-L   asked  L off  R off  current L/R      (* right mirrored)
+  hip yaw        -0.4     -0.1   +0.3    +0.0   -0.4   -0.1     14/1    
+  hip tilt       -4.7     -6.0   -1.3    -5.0   +0.3   -1.0     16/23   
+  hip pitch     -26.0    -26.4   -0.4   -26.2   +0.2   -0.1     13/8    
+  knee           +1.5     +1.3   -0.2    -0.3   +1.8   +1.6     48/38   
+  ankle         +26.5    +26.1   -0.4   +26.0   +0.6   +0.1     18/19   
+  body tilt (IMU): +0.6 nose-down, -0.9 right side down
+  legs say the body should tilt: left foot +1.0 / -0.3, right foot +1.6 / -1.0 (nose-down / right-down); the two feet disagree by 0.6 deg
+
+MEASUREMENT 2: 14:43:11 to 14:43:21 UAE, 318 frames
+  motors ON, mode 'held'; STILL
+  joint          LEFT   RIGHT*    R-L   asked  L off  R off  current L/R      (* right mirrored)
+  hip yaw        -0.2     -0.2   +0.0    +0.0   -0.2   -0.2     11/11   
+  hip tilt       -4.7     -1.9   +2.8    -5.0   +0.3   +3.1     14/72   
+  hip pitch     -25.9    -26.5   -0.6   -26.2   +0.3   -0.3     16/20   
+  knee           +3.4     +2.2   -1.2    -0.3   +3.7   +2.5     47/55   
+  ankle         +26.0    +25.8   -0.2   +26.0   +0.1   -0.1      0/5    
+  body tilt (IMU): +4.2 nose-down, +0.9 right side down
+  legs say the body should tilt: left foot +3.3 / -0.3, right foot +2.9 / +3.1 (nose-down / right-down); the two feet disagree by 3.3 deg
+
+MEASUREMENT 3: 14:44:42 to 14:44:52 UAE, 335 frames
+  motors ON, mode 'walk'; STILL
+  joint          LEFT   RIGHT*    R-L   asked  L off  R off  current L/R      (* right mirrored)
+  hip yaw        +1.2     +1.2   +0.0    +1.6   -0.4   +0.1     14/1    
+  hip tilt       -5.4     -7.6   -2.2    -6.8   +1.4   -0.1     38/12   
+  hip pitch     -25.3    -26.8   -1.5   -25.0   -0.3   -0.9     15/30   
+  knee           +0.5     -0.0   -0.5    -4.6   +5.1   +1.8     29/40   
+  ankle         +24.9    +26.7   +1.8   +23.9   +1.0   +0.0     22/5    
+  body tilt (IMU): -0.1 nose-down, -1.0 right side down
+  legs say the body should tilt: left foot +0.9 / +0.4, right foot +0.0 / -2.6 (nose-down / right-down); the two feet disagree by 2.9 deg
+

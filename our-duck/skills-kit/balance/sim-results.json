@@ -1,0 +1,114 @@
+{
+  "runtime": {
+    "mujoco": "3.10.0",
+    "onnxruntime": "1.32.0",
+    "control_hz": 50,
+    "nominal_volts": 7.4
+  },
+  "trials": [
+    {
+      "servo_simulation": "xl330",
+      "support_foot": "left",
+      "command_delay_ms": 20,
+      "result": "pass",
+      "one_foot_hold_frames": 150,
+      "one_foot_hold_window_frames": 150,
+      "median_swing_clearance_mm": 49.8,
+      "settled_two_feet_frames": 25,
+      "settle_window_frames": 25,
+      "peak_trunk_tilt_deg": 27.4,
+      "peak_nonfoot_floor_force_n": 0.0
+    },
+    {
+      "servo_simulation": "xl330",
+      "support_foot": "right",
+      "command_delay_ms": 20,
+      "result": "fail",
+      "one_foot_hold_frames": 149,
+      "one_foot_hold_window_frames": 150,
+      "median_swing_clearance_mm": 47.9,
+      "settled_two_feet_frames": 25,
+      "settle_window_frames": 25,
+      "peak_trunk_tilt_deg": 27.5,
+      "peak_nonfoot_floor_force_n": 0.0
+    },
+    {
+      "servo_simulation": "hd1910",
+      "support_foot": "left",
+      "command_delay_ms": 20,
+      "result": "pass",
+      "one_foot_hold_frames": 150,
+      "one_foot_hold_window_frames": 150,
+      "median_swing_clearance_mm": 59.8,
+      "settled_two_feet_frames": 25,
+      "settle_window_frames": 25,
+      "peak_trunk_tilt_deg": 27.3,
+      "peak_nonfoot_floor_force_n": 0.0
+    },
+    {
+      "servo_simulation": "hd1910",
+      "support_foot": "right",
+      "command_delay_ms": 20,
+      "result": "pass",
+      "one_foot_hold_frames": 150,
+      "one_foot_hold_window_frames": 150,
+      "median_swing_clearance_mm": 55.6,
+      "settled_two_feet_frames": 25,
+      "settle_window_frames": 25,
+      "peak_trunk_tilt_deg": 27.5,
+      "peak_nonfoot_floor_force_n": 0.0
+    },
+    {
+      "servo_simulation": "hd1910",
+      "support_foot": "left",
+      "command_delay_ms": 0,
+      "result": "fail",
+      "one_foot_hold_frames": 129,
+      "one_foot_hold_window_frames": 150,
+      "median_swing_clearance_mm": 50.7,
+      "settled_two_feet_frames": 25,
+      "settle_window_frames": 25,
+      "peak_trunk_tilt_deg": 28.0,
+      "peak_nonfoot_floor_force_n": 0.0
+    },
+    {
+      "servo_simulation": "hd1910",
+      "support_foot": "right",
+      "command_delay_ms": 0,
+      "result": "pass",
+      "one_foot_hold_frames": 150,
+      "one_foot_hold_window_frames": 150,
+      "median_swing_clearance_mm": 49.8,
+      "settled_two_feet_frames": 25,
+      "settle_window_frames": 25,
+      "peak_trunk_tilt_deg": 27.8,
+      "peak_nonfoot_floor_force_n": 0.0
+    },
+    {
+      "servo_simulation": "hd1910",
+      "support_foot": "left",
+      "command_delay_ms": 40,
+      "result": "fail",
+      "one_foot_hold_frames": 56,
+      "one_foot_hold_window_frames": 150,
+      "median_swing_clearance_mm": 24.4,
+      "settled_two_feet_frames": 0,
+      "settle_window_frames": 25,
+      "peak_trunk_tilt_deg": 166.0,
+      "peak_nonfoot_floor_force_n": 59.13
+    },
+    {
+      "servo_simulation": "hd1910",
+      "support_foot": "right",
+      "command_delay_ms": 40,
+      "result": "fail",
+      "one_foot_hold_frames": 132,
+      "one_foot_hold_window_frames": 150,
+      "median_swing_clearance_mm": 46.0,
+      "settled_two_feet_frames": 25,
+      "settle_window_frames": 25,
+      "peak_trunk_tilt_deg": 28.5,
+      "peak_nonfoot_floor_force_n": 0.0
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+after-horn-223811.jsonl: GOOD
+  seconds                118.7
+  frames                 3879
+  rate_hz                32.7
+  gaps                   0
+  max_gap_s              0.056
+  missed_ticks           60
+  missed_pct             1.01
+  policy_s               {'held': 5.5, 'walk': 106.2, 'roulade': 6.9}
+  falls                  9
+  lean_first10s_deg      1.2
+  lean_by_policy_deg     {'held': 0.4, 'walk': 1.1, 'roulade': 8.4}
+  odom_path_m            13.89
+  odom_yaw_change_deg    -80.1
+  cpu_max_c              67.5
+  cpu_min_mhz            816
+  cpu_throttled_pct      3

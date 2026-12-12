@@ -1,0 +1,51 @@
+[
+  {
+    "stage": "fold",
+    "repo": "ZachGarner/microduck-headstand-fold",
+    "revision": "a889f49599a658c1c6ca780e446ed98c381b4093",
+    "file": "policy.onnx",
+    "sha256": "1a94aaab05326085ca9af8c5b54f7e5d82bfe6111989d2c1902bb4b0e8967b78"
+  },
+  {
+    "stage": "legs-together",
+    "repo": "ZachGarner/microduck-headstand-legs-together",
+    "revision": "910d72cb6ccb2bf3db523b5e2d3916b6afb563dd",
+    "file": "policy.onnx",
+    "sha256": "172c021e5b9fdb80df824f111e28a193f4579f41ff8ca5c754619064895d506c"
+  },
+  {
+    "stage": "split",
+    "repo": "ZachGarner/microduck-headstand-split",
+    "revision": "ba7289f31f2f23d02f67f39b26bd512653fdee04",
+    "file": "policy.onnx",
+    "sha256": "54fd27c8c39c705b797451975725da6f6b148ae51068deefeef0c6ee85ceec0f"
+  },
+  {
+    "stage": "switch",
+    "repo": "ZachGarner/microduck-headstand-switch",
+    "revision": "1cbf2592b61cb58ac3bb6ec4d5d6318e3b34f209",
+    "file": "policy.onnx",
+    "sha256": "e57bd1c32be6d4f463f4650c23fd1abc9056ef10656ab6d691682a1f2159d792"
+  },
+  {
+    "stage": "backroll",
+    "repo": "ZachGarner/microduck-headstand-backroll",
+    "revision": "aef59e138f3dc6cebc67d809e293e6908146d783",
+    "file": "policy.onnx",
+    "sha256": "8ff4753958f6d42c9b62254b0926f917e513a7a20edd224dab3396410ef3f10d"
+  },
+  {
+    "stage": "splitover",
+    "repo": "ZachGarner/microduck-headstand-splitover",
+    "revision": "a988bb01dcaea5487ab9f63228f4bea232993b36",
+    "file": "policy.onnx",
+    "sha256": "c6108c71a1b1a4c12ba72e44519d99d2ce7cdf30b9901a33d91fe69bdfbab70d"
+  },
+  {
+    "stage": "microduck-policies",
+    "repo": "pollen-robotics/microduck-policies",
+    "revision": "1b56c396825c052a4e26e95cf2b8d8298af9e9b4",
+    "file": "alpha_stand.onnx",
+    "sha256": "1569268713e40deea795dd2922dba50d3621e15a872855408b6b1b125b1c094b"
+  }
+]

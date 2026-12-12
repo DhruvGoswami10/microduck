@@ -1,0 +1,17 @@
+walk-home-floor-220123.jsonl: REDO
+  seconds                60.0
+  frames                 2084
+  rate_hz                34.7
+  gaps                   0
+  max_gap_s              0.056
+  policy_s               {'walk': 60.1}
+  falls                  0
+  lean_first10s_deg      0.6
+  lean_by_policy_deg     {'walk': 0.6}
+  odom_path_m            3.49
+  odom_yaw_change_deg    275.7
+  cpu_max_c              74.4
+  cpu_min_mhz            408
+  cpu_throttled_pct      8
+  REDO because: feed rate 34.7 Hz, asked 50
+  note: no control_loop.missed in the feed

@@ -1,0 +1,1 @@
+{"mode": "recorded simulation observations only", "frames": 900, "models": 7, "completed_stages": 9, "stage_boundaries": [0, 40, 159, 219, 269, 311, 430, 502, 585, 635], "max_abs_error": 1.1444091796875e-05, "median_inference_us": 557.975, "p99_inference_us": 847.901, "peak_inference_us": 995.489}

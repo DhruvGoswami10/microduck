@@ -1,0 +1,11 @@
+{
+  "task": "Mjlab-HeadstandSplitSwitch-Flat-MicroDuck",
+  "wandb_run": "zachgarner-ai/mjlab_microduck/whv1lcu7",
+  "checkpoint": "model_500.pt",
+  "checkpoint_sha256": "974aafda6020f1f4fec0478bcad54db34930d96612bb956c6ff2f7107f3b2561",
+  "onnx_sha256": "e57bd1c32be6d4f463f4650c23fd1abc9056ef10656ab6d691682a1f2159d792",
+  "evaluated_training_commit": "d0680f3d94774d612e7e90bea2eb1635e4eed869",
+  "evaluation_repository": "https://github.com/zachgarner/microduck-headstand/tree/71ad395",
+  "exporter": "mjlab_microduck.export.run_export (observation normalizer included)",
+  "scope": "Simulation artifacts; not a robot-daemon installation package."
+}

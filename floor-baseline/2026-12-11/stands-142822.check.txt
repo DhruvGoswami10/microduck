@@ -1,0 +1,17 @@
+stands-142822.jsonl: GOOD
+  seconds                475.9
+  frames                 14781
+  rate_hz                31.1
+  gaps                   0
+  max_gap_s              0.074
+  missed_ticks           15
+  missed_pct             0.06
+  policy_s               {'held': 469.6, 'homing': 4.2, 'walk': 1.4}
+  falls                  1
+  lean_first10s_deg      23.1
+  lean_by_policy_deg     {'held': -3.5, 'homing': -3.7, 'walk': 0.2}
+  odom_path_m            3.18
+  odom_yaw_change_deg    -263.7
+  cpu_max_c              85.0
+  cpu_min_mhz            408
+  cpu_throttled_pct      11

@@ -1,0 +1,34 @@
+held preflight robot_t=712.494 policy=held pitch=+7.3 roll=+0.7 fallen=False
+enable response: {'accepted': True, 'reason': 'enabled — driving'}
+walk ready at zero input robot_t=713.976 policy=walk pitch=+2.0 roll=+0.8 fallen=False
+crouch command robot_t=713.976 policy=walk pitch=+2.0 roll=+0.8 fallen=False
+crouch response: {'accepted': True}
+crouch phase robot_t=713.997 policy=crouch pitch=+2.0 roll=+0.8 fallen=False
+crouch phase robot_t=717.015 policy=crouch:unwind pitch=-6.4 roll=-2.0 fallen=False
+crouch phase robot_t=718.495 policy=walk pitch=+2.5 roll=+0.4 fallen=False
+crouch settled robot_t=719.916 policy=walk pitch=+0.6 roll=+0.5 fallen=False
+crouch peak tilt=14.4° gyro=4.04 rad/s fall_flag=False modes=['crouch', 'crouch:unwind', 'walk']
+kick_left command robot_t=719.916 policy=walk pitch=+0.6 roll=+0.5 fallen=False
+kick_left response: {'accepted': True}
+kick_left phase robot_t=719.956 policy=kick_left pitch=+0.4 roll=+0.3 fallen=False
+kick_left phase robot_t=720.436 policy=walk pitch=-0.3 roll=-5.1 fallen=False
+kick_left settled robot_t=722.856 policy=walk pitch=+0.6 roll=+0.9 fallen=False
+kick_left peak tilt=21.0° gyro=7.38 rad/s fall_flag=False modes=['kick_left', 'walk']
+kick_right command robot_t=722.856 policy=walk pitch=+0.6 roll=+0.9 fallen=False
+kick_right response: {'accepted': True}
+kick_right phase robot_t=722.896 policy=kick_right pitch=+0.6 roll=+0.8 fallen=False
+kick_right phase robot_t=723.375 policy=walk pitch=-10.0 roll=+16.1 fallen=False
+kick_right settled robot_t=727.436 policy=walk pitch=+0.3 roll=-0.2 fallen=False
+kick_right peak tilt=101.4° gyro=9.87 rad/s fall_flag=True modes=['kick_right', 'walk']
+ABORT: kick_right fell and then recovered; check the repaired joint before continuing
+zero intent: {'accepted': True}
+return to hold: {'accepted': True, 'reason': 'disabled — returning to the home pose'}
+held preflight robot_t=766.174 policy=held pitch=+4.5 roll=-0.0 fallen=False
+enable response: {'accepted': True, 'reason': 'enabled — driving'}
+walk ready at zero input robot_t=767.395 policy=walk pitch=+2.0 roll=-0.1 fallen=False
+forward_normal command robot_t=767.395 policy=walk pitch=+2.0 roll=-0.1 fallen=False
+forward_normal release robot_t=768.996 policy=walk pitch=+2.0 roll=+2.4 fallen=False
+forward_normal peak applied: [0.19999999558288237, -1e-323, -1e-323]
+forward_normal stable, fall_detected=False robot_t=771.236 policy=walk pitch=+0.3 roll=+0.6 fallen=False
+zero intent: {'accepted': True}
+return to hold: {'accepted': True, 'reason': 'disabled — returning to the home pose'}

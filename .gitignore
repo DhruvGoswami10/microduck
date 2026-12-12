@@ -1,0 +1,15 @@
+# added 2026-12-12 per Dhruv
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+node_modules/
+designer-release/
+# other people's programs and models: fetched, never committed (see NOT-IN-THIS-REPO.md)
+deploy/native/
+our-duck/upstream/
+our-duck/image/
+our-duck/skills-kit/yoga/sim-models/**/policy.onnx
+# raw recordings go in the release, not in git
+floor-baseline/**/*.jsonl
+floor-baseline/**/duck-logs-*/

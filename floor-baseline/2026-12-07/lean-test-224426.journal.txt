@@ -1,0 +1,103 @@
+Dec 08 02:44:35 duck-7c42 robotd[1013]: 2026-12-07T18:44:35.325372Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=515 deadman_ms=500 tripped=1
+Dec 08 02:44:37 duck-7c42 robotd[1013]: 2026-12-07T18:44:37.405760Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=509 deadman_ms=500 tripped=1
+Dec 08 02:44:40 duck-7c42 robotd[1013]: 2026-12-07T18:44:40.904948Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=504 deadman_ms=500 tripped=1
+Dec 08 02:44:43 duck-7c42 robotd[1013]: 2026-12-07T18:44:43.705195Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=508 deadman_ms=500 tripped=1
+Dec 08 02:44:44 duck-7c42 robotd[1013]: 2026-12-07T18:44:44.685587Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=1489 deadman_ms=500 tripped=50
+Dec 08 02:44:46 duck-7c42 robotd[1013]: 2026-12-07T18:44:46.440955Z  WARN robotd: bus read failed error=bus transaction failed: IMU not ready or stale (invalid reading / Feetech counter / DXL2 repeated core bytes) consecutive=1 also=32
+Dec 08 02:44:48 duck-7c42 robotd[1013]: 2026-12-07T18:44:48.565069Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=506 deadman_ms=500 tripped=1
+Dec 08 02:44:52 duck-7c42 robotd[1013]: 2026-12-07T18:44:52.865268Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=513 deadman_ms=500 tripped=1
+Dec 08 02:44:54 duck-7c42 robotd[1013]: 2026-12-07T18:44:54.025001Z  WARN duck_control::safety: the fall verdict changed fallen=true gravity_z=0.06776253795935182
+Dec 08 02:44:54 duck-7c42 robotd[1013]: 2026-12-07T18:44:54.565676Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=512 deadman_ms=500 tripped=1
+Dec 08 02:44:54 duck-7c42 robotd[1013]: 2026-12-07T18:44:54.924891Z  WARN duck_control::safety: the fall verdict changed fallen=false gravity_z=-0.6298763558442371
+Dec 08 02:44:55 duck-7c42 robotd[1013]: 2026-12-07T18:44:55.545653Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=1492 deadman_ms=500 tripped=50
+Dec 08 02:44:56 duck-7c42 robotd[1013]: 2026-12-07T18:44:56.545203Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=2491 deadman_ms=500 tripped=100
+Dec 08 02:44:57 duck-7c42 robotd[1013]: 2026-12-07T18:44:57.544886Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=3491 deadman_ms=500 tripped=150
+Dec 08 02:44:59 duck-7c42 robotd[1013]: 2026-12-07T18:44:59.305522Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=515 deadman_ms=500 tripped=1
+Dec 08 02:45:30 duck-7c42 robotd[1013]: 2026-12-07T18:45:30.585548Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=507 deadman_ms=500 tripped=1
+Dec 08 02:45:31 duck-7c42 robotd[1013]: 2026-12-07T18:45:31.565127Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=1487 deadman_ms=500 tripped=50
+Dec 08 02:45:43 duck-7c42 robotd[1013]: 2026-12-07T18:45:43.804789Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=500 deadman_ms=500 tripped=1
+Dec 08 02:45:48 duck-7c42 robotd[1013]: 2026-12-07T18:45:48.740217Z  WARN robotd: bus read failed error=bus transaction failed: IMU not ready or stale (invalid reading / Feetech counter / DXL2 repeated core bytes) consecutive=1 also=30
+Dec 08 02:45:53 duck-7c42 robotd[1013]: 2026-12-07T18:45:53.444947Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=501 deadman_ms=500 tripped=1
+Dec 08 02:45:55 duck-7c42 robotd[1013]: 2026-12-07T18:45:55.204745Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=506 deadman_ms=500 tripped=1
+Dec 08 02:45:58 duck-7c42 robotd[1013]: 2026-12-07T18:45:58.685019Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=502 deadman_ms=500 tripped=1
+Dec 08 02:46:00 duck-7c42 robotd[1013]: 2026-12-07T18:46:00.685541Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=502 deadman_ms=500 tripped=1
+Dec 08 02:46:01 duck-7c42 robotd[1013]: 2026-12-07T18:46:01.665467Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=1482 deadman_ms=500 tripped=50
+Dec 08 02:46:02 duck-7c42 robotd[1013]: 2026-12-07T18:46:02.925315Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=519 deadman_ms=500 tripped=1
+Dec 08 02:46:03 duck-7c42 robotd[1013]: 2026-12-07T18:46:03.905173Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=1499 deadman_ms=500 tripped=50
+Dec 08 02:46:05 duck-7c42 robotd[1013]: 2026-12-07T18:46:05.445665Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=513 deadman_ms=500 tripped=1
+Dec 08 02:46:06 duck-7c42 robotd[1013]: 2026-12-07T18:46:06.425146Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=1493 deadman_ms=500 tripped=50
+Dec 08 02:46:08 duck-7c42 robotd[1013]: 2026-12-07T18:46:08.585411Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=518 deadman_ms=500 tripped=1
+Dec 08 02:46:10 duck-7c42 robotd[1013]: 2026-12-07T18:46:10.445637Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=512 deadman_ms=500 tripped=1
+Dec 08 02:46:11 duck-7c42 robotd[1013]: 2026-12-07T18:46:11.305150Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=507 deadman_ms=500 tripped=1
+Dec 08 02:46:13 duck-7c42 robotd[1013]: 2026-12-07T18:46:13.645226Z  WARN duck_control::safety: the fall verdict changed fallen=true gravity_z=-0.4233403035282709
+Dec 08 02:46:13 duck-7c42 robotd[1013]: 2026-12-07T18:46:13.665342Z  WARN duck_control::safety: the fall verdict changed fallen=false gravity_z=-0.5340963688477185
+Dec 08 02:46:13 duck-7c42 robotd[1013]: 2026-12-07T18:46:13.985786Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=514 deadman_ms=500 tripped=1
+Dec 08 02:46:15 duck-7c42 robotd[1013]: 2026-12-07T18:46:15.505158Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=503 deadman_ms=500 tripped=1
+Dec 08 02:46:19 duck-7c42 robotd[1013]: 2026-12-07T18:46:19.105497Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=515 deadman_ms=500 tripped=1
+Dec 08 02:46:21 duck-7c42 robotd[1013]: 2026-12-07T18:46:21.905037Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=503 deadman_ms=500 tripped=1
+Dec 08 02:46:22 duck-7c42 robotd[1013]: 2026-12-07T18:46:22.885233Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=1483 deadman_ms=500 tripped=50
+Dec 08 02:46:24 duck-7c42 robotd[1013]: 2026-12-07T18:46:24.885366Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=503 deadman_ms=500 tripped=1
+Dec 08 02:46:25 duck-7c42 robotd[1013]: 2026-12-07T18:46:25.865186Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=1483 deadman_ms=500 tripped=50
+Dec 08 02:46:26 duck-7c42 robotd[1013]: 2026-12-07T18:46:26.865104Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=2483 deadman_ms=500 tripped=100
+Dec 08 02:46:31 duck-7c42 robotd[1013]: 2026-12-07T18:46:31.345135Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=509 deadman_ms=500 tripped=1
+Dec 08 02:46:32 duck-7c42 robotd[1013]: 2026-12-07T18:46:32.925390Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=509 deadman_ms=500 tripped=1
+Dec 08 02:46:33 duck-7c42 robotd[1013]: 2026-12-07T18:46:33.905234Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=1489 deadman_ms=500 tripped=50
+Dec 08 02:46:34 duck-7c42 robotd[1013]: 2026-12-07T18:46:34.905135Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=2489 deadman_ms=500 tripped=100
+Dec 08 02:46:40 duck-7c42 robotd[1013]: 2026-12-07T18:46:40.625072Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=503 deadman_ms=500 tripped=1
+Dec 08 02:46:41 duck-7c42 robotd[1013]: 2026-12-07T18:46:41.605207Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=1484 deadman_ms=500 tripped=50
+Dec 08 02:46:42 duck-7c42 robotd[1013]: 2026-12-07T18:46:42.605531Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=2484 deadman_ms=500 tripped=100
+Dec 08 02:46:45 duck-7c42 robotd[1013]: 2026-12-07T18:46:45.786379Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=515 deadman_ms=500 tripped=1
+Dec 08 02:46:46 duck-7c42 robotd[1013]: 2026-12-07T18:46:46.765777Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=1494 deadman_ms=500 tripped=50
+Dec 08 02:46:47 duck-7c42 robotd[1013]: 2026-12-07T18:46:47.765149Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=2494 deadman_ms=500 tripped=100
+Dec 08 02:46:49 duck-7c42 robotd[1013]: 2026-12-07T18:46:49.485199Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=518 deadman_ms=500 tripped=1
+Dec 08 02:46:50 duck-7c42 robotd[1013]: 2026-12-07T18:46:50.621088Z  WARN robotd: bus read failed error=bus transaction failed: IMU not ready or stale (invalid reading / Feetech counter / DXL2 repeated core bytes) consecutive=1 also=43
+Dec 08 02:46:51 duck-7c42 robotd[1013]: 2026-12-07T18:46:51.145340Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=501 deadman_ms=500 tripped=1
+Dec 08 02:46:52 duck-7c42 robotd[1013]: 2026-12-07T18:46:52.845267Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=515 deadman_ms=500 tripped=1
+Dec 08 02:46:54 duck-7c42 robotd[1013]: 2026-12-07T18:46:54.844880Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=513 deadman_ms=500 tripped=1
+Dec 08 02:46:56 duck-7c42 robotd[1013]: 2026-12-07T18:46:56.265712Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=503 deadman_ms=500 tripped=1
+Dec 08 02:46:57 duck-7c42 robotd[1013]: 2026-12-07T18:46:57.925628Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=510 deadman_ms=500 tripped=1
+Dec 08 02:46:59 duck-7c42 robotd[1013]: 2026-12-07T18:46:59.385600Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=505 deadman_ms=500 tripped=1
+Dec 08 02:47:00 duck-7c42 robotd[1013]: 2026-12-07T18:47:00.365580Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=1485 deadman_ms=500 tripped=50
+Dec 08 02:47:01 duck-7c42 robotd[1013]: 2026-12-07T18:47:01.364990Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=2485 deadman_ms=500 tripped=100
+Dec 08 02:47:02 duck-7c42 robotd[1013]: 2026-12-07T18:47:02.945649Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=515 deadman_ms=500 tripped=1
+Dec 08 02:47:05 duck-7c42 robotd[1013]: 2026-12-07T18:47:05.005273Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=508 deadman_ms=500 tripped=1
+Dec 08 02:47:07 duck-7c42 robotd[1013]: 2026-12-07T18:47:07.985873Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=512 deadman_ms=500 tripped=1
+Dec 08 02:47:09 duck-7c42 robotd[1013]: 2026-12-07T18:47:09.746071Z  WARN duck_control::safety: joint targets clamped to the actuator's travel joints=1 first_joint=13 tripped=1
+Dec 08 02:47:10 duck-7c42 robotd[1013]: 2026-12-07T18:47:10.244849Z  WARN duck_control::safety: the fall verdict changed fallen=true gravity_z=-0.1886828481228321
+Dec 08 02:47:10 duck-7c42 robotd[1013]: 2026-12-07T18:47:10.265140Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=512 deadman_ms=500 tripped=1
+Dec 08 02:47:10 duck-7c42 robotd[1013]: 2026-12-07T18:47:10.385771Z  WARN duck_control::safety: the fall verdict changed fallen=false gravity_z=-0.5460734586421376
+Dec 08 02:47:11 duck-7c42 robotd[1013]: 2026-12-07T18:47:11.484713Z  WARN duck_control::safety: the fall verdict changed fallen=true gravity_z=0.09609489573552055
+Dec 08 02:47:12 duck-7c42 robotd[1013]: 2026-12-07T18:47:12.084854Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=508 deadman_ms=500 tripped=1
+Dec 08 02:47:13 duck-7c42 robotd[1013]: 2026-12-07T18:47:13.065207Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=1488 deadman_ms=500 tripped=50
+Dec 08 02:47:13 duck-7c42 robotd[1013]: 2026-12-07T18:47:13.285728Z  WARN duck_control::safety: the fall verdict changed fallen=false gravity_z=-0.5120820204129757
+Dec 08 02:47:14 duck-7c42 robotd[1013]: 2026-12-07T18:47:14.425319Z  WARN duck_control::safety: the fall verdict changed fallen=true gravity_z=-0.09289838871740808
+Dec 08 02:47:14 duck-7c42 robotd[1013]: 2026-12-07T18:47:14.984773Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=517 deadman_ms=500 tripped=1
+Dec 08 02:47:15 duck-7c42 robotd[1013]: 2026-12-07T18:47:15.205662Z  WARN duck_control::safety: joint targets clamped to the actuator's travel joints=1 first_joint=7 tripped=1
+Dec 08 02:47:15 duck-7c42 robotd[1013]: 2026-12-07T18:47:15.945174Z  WARN duck_control::safety: the fall verdict changed fallen=false gravity_z=-0.5169530340088647
+Dec 08 02:47:15 duck-7c42 robotd[1013]: 2026-12-07T18:47:15.965394Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=1498 deadman_ms=500 tripped=50
+Dec 08 02:47:16 duck-7c42 robotd[1013]: 2026-12-07T18:47:16.965105Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=2498 deadman_ms=500 tripped=100
+Dec 08 02:47:17 duck-7c42 robotd[1013]: 2026-12-07T18:47:17.965065Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=3498 deadman_ms=500 tripped=150
+Dec 08 02:47:25 duck-7c42 robotd[1013]: 2026-12-07T18:47:25.145312Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=508 deadman_ms=500 tripped=1
+Dec 08 02:47:26 duck-7c42 robotd[1013]: 2026-12-07T18:47:26.745617Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=508 deadman_ms=500 tripped=1
+Dec 08 02:47:27 duck-7c42 robotd[1013]: 2026-12-07T18:47:27.346278Z  WARN duck_control::safety: joint targets clamped to the actuator's travel joints=1 first_joint=7 tripped=1
+Dec 08 02:47:27 duck-7c42 robotd[1013]: 2026-12-07T18:47:27.785505Z  WARN duck_control::safety: the fall verdict changed fallen=true gravity_z=0.0765183649971337
+Dec 08 02:47:28 duck-7c42 robotd[1013]: 2026-12-07T18:47:28.085646Z  WARN duck_control::safety: the fall verdict changed fallen=false gravity_z=-0.5760600934000815
+Dec 08 02:47:28 duck-7c42 robotd[1013]: 2026-12-07T18:47:28.104857Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=510 deadman_ms=500 tripped=1
+Dec 08 02:47:29 duck-7c42 robotd[1013]: 2026-12-07T18:47:29.105459Z  WARN duck_control::safety: the fall verdict changed fallen=true gravity_z=-0.005657167210932124
+Dec 08 02:47:29 duck-7c42 robotd[1013]: 2026-12-07T18:47:29.545933Z  WARN duck_control::safety: joint targets clamped to the actuator's travel joints=1 first_joint=7 tripped=1
+Dec 08 02:47:29 duck-7c42 robotd[1013]: 2026-12-07T18:47:29.704901Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=502 deadman_ms=500 tripped=1
+Dec 08 02:47:30 duck-7c42 robotd[1013]: 2026-12-07T18:47:30.165406Z  WARN duck_control::safety: the fall verdict changed fallen=false gravity_z=-0.5590462841887742
+Dec 08 02:47:30 duck-7c42 robotd[1013]: 2026-12-07T18:47:30.646020Z  WARN duck_control::safety: joint targets clamped to the actuator's travel joints=1 first_joint=7 tripped=1
+Dec 08 02:47:30 duck-7c42 robotd[1013]: 2026-12-07T18:47:30.684760Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=1482 deadman_ms=500 tripped=50
+Dec 08 02:47:31 duck-7c42 robotd[1013]: 2026-12-07T18:47:31.084830Z  WARN duck_control::safety: the fall verdict changed fallen=true gravity_z=0.21704226953417427
+Dec 08 02:47:31 duck-7c42 robotd[1013]: 2026-12-07T18:47:31.105626Z  WARN duck_control::safety: joint targets clamped to the actuator's travel joints=1 first_joint=7 tripped=1
+Dec 08 02:47:31 duck-7c42 robotd[1013]: 2026-12-07T18:47:31.685248Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=2482 deadman_ms=500 tripped=100
+Dec 08 02:47:31 duck-7c42 robotd[1013]: 2026-12-07T18:47:31.866018Z  WARN duck_control::safety: the fall verdict changed fallen=false gravity_z=-0.5233895203559507
+Dec 08 02:47:32 duck-7c42 robotd[1013]: 2026-12-07T18:47:32.765113Z  WARN duck_control::safety: the fall verdict changed fallen=true gravity_z=-0.005061381704355329
+Dec 08 02:47:33 duck-7c42 robotd[1013]: 2026-12-07T18:47:33.385575Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=512 deadman_ms=500 tripped=1
+Dec 08 02:47:34 duck-7c42 robotd[1013]: 2026-12-07T18:47:34.165032Z  WARN duck_control::safety: the fall verdict changed fallen=false gravity_z=-0.551147994783591
+Dec 08 02:47:34 duck-7c42 robotd[1013]: 2026-12-07T18:47:34.364861Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=1491 deadman_ms=500 tripped=50
+Dec 08 02:47:34 duck-7c42 robotd[1013]: 2026-12-07T18:47:34.626974Z  WARN duck_control::safety: joint targets clamped to the actuator's travel joints=1 first_joint=7 tripped=1
+Dec 08 02:47:35 duck-7c42 robotd[1013]: 2026-12-07T18:47:35.045761Z  WARN duck_control::safety: the fall verdict changed fallen=true gravity_z=0.1448529302302366
+Dec 08 02:47:35 duck-7c42 robotd[1013]: 2026-12-07T18:47:35.324665Z  WARN duck_control::safety: the fall verdict changed fallen=false gravity_z=-0.5569779467927377
+Dec 08 02:47:35 duck-7c42 robotd[1013]: 2026-12-07T18:47:35.485497Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=506 deadman_ms=500 tripped=1

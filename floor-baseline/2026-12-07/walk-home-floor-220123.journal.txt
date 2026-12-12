@@ -1,0 +1,8 @@
+Dec 08 02:01:51 duck-7c42 robotd[1008]: 2026-12-07T18:01:51.770177Z  WARN duck_control::safety: joint targets clamped to the actuator's travel joints=1 first_joint=2 tripped=1
+Dec 08 02:01:51 duck-7c42 robotd[1008]: 2026-12-07T18:01:51.990171Z  WARN duck_control::safety: joint targets clamped to the actuator's travel joints=1 first_joint=14 tripped=1
+Dec 08 02:01:52 duck-7c42 robotd[1008]: 2026-12-07T18:01:52.190393Z  WARN duck_control::safety: joint targets clamped to the actuator's travel joints=1 first_joint=2 tripped=1
+Dec 08 02:01:52 duck-7c42 robotd[1008]: 2026-12-07T18:01:52.430666Z  WARN duck_control::safety: joint targets clamped to the actuator's travel joints=1 first_joint=14 tripped=1
+Dec 08 02:02:23 duck-7c42 robotd[1008]: 2026-12-07T18:02:23.764547Z  WARN robotd: bus read failed error=bus transaction failed: IMU not ready or stale (invalid reading / Feetech counter / DXL2 repeated core bytes) consecutive=1 also=40
+Dec 08 02:02:26 duck-7c42 robotd[1008]: 2026-12-07T18:02:26.768384Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=501 deadman_ms=500 tripped=1
+Dec 08 02:02:27 duck-7c42 robotd[1008]: 2026-12-07T18:02:27.751376Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=1484 deadman_ms=500 tripped=50
+Dec 08 02:02:28 duck-7c42 robotd[1008]: 2026-12-07T18:02:28.748837Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=2481 deadman_ms=500 tripped=100

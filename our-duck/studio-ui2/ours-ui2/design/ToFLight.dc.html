@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ToF distance (light)</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background: #F1F3F6}
+a{color:#5B626C}a:hover{color:#15171A}
+button{font:inherit;cursor:pointer}
+button:disabled{cursor:not-allowed}
+button:focus-visible,a:focus-visible{outline:2px solid #8A5A00;outline-offset:2px}
+.i{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+kbd{font:600 11px Inter,system-ui,sans-serif;padding:2px 6px;border-radius:5px;border:1px solid #BFC5CE;background:#FFFFFF;color:#5B626C}
+</style>
+</helmet>
+<div style="display: flex; flex-wrap: wrap; min-height: 100vh; background: #F1F3F6; color: #15171A; font-family: Inter, system-ui, sans-serif; font-size: 14px; line-height: 1.45">
+
+<nav aria-label="Main" style="flex: 1 1 200px; box-sizing: border-box; padding: 18px 12px; display: flex; flex-direction: column; gap: 18px; background: #F6F7F9; border-right: 1px solid #E1E5EA">
+<div style="display: flex; align-items: center; gap: 10px; padding: 0 8px">
+<img src="/_blob/efb6a4442e269b2b96830bf7b26c3be5" alt="" style="width: 32px; height: 32px; border-radius: 8px; object-fit: cover">
+<span style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 600; font-size: 16px">Our Duck</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<a href="OverviewLight.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg>Overview</a>
+<a href="MainLight.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="6"></rect><path d="M6 12h4M8 10v4M15 13h.01M18 11h.01"></path></svg>Controller</a>
+<a href="MicrophoneLight.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"></rect><path d="M5 11a7 7 0 0 0 14 0M12 18v4"></path></svg>Microphone</a>
+<a href="CameraLight.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8a2 2 0 0 1 2-2h2.5l1.5-2h6l1.5 2H19a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><circle cx="12" cy="13" r="3.5"></circle></svg>Camera</a>
+<a href="#" aria-current="page" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 600; background: #E1E6EC; color: #15171A"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="color: #8A5A00"><circle cx="6" cy="12" r="2"></circle><path d="M11 8a6 6 0 0 1 0 8M15 5a10 10 0 0 1 0 14"></path></svg>ToF</a>
+<a href="ServosLight.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="14" height="10" rx="2"></rect><circle cx="10" cy="12" r="2.5"></circle><path d="M17 10h4v4h-4"></path></svg>Servos</a>
+<a href="IMULight.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M3 12h18"></path><circle cx="12" cy="12" r="4"></circle></svg>IMU</a>
+<a href="MotionLight.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="m10 8.5 5 3.5-5 3.5z"></path></svg>Motion</a>
+<a href="LogsLight.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"></path></svg>Logs</a>
+</div>
+<div style="margin-top: auto; display: flex; flex-direction: column; gap: 2px; padding-top: 12px; border-top: 1px solid #E1E5EA">
+<a href="OpenOnPhoneLight.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"></rect><path d="M11 18h2"></path></svg>Open on phone</a>
+<a href="ToF.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"></path></svg>Dark mode</a>
+<a href="SettingsLight.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"></path><circle cx="16" cy="7" r="2"></circle><circle cx="10" cy="17" r="2"></circle></svg>Settings</a>
+</div>
+</nav>
+
+<main style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; padding: 0 24px 40px; display: flex; flex-direction: column; gap: 16px">
+
+<header style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 12px 0; border-bottom: 1px solid #E1E5EA">
+<div style="flex: 1 1 260px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+<span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #17804D"></span>
+<span style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 600; font-size: 16px">duck-7c42</span>
+<span style="color: #5B626C">Connected · motion mode</span>
+<span style="font-size: 12px; font-weight: 500; padding: 3px 10px; border-radius: 999px; border: 1px solid #E2C283; color: #9A5B00">Demo · nothing here moves your real duck</span>
+</div>
+<button type="button" disabled="{{ true }}" style="min-height: 44px; padding: 0 14px; border-radius: 10px; border: 1px solid #E1E5EA; background: #FFFFFF; color: #757C86; font-weight: 500">Auto · robotd doesn't support it yet</button>
+<button type="button" style="min-height: 44px; padding: 0 16px; border-radius: 10px; border: 1px solid #D3D8DF; background: #ECEFF3; color: #15171A; font-weight: 500">Safe shutdown</button>
+<button type="button" style="min-height: 44px; padding: 0 16px; border-radius: 10px; border: 1px solid #D93030; background: #D93030; color: #FFFFFF; font-weight: 600; display: flex; align-items: center; gap: 10px">Go limp <kbd style="background: #B02222; border-color: #F08A8A; color: #FFFFFF">Space</kbd></button>
+</header>
+
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px; margin-top: 8px">
+<div style="flex: 1 1 320px">
+<h1 style="margin: 0; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 30px; font-weight: 600; letter-spacing: -0.01em; line-height: 1.15">ToF distance</h1>
+<p style="margin: 6px 0 0; color: #5B626C">8 × 8 zone distances in mm. Shown in the sensor's raw rows and columns, not aligned with the camera image.</p>
+</div>
+<span aria-live="polite" style="font-size: 12px; font-weight: 500; padding: 3px 10px; border-radius: 999px; border: 1px solid {{ chipLine }}; color: {{ chipColor }}">Sensor: {{ chipWord }}</span>
+</div>
+
+<sc-if value="{{ showBanner }}" hint-placeholder-val="{{ true }}">
+<section aria-label="ToF sensor problem" style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 14px 16px; border-radius: 12px; border: 1px solid #E2C283; background: #FFF6E3">
+<svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="color: #9A5B00"><path d="M12 4 2.5 20h19z"></path><path d="M12 10v5M12 17.5h.01"></path></svg>
+<div style="flex: 1 1 320px"><div style="font-weight: 600">ToF service not configured</div><div style="font-size: 13px; color: #5B626C">Sensor model unconfirmed. Zones fill in as soon as readings arrive.</div></div>
+<button type="button" onClick="{{ reload }}" style="min-height: 44px; padding: 0 16px; border-radius: 10px; border: 1px solid #D3D8DF; background: #ECEFF3; color: #15171A; font-weight: 500">Reload</button>
+</section>
+</sc-if>
+
+<div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start">
+
+<section aria-label="Zone distances" style="flex: 3 1 560px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E1E5EA; border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
+<h2 style="margin: 0; flex: 1 1 auto; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 18px; font-weight: 600">Zones</h2>
+<sc-if value="{{ reading }}" hint-placeholder-val="{{ false }}"><span style="font-size: 12px; font-weight: 500; padding: 3px 10px; border-radius: 999px; border: 1px solid #E2C283; color: #9A5B00">Sample data</span></sc-if>
+<button type="button" role="switch" aria-checked="{{ tofOn }}" onClick="{{ toggleTof }}" style="min-height: 44px; display: flex; align-items: center; gap: 8px; padding: 0 4px; border: 0; background: transparent; color: #15171A; font-weight: 500"><span aria-hidden="true" style="width: 36px; height: 20px; box-sizing: border-box; border-radius: 10px; padding: 2px; display: flex; justify-content: {{ tofKnob }}; background: {{ tofTrack }}"><span style="width: 16px; height: 16px; border-radius: 50%; background: #FFFFFF"></span></span>ToF {{ tofWord }}</button>
+</div>
+<div role="group" aria-label="8 by 8 zone distances" style="width: 100%; max-width: 520px; display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 2px">
+<sc-for list="{{ cells }}" as="z" hint-placeholder-count="64">
+<button type="button" onClick="{{ z.pick }}" title="{{ z.tip }}" aria-label="{{ z.tip }}" style="aspect-ratio: 1 / 1; min-width: 0; padding: 0; border-radius: 4px; border: 2px solid {{ z.ring }}; box-shadow: 0 0 0 2px {{ z.glow }}; background: {{ z.bg }}; color: {{ z.ink }}; font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums">{{ z.text }}</button>
+</sc-for>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; font-size: 12px; color: #5B626C">
+<span style="display: flex; align-items: center; gap: 8px"><span>Near {{ nearLabel }}</span><span aria-hidden="true" style="display: flex; gap: 2px"><sc-for list="{{ legend }}" as="l" hint-placeholder-count="7"><span style="width: 22px; height: 12px; border-radius: 2px; background: {{ l.bg }}"></span></sc-for></span><span>Far {{ farLabel }}</span></span>
+<span>— No target</span>
+<span>× Invalid</span>
+</div>
+<p style="margin: 0; font-size: 12px; color: #5B626C">Click any zone to see its mm value and status. Row 1 is the top row and column 1 is on the left, as the sensor reports them.</p>
+</section>
+
+<div style="flex: 2 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<section aria-label="Selected zone" style="background: #FFFFFF; border: 1px solid #E1E5EA; border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; flex: 1 1 auto; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 18px; font-weight: 600">Selected zone</h2>
+<div aria-live="polite" style="display: flex; flex-direction: column; gap: 2px">
+<span style="font-size: 12px; color: #5B626C">{{ selTitle }}</span>
+<span style="font-family: 'Space Grotesk', Inter, sans-serif; font-size: 28px; font-weight: 600; line-height: 1.2; font-variant-numeric: tabular-nums">{{ selValue }}</span>
+<span style="font-size: 13px; color: #5B626C">{{ selSub }}</span>
+</div>
+</section>
+<section aria-label="Sensor summary" style="background: #FFFFFF; border: 1px solid #E1E5EA; border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; flex: 1 1 auto; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 18px; font-weight: 600">Summary</h2>
+<div style="display: flex; flex-direction: column">
+<sc-for list="{{ rows }}" as="r" hint-placeholder-count="5">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; padding: 10px 0; border-bottom: 1px solid #E1E5EA"><span style="flex: 1 1 120px; color: #5B626C">{{ r.label }}</span><span style="font-weight: 600; font-variant-numeric: tabular-nums">{{ r.value }}</span></div>
+</sc-for>
+</div>
+<p style="margin: 0; font-size: 12px; color: #5B626C">Reading pauses while this page is hidden and starts again when you come back.</p>
+<button type="button" onClick="{{ reload }}" disabled="{{ reloadBtn.off }}" style="align-self: flex-start; min-height: 44px; padding: 0 16px; border-radius: 10px; font-weight: 500; background: {{ reloadBtn.bg }}; color: {{ reloadBtn.fg }}; border: 1px solid {{ reloadBtn.line }}">Reload</button>
+</section>
+</div>
+
+</div>
+
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#F2B33D","options":["#F2B33D","#F3A55B","#5CC8BE","#8AB4FF"]},"$preview":{"width":1440,"height":1020}}'>
+class Component extends DCLogic {
+  constructor(...args) {
+    super(...args);
+    this.state = { on: true, ready: false, sel: -1 };
+  }
+  renderVals() {
+    const st = this.state || {};
+    const accent = this.props.accent ?? '#F2B33D';
+    const on = st.on !== false;
+    const reading = on && !!st.ready;
+    const sel = typeof st.sel === 'number' ? st.sel : -1;
+    const plain = { off: false, bg: '#ECEFF3', fg: '#15171A', line: '#D3D8DF' };
+    const disabled = { off: true, bg: '#FFFFFF', fg: '#757C86', line: '#E1E5EA' };
+    // one blue ramp, darkest = nearest, lightest = farthest (recedes into the light surface)
+    const STEPS = ['#0e3d7e', '#1757ac', '#2370cd', '#338ced', '#6aabf1', '#9dc8f7', '#cce3fd'];
+    const INK = ['#F4F4F6', '#F4F4F6', '#F4F4F6', '#0E0F11', '#0E0F11', '#0E0F11', '#0E0F11'];
+    // sample scene: a far wall at the top, the floor getting nearer toward the bottom, one object in the middle
+    const zones = [];
+    for (let r = 0; r < 8; r++) {
+      for (let c = 0; c < 8; c++) {
+        let d = Math.round(2100 - r * 230 + (c - 3.5) * 12);
+        let status = 'valid';
+        if (r >= 2 && r <= 5 && c >= 4 && c <= 6) d = 418 + (r - 2) * 9 + (c - 4) * 6;
+        if ((r === 0 && (c === 0 || c === 7)) || (r === 1 && c === 7)) status = 'none';
+        if (r === 6 && c === 1) status = 'invalid';
+        zones.push({ r, c, d, status });
+      }
+    }
+    const valid = zones.filter((z) => z.status === 'valid');
+    const min = Math.min(...valid.map((z) => z.d));
+    const max = Math.max(...valid.map((z) => z.d));
+    const where = (z) => 'Row ' + (z.r + 1) + ', column ' + (z.c + 1);
+    const cells = zones.map((z, i) => {
+      let bg = '#E9EBEF', ink = '#5B626C', text = '·', tip = where(z) + ': no reading';
+      if (reading) {
+        if (z.status === 'valid') {
+          const k = Math.round(((z.d - min) / (max - min)) * 6);
+          bg = STEPS[k]; ink = INK[k]; text = String(z.d); tip = where(z) + ': ' + z.d + ' mm';
+        } else if (z.status === 'none') {
+          bg = '#ECEFF3'; text = '—'; tip = where(z) + ': no target';
+        } else {
+          bg = '#ECEFF3'; text = '×'; tip = where(z) + ': invalid';
+        }
+      }
+      const isSel = reading && i === sel;
+      return { bg, ink, text, tip, ring: isSel ? '#FFFFFF' : bg, glow: isSel ? '#15171A' : 'transparent', pick: () => this.setState({ sel: i }) };
+    });
+    const picked = reading && sel >= 0 ? zones[sel] : null;
+    return {
+      accent,
+      reading,
+      showBanner: on && !st.ready,
+      chipWord: !on ? 'off' : reading ? 'reading' : 'unavailable',
+      chipColor: reading ? '#17804D' : on ? '#9A5B00' : '#5B626C',
+      chipLine: reading ? '#9AD3B6' : on ? '#E2C283' : '#D3D8DF',
+      tofOn: on,
+      tofWord: on ? 'on' : 'off',
+      tofKnob: on ? 'flex-end' : 'flex-start',
+      tofTrack: on ? '#8A5A00' : '#8D949E',
+      toggleTof: () => this.setState({ on: !on }),
+      reload: () => this.setState({ ready: true }),
+      reloadBtn: on ? plain : disabled,
+      cells,
+      legend: STEPS.map((bg) => ({ bg })),
+      nearLabel: reading ? min + ' mm' : '',
+      farLabel: reading ? max + ' mm' : '',
+      selTitle: picked ? where(picked) : 'No zone selected',
+      selValue: !picked ? '—' : picked.status === 'valid' ? picked.d + ' mm' : picked.status === 'none' ? 'No target' : 'Invalid',
+      selSub: !picked ? 'Click a zone in the grid.' : picked.status === 'valid' ? 'Status: valid distance' : picked.status === 'none' ? 'Status: nothing in range for this zone' : 'Status: the sensor flagged this reading as invalid',
+      rows: [
+        { label: 'Valid zones', value: reading ? valid.length + ' / 64' : '—' },
+        { label: 'Nearest valid distance', value: reading ? min + ' mm' : '—' },
+        { label: 'Farthest valid distance', value: reading ? max + ' mm' : '—' },
+        { label: 'Updated at', value: reading ? '[time of last frame]' : '—' },
+        { label: 'Sensor rate', value: reading ? '[frames per second]' : '—' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

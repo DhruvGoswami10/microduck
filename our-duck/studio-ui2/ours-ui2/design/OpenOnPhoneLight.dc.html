@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Open on phone (light)</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background: #F1F3F6}
+a{color:#5B626C}a:hover{color:#15171A}
+button{font:inherit;cursor:pointer}
+button:disabled{cursor:not-allowed}
+button:focus-visible,a:focus-visible{outline:2px solid #8A5A00;outline-offset:2px}
+.i{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+kbd{font:600 11px Inter,system-ui,sans-serif;padding:2px 6px;border-radius:5px;border:1px solid #BFC5CE;background:#FFFFFF;color:#5B626C}
+</style>
+</helmet>
+<div style="display: flex; flex-wrap: wrap; min-height: 100vh; background: #F1F3F6; color: #15171A; font-family: Inter, system-ui, sans-serif; font-size: 14px; line-height: 1.45">
+
+<nav aria-label="Main" style="flex: 1 1 200px; box-sizing: border-box; padding: 18px 12px; display: flex; flex-direction: column; gap: 18px; background: #F6F7F9; border-right: 1px solid #E1E5EA">
+<div style="display: flex; align-items: center; gap: 10px; padding: 0 8px">
+<img src="/_blob/efb6a4442e269b2b96830bf7b26c3be5" alt="" style="width: 32px; height: 32px; border-radius: 8px; object-fit: cover">
+<span style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 600; font-size: 16px">Our Duck</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<a href="OverviewLight.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg>Overview</a>
+<a href="MainLight.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="6"></rect><path d="M6 12h4M8 10v4M15 13h.01M18 11h.01"></path></svg>Controller</a>
+<a href="MicrophoneLight.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"></rect><path d="M5 11a7 7 0 0 0 14 0M12 18v4"></path></svg>Microphone</a>
+<a href="CameraLight.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8a2 2 0 0 1 2-2h2.5l1.5-2h6l1.5 2H19a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><circle cx="12" cy="13" r="3.5"></circle></svg>Camera</a>
+<a href="ToFLight.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="2"></circle><path d="M11 8a6 6 0 0 1 0 8M15 5a10 10 0 0 1 0 14"></path></svg>ToF</a>
+<a href="ServosLight.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="14" height="10" rx="2"></rect><circle cx="10" cy="12" r="2.5"></circle><path d="M17 10h4v4h-4"></path></svg>Servos</a>
+<a href="IMULight.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M3 12h18"></path><circle cx="12" cy="12" r="4"></circle></svg>IMU</a>
+<a href="MotionLight.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="m10 8.5 5 3.5-5 3.5z"></path></svg>Motion</a>
+<a href="LogsLight.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"></path></svg>Logs</a>
+</div>
+<div style="margin-top: auto; display: flex; flex-direction: column; gap: 2px; padding-top: 12px; border-top: 1px solid #E1E5EA">
+<a href="#" aria-current="page" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 600; background: #E1E6EC; color: #15171A"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="color: #8A5A00"><rect x="7" y="2" width="10" height="20" rx="2"></rect><path d="M11 18h2"></path></svg>Open on phone</a>
+<a href="OpenOnPhone.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"></path></svg>Dark mode</a>
+<a href="SettingsLight.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"></path><circle cx="16" cy="7" r="2"></circle><circle cx="10" cy="17" r="2"></circle></svg>Settings</a>
+</div>
+</nav>
+
+<main style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; padding: 0 24px 40px; display: flex; flex-direction: column; gap: 16px">
+
+<header style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 12px 0; border-bottom: 1px solid #E1E5EA">
+<div style="flex: 1 1 260px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+<span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #17804D"></span>
+<span style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 600; font-size: 16px">duck-7c42</span>
+<span style="color: #5B626C">Connected · motion mode</span>
+<span style="font-size: 12px; font-weight: 500; padding: 3px 10px; border-radius: 999px; border: 1px solid #E2C283; color: #9A5B00">Demo · nothing here moves your real duck</span>
+</div>
+<button type="button" disabled="{{ true }}" style="min-height: 44px; padding: 0 14px; border-radius: 10px; border: 1px solid #E1E5EA; background: #FFFFFF; color: #757C86; font-weight: 500">Auto · robotd doesn't support it yet</button>
+<button type="button" style="min-height: 44px; padding: 0 16px; border-radius: 10px; border: 1px solid #D3D8DF; background: #ECEFF3; color: #15171A; font-weight: 500">Safe shutdown</button>
+<button type="button" style="min-height: 44px; padding: 0 16px; border-radius: 10px; border: 1px solid #D93030; background: #D93030; color: #FFFFFF; font-weight: 600; display: flex; align-items: center; gap: 10px">Go limp <kbd style="background: #B02222; border-color: #F08A8A; color: #FFFFFF">Space</kbd></button>
+</header>
+
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px; margin-top: 8px">
+<div style="flex: 1 1 320px">
+<h1 style="margin: 0; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 30px; font-weight: 600; letter-spacing: -0.01em; line-height: 1.15">Open on phone</h1>
+<p style="margin: 6px 0 0; color: #5B626C">Put the phone on the same WiFi as the duck, then scan the code for your device with its camera.</p>
+</div>
+<span style="font-size: 12px; font-weight: 500; padding: 3px 10px; border-radius: 999px; border: 1px solid #9AD3B6; color: #17804D">WiFi: Home</span>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: stretch">
+<section aria-label="iPhone and Mac" style="flex: 1 1 280px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E1E5EA; border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 12px; align-items: center; text-align: center"><h2 style="margin: 0; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 18px; font-weight: 600">iPhone and Mac</h2><img src="/_blob/262a1188510cc7dc3f5759ecd819b536" alt="QR code for http://duck-fake.local:8090/" style="width: 220px; height: 220px; border-radius: 12px"><span style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 15px; font-weight: 600; overflow-wrap: anywhere">http://duck-fake.local:8090/</span><span style="font-size: 13px; color: #5B626C">Use this one on an iPhone, iPad or Mac.</span><button type="button" style="min-height: 44px; padding: 0 16px; border-radius: 10px; border: 1px solid #D3D8DF; background: #ECEFF3; color: #15171A; font-weight: 500">Copy address</button></section>
+<section aria-label="Any device, by IP" style="flex: 1 1 280px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E1E5EA; border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 12px; align-items: center; text-align: center"><h2 style="margin: 0; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 18px; font-weight: 600">Any device, by IP</h2><img src="/_blob/74234a436638026af3432de36bb38625" alt="QR code for http://192.168.1.50:8090/" style="width: 220px; height: 220px; border-radius: 12px"><span style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 15px; font-weight: 600; overflow-wrap: anywhere">http://192.168.1.50:8090/</span><span style="font-size: 13px; color: #5B626C">Works on any device. It changes with a new router or a new address.</span><button type="button" style="min-height: 44px; padding: 0 16px; border-radius: 10px; border: 1px solid #D3D8DF; background: #ECEFF3; color: #15171A; font-weight: 500">Copy address</button></section>
+<section aria-label="Windows PC" style="flex: 1 1 280px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E1E5EA; border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 12px; align-items: center; text-align: center"><h2 style="margin: 0; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 18px; font-weight: 600">Windows PC</h2><img src="/_blob/478257c4db426374dd8fac55d34361f5" alt="QR code for http://duck-fake:8090/" style="width: 220px; height: 220px; border-radius: 12px"><span style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 15px; font-weight: 600; overflow-wrap: anywhere">http://duck-fake:8090/</span><span style="font-size: 13px; color: #5B626C">Works even with a proxy on.</span><button type="button" style="min-height: 44px; padding: 0 16px; border-radius: 10px; border: 1px solid #D3D8DF; background: #ECEFF3; color: #15171A; font-weight: 500">Copy address</button></section>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start">
+<section aria-label="If it doesn't open" style="flex: 1 1 320px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E1E5EA; border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; flex: 1 1 auto; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 18px; font-weight: 600">If it doesn't open</h2>
+<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; color: #5B626C">
+<li>If an Android phone can't open a named address, use the IP code.</li>
+<li>The IP changes with a new router or a new address, so scan again after that.</li>
+<li>If a computer running Clash in TUN mode still can't open it, set the LAN (192.168.0.0/16) to direct in Clash.</li>
+</ul>
+</section>
+<section aria-label="On the phone" style="flex: 1 1 320px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E1E5EA; border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; flex: 1 1 auto; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 18px; font-weight: 600">On the phone</h2>
+<p style="margin: 0; color: #5B626C">The phone opens the touch controller: pads for your thumbs and one button per action. The phone mic needs the HTTPS certificate from Settings.</p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px"><a href="PhoneLight.dc.html" style="display: inline-flex; align-items: center; box-sizing: border-box; min-height: 44px; padding: 0 16px; border-radius: 10px; border: 1px solid {{accent}}; background: {{accent}}; color: #1B1206; font-weight: 600; text-decoration: none">Preview the phone controller</a><a href="SettingsLight.dc.html" style="display: inline-flex; align-items: center; box-sizing: border-box; min-height: 44px; padding: 0 16px; border-radius: 10px; border: 1px solid #D3D8DF; background: #ECEFF3; color: #15171A; font-weight: 500; text-decoration: none">HTTPS certificate</a></div>
+</section>
+</div>
+
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#F2B33D","options":["#F2B33D","#F3A55B","#5CC8BE","#8AB4FF"]},"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return { accent: this.props.accent ?? '#F2B33D' };
+  }
+}
+</script>
+</body>
+</html>

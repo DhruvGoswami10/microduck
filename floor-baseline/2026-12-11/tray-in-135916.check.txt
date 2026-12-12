@@ -1,0 +1,17 @@
+tray-in-135916.jsonl: GOOD
+  seconds                201.1
+  frames                 7346
+  rate_hz                36.5
+  gaps                   0
+  max_gap_s              0.055
+  missed_ticks           178
+  missed_pct             1.77
+  policy_s               {'held': 201.3}
+  falls                  0
+  lean_first10s_deg      -92.9
+  lean_by_policy_deg     {'held': -92.5}
+  odom_path_m            0.08
+  odom_yaw_change_deg    -6.4
+  cpu_max_c              81.7
+  cpu_min_mhz            816
+  cpu_throttled_pct      1

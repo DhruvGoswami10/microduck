@@ -1,0 +1,87 @@
+/* Our Duck Studio ui2: colour, type and shape tokens, both themes (added 2026-12-08 per Dhruv: his "Pad redesign"
+   canvas, dark page + light page). Every ui2 rule uses these; values are copied from the canvas, not invented.
+   Theme: <html data-ui2-theme="dark|light">, set by ui2/shell.js before first paint. */
+
+@font-face { font-family: 'Inter'; font-style: normal; font-weight: 400 700; font-display: swap; src: url('./fonts/inter-latin.woff2') format('woff2'); }
+@font-face { font-family: 'Space Grotesk'; font-style: normal; font-weight: 500 700; font-display: swap; src: url('./fonts/space-grotesk-latin.woff2') format('woff2'); }
+
+:root {
+  --ui2-font: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --ui2-display: 'Space Grotesk', Inter, system-ui, sans-serif;
+  --ui2-r-nav: 8px; --ui2-r-btn: 10px; --ui2-r-banner: 12px; --ui2-r-card: 14px;
+  --ui2-touch: 44px;
+
+  /* dark (canvas page "Dark") */
+  --ui2-bg: #0E0F11;          /* page */
+  --ui2-side: #111316;        /* side menu, inner tiles */
+  --ui2-card: #16181B;        /* cards, disabled buttons */
+  --ui2-raised: #1E2125;      /* plain buttons, current menu item */
+  --ui2-nav-on: #1E2125;
+  --ui2-line: #22252A;        /* card borders, dividers */
+  --ui2-line-2: #2A2D32;      /* plain button borders, pills */
+  --ui2-line-3: #3A3E45;      /* kbd, stick knobs */
+  --ui2-text: #ECEDEF;
+  --ui2-muted: #A0A5AD;
+  --ui2-dim: #8A9099;         /* disabled text */
+  --ui2-faint: #5A5F68;       /* future checklist rings */
+  --ui2-accent: #F2B33D;      /* fills: primary buttons, progress */
+  --ui2-accent-ink: #F2B33D;  /* accent used as text, icon, focus ring, switch track */
+  --ui2-on-accent: #1B1206;
+  --ui2-switch-off: #3A3E45;
+  --ui2-ok: #3DD68C; --ui2-ok-line: #1F6B47;
+  --ui2-warn: #FFB547; --ui2-warn-dot: #FFB547; --ui2-warn-line: #6B4E1C; --ui2-warn-bg: #1D1810;
+  --ui2-danger: #D93030; --ui2-danger-kbd: #B02222; --ui2-danger-kbd-line: #F08A8A;
+  --ui2-video: #0B0C0E;
+  --ui2-zone-empty: #1A1D21;
+  --ui2-stick: #111316; --ui2-stick-line: #2A2D32; --ui2-knob: #2A2D32; --ui2-knob-line: #3A3E45; --ui2-knob-shadow: none;
+  --ui2-shadow-3d: drop-shadow(0 16px 22px rgba(0, 0, 0, 0.45));
+  color-scheme: dark;
+}
+
+:root[data-ui2-theme="light"] {
+  /* light (canvas page "Light") */
+  --ui2-bg: #F1F3F6;
+  --ui2-side: #F6F7F9;
+  --ui2-card: #FFFFFF;
+  --ui2-raised: #ECEFF3;
+  --ui2-nav-on: #E1E6EC;
+  --ui2-line: #E1E5EA;
+  --ui2-line-2: #D3D8DF;
+  --ui2-line-3: #BFC5CE;
+  --ui2-text: #15171A;
+  --ui2-muted: #5B626C;
+  --ui2-dim: #757C86;
+  --ui2-faint: #9AA1AB;
+  --ui2-accent: #F2B33D;
+  --ui2-accent-ink: #8A5A00;
+  --ui2-on-accent: #1B1206;
+  --ui2-switch-off: #8D949E;
+  --ui2-ok: #17804D; --ui2-ok-line: #9AD3B6;
+  --ui2-warn: #9A5B00; --ui2-warn-dot: #C77700; --ui2-warn-line: #E2C283; --ui2-warn-bg: #FFF6E3;
+  --ui2-danger: #D93030; --ui2-danger-kbd: #B02222; --ui2-danger-kbd-line: #F08A8A;
+  --ui2-video: #E9EBEF;
+  --ui2-zone-empty: #E9EBEF;
+  --ui2-stick: #E9EDF2; --ui2-stick-line: #BFC5CE; --ui2-knob: #FFFFFF; --ui2-knob-line: #9AA1AB; --ui2-knob-shadow: 0 2px 6px rgba(20, 30, 45, 0.22);
+  --ui2-shadow-3d: drop-shadow(0 16px 22px rgba(20, 30, 45, 0.22));   /* OverviewLight: 0.22 (fixed 8 Dec) */
+  color-scheme: light;
+}
+
+/* ours ui2 2026-12-08 per Dhruv: Servos artboard colours (dark first, light below, same selectors as above) */
+:root {
+  --ui2-danger-fg: #FF8A8A; --ui2-danger-line: #7A2A2A; --ui2-bad-bg: #1F1213;
+  --ui2-seg-on: #2A2D32;
+  --ui2-shadow-3d-sv: drop-shadow(0 14px 18px rgba(0, 0, 0, 0.4));
+  --ui2-gL-line: #21446B; --ui2-gL-bg: #1B2B3D;
+  --ui2-gR-line: #65361E; --ui2-gR-bg: #37241C;
+  --ui2-gH-line: #0E4F44; --ui2-gH-bg: #122F2C;
+  --ui2-floor-line: #515865; --ui2-floor-glow: #272C34;   /* his Controller floor grid */
+}
+:root[data-ui2-theme="light"] {
+  --ui2-danger-fg: #C0302F; --ui2-danger-line: #E5A9A9; --ui2-bad-bg: #FDECEC;
+  --ui2-seg-on: #D3D8DF;
+  --ui2-shadow-3d-sv: drop-shadow(0 14px 18px rgba(20, 30, 45, 0.22));
+  --ui2-gL-line: #99C6F6; --ui2-gL-bg: #E2EFFC;
+  --ui2-gR-line: #F3B292; --ui2-gR-bg: #FCEAE0;
+  --ui2-gH-line: #80D4C4; --ui2-gH-bg: #DBF3EE;
+  --ui2-floor-line: #A9B0BA; --ui2-floor-glow: #DDE1E7;
+}

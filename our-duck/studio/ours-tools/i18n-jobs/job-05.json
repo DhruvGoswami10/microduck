@@ -1,0 +1,7567 @@
+[
+{
+"id": "p3632",
+"kind": "pattern",
+"zh": "台架模式：不连主程序，浏览器打开 {0}，在舵机页选 COM 口连接",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "p3633",
+"kind": "pattern",
+"zh": "同一个端口也接 https（手机在 https://{0}:{1}/m 可以用麦克风说话）",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "p3634",
+"kind": "pattern",
+"zh": "网页地址：{0}://{1}:{2}/",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "p3635",
+"kind": "pattern",
+"zh": "网页里设，或者用 radxa 用户运行：python3 -I {0} set-password（别用 sudo）",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "p3636",
+"kind": "pattern",
+"zh": "证书文件不存在：{0}",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "p3637",
+"kind": "pattern",
+"zh": "证书用不了：{0}",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3638",
+"kind": "run",
+"zh": "…）用",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3639",
+"kind": "run",
+"zh": "。只能配假",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3640",
+"kind": "run",
+"zh": "一起用；手机收语音的前提。不给就自动用",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3641",
+"kind": "run",
+"zh": "之类）",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3642",
+"kind": "run",
+"zh": "位）：",
+"files": [
+"studio/__main__.py",
+"studio/auth.py"
+]
+},
+{
+"id": "r3643",
+"kind": "run",
+"zh": "依赖：",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3644",
+"kind": "run",
+"zh": "写的配网状态文件（默认",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3645",
+"kind": "run",
+"zh": "别用",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3646",
+"kind": "run",
+"zh": "口",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3647",
+"kind": "run",
+"zh": "口连接",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3648",
+"kind": "run",
+"zh": "只能在电脑上配假",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3649",
+"kind": "run",
+"zh": "只能配",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3650",
+"kind": "run",
+"zh": "只读服务地址；",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3651",
+"kind": "run",
+"zh": "只读自检：打印版本，对各个",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3652",
+"kind": "run",
+"zh": "可以用麦克风说话）",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3653",
+"kind": "run",
+"zh": "台架模式：主控没烧、只用飞特调试板",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3654",
+"kind": "run",
+"zh": "各问一次，然后退出",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3655",
+"kind": "run",
+"zh": "同一个端口也接",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3656",
+"kind": "run",
+"zh": "密码、会话存这里（默认",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3657",
+"kind": "run",
+"zh": "开发用：本机来的请求不用登录（只在",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3658",
+"kind": "run",
+"zh": "开发用：舵机页用演示舵机（没接硬件，软件里假装有",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3659",
+"kind": "run",
+"zh": "开发用：调参卡读这个目录下的假文件树（",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3660",
+"kind": "run",
+"zh": "必须成对出现。不给就自动用",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3661",
+"kind": "run",
+"zh": "插在电脑上调舵机。不连主程序，自动打开浏览器进舵机页，在页面上选",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3662",
+"kind": "run",
+"zh": "摄像头服务只读探测地址；",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3663",
+"kind": "run",
+"zh": "新的管理员密码（至少",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3664",
+"kind": "run",
+"zh": "日志目录（默认",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3665",
+"kind": "run",
+"zh": "时允许，截图测试用）",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3666",
+"kind": "run",
+"zh": "本机",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3667",
+"kind": "run",
+"zh": "查看原因",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3668",
+"kind": "run",
+"zh": "没设密码：同一个网络里打开网页就能用（想加密码：更多",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3669",
+"kind": "run",
+"zh": "用",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3670",
+"kind": "run",
+"zh": "用户运行，不然",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3671",
+"kind": "run",
+"zh": "用户运行：",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3672",
+"kind": "run",
+"zh": "用，鸭子上不能开",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3673",
+"kind": "run",
+"zh": "界面上显示的名字；不写就用主机名（鸭子上是",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3674",
+"kind": "run",
+"zh": "登录密码）",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3675",
+"kind": "run",
+"zh": "的视频信令端口（默认",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3676",
+"kind": "run",
+"zh": "监听地址",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3677",
+"kind": "run",
+"zh": "私钥（",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3678",
+"kind": "run",
+"zh": "端口（鸭子上默认",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3679",
+"kind": "run",
+"zh": "网页里设，或者用",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3680",
+"kind": "run",
+"zh": "舵机总线串口（鸭子上是",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3681",
+"kind": "run",
+"zh": "表示不连接",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3682",
+"kind": "run",
+"zh": "要给就两个都给",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3683",
+"kind": "run",
+"zh": "视频信令端口需为",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3684",
+"kind": "run",
+"zh": "证书准备失败",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3685",
+"kind": "run",
+"zh": "证书用不了，这次只用",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3686",
+"kind": "run",
+"zh": "证书链（",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3687",
+"kind": "run",
+"zh": "证书：现在用",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3688",
+"kind": "run",
+"zh": "读不了密码文件",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3689",
+"kind": "run",
+"zh": "起，手机麦克风用不了（想开：",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3690",
+"kind": "run",
+"zh": "造的），不读",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3691",
+"kind": "run",
+"zh": "重新生成：",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3692",
+"kind": "run",
+"zh": "隐藏）",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3693",
+"kind": "run",
+"zh": "（别用",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3694",
+"kind": "run",
+"zh": "（手机在",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3695",
+"kind": "run",
+"zh": "）。配",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3696",
+"kind": "run",
+"zh": "）用",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3697",
+"kind": "run",
+"zh": "）；和",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3698",
+"kind": "run",
+"zh": "，在舵机页选",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3699",
+"kind": "run",
+"zh": "，然后重启",
+"files": [
+"studio/__main__.py",
+"studio/pad.py"
+]
+},
+{
+"id": "r3700",
+"kind": "run",
+"zh": "：用",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3701",
+"kind": "run",
+"zh": "；不在就整块",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3702",
+"kind": "run",
+"zh": "；台架模式不连",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3703",
+"kind": "run",
+"zh": "；台架模式默认",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "r3704",
+"kind": "run",
+"zh": "；电脑上接",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3705",
+"kind": "static",
+"zh": "AI 请求正在进行，请稍后重试",
+"files": [
+"studio/ai_client.py"
+]
+},
+{
+"id": "s3706",
+"kind": "static",
+"zh": "AI 请求超时或已取消，请稍后重试",
+"files": [
+"studio/ai_client.py"
+]
+},
+{
+"id": "s3707",
+"kind": "static",
+"zh": "AI 请求超时，请稍后重试",
+"files": [
+"studio/ai_client.py",
+"studio/ai_service.py"
+]
+},
+{
+"id": "s3708",
+"kind": "static",
+"zh": "API Key 无效或尚未开通",
+"files": [
+"studio/ai_client.py"
+]
+},
+{
+"id": "s3709",
+"kind": "static",
+"zh": "[已隐藏]",
+"files": [
+"studio/ai_client.py",
+"studio/ai_connections.py",
+"studio/log.py"
+]
+},
+{
+"id": "s3710",
+"kind": "static",
+"zh": "对话最多 12 条消息，请清空后重试",
+"files": [
+"studio/ai_client.py"
+]
+},
+{
+"id": "s3711",
+"kind": "static",
+"zh": "对话过长或顺序不正确，请清空后重试",
+"files": [
+"studio/ai_client.py"
+]
+},
+{
+"id": "s3712",
+"kind": "static",
+"zh": "提供商 HTTPS 证书或 TLS 连接失败",
+"files": [
+"studio/ai_client.py"
+]
+},
+{
+"id": "s3713",
+"kind": "static",
+"zh": "提供商回复文字过长",
+"files": [
+"studio/ai_client.py"
+]
+},
+{
+"id": "s3714",
+"kind": "static",
+"zh": "提供商回复过大",
+"files": [
+"studio/ai_client.py"
+]
+},
+{
+"id": "s3715",
+"kind": "static",
+"zh": "提供商拒绝访问，请检查模型权限",
+"files": [
+"studio/ai_client.py"
+]
+},
+{
+"id": "s3716",
+"kind": "static",
+"zh": "提供商未返回有效文字回复",
+"files": [
+"studio/ai_client.py"
+]
+},
+{
+"id": "s3717",
+"kind": "static",
+"zh": "提供商请求失败",
+"files": [
+"studio/ai_client.py"
+]
+},
+{
+"id": "s3718",
+"kind": "static",
+"zh": "提供商重定向已拒绝，请填写最终接口地址",
+"files": [
+"studio/ai_client.py"
+]
+},
+{
+"id": "s3719",
+"kind": "static",
+"zh": "提供商限流或余额不足，请稍后检查",
+"files": [
+"studio/ai_client.py"
+]
+},
+{
+"id": "s3720",
+"kind": "static",
+"zh": "无法解析提供商地址，请检查网络和 Base URL",
+"files": [
+"studio/ai_client.py"
+]
+},
+{
+"id": "s3721",
+"kind": "static",
+"zh": "无法连接提供商，请检查服务和网络",
+"files": [
+"studio/ai_client.py"
+]
+},
+{
+"id": "s3722",
+"kind": "static",
+"zh": "模型或接口路径不存在，请检查 Base URL 和 Model ID",
+"files": [
+"studio/ai_client.py"
+]
+},
+{
+"id": "s3723",
+"kind": "static",
+"zh": "消息格式不正确，用户输入最多 2000 字，模型回复最多 4000 字",
+"files": [
+"studio/ai_client.py"
+]
+},
+{
+"id": "r3724",
+"kind": "run",
+"zh": "字",
+"files": [
+"studio/ai_client.py"
+]
+},
+{
+"id": "r3725",
+"kind": "run",
+"zh": "字，模型回复最多",
+"files": [
+"studio/ai_client.py"
+]
+},
+{
+"id": "r3726",
+"kind": "run",
+"zh": "对话最多",
+"files": [
+"studio/ai_client.py"
+]
+},
+{
+"id": "r3727",
+"kind": "run",
+"zh": "已隐藏",
+"files": [
+"studio/ai_client.py",
+"studio/ai_connections.py",
+"studio/log.py"
+]
+},
+{
+"id": "r3728",
+"kind": "run",
+"zh": "无效或尚未开通",
+"files": [
+"studio/ai_client.py"
+]
+},
+{
+"id": "r3729",
+"kind": "run",
+"zh": "无法解析提供商地址，请检查网络和",
+"files": [
+"studio/ai_client.py"
+]
+},
+{
+"id": "r3730",
+"kind": "run",
+"zh": "条消息，请清空后重试",
+"files": [
+"studio/ai_client.py"
+]
+},
+{
+"id": "r3731",
+"kind": "run",
+"zh": "模型或接口路径不存在，请检查",
+"files": [
+"studio/ai_client.py"
+]
+},
+{
+"id": "r3732",
+"kind": "run",
+"zh": "消息格式不正确，用户输入最多",
+"files": [
+"studio/ai_client.py"
+]
+},
+{
+"id": "r3733",
+"kind": "run",
+"zh": "证书或",
+"files": [
+"studio/ai_client.py"
+]
+},
+{
+"id": "r3734",
+"kind": "run",
+"zh": "请求正在进行，请稍后重试",
+"files": [
+"studio/ai_client.py"
+]
+},
+{
+"id": "r3735",
+"kind": "run",
+"zh": "请求超时或已取消，请稍后重试",
+"files": [
+"studio/ai_client.py"
+]
+},
+{
+"id": "r3736",
+"kind": "run",
+"zh": "请求超时，请稍后重试",
+"files": [
+"studio/ai_client.py",
+"studio/ai_service.py"
+]
+},
+{
+"id": "r3737",
+"kind": "run",
+"zh": "连接失败",
+"files": [
+"studio/ai_client.py"
+]
+},
+{
+"id": "s3738",
+"kind": "static",
+"zh": "AI 设置存储目录尚未配置",
+"files": [
+"studio/ai_connections.py"
+]
+},
+{
+"id": "s3739",
+"kind": "static",
+"zh": "AI 连接字段不正确",
+"files": [
+"studio/ai_connections.py"
+]
+},
+{
+"id": "s3740",
+"kind": "static",
+"zh": "AI 配置无法读取，原文件已保留；请检查私有配置文件",
+"files": [
+"studio/ai_connections.py"
+]
+},
+{
+"id": "s3741",
+"kind": "static",
+"zh": "AI 配置未能保存",
+"files": [
+"studio/ai_connections.py"
+]
+},
+{
+"id": "s3742",
+"kind": "static",
+"zh": "API Key 不能含空白或非 ASCII 字符",
+"files": [
+"studio/ai_connections.py"
+]
+},
+{
+"id": "s3743",
+"kind": "static",
+"zh": "Base URL 格式不正确",
+"files": [
+"studio/ai_connections.py"
+]
+},
+{
+"id": "s3744",
+"kind": "static",
+"zh": "Base URL 须为 HTTPS；仅本地服务可用 HTTP，且不能带账号、查询或片段",
+"files": [
+"studio/ai_connections.py"
+]
+},
+{
+"id": "s3745",
+"kind": "static",
+"zh": "提供商或认证方式不支持",
+"files": [
+"studio/ai_connections.py"
+]
+},
+{
+"id": "s3746",
+"kind": "static",
+"zh": "无需 API Key 仅适用于明确配置的本地服务",
+"files": [
+"studio/ai_connections.py"
+]
+},
+{
+"id": "s3747",
+"kind": "static",
+"zh": "最多保存 10 个连接",
+"files": [
+"studio/ai_connections.py"
+]
+},
+{
+"id": "s3748",
+"kind": "static",
+"zh": "格式或长度不正确",
+"files": [
+"studio/ai_connections.py"
+]
+},
+{
+"id": "s3749",
+"kind": "static",
+"zh": "清除 Key 参数不正确",
+"files": [
+"studio/ai_connections.py"
+]
+},
+{
+"id": "s3750",
+"kind": "static",
+"zh": "请先补齐并保存配置，再设为当前连接",
+"files": [
+"studio/ai_connections.py"
+]
+},
+{
+"id": "s3751",
+"kind": "static",
+"zh": "连接不存在",
+"files": [
+"studio/ai_connections.py"
+]
+},
+{
+"id": "s3752",
+"kind": "static",
+"zh": "连接名称",
+"files": [
+"studio/ai_connections.py",
+"web/ai-ui-state.js",
+"web/settings-ai.js"
+]
+},
+{
+"id": "s3753",
+"kind": "static",
+"zh": "连接已更改，本次旧配置的回复已丢弃；请刷新设置",
+"files": [
+"studio/ai_connections.py"
+]
+},
+{
+"id": "s3754",
+"kind": "static",
+"zh": "连接已更改，请重新读取设置",
+"files": [
+"studio/ai_connections.py"
+]
+},
+{
+"id": "p3755",
+"kind": "pattern",
+"zh": "{0} 格式或长度不正确",
+"files": [
+"studio/ai_connections.py"
+]
+},
+{
+"id": "r3756",
+"kind": "run",
+"zh": "不能含空白或非",
+"files": [
+"studio/ai_connections.py"
+]
+},
+{
+"id": "r3757",
+"kind": "run",
+"zh": "个连接",
+"files": [
+"studio/ai_connections.py"
+]
+},
+{
+"id": "r3758",
+"kind": "run",
+"zh": "仅适用于明确配置的本地服务",
+"files": [
+"studio/ai_connections.py"
+]
+},
+{
+"id": "r3759",
+"kind": "run",
+"zh": "参数不正确",
+"files": [
+"studio/ai_connections.py"
+]
+},
+{
+"id": "r3760",
+"kind": "run",
+"zh": "字符",
+"files": [
+"studio/ai_connections.py"
+]
+},
+{
+"id": "r3761",
+"kind": "run",
+"zh": "无需",
+"files": [
+"studio/ai_connections.py",
+"web/settings-ai.js"
+]
+},
+{
+"id": "r3762",
+"kind": "run",
+"zh": "最多保存",
+"files": [
+"studio/ai_connections.py",
+"studio/motion_store.py"
+]
+},
+{
+"id": "r3763",
+"kind": "run",
+"zh": "格式不正确",
+"files": [
+"studio/ai_connections.py"
+]
+},
+{
+"id": "r3764",
+"kind": "run",
+"zh": "设置存储目录尚未配置",
+"files": [
+"studio/ai_connections.py"
+]
+},
+{
+"id": "r3765",
+"kind": "run",
+"zh": "连接字段不正确",
+"files": [
+"studio/ai_connections.py"
+]
+},
+{
+"id": "r3766",
+"kind": "run",
+"zh": "配置无法读取，原文件已保留；请检查私有配置文件",
+"files": [
+"studio/ai_connections.py"
+]
+},
+{
+"id": "r3767",
+"kind": "run",
+"zh": "配置未能保存",
+"files": [
+"studio/ai_connections.py"
+]
+},
+{
+"id": "r3768",
+"kind": "run",
+"zh": "须为",
+"files": [
+"studio/ai_connections.py"
+]
+},
+{
+"id": "r3769",
+"kind": "run",
+"zh": "，且不能带账号、查询或片段",
+"files": [
+"studio/ai_connections.py"
+]
+},
+{
+"id": "r3770",
+"kind": "run",
+"zh": "；仅本地服务可用",
+"files": [
+"studio/ai_connections.py"
+]
+},
+{
+"id": "s3771",
+"kind": "static",
+"zh": "AI 操作或参数不正确",
+"files": [
+"studio/ai_service.py"
+]
+},
+{
+"id": "s3772",
+"kind": "static",
+"zh": "请先保存完整的名称、Base URL、Model ID 和认证设置",
+"files": [
+"studio/ai_service.py"
+]
+},
+{
+"id": "s3773",
+"kind": "static",
+"zh": "请只回复：连接成功",
+"files": [
+"studio/ai_service.py"
+]
+},
+{
+"id": "s3774",
+"kind": "static",
+"zh": "请求须为 JSON 对象",
+"files": [
+"studio/ai_service.py"
+]
+},
+{
+"id": "s3775",
+"kind": "static",
+"zh": "连接 ID 不正确",
+"files": [
+"studio/ai_service.py"
+]
+},
+{
+"id": "r3776",
+"kind": "run",
+"zh": "和认证设置",
+"files": [
+"studio/ai_service.py"
+]
+},
+{
+"id": "r3777",
+"kind": "run",
+"zh": "对象",
+"files": [
+"studio/ai_service.py",
+"studio/models.py"
+]
+},
+{
+"id": "r3778",
+"kind": "run",
+"zh": "操作或参数不正确",
+"files": [
+"studio/ai_service.py"
+]
+},
+{
+"id": "r3779",
+"kind": "run",
+"zh": "请先保存完整的名称、",
+"files": [
+"studio/ai_service.py"
+]
+},
+{
+"id": "r3780",
+"kind": "run",
+"zh": "请求须为",
+"files": [
+"studio/ai_service.py"
+]
+},
+{
+"id": "s3781",
+"kind": "static",
+"zh": "当前语音服务未报告麦克风输入源，请更新控制器软件。",
+"files": [
+"studio/audio_interaction.py"
+]
+},
+{
+"id": "s3782",
+"kind": "static",
+"zh": "监听、音乐和复读开关必须为布尔值，降噪是固定几档",
+"files": [
+"studio/audio_interaction.py"
+]
+},
+{
+"id": "s3783",
+"kind": "static",
+"zh": "语音服务尚未连接",
+"files": [
+"studio/audio_interaction.py"
+]
+},
+{
+"id": "s3784",
+"kind": "static",
+"zh": "语音服务未完成操作",
+"files": [
+"studio/audio_interaction.py"
+]
+},
+{
+"id": "s3785",
+"kind": "static",
+"zh": "语音服务未完成请求",
+"files": [
+"studio/audio_interaction.py"
+]
+},
+{
+"id": "s3786",
+"kind": "static",
+"zh": "语音服务未确认所选输入源，请查看当前状态。",
+"files": [
+"studio/audio_interaction.py"
+]
+},
+{
+"id": "s3787",
+"kind": "static",
+"zh": "语音服务没确认复读开关（duck-echo 太旧？）",
+"files": [
+"studio/audio_interaction.py"
+]
+},
+{
+"id": "s3788",
+"kind": "static",
+"zh": "语音服务没确认降噪档位（duck-echo 太旧？）",
+"files": [
+"studio/audio_interaction.py"
+]
+},
+{
+"id": "s3789",
+"kind": "static",
+"zh": "语音服务返回的麦克风状态无效。",
+"files": [
+"studio/audio_interaction.py"
+]
+},
+{
+"id": "s3790",
+"kind": "static",
+"zh": "语音状态超过600毫秒未更新",
+"files": [
+"studio/audio_interaction.py"
+]
+},
+{
+"id": "s3791",
+"kind": "static",
+"zh": "连接不到语音服务，请检查 duck-echo",
+"files": [
+"studio/audio_interaction.py",
+"studio/pad.py"
+]
+},
+{
+"id": "s3792",
+"kind": "static",
+"zh": "连接不到语音服务，请检查 duck-echo。",
+"files": [
+"studio/audio_interaction.py"
+]
+},
+{
+"id": "r3793",
+"kind": "run",
+"zh": "太旧？）",
+"files": [
+"studio/audio_interaction.py"
+]
+},
+{
+"id": "r3794",
+"kind": "run",
+"zh": "毫秒未更新",
+"files": [
+"studio/audio_interaction.py"
+]
+},
+{
+"id": "r3795",
+"kind": "run",
+"zh": "语音服务没确认复读开关（",
+"files": [
+"studio/audio_interaction.py"
+]
+},
+{
+"id": "r3796",
+"kind": "run",
+"zh": "语音服务没确认降噪档位（",
+"files": [
+"studio/audio_interaction.py"
+]
+},
+{
+"id": "r3797",
+"kind": "run",
+"zh": "语音状态超过",
+"files": [
+"studio/audio_interaction.py"
+]
+},
+{
+"id": "r3798",
+"kind": "run",
+"zh": "连接不到语音服务，请检查",
+"files": [
+"studio/audio_interaction.py",
+"studio/pad.py"
+]
+},
+{
+"id": "s3799",
+"kind": "static",
+"zh": "Studio 管理员密码",
+"files": [
+"studio/auth.py"
+]
+},
+{
+"id": "s3800",
+"kind": "static",
+"zh": "会话存盘失败，Studio 重启后要重新登录",
+"files": [
+"studio/auth.py"
+]
+},
+{
+"id": "s3801",
+"kind": "static",
+"zh": "密码不对",
+"files": [
+"studio/auth.py",
+"studio/net.py"
+]
+},
+{
+"id": "s3802",
+"kind": "static",
+"zh": "已设好。旧的登录全部作废。",
+"files": [
+"studio/auth.py"
+]
+},
+{
+"id": "s3803",
+"kind": "static",
+"zh": "新密码（至少 6 位）：",
+"files": [
+"studio/auth.py"
+]
+},
+{
+"id": "s3804",
+"kind": "static",
+"zh": "来自",
+"files": [
+"studio/auth.py"
+]
+},
+{
+"id": "s3805",
+"kind": "static",
+"zh": "登录失败",
+"files": [
+"studio/auth.py"
+]
+},
+{
+"id": "s3806",
+"kind": "static",
+"zh": "登录成功（来自",
+"files": [
+"studio/auth.py"
+]
+},
+{
+"id": "s3807",
+"kind": "static",
+"zh": "秒后再试",
+"files": [
+"studio/auth.py"
+]
+},
+{
+"id": "s3808",
+"kind": "static",
+"zh": "管理员密码已更新，其他登录全部作废",
+"files": [
+"studio/auth.py"
+]
+},
+{
+"id": "s3809",
+"kind": "static",
+"zh": "管理员密码已更新，旧的登录全部作废",
+"files": [
+"studio/auth.py"
+]
+},
+{
+"id": "s3810",
+"kind": "static",
+"zh": "管理员密码已清掉，Studio 回到不用登录的模式",
+"files": [
+"studio/auth.py"
+]
+},
+{
+"id": "s3811",
+"kind": "static",
+"zh": "输错太多次了，",
+"files": [
+"studio/auth.py"
+]
+},
+{
+"id": "s3812",
+"kind": "static",
+"zh": "还没设管理员密码：用安装器设，或者在鸭子上运行 set-password",
+"files": [
+"studio/auth.py"
+]
+},
+{
+"id": "s3813",
+"kind": "static",
+"zh": "，连续第",
+"files": [
+"studio/auth.py"
+]
+},
+{
+"id": "p3814",
+"kind": "pattern",
+"zh": "来自 {0}，连续第 {1} 次",
+"files": [
+"studio/auth.py"
+]
+},
+{
+"id": "p3815",
+"kind": "pattern",
+"zh": "登录成功（来自 {0}{1}）",
+"files": [
+"studio/auth.py"
+]
+},
+{
+"id": "p3816",
+"kind": "pattern",
+"zh": "输错太多次了，{0} 秒后再试",
+"files": [
+"studio/auth.py"
+]
+},
+{
+"id": "p3817",
+"kind": "pattern",
+"zh": "，{0} 秒后再试",
+"files": [
+"studio/auth.py"
+]
+},
+{
+"id": "r3818",
+"kind": "run",
+"zh": "会话存盘失败，",
+"files": [
+"studio/auth.py"
+]
+},
+{
+"id": "r3819",
+"kind": "run",
+"zh": "回到不用登录的模式",
+"files": [
+"studio/auth.py"
+]
+},
+{
+"id": "r3820",
+"kind": "run",
+"zh": "新密码（至少",
+"files": [
+"studio/auth.py"
+]
+},
+{
+"id": "r3821",
+"kind": "run",
+"zh": "管理员密码已清掉，",
+"files": [
+"studio/auth.py"
+]
+},
+{
+"id": "r3822",
+"kind": "run",
+"zh": "还没设管理员密码：用安装器设，或者在鸭子上运行",
+"files": [
+"studio/auth.py"
+]
+},
+{
+"id": "r3823",
+"kind": "run",
+"zh": "重启后要重新登录",
+"files": [
+"studio/auth.py"
+]
+},
+{
+"id": "s3824",
+"kind": "static",
+"zh": "% · 电压连续",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3825",
+"kind": "static",
+"zh": "% · 红线",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3826",
+"kind": "static",
+"zh": "% 低 5%",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3827",
+"kind": "static",
+"zh": "% 没比提醒线",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3828",
+"kind": "static",
+"zh": "%）至少低 5%",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3829",
+"kind": "static",
+"zh": "%）要比提醒线（",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3830",
+"kind": "static",
+"zh": "%，提醒收起",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3831",
+"kind": "static",
+"zh": "%，红线收起",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3832",
+"kind": "static",
+"zh": "%：换了电池或充过电",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3833",
+"kind": "static",
+"zh": "%：现在约",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3834",
+"kind": "static",
+"zh": "15 颗舵机都读不到电压超过",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3835",
+"kind": "static",
+"zh": "2S 锂电通用查表，误差约 ±15%，没校准时偏保守（报得比实际低）",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3836",
+"kind": "static",
+"zh": "2S 锂电（NP-F550 等）",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3837",
+"kind": "static",
+"zh": "6.6–8.2 V 直线，低电量偏高）",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3838",
+"kind": "static",
+"zh": "V → 约",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3839",
+"kind": "static",
+"zh": "V 也会提醒",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3840",
+"kind": "static",
+"zh": "V 以下（最低",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3841",
+"kind": "static",
+"zh": "V 会提醒（可调电源限流了、线太细时会掉下去）",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3842",
+"kind": "static",
+"zh": "V 差了",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3843",
+"kind": "static",
+"zh": "V 跟舵机读数",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3844",
+"kind": "static",
+"zh": "V（负载电压，偏低）",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3845",
+"kind": "static",
+"zh": "V，你量的",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3846",
+"kind": "static",
+"zh": "V，差",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3847",
+"kind": "static",
+"zh": "V，最近一分钟中位",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3848",
+"kind": "static",
+"zh": "V，负载线提醒收起",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3849",
+"kind": "static",
+"zh": "V，超过 ±",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3850",
+"kind": "static",
+"zh": "V：多半是量错了（量 HAT 的电池输入端）",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3851",
+"kind": "static",
+"zh": "V；15 颗：",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3852",
+"kind": "static",
+"zh": "V；先停下、坐下，准备充电。",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3853",
+"kind": "static",
+"zh": "V；看看可调电源是不是限流了、线是不是太细太长",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3854",
+"kind": "static",
+"zh": "→ 约",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3855",
+"kind": "static",
+"zh": "一两秒的话不影响电量估算；经常出现要查电池接头和总线（看 15 颗原值分得清是真掉电还是读坏了）",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3856",
+"kind": "static",
+"zh": "不认识的设置项「",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3857",
+"kind": "static",
+"zh": "主程序报的电池电压（",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3858",
+"kind": "static",
+"zh": "主程序自己的算法：",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3859",
+"kind": "static",
+"zh": "主程序配置里开着「没电自动坐下关机」：10 秒平均降到 6.6 V 它会坐下关机",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3860",
+"kind": "static",
+"zh": "之间",
+"files": [
+"studio/battery.py",
+"web/models.js"
+]
+},
+{
+"id": "s3861",
+"kind": "static",
+"zh": "估算中，刚开始读",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3862",
+"kind": "static",
+"zh": "你量的",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3863",
+"kind": "static",
+"zh": "先停下、坐下，准备充电；",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3864",
+"kind": "static",
+"zh": "准备充电；",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3865",
+"kind": "static",
+"zh": "准备充电；电压查表估的，误差约 ±15%，没校准时偏低",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3866",
+"kind": "static",
+"zh": "分钟前",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3867",
+"kind": "static",
+"zh": "刚开始读电压，",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3868",
+"kind": "static",
+"zh": "只能是",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3869",
+"kind": "static",
+"zh": "只警告：没电时鸭子不会自己停，用完关电源、拔电池（挂着卸力也在耗电）",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3870",
+"kind": "static",
+"zh": "台架电源（不算电量）",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3871",
+"kind": "static",
+"zh": "台架电源，不算电量",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3872",
+"kind": "static",
+"zh": "多半是手改过；去设置页重新存一次就好",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3873",
+"kind": "static",
+"zh": "存不进去：",
+"files": [
+"studio/battery.py",
+"studio/pad_combo.py"
+]
+},
+{
+"id": "s3874",
+"kind": "static",
+"zh": "按停下时的电压估",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3875",
+"kind": "static",
+"zh": "提醒线",
+"files": [
+"studio/battery.py",
+"web/battery.js"
+]
+},
+{
+"id": "s3876",
+"kind": "static",
+"zh": "放空了尽快充；长期不用存一半电（约 7.4–7.6 V）",
+"files": [
+"studio/battery.py",
+"web/settings-battery.js"
+]
+},
+{
+"id": "s3877",
+"kind": "static",
+"zh": "时",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3878",
+"kind": "static",
+"zh": "最近 5 分钟一直没停下来：按走路时的电压",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3879",
+"kind": "static",
+"zh": "最近 5 分钟最轻松的那会儿（",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3880",
+"kind": "static",
+"zh": "查表估的，误差约 ±15%；读数校准",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3881",
+"kind": "static",
+"zh": "电压回到",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3882",
+"kind": "static",
+"zh": "电压很低",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3883",
+"kind": "static",
+"zh": "电压很低：最近",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3884",
+"kind": "static",
+"zh": "电压读数一下子掉了 1 V 以上",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3885",
+"kind": "static",
+"zh": "电压连续",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3886",
+"kind": "static",
+"zh": "电池型号",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3887",
+"kind": "static",
+"zh": "电池设置读不出来，用默认值",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3888",
+"kind": "static",
+"zh": "电池设置里有几项不对，那几项用默认值",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3889",
+"kind": "static",
+"zh": "电源电压很低",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3890",
+"kind": "static",
+"zh": "电量估算比断电前高了",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3891",
+"kind": "static",
+"zh": "电量估算起步：",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3892",
+"kind": "static",
+"zh": "电量到提醒线",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3893",
+"kind": "static",
+"zh": "电量到红线",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3894",
+"kind": "static",
+"zh": "电量只剩约",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3895",
+"kind": "static",
+"zh": "电量回到约",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3896",
+"kind": "static",
+"zh": "电量提醒收起",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3897",
+"kind": "static",
+"zh": "电量红线收起",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3898",
+"kind": "static",
+"zh": "电量约",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3899",
+"kind": "static",
+"zh": "秒以上再量（静置时电压最稳）",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3900",
+"kind": "static",
+"zh": "秒低于",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3901",
+"kind": "static",
+"zh": "秒后出数（头",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3902",
+"kind": "static",
+"zh": "秒的读数可能正好落在迈步的低谷上，先不算）",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3903",
+"kind": "static",
+"zh": "秒都在",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3904",
+"kind": "static",
+"zh": "秒：电量重新估算",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3905",
+"kind": "static",
+"zh": "站着 / 坐着",
+"files": [
+"studio/battery.py",
+"web/settings-battery.js"
+]
+},
+{
+"id": "s3906",
+"kind": "static",
+"zh": "站着、坐着时舵机在用电，电压比卸力低一点，所以这个数偏低一点；卸力静置 30 秒以上最准",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3907",
+"kind": "static",
+"zh": "红线",
+"files": [
+"studio/battery.py",
+"web/battery.js",
+"web/settings-battery.js"
+]
+},
+{
+"id": "s3908",
+"kind": "static",
+"zh": "红线（",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3909",
+"kind": "static",
+"zh": "约",
+"files": [
+"studio/battery.py",
+"web/actions.js"
+]
+},
+{
+"id": "s3910",
+"kind": "static",
+"zh": "舵机断电了（拔电池、换电池）或者总线断了；读数回来后先显示「估算中」30 秒",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3911",
+"kind": "static",
+"zh": "舵机读数",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3912",
+"kind": "static",
+"zh": "要先卸力静置",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3913",
+"kind": "static",
+"zh": "要在",
+"files": [
+"studio/battery.py",
+"web/models.js"
+]
+},
+{
+"id": "s3914",
+"kind": "static",
+"zh": "要是数字",
+"files": [
+"studio/battery.py",
+"studio/pad_combo.py"
+]
+},
+{
+"id": "s3915",
+"kind": "static",
+"zh": "要是整数",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3916",
+"kind": "static",
+"zh": "设置要是一个对象",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3917",
+"kind": "static",
+"zh": "设置里选的是台架电源：只显示电压，不算电量、不出电量提醒",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3918",
+"kind": "static",
+"zh": "该充电了。",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3919",
+"kind": "static",
+"zh": "读不到电压",
+"files": [
+"studio/battery.py",
+"web/battery.js"
+]
+},
+{
+"id": "s3920",
+"kind": "static",
+"zh": "读不到舵机电压：舵机没电（没接电池？）或者主程序没在跑",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3921",
+"kind": "static",
+"zh": "读数校准",
+"files": [
+"studio/battery.py",
+"web/settings-battery.js"
+]
+},
+{
+"id": "s3922",
+"kind": "static",
+"zh": "调舵机时主程序停着，没电它不会自己坐下；用完关电源、拔电池",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3923",
+"kind": "static",
+"zh": "负载电压线",
+"files": [
+"studio/battery.py",
+"web/settings-battery.js"
+]
+},
+{
+"id": "s3924",
+"kind": "static",
+"zh": "走路 / 做动作",
+"files": [
+"studio/battery.py",
+"web/settings-battery.js"
+]
+},
+{
+"id": "s3925",
+"kind": "static",
+"zh": "走路中",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3926",
+"kind": "static",
+"zh": "走路中，按停下时的电压估",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3927",
+"kind": "static",
+"zh": "走路中，按负载电压粗估，偏低",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3928",
+"kind": "static",
+"zh": "走路会把电压拉低，所以偏低；停下站一会儿（30 秒）就会按站着的电压重估",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3929",
+"kind": "static",
+"zh": "还没攒够估算样本。主程序报的电池电压是",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3930",
+"kind": "static",
+"zh": "还没有读数",
+"files": [
+"studio/battery.py",
+"web/battery.js"
+]
+},
+{
+"id": "s3931",
+"kind": "static",
+"zh": "这一版主程序不把每颗舵机的电压放进状态里，电量用它自己报的电池电压",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3932",
+"kind": "static",
+"zh": "这一秒",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3933",
+"kind": "static",
+"zh": "这只鸭子没配 state 目录，存不了",
+"files": [
+"studio/battery.py",
+"studio/motion_store.py",
+"studio/pad_combo.py"
+]
+},
+{
+"id": "s3934",
+"kind": "static",
+"zh": "连续",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3935",
+"kind": "static",
+"zh": "量到的电压要在 6.0–9.0 V 之间：看看是不是量错了、表笔接反了",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3936",
+"kind": "static",
+"zh": "静置",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3937",
+"kind": "static",
+"zh": "颗电压：最低",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3938",
+"kind": "static",
+"zh": "（15 颗去掉最高最低各 3 颗的平均，",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3939",
+"kind": "static",
+"zh": "（收到",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3940",
+"kind": "static",
+"zh": "（走路中按负载电压粗估，偏低）",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3941",
+"kind": "static",
+"zh": "（都只是提醒；查表的 30% 比以前主程序直线的 30% 电压高，黄条会比以前早亮）",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3942",
+"kind": "static",
+"zh": "）· 最高",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3943",
+"kind": "static",
+"zh": "）→ 每芯",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3944",
+"kind": "static",
+"zh": "）粗估约",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3945",
+"kind": "static",
+"zh": "；去设置页重新存一次就好",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s3946",
+"kind": "static",
+"zh": "；差得有点多，确认是在 HAT 的电池输入端量的吗？",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3947",
+"kind": "pattern",
+"zh": "15 颗舵机都读不到电压超过 {0} 秒：电量重新估算",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3948",
+"kind": "pattern",
+"zh": "{0} 分钟前",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3949",
+"kind": "pattern",
+"zh": "{0} 秒前",
+"files": [
+"studio/battery.py",
+"web/communication-health.js"
+]
+},
+{
+"id": "p3950",
+"kind": "pattern",
+"zh": "{0} 颗电压：最低 {1} V（{2}）· 最高 {3} V（{4}）",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3951",
+"kind": "pattern",
+"zh": "{0}{1}（收到 {2}）",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3952",
+"kind": "pattern",
+"zh": "{0}时 {1} V",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3953",
+"kind": "pattern",
+"zh": "不认识的设置项「{0}」",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3954",
+"kind": "pattern",
+"zh": "主程序报的电池电压（{0}，{1}）：{2} V",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3955",
+"kind": "pattern",
+"zh": "主程序自己的算法：{0}%（{1}6.6–8.2 V 直线，低电量偏高）",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3956",
+"kind": "pattern",
+"zh": "你量的 {0} V 跟舵机读数 {1} V 差了 {2} V，超过 ±{3} V：多半是量错了（量 HAT 的电池输入端）",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3957",
+"kind": "pattern",
+"zh": "刚开始读电压，{0} 秒后出数（头 {1} 秒的读数可能正好落在迈步的低谷上，先不算）",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3958",
+"kind": "pattern",
+"zh": "只能是 {0}",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3959",
+"kind": "pattern",
+"zh": "坏文件留在 {0}；去设置页重新存一次就好",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3960",
+"kind": "pattern",
+"zh": "存不进去：{0}: {1}",
+"files": [
+"studio/battery.py",
+"studio/pad_combo.py"
+]
+},
+{
+"id": "p3961",
+"kind": "pattern",
+"zh": "提醒线 {0}% · 红线 {1}% · 电压连续 {2} 秒低于 {3} V 也会提醒",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3962",
+"kind": "pattern",
+"zh": "最近 5 分钟一直没停下来：按走路时的电压 {0} V（{1}）粗估约 {2}%。",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3963",
+"kind": "pattern",
+"zh": "最近 5 分钟最轻松的那会儿（{0}，{1}）：{2} V",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3964",
+"kind": "pattern",
+"zh": "查表估的，误差约 ±15%；读数校准 {0} V",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3965",
+"kind": "pattern",
+"zh": "校准 {0} V",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3966",
+"kind": "pattern",
+"zh": "现在：{0} V（{1}）",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3967",
+"kind": "pattern",
+"zh": "电压回到 {0} V，负载线提醒收起",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3968",
+"kind": "pattern",
+"zh": "电压很低{0}",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3969",
+"kind": "pattern",
+"zh": "电压很低：最近 {0} 秒都在 {1} V 以下（最低 {2} V）",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3970",
+"kind": "pattern",
+"zh": "电压连续 {0} 秒低于 {1} V 会提醒（可调电源限流了、线太细时会掉下去）",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3971",
+"kind": "pattern",
+"zh": "电源电压很低{0}",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3972",
+"kind": "pattern",
+"zh": "电量估算比断电前高了 {0}%：换了电池或充过电",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3973",
+"kind": "pattern",
+"zh": "电量估算起步：{0} → 约 {1}%",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3974",
+"kind": "pattern",
+"zh": "电量到提醒线 {0}%：现在约 {1}%",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3975",
+"kind": "pattern",
+"zh": "电量到红线 {0}%：现在约 {1}%",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3976",
+"kind": "pattern",
+"zh": "电量只剩约 {0}%",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3977",
+"kind": "pattern",
+"zh": "电量回到约 {0}%，提醒收起",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3978",
+"kind": "pattern",
+"zh": "电量回到约 {0}%，红线收起",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3979",
+"kind": "pattern",
+"zh": "电量约 {0}%{1}",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3980",
+"kind": "pattern",
+"zh": "第 {0} 颗",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3981",
+"kind": "pattern",
+"zh": "红线 {0}% 没比提醒线 {1}% 低 5%",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3982",
+"kind": "pattern",
+"zh": "红线（{0}%）要比提醒线（{1}%）至少低 5%",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3983",
+"kind": "pattern",
+"zh": "约 {0}% → {1}%（{2}）",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3984",
+"kind": "pattern",
+"zh": "舵机读数 {0} V，你量的 {1} V，差 {2} V",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3985",
+"kind": "pattern",
+"zh": "要先卸力静置 {0} 秒以上再量（静置时电压最稳）",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3986",
+"kind": "pattern",
+"zh": "要在 {0}–{1} 之间",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3987",
+"kind": "pattern",
+"zh": "该充电了。{0}",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3988",
+"kind": "pattern",
+"zh": "走路中 {0} V（负载电压，偏低）",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3989",
+"kind": "pattern",
+"zh": "还没攒够估算样本。主程序报的电池电压是 {0} V",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3990",
+"kind": "pattern",
+"zh": "这一秒 {0} V，最近一分钟中位 {1} V；15 颗：{2}",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3991",
+"kind": "pattern",
+"zh": "连续 {0} 秒低于 {1} V；先停下、坐下，准备充电。{2}",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3992",
+"kind": "pattern",
+"zh": "连续 {0} 秒低于 {1} V；看看可调电源是不是限流了、线是不是太细太长",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3993",
+"kind": "pattern",
+"zh": "（15 颗去掉最高最低各 3 颗的平均，{0}）→ 每芯 {1} V → 约 {2}%",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "p3994",
+"kind": "pattern",
+"zh": "（{0}）→ 每芯 {1} V → 约 {2}%",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r3995",
+"kind": "run",
+"zh": "一两秒的话不影响电量估算；经常出现要查电池接头和总线（看",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r3996",
+"kind": "run",
+"zh": "主程序配置里开着「没电自动坐下关机」：",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r3997",
+"kind": "run",
+"zh": "之间：看看是不是量错了、表笔接反了",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r3998",
+"kind": "run",
+"zh": "也会提醒",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r3999",
+"kind": "run",
+"zh": "以上",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4000",
+"kind": "run",
+"zh": "以下（最低",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4001",
+"kind": "run",
+"zh": "会提醒（可调电源限流了、线太细时会掉下去）",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4002",
+"kind": "run",
+"zh": "做动作",
+"files": [
+"studio/battery.py",
+"web/pad.js",
+"web/settings-battery.js"
+]
+},
+{
+"id": "r4003",
+"kind": "run",
+"zh": "准备充电；电压查表估的，误差约",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4004",
+"kind": "run",
+"zh": "分钟一直没停下来：按走路时的电压",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4005",
+"kind": "run",
+"zh": "分钟最轻松的那会儿（",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4006",
+"kind": "run",
+"zh": "它会坐下关机",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4007",
+"kind": "run",
+"zh": "差了",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4008",
+"kind": "run",
+"zh": "放空了尽快充；长期不用存一半电（约",
+"files": [
+"studio/battery.py",
+"web/settings-battery.js"
+]
+},
+{
+"id": "r4009",
+"kind": "run",
+"zh": "最近",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4010",
+"kind": "run",
+"zh": "查表估的，误差约",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4011",
+"kind": "run",
+"zh": "每芯",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4012",
+"kind": "run",
+"zh": "比以前主程序直线的",
+"files": [
+"studio/battery.py",
+"web/settings-battery.js"
+]
+},
+{
+"id": "r4013",
+"kind": "run",
+"zh": "没比提醒线",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4014",
+"kind": "run",
+"zh": "电压读数一下子掉了",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4015",
+"kind": "run",
+"zh": "电压高，黄条会比以前早亮）",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4016",
+"kind": "run",
+"zh": "的电池输入端量的吗？",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4017",
+"kind": "run",
+"zh": "的电池输入端）",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4018",
+"kind": "run",
+"zh": "目录，存不了",
+"files": [
+"studio/battery.py",
+"studio/motion_store.py",
+"studio/pad_combo.py"
+]
+},
+{
+"id": "r4019",
+"kind": "run",
+"zh": "直线，低电量偏高）",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4020",
+"kind": "run",
+"zh": "秒以上最准",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4021",
+"kind": "run",
+"zh": "秒平均降到",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4022",
+"kind": "run",
+"zh": "秒）就会按站着的电压重估",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4023",
+"kind": "run",
+"zh": "站着、坐着时舵机在用电，电压比卸力低一点，所以这个数偏低一点；卸力静置",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4024",
+"kind": "run",
+"zh": "等）",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4025",
+"kind": "run",
+"zh": "舵机断电了（拔电池、换电池）或者总线断了；读数回来后先显示「估算中」",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4026",
+"kind": "run",
+"zh": "走路会把电压拉低，所以偏低；停下站一会儿（",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4027",
+"kind": "run",
+"zh": "跟舵机读数",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4028",
+"kind": "run",
+"zh": "这只鸭子没配",
+"files": [
+"studio/battery.py",
+"studio/motion_store.py",
+"studio/pad.py"
+]
+},
+{
+"id": "r4029",
+"kind": "run",
+"zh": "量到的电压要在",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4030",
+"kind": "run",
+"zh": "锂电通用查表，误差约",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4031",
+"kind": "run",
+"zh": "锂电（",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4032",
+"kind": "run",
+"zh": "颗原值分得清是真掉电还是读坏了）",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4033",
+"kind": "run",
+"zh": "颗去掉最高最低各",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4034",
+"kind": "run",
+"zh": "颗的平均，",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4035",
+"kind": "run",
+"zh": "颗舵机都读不到电压超过",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4036",
+"kind": "run",
+"zh": "（负载电压，偏低）",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4037",
+"kind": "run",
+"zh": "（都只是提醒；查表的",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4038",
+"kind": "run",
+"zh": "）至少低",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4039",
+"kind": "run",
+"zh": "）要比提醒线（",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4040",
+"kind": "run",
+"zh": "，你量的",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4041",
+"kind": "run",
+"zh": "，提醒收起",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4042",
+"kind": "run",
+"zh": "，最近一分钟中位",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4043",
+"kind": "run",
+"zh": "，没校准时偏低",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4044",
+"kind": "run",
+"zh": "，没校准时偏保守（报得比实际低）",
+"files": [
+"studio/battery.py",
+"web/settings-battery.js"
+]
+},
+{
+"id": "r4045",
+"kind": "run",
+"zh": "，红线收起",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4046",
+"kind": "run",
+"zh": "，负载线提醒收起",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4047",
+"kind": "run",
+"zh": "，超过",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4048",
+"kind": "run",
+"zh": "：多半是量错了（量",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4049",
+"kind": "run",
+"zh": "：换了电池或充过电",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4050",
+"kind": "run",
+"zh": "：现在约",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4051",
+"kind": "run",
+"zh": "；先停下、坐下，准备充电。",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4052",
+"kind": "run",
+"zh": "；差得有点多，确认是在",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4053",
+"kind": "run",
+"zh": "；看看可调电源是不是限流了、线是不是太细太长",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "r4054",
+"kind": "run",
+"zh": "；读数校准",
+"files": [
+"studio/battery.py"
+]
+},
+{
+"id": "s4055",
+"kind": "static",
+"zh": "state 目录满了或者没权限",
+"files": [
+"studio/battery_svc.py"
+]
+},
+{
+"id": "s4056",
+"kind": "static",
+"zh": "「我量了电池电压」：",
+"files": [
+"studio/battery_svc.py"
+]
+},
+{
+"id": "s4057",
+"kind": "static",
+"zh": "不认识的电池操作：",
+"files": [
+"studio/battery_svc.py"
+]
+},
+{
+"id": "s4058",
+"kind": "static",
+"zh": "倍速快进",
+"files": [
+"studio/battery_svc.py"
+]
+},
+{
+"id": "s4059",
+"kind": "static",
+"zh": "只给端到端测试、截图用；鸭子上不要设这个环境变量",
+"files": [
+"studio/battery_svc.py"
+]
+},
+{
+"id": "s4060",
+"kind": "static",
+"zh": "开发用：电量估算按",
+"files": [
+"studio/battery_svc.py"
+]
+},
+{
+"id": "s4061",
+"kind": "static",
+"zh": "电池设置改了：",
+"files": [
+"studio/battery_svc.py"
+]
+},
+{
+"id": "s4062",
+"kind": "static",
+"zh": "电池设置没存进去",
+"files": [
+"studio/battery_svc.py"
+]
+},
+{
+"id": "s4063",
+"kind": "static",
+"zh": "电量估算出错",
+"files": [
+"studio/battery_svc.py"
+]
+},
+{
+"id": "s4064",
+"kind": "static",
+"zh": "（还没存，等确认）",
+"files": [
+"studio/battery_svc.py"
+]
+},
+{
+"id": "p4065",
+"kind": "pattern",
+"zh": "「我量了电池电压」：{0}（还没存，等确认）",
+"files": [
+"studio/battery_svc.py"
+]
+},
+{
+"id": "p4066",
+"kind": "pattern",
+"zh": "不认识的电池操作：{0}",
+"files": [
+"studio/battery_svc.py"
+]
+},
+{
+"id": "p4067",
+"kind": "pattern",
+"zh": "开发用：电量估算按 {0} 倍速快进",
+"files": [
+"studio/battery_svc.py"
+]
+},
+{
+"id": "p4068",
+"kind": "pattern",
+"zh": "电池设置改了：{0}",
+"files": [
+"studio/battery_svc.py"
+]
+},
+{
+"id": "r4069",
+"kind": "run",
+"zh": "目录满了或者没权限",
+"files": [
+"studio/battery_svc.py"
+]
+},
+{
+"id": "s4070",
+"kind": "static",
+"zh": "IMU 尚未就绪",
+"files": [
+"studio/communication.py"
+]
+},
+{
+"id": "s4071",
+"kind": "static",
+"zh": "IMU 数据无效",
+"files": [
+"studio/communication.py"
+]
+},
+{
+"id": "s4072",
+"kind": "static",
+"zh": "IMU 数据未更新或已过期",
+"files": [
+"studio/communication.py"
+]
+},
+{
+"id": "s4073",
+"kind": "static",
+"zh": "主程序连接已断开",
+"files": [
+"studio/communication.py"
+]
+},
+{
+"id": "r4074",
+"kind": "run",
+"zh": "尚未就绪",
+"files": [
+"studio/communication.py"
+]
+},
+{
+"id": "r4075",
+"kind": "run",
+"zh": "数据未更新或已过期",
+"files": [
+"studio/communication.py"
+]
+},
+{
+"id": "s4076",
+"kind": "static",
+"zh": "MB，后面只记警告和错误）\\n",
+"files": [
+"studio/log.py"
+]
+},
+{
+"id": "s4077",
+"kind": "static",
+"zh": "[警告]",
+"files": [
+"studio/log.py"
+]
+},
+{
+"id": "s4078",
+"kind": "static",
+"zh": "[调试]",
+"files": [
+"studio/log.py"
+]
+},
+{
+"id": "s4079",
+"kind": "static",
+"zh": "[错误]",
+"files": [
+"studio/log.py"
+]
+},
+{
+"id": "s4080",
+"kind": "static",
+"zh": "…（共",
+"files": [
+"studio/log.py"
+]
+},
+{
+"id": "s4081",
+"kind": "static",
+"zh": "」在 1 分钟内又出现了",
+"files": [
+"studio/log.py"
+]
+},
+{
+"id": "s4082",
+"kind": "static",
+"zh": "字）",
+"files": [
+"studio/log.py"
+]
+},
+{
+"id": "s4083",
+"kind": "static",
+"zh": "成功 ·",
+"files": [
+"studio/log.py"
+]
+},
+{
+"id": "s4084",
+"kind": "static",
+"zh": "次，已合并）",
+"files": [
+"studio/log.py"
+]
+},
+{
+"id": "s4085",
+"kind": "static",
+"zh": "步骤：",
+"files": [
+"studio/log.py"
+]
+},
+{
+"id": "s4086",
+"kind": "static",
+"zh": "没成功：",
+"files": [
+"studio/log.py"
+]
+},
+{
+"id": "s4087",
+"kind": "static",
+"zh": "现场：",
+"files": [
+"studio/log.py"
+]
+},
+{
+"id": "s4088",
+"kind": "static",
+"zh": "（上一条「",
+"files": [
+"studio/log.py"
+]
+},
+{
+"id": "s4089",
+"kind": "static",
+"zh": "（今天的日志超过",
+"files": [
+"studio/log.py"
+]
+},
+{
+"id": "p4090",
+"kind": "pattern",
+"zh": "…（共 {0} 字）",
+"files": [
+"studio/log.py"
+]
+},
+{
+"id": "p4091",
+"kind": "pattern",
+"zh": "← {0} 成功 · {1} ms{2}",
+"files": [
+"studio/log.py"
+]
+},
+{
+"id": "p4092",
+"kind": "pattern",
+"zh": "← {0} 没成功：{1} · {2} ms",
+"files": [
+"studio/log.py"
+]
+},
+{
+"id": "p4093",
+"kind": "pattern",
+"zh": "建议：{0}",
+"files": [
+"studio/log.py"
+]
+},
+{
+"id": "p4094",
+"kind": "pattern",
+"zh": "步骤：{0}",
+"files": [
+"studio/log.py"
+]
+},
+{
+"id": "p4095",
+"kind": "pattern",
+"zh": "现场：{0}",
+"files": [
+"studio/log.py"
+]
+},
+{
+"id": "p4096",
+"kind": "pattern",
+"zh": "（上一条「{0}」在 1 分钟内又出现了 {1} 次，已合并）",
+"files": [
+"studio/log.py"
+]
+},
+{
+"id": "p4097",
+"kind": "pattern",
+"zh": "（今天的日志超过 {0} MB，后面只记警告和错误）\\n",
+"files": [
+"studio/log.py"
+]
+},
+{
+"id": "r4098",
+"kind": "run",
+"zh": "分钟内又出现了",
+"files": [
+"studio/log.py"
+]
+},
+{
+"id": "r4099",
+"kind": "run",
+"zh": "成功",
+"files": [
+"studio/log.py"
+]
+},
+{
+"id": "r4100",
+"kind": "run",
+"zh": "警告",
+"files": [
+"studio/log.py"
+]
+},
+{
+"id": "r4101",
+"kind": "run",
+"zh": "调试",
+"files": [
+"studio/log.py"
+]
+},
+{
+"id": "r4102",
+"kind": "run",
+"zh": "错误",
+"files": [
+"studio/log.py"
+]
+},
+{
+"id": "r4103",
+"kind": "run",
+"zh": "，后面只记警告和错误）",
+"files": [
+"studio/log.py"
+]
+},
+{
+"id": "s4104",
+"kind": "static",
+"zh": "上传备份请求超过24MB",
+"files": [
+"studio/maintenance.py"
+]
+},
+{
+"id": "s4105",
+"kind": "static",
+"zh": "另一项维护操作正在进行",
+"files": [
+"studio/maintenance.py"
+]
+},
+{
+"id": "s4106",
+"kind": "static",
+"zh": "备份编码不正确",
+"files": [
+"studio/maintenance.py"
+]
+},
+{
+"id": "s4107",
+"kind": "static",
+"zh": "恢复前请再输入一次网页登录密码，密码不正确",
+"files": [
+"studio/maintenance.py"
+]
+},
+{
+"id": "s4108",
+"kind": "static",
+"zh": "恢复编号无效",
+"files": [
+"studio/maintenance.py"
+]
+},
+{
+"id": "s4109",
+"kind": "static",
+"zh": "操作不支持",
+"files": [
+"studio/maintenance.py"
+]
+},
+{
+"id": "s4110",
+"kind": "static",
+"zh": "维护操作未完成，请检查设备状态",
+"files": [
+"studio/maintenance.py"
+]
+},
+{
+"id": "s4111",
+"kind": "static",
+"zh": "维护服务连接中断或暂时不可用，请读取设备保存的结果",
+"files": [
+"studio/maintenance.py"
+]
+},
+{
+"id": "s4112",
+"kind": "static",
+"zh": "维护请求的连接中断，请读取设备保存的结果",
+"files": [
+"studio/maintenance.py"
+]
+},
+{
+"id": "s4113",
+"kind": "static",
+"zh": "请先确认操作",
+"files": [
+"studio/maintenance.py"
+]
+},
+{
+"id": "s4114",
+"kind": "static",
+"zh": "请先设置网页密码并登录",
+"files": [
+"studio/maintenance.py"
+]
+},
+{
+"id": "s4115",
+"kind": "static",
+"zh": "请求校验失败，请刷新后重试",
+"files": [
+"studio/maintenance.py"
+]
+},
+{
+"id": "s4116",
+"kind": "static",
+"zh": "请选择备份文件",
+"files": [
+"studio/maintenance.py"
+]
+},
+{
+"id": "r4117",
+"kind": "run",
+"zh": "上传备份请求超过",
+"files": [
+"studio/maintenance.py"
+]
+},
+{
+"id": "s4118",
+"kind": "static",
+"zh": "切换失败，原输入尚未确认恢复，请刷新并检查声卡",
+"files": [
+"studio/microphone_settings.py"
+]
+},
+{
+"id": "s4119",
+"kind": "static",
+"zh": "声卡未确认恢复",
+"files": [
+"studio/microphone_settings.py"
+]
+},
+{
+"id": "s4120",
+"kind": "static",
+"zh": "声卡未确认所选输入",
+"files": [
+"studio/microphone_settings.py"
+]
+},
+{
+"id": "s4121",
+"kind": "static",
+"zh": "当前麦克风输入无法确认，请检查声卡状态后重试",
+"files": [
+"studio/microphone_settings.py"
+]
+},
+{
+"id": "s4122",
+"kind": "static",
+"zh": "缺少麦克风设置目录",
+"files": [
+"studio/microphone_settings.py"
+]
+},
+{
+"id": "s4123",
+"kind": "static",
+"zh": "请选择板载、外接接口或蓝牙耳机输入",
+"files": [
+"studio/microphone_settings.py"
+]
+},
+{
+"id": "s4124",
+"kind": "static",
+"zh": "麦克风设置保存失败",
+"files": [
+"studio/microphone_settings.py"
+]
+},
+{
+"id": "s4125",
+"kind": "static",
+"zh": "JSON 元数据超过 8 MiB 上限",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4126",
+"kind": "static",
+"zh": "JSON 含重复字段：",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4127",
+"kind": "static",
+"zh": "JSON 含非法数值：",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4128",
+"kind": "static",
+"zh": "JSON 必须是对象",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4129",
+"kind": "static",
+"zh": "JSON 数值必须有限",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4130",
+"kind": "static",
+"zh": "JSON 无效：",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4131",
+"kind": "static",
+"zh": "ONNX SHA256 与 manifest.json 校验不一致",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4132",
+"kind": "static",
+"zh": "manifest.json 与部署合同的 task 任务不一致",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4133",
+"kind": "static",
+"zh": "不支持加密的模型压缩包",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4134",
+"kind": "static",
+"zh": "个文件或目录条目）",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4135",
+"kind": "static",
+"zh": "仅支持 .onnx 文件，或 .zip、.tar.gz、.tgz 动作包",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4136",
+"kind": "static",
+"zh": "仅支持 .zip、.tar.gz 或 .tgz 模型压缩包",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4137",
+"kind": "static",
+"zh": "动作包超过 64 MiB 上限",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4138",
+"kind": "static",
+"zh": "动作包里有好几个 .onnx，又没有唯一一个叫 policy.onnx 的；请只留下要装的那个模型",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4139",
+"kind": "static",
+"zh": "动作包里没有 .onnx 模型文件",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4140",
+"kind": "static",
+"zh": "单个文件超过 128 MiB 上限",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4141",
+"kind": "static",
+"zh": "压缩包中有多个模型，请一次只导入一个模型目录",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4142",
+"kind": "static",
+"zh": "压缩包含不安全路径：",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4143",
+"kind": "static",
+"zh": "压缩包含不规范路径：",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4144",
+"kind": "static",
+"zh": "压缩包含重复路径：",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4145",
+"kind": "static",
+"zh": "压缩包含链接、稀疏文件或特殊设备文件",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4146",
+"kind": "static",
+"zh": "压缩包含链接或特殊设备文件",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4147",
+"kind": "static",
+"zh": "压缩包展开体积超过 256 MiB 上限",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4148",
+"kind": "static",
+"zh": "压缩包文件数量过多（最多",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4149",
+"kind": "static",
+"zh": "压缩包路径含控制字符",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4150",
+"kind": "static",
+"zh": "压缩包路径含空字符",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4151",
+"kind": "static",
+"zh": "导入目标必须是新目录或已存在的空目录",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4152",
+"kind": "static",
+"zh": "归档元数据过大，无法安全读取",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4153",
+"kind": "static",
+"zh": "归档实际单文件体积与声明不一致或超过上限",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4154",
+"kind": "static",
+"zh": "归档展开体积超过上限",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4155",
+"kind": "static",
+"zh": "归档文件不完整：",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4156",
+"kind": "static",
+"zh": "无法启动模型运行器预检：",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4157",
+"kind": "static",
+"zh": "无法读取或展开动作包：",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4158",
+"kind": "static",
+"zh": "无法读取或展开模型压缩包：",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4159",
+"kind": "static",
+"zh": "模型包包含不支持的文件：",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4160",
+"kind": "static",
+"zh": "模型包包含不支持的额外目录",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4161",
+"kind": "static",
+"zh": "模型包缺少 policy.onnx",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4162",
+"kind": "static",
+"zh": "模型包缺少：",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4163",
+"kind": "static",
+"zh": "模型单文件超过 128 MiB 上限",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4164",
+"kind": "static",
+"zh": "模型压缩包超过 64 MiB 上限",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4165",
+"kind": "static",
+"zh": "模型文件为空：",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4166",
+"kind": "static",
+"zh": "模型文件超过 128 MiB 上限",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4167",
+"kind": "static",
+"zh": "模型运行器未确认预检通过（valid 必须为 true）",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4168",
+"kind": "static",
+"zh": "模型运行器预检失败：",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4169",
+"kind": "static",
+"zh": "模型运行器预检超时，请检查模型大小和 ONNX Runtime",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4170",
+"kind": "static",
+"zh": "模型运行器预检返回了无效 JSON",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4171",
+"kind": "static",
+"zh": "的格式或模型 SHA256 校验不一致",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4172",
+"kind": "static",
+"zh": "运行器未返回原因",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4173",
+"kind": "static",
+"zh": "部署合同 HD1910 BAM 参数校验或固件 P 值无效",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4174",
+"kind": "static",
+"zh": "部署合同 ONNX 关节顺序与主程序不一致",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4175",
+"kind": "static",
+"zh": "部署合同关节 Home 缺失、重复或无效：",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4176",
+"kind": "static",
+"zh": "部署合同必须是适配 HD1910 的 v1 合同，包含归一化的 61 维观测和 14 维动作",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4177",
+"kind": "static",
+"zh": "部署合同缺少 actions.joint_pos 动作映射",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4178",
+"kind": "static",
+"zh": "部署合同缺少 model.joints 关节 Home",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4179",
+"kind": "static",
+"zh": "部署合同缺少 observations.terms 观测映射",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4180",
+"kind": "static",
+"zh": "部署合同缺少唯一的 HD1910 BAM 驱动参数",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4181",
+"kind": "static",
+"zh": "非法 JSON 数值：",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4182",
+"kind": "static",
+"zh": "；请仅打包模型及部署合同，移除训练日志等文件",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "p4183",
+"kind": "pattern",
+"zh": "{0} JSON 元数据超过 8 MiB 上限",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "p4184",
+"kind": "pattern",
+"zh": "{0} JSON 含重复字段：{1}",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "p4185",
+"kind": "pattern",
+"zh": "{0} JSON 含非法数值：{1}",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "p4186",
+"kind": "pattern",
+"zh": "{0} JSON 必须是对象",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "p4187",
+"kind": "pattern",
+"zh": "{0} JSON 数值必须有限",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "p4188",
+"kind": "pattern",
+"zh": "{0} JSON 无效：{1}",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "p4189",
+"kind": "pattern",
+"zh": "{0} 的格式或模型 SHA256 校验不一致",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "p4190",
+"kind": "pattern",
+"zh": "压缩包含不安全路径：{0}",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "p4191",
+"kind": "pattern",
+"zh": "压缩包含不规范路径：{0}",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "p4192",
+"kind": "pattern",
+"zh": "压缩包含重复路径：{0}",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "p4193",
+"kind": "pattern",
+"zh": "压缩包文件数量过多（最多 {0} 个文件或目录条目）",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "p4194",
+"kind": "pattern",
+"zh": "归档文件不完整：{0}",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "p4195",
+"kind": "pattern",
+"zh": "无法启动模型运行器预检：{0}",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "p4196",
+"kind": "pattern",
+"zh": "无法读取或展开动作包：{0}",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "p4197",
+"kind": "pattern",
+"zh": "无法读取或展开模型压缩包：{0}",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "p4198",
+"kind": "pattern",
+"zh": "模型包包含不支持的文件：{0}；请仅打包模型及部署合同，移除训练日志等文件",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "p4199",
+"kind": "pattern",
+"zh": "模型文件为空：{0}",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "p4200",
+"kind": "pattern",
+"zh": "模型运行器预检失败：{0}",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "p4201",
+"kind": "pattern",
+"zh": "部署合同关节 Home 缺失、重复或无效：{0}",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "p4202",
+"kind": "pattern",
+"zh": "非法 JSON 数值：{0}",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4203",
+"kind": "run",
+"zh": "上限",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4204",
+"kind": "run",
+"zh": "与",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4205",
+"kind": "run",
+"zh": "与部署合同的",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4206",
+"kind": "run",
+"zh": "仅支持",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4207",
+"kind": "run",
+"zh": "任务不一致",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4208",
+"kind": "run",
+"zh": "值无效",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4209",
+"kind": "run",
+"zh": "元数据超过",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4210",
+"kind": "run",
+"zh": "关节顺序与主程序不一致",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4211",
+"kind": "run",
+"zh": "动作包超过",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4212",
+"kind": "run",
+"zh": "动作包里有好几个",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4213",
+"kind": "run",
+"zh": "动作包里没有",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4214",
+"kind": "run",
+"zh": "动作映射",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4215",
+"kind": "run",
+"zh": "单个文件超过",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4216",
+"kind": "run",
+"zh": "压缩包展开体积超过",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4217",
+"kind": "run",
+"zh": "参数校验或固件",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4218",
+"kind": "run",
+"zh": "合同，包含归一化的",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4219",
+"kind": "run",
+"zh": "含重复字段：",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4220",
+"kind": "run",
+"zh": "含非法数值：",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4221",
+"kind": "run",
+"zh": "必须为",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4222",
+"kind": "run",
+"zh": "必须是对象",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4223",
+"kind": "run",
+"zh": "数值必须有限",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4224",
+"kind": "run",
+"zh": "数值：",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4225",
+"kind": "run",
+"zh": "文件，或",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4226",
+"kind": "run",
+"zh": "无效：",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4227",
+"kind": "run",
+"zh": "校验不一致",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4228",
+"kind": "run",
+"zh": "模型包缺少",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4229",
+"kind": "run",
+"zh": "模型单文件超过",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4230",
+"kind": "run",
+"zh": "模型压缩包",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4231",
+"kind": "run",
+"zh": "模型压缩包超过",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4232",
+"kind": "run",
+"zh": "模型文件",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4233",
+"kind": "run",
+"zh": "模型文件超过",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4234",
+"kind": "run",
+"zh": "模型运行器未确认预检通过（",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4235",
+"kind": "run",
+"zh": "模型运行器预检超时，请检查模型大小和",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4236",
+"kind": "run",
+"zh": "模型运行器预检返回了无效",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4237",
+"kind": "run",
+"zh": "的格式或模型",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4238",
+"kind": "run",
+"zh": "的；请只留下要装的那个模型",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4239",
+"kind": "run",
+"zh": "维动作",
+"files": [
+"studio/model_package.py",
+"studio/models.py"
+]
+},
+{
+"id": "r4240",
+"kind": "run",
+"zh": "维观测和",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4241",
+"kind": "run",
+"zh": "缺失、重复或无效：",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4242",
+"kind": "run",
+"zh": "观测映射",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4243",
+"kind": "run",
+"zh": "部署合同",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4244",
+"kind": "run",
+"zh": "部署合同关节",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4245",
+"kind": "run",
+"zh": "部署合同必须是适配",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4246",
+"kind": "run",
+"zh": "部署合同缺少",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4247",
+"kind": "run",
+"zh": "部署合同缺少唯一的",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4248",
+"kind": "run",
+"zh": "非法",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4249",
+"kind": "run",
+"zh": "驱动参数",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "r4250",
+"kind": "run",
+"zh": "，又没有唯一一个叫",
+"files": [
+"studio/model_package.py"
+]
+},
+{
+"id": "s4251",
+"kind": "static",
+"zh": "HOME 关节名称缺失或重复：",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4252",
+"kind": "static",
+"zh": "HOME 关节数量不完整",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4253",
+"kind": "static",
+"zh": "HOME 含无效角度",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4254",
+"kind": "static",
+"zh": "Studio 动作页",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4255",
+"kind": "static",
+"zh": "Studio 自动装上（随软件带的动作）",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4256",
+"kind": "static",
+"zh": "policy.skill 格式无效",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4257",
+"kind": "static",
+"zh": "「能否连着做」需要是开或关",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4258",
+"kind": "static",
+"zh": "」已放进动作库（还没装到鸭子上）",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4259",
+"kind": "static",
+"zh": "」已自动装上（动作名",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4260",
+"kind": "static",
+"zh": "」是主程序自己驱动的动作，换一个名字",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4261",
+"kind": "static",
+"zh": "」是出厂动作或主程序保留的名字，换一个",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4262",
+"kind": "static",
+"zh": "」没放进动作库：",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4263",
+"kind": "static",
+"zh": "」没装上：",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4264",
+"kind": "static",
+"zh": "」的动作，换一个名字",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4265",
+"kind": "static",
+"zh": "」的同一个模型，不自动装，需要的话在动作页手动「装上」",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4266",
+"kind": "static",
+"zh": "」读不出来，旧记录这次不补：",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4267",
+"kind": "static",
+"zh": "」还在动作库里：没登记的话，鸭子卸力停在运动模式时自动装上一次",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4268",
+"kind": "static",
+"zh": "」，请确认替换后再修改",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4269",
+"kind": "static",
+"zh": "不影响站和走；可以在动作页手动「装上」",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4270",
+"kind": "static",
+"zh": "不支持的模型管理操作",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4271",
+"kind": "static",
+"zh": "个动作，到上限了；先卸下几个再装",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4272",
+"kind": "static",
+"zh": "主程序上一次加载动作有错误，先处理它再装新动作：",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4273",
+"kind": "static",
+"zh": "主程序拒绝配置修改：",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4274",
+"kind": "static",
+"zh": "主程序模型加载有错误，无法确认旧配置引用，请先处理加载问题",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4275",
+"kind": "static",
+"zh": "主程序模型路径必须是绝对路径",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4276",
+"kind": "static",
+"zh": "主程序没有提供这个动作技能，不能只改模型槽后宣称选用成功",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4277",
+"kind": "static",
+"zh": "主程序还没加载这个动作",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4278",
+"kind": "static",
+"zh": "主程序还没加载这个动作，先在「更多动作」里装上并确认加载成功",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4279",
+"kind": "static",
+"zh": "主程序连接或回读失败，无法确认卸力状态",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4280",
+"kind": "static",
+"zh": "主程序连接或回读失败，暂时无法确认运行配置",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4281",
+"kind": "static",
+"zh": "主程序配置或加载的动作列表还没对上",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4282",
+"kind": "static",
+"zh": "主程序配置的动作表格式已改成 [[policy.skill]]（内容不变）",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4283",
+"kind": "static",
+"zh": "主程序配置里的动作表要先改成主程序认的格式，没改成（",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4284",
+"kind": "static",
+"zh": "低头捡东西",
+"files": [
+"studio/models.py",
+"studio/phone_bridge.py",
+"studio/tune.py"
+]
+},
+{
+"id": "s4285",
+"kind": "static",
+"zh": "关节顺序不同",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4286",
+"kind": "static",
+"zh": "内置默认模型不能删除",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4287",
+"kind": "static",
+"zh": "出厂动作「",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4288",
+"kind": "static",
+"zh": "出厂动作的自动装上记录没写进去：",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4289",
+"kind": "static",
+"zh": "出厂动作的记录读不出来，这次不放：",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4290",
+"kind": "static",
+"zh": "前滚翻",
+"files": [
+"studio/models.py",
+"studio/pad_combo.py",
+"studio/phone_bridge.py"
+]
+},
+{
+"id": "s4291",
+"kind": "static",
+"zh": "动作加载未确认：",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4292",
+"kind": "static",
+"zh": "动作名只能用小写英文字母、数字和下划线，最多 32 个字符",
+"files": [
+"studio/models.py",
+"web/models.js"
+]
+},
+{
+"id": "s4293",
+"kind": "static",
+"zh": "动作导入失败：",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4294",
+"kind": "static",
+"zh": "动作库里有",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4295",
+"kind": "static",
+"zh": "动作模型旁边出现了部署合同文件；为免主程序下次开机失败，请删除后重新导入",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4296",
+"kind": "static",
+"zh": "动作的模型文件已改变，SHA256 校验不通过，请重新导入",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4297",
+"kind": "static",
+"zh": "动作的模型文件缺失或不安全，请重新导入",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4298",
+"kind": "static",
+"zh": "动作目录不能是符号链接",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4299",
+"kind": "static",
+"zh": "动作装上失败：",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4300",
+"kind": "static",
+"zh": "动作记录无效",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4301",
+"kind": "static",
+"zh": "十字下",
+"files": [
+"studio/models.py",
+"studio/pad_drive.py",
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "s4302",
+"kind": "static",
+"zh": "卸下动作失败：",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4303",
+"kind": "static",
+"zh": "只支持 A、X、LB、RB 和十字下按键",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4304",
+"kind": "static",
+"zh": "右脚踢",
+"files": [
+"studio/models.py",
+"studio/pad_combo.py",
+"studio/tune.py"
+]
+},
+{
+"id": "s4305",
+"kind": "static",
+"zh": "坐下 / 站起",
+"files": [
+"studio/models.py",
+"studio/tune.py",
+"web/actions.js"
+]
+},
+{
+"id": "s4306",
+"kind": "static",
+"zh": "导入模型文件已改变，SHA256 校验不通过，请重新导入",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4307",
+"kind": "static",
+"zh": "尚未回读到动作已加载",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4308",
+"kind": "static",
+"zh": "尚未回读到模型已加载",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4309",
+"kind": "static",
+"zh": "左脚踢",
+"files": [
+"studio/models.py",
+"studio/pad_combo.py",
+"studio/tune.py"
+]
+},
+{
+"id": "s4310",
+"kind": "static",
+"zh": "已经装在鸭子上，先「卸下」再删除",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4311",
+"kind": "static",
+"zh": "库格式不匹配",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4312",
+"kind": "static",
+"zh": "当前模式未开启模型运行器，请切回运动模式并保持卸力",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4313",
+"kind": "static",
+"zh": "当前用于「",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4314",
+"kind": "static",
+"zh": "当前行走模型路径未知，无法保存回退来源",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4315",
+"kind": "static",
+"zh": "恢复默认未安装失败：",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4316",
+"kind": "static",
+"zh": "找不到这个模型，请刷新列表",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4317",
+"kind": "static",
+"zh": "技能模型或槽回读尚不一致",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4318",
+"kind": "static",
+"zh": "抖一抖",
+"files": [
+"studio/models.py",
+"web/pad.js"
+]
+},
+{
+"id": "s4319",
+"kind": "static",
+"zh": "按键修改失败：",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4320",
+"kind": "static",
+"zh": "按键原配置回读不完整，无法保存回退来源",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4321",
+"kind": "static",
+"zh": "按键配置写入后未能回读确认",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4322",
+"kind": "static",
+"zh": "改名前先把这个动作从手柄键上取下来：",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4323",
+"kind": "static",
+"zh": "文件为链接或超过大小上限",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4324",
+"kind": "static",
+"zh": "新动作",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4325",
+"kind": "static",
+"zh": "无法确认当前行走模型的控制合同",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4326",
+"kind": "static",
+"zh": "无法确认模型控制合同（HOME / 舵机 P / 关节顺序）：",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4327",
+"kind": "static",
+"zh": "无法识别这个模型的动作用途，暂不能安装",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4328",
+"kind": "static",
+"zh": "无法识别这个模型运行槽",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4329",
+"kind": "static",
+"zh": "无法读取主程序持久化配置，不能确认模型可删除：",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4330",
+"kind": "static",
+"zh": "无法读取或预检动作模型：",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4331",
+"kind": "static",
+"zh": "无法读取或预检模型文件及部署合同：",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4332",
+"kind": "static",
+"zh": "未确认接受",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4333",
+"kind": "static",
+"zh": "未确认有效",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4334",
+"kind": "static",
+"zh": "未返回结果",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4335",
+"kind": "static",
+"zh": "本机没有可信模型运行器，无法执行 ONNX 预检",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4336",
+"kind": "static",
+"zh": "本机没有可信模型运行器，无法预检模型",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4337",
+"kind": "static",
+"zh": "条「",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4338",
+"kind": "static",
+"zh": "槽路径或实际加载模型尚不一致",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4339",
+"kind": "static",
+"zh": "模型 HOME 站姿与开机控制合同不同；需重新部署并重启主程序",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4340",
+"kind": "static",
+"zh": "模型 policy.onnx 文件缺失或不安全，请重新导入",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4341",
+"kind": "static",
+"zh": "模型仍被运行槽、技能或持久化配置引用，请先切换或恢复默认",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4342",
+"kind": "static",
+"zh": "模型关节顺序与开机控制合同不一致，不能热切换",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4343",
+"kind": "static",
+"zh": "模型切换失败：",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4344",
+"kind": "static",
+"zh": "模型加载未确认：",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4345",
+"kind": "static",
+"zh": "模型名称必须是文字",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4346",
+"kind": "static",
+"zh": "模型名称需为 1–80 个可见字符",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4347",
+"kind": "static",
+"zh": "模型导入失败：",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4348",
+"kind": "static",
+"zh": "模型库无法读取：",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4349",
+"kind": "static",
+"zh": "模型库目录不能是符号链接",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4350",
+"kind": "static",
+"zh": "模型库默认记录损坏，已停止配置修改：",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4351",
+"kind": "static",
+"zh": "模型引用路径无法解析，不能确认可删除：",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4352",
+"kind": "static",
+"zh": "模型文件读取或保存失败：",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4353",
+"kind": "static",
+"zh": "模型目录路径不安全",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4354",
+"kind": "static",
+"zh": "模型目录身份无效",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4355",
+"kind": "static",
+"zh": "模型管理配置已确认",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4356",
+"kind": "static",
+"zh": "模型舵机 P 与开机控制合同不同；需重新部署并重启主程序",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4357",
+"kind": "static",
+"zh": "模型身份记录无效",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4358",
+"kind": "static",
+"zh": "模型运行器预检未通过：",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4359",
+"kind": "static",
+"zh": "模型配置路径无效",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4360",
+"kind": "static",
+"zh": "没有保存这个动作的内置默认模型，无法恢复",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4361",
+"kind": "static",
+"zh": "深蹲",
+"files": [
+"studio/models.py",
+"web/pad.js"
+]
+},
+{
+"id": "s4362",
+"kind": "static",
+"zh": "的每个数要在 −2 到 2 之间",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4363",
+"kind": "static",
+"zh": "的记录无法读取：",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4364",
+"kind": "static",
+"zh": "站立（独立）",
+"files": [
+"studio/models.py",
+"studio/tune.py"
+]
+},
+{
+"id": "s4365",
+"kind": "static",
+"zh": "缺少 policy 配置",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4366",
+"kind": "static",
+"zh": "缺少开机行走模型的 HOME / 舵机 P 合同，无法确认安全热切换",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4367",
+"kind": "static",
+"zh": "自动装出厂动作的时候出错",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4368",
+"kind": "static",
+"zh": "舵机 P 参数不完整",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4369",
+"kind": "static",
+"zh": "舵机 P 参数无效",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4370",
+"kind": "static",
+"zh": "行走和独立站立不是可绑定的单次技能",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4371",
+"kind": "static",
+"zh": "观测接口必须是已归一化的 61 维输入 / 14 维动作",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4372",
+"kind": "static",
+"zh": "记录格式不对",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4373",
+"kind": "static",
+"zh": "请先停止策略并卸力后再修改模型或按键",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4374",
+"kind": "static",
+"zh": "请先卸力，等待主程序确认已卸力后再修改模型或按键",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4375",
+"kind": "static",
+"zh": "走路 / 保持",
+"files": [
+"studio/models.py",
+"studio/tune.py",
+"web/models.js"
+]
+},
+{
+"id": "s4376",
+"kind": "static",
+"zh": "超出允许范围",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4377",
+"kind": "static",
+"zh": "软件正在更新",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4378",
+"kind": "static",
+"zh": "返回无效结果",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4379",
+"kind": "static",
+"zh": "这不是可以绑定的自定义动作",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4380",
+"kind": "static",
+"zh": "这个动作没有装在鸭子上",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4381",
+"kind": "static",
+"zh": "这个动作还没有可用的模型，请先选用模型",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4382",
+"kind": "static",
+"zh": "这个模型不是「更多动作」",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4383",
+"kind": "static",
+"zh": "这个模型不是「更多动作」，请用上面的「使用此模型」",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4384",
+"kind": "static",
+"zh": "这个模型的用途与所选运行槽不匹配",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4385",
+"kind": "static",
+"zh": "配置超过大小上限",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4386",
+"kind": "static",
+"zh": "随软件带的动作「",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4387",
+"kind": "static",
+"zh": "随软件带的动作还没自动装上，过一会儿再试：",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4388",
+"kind": "static",
+"zh": "需要 3 个数",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4389",
+"kind": "static",
+"zh": "需要 JSON 对象",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4390",
+"kind": "static",
+"zh": "需要是数字",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4391",
+"kind": "static",
+"zh": "鸭子上已经有一个叫「",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4392",
+"kind": "static",
+"zh": "鸭子上已经登记了",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4393",
+"kind": "static",
+"zh": "鸭子上的小助手不可用",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4394",
+"kind": "static",
+"zh": "默认 HOME 合同记录无效",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4395",
+"kind": "static",
+"zh": "默认 HOME 含无效角度",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4396",
+"kind": "static",
+"zh": "默认恢复路径无效或指向导入库",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4397",
+"kind": "static",
+"zh": "默认模型摘要无效",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4398",
+"kind": "static",
+"zh": "默认模型记录无效",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4399",
+"kind": "static",
+"zh": "默认舵机 P 记录无效",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4400",
+"kind": "static",
+"zh": "（默认未安装）",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4401",
+"kind": "static",
+"zh": "）；鸭子上的动作没动",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4402",
+"kind": "static",
+"zh": "；原按键配置回退也未确认：",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4403",
+"kind": "static",
+"zh": "；回退也未确认：",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4404",
+"kind": "static",
+"zh": "；已回退到原来的模型",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4405",
+"kind": "static",
+"zh": "；已回退原配置",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4406",
+"kind": "static",
+"zh": "；已恢复原按键配置",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4407",
+"kind": "static",
+"zh": "；已恢复原样",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4408",
+"kind": "static",
+"zh": "；已经撤回，鸭子上的动作跟原来一样",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4409",
+"kind": "static",
+"zh": "；恢复原样也没确认：",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4410",
+"kind": "static",
+"zh": "；撤回也没确认：",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4411",
+"kind": "static",
+"zh": "；旧配置回退也未确认：",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "p4412",
+"kind": "pattern",
+"zh": "{0} 当前用于「{1}」，请确认替换后再修改",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "p4413",
+"kind": "pattern",
+"zh": "{0} 的每个数要在 −2 到 2 之间",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "p4414",
+"kind": "pattern",
+"zh": "{0} 超出允许范围",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "p4415",
+"kind": "pattern",
+"zh": "{0} 需要 3 个数",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "p4416",
+"kind": "pattern",
+"zh": "{0} 需要是数字",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "p4417",
+"kind": "pattern",
+"zh": "「{0}」是主程序自己驱动的动作，换一个名字",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "p4418",
+"kind": "pattern",
+"zh": "「{0}」是出厂动作或主程序保留的名字，换一个",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "p4419",
+"kind": "pattern",
+"zh": "「{0}」没装上：{1}",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "p4420",
+"kind": "pattern",
+"zh": "主程序配置里的动作表要先改成主程序认的格式，没改成（{0}）；鸭子上的动作没动",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "p4421",
+"kind": "pattern",
+"zh": "出厂动作「{0}」已放进动作库（还没装到鸭子上）",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "p4422",
+"kind": "pattern",
+"zh": "出厂动作「{0}」没放进动作库：{1}",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "p4423",
+"kind": "pattern",
+"zh": "出厂动作「{0}」读不出来，旧记录这次不补：{1}",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "p4424",
+"kind": "pattern",
+"zh": "出厂动作「{0}」还在动作库里：没登记的话，鸭子卸力停在运动模式时自动装上一次",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "p4425",
+"kind": "pattern",
+"zh": "出厂动作的自动装上记录没写进去：{0}",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "p4426",
+"kind": "pattern",
+"zh": "出厂动作的记录读不出来，这次不放：{0}",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "p4427",
+"kind": "pattern",
+"zh": "动作导入失败：{0}",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "p4428",
+"kind": "pattern",
+"zh": "动作库里有 {0} 条「{1}」的同一个模型，不自动装，需要的话在动作页手动「装上」",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "p4429",
+"kind": "pattern",
+"zh": "动作装上失败：{0}；已经撤回，鸭子上的动作跟原来一样",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "p4430",
+"kind": "pattern",
+"zh": "动作装上失败：{0}；撤回也没确认：{1}",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "p4431",
+"kind": "pattern",
+"zh": "卸下动作失败：{0}；已恢复原样",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "p4432",
+"kind": "pattern",
+"zh": "卸下动作失败：{0}；恢复原样也没确认：{1}",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "p4433",
+"kind": "pattern",
+"zh": "恢复默认未安装失败：{0}；回退也未确认：{1}",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "p4434",
+"kind": "pattern",
+"zh": "恢复默认未安装失败：{0}；已回退原配置",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "p4435",
+"kind": "pattern",
+"zh": "按键修改失败：{0}；原按键配置回退也未确认：{1}",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "p4436",
+"kind": "pattern",
+"zh": "按键修改失败：{0}；已恢复原按键配置",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "p4437",
+"kind": "pattern",
+"zh": "无法确认模型控制合同（HOME / 舵机 P / 关节顺序）：{0}",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "p4438",
+"kind": "pattern",
+"zh": "无法读取主程序持久化配置，不能确认模型可删除：{0}",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "p4439",
+"kind": "pattern",
+"zh": "无法读取或预检动作模型：{0}",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "p4440",
+"kind": "pattern",
+"zh": "无法读取或预检模型文件及部署合同：{0}",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "p4441",
+"kind": "pattern",
+"zh": "模型 {0} 的记录无法读取：{1}",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "p4442",
+"kind": "pattern",
+"zh": "模型切换失败：{0}；已回退到原来的模型",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "p4443",
+"kind": "pattern",
+"zh": "模型切换失败：{0}；旧配置回退也未确认：{1}",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "p4444",
+"kind": "pattern",
+"zh": "模型导入失败：{0}",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "p4445",
+"kind": "pattern",
+"zh": "模型库无法读取：{0}",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "p4446",
+"kind": "pattern",
+"zh": "模型库默认记录损坏，已停止配置修改：{0}",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "p4447",
+"kind": "pattern",
+"zh": "模型引用路径无法解析，不能确认可删除：{0}",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "p4448",
+"kind": "pattern",
+"zh": "模型文件读取或保存失败：{0}",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "p4449",
+"kind": "pattern",
+"zh": "随软件带的动作「{0}」已自动装上（动作名 {1}）",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "p4450",
+"kind": "pattern",
+"zh": "鸭子上已经有一个叫「{0}」的动作，换一个名字",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "p4451",
+"kind": "pattern",
+"zh": "鸭子上已经登记了 {0} 个动作，到上限了；先卸下几个再装",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "r4452",
+"kind": "run",
+"zh": "与开机控制合同不同；需重新部署并重启主程序",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "r4453",
+"kind": "run",
+"zh": "个可见字符",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "r4454",
+"kind": "run",
+"zh": "个数",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "r4455",
+"kind": "run",
+"zh": "主程序配置的动作表格式已改成",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "r4456",
+"kind": "run",
+"zh": "关节名称缺失或重复：",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "r4457",
+"kind": "run",
+"zh": "关节数量不完整",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "r4458",
+"kind": "run",
+"zh": "关节顺序）：",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "r4459",
+"kind": "run",
+"zh": "动作名只能用小写英文字母、数字和下划线，最多",
+"files": [
+"studio/models.py",
+"web/models.js"
+]
+},
+{
+"id": "r4460",
+"kind": "run",
+"zh": "动作的模型文件已改变，",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "r4461",
+"kind": "run",
+"zh": "动作页",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "r4462",
+"kind": "run",
+"zh": "参数不完整",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "r4463",
+"kind": "run",
+"zh": "参数无效",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "r4464",
+"kind": "run",
+"zh": "合同记录无效",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "r4465",
+"kind": "run",
+"zh": "合同，无法确认安全热切换",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "r4466",
+"kind": "run",
+"zh": "含无效角度",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "r4467",
+"kind": "run",
+"zh": "和十字下按键",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "r4468",
+"kind": "run",
+"zh": "导入模型文件已改变，",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "r4469",
+"kind": "run",
+"zh": "文件缺失或不安全，请重新导入",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "r4470",
+"kind": "run",
+"zh": "无法确认模型控制合同（",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "r4471",
+"kind": "run",
+"zh": "本机没有可信模型运行器，无法执行",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "r4472",
+"kind": "run",
+"zh": "校验不通过，请重新导入",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "r4473",
+"kind": "run",
+"zh": "格式无效",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "r4474",
+"kind": "run",
+"zh": "模型名称需为",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "r4475",
+"kind": "run",
+"zh": "模型舵机",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "r4476",
+"kind": "run",
+"zh": "的每个数要在",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "r4477",
+"kind": "run",
+"zh": "站姿与开机控制合同不同；需重新部署并重启主程序",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "r4478",
+"kind": "run",
+"zh": "维输入",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "r4479",
+"kind": "run",
+"zh": "缺少",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "r4480",
+"kind": "run",
+"zh": "缺少开机行走模型的",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "r4481",
+"kind": "run",
+"zh": "自动装上（随软件带的动作）",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "r4482",
+"kind": "run",
+"zh": "观测接口必须是已归一化的",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "r4483",
+"kind": "run",
+"zh": "记录无效",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "r4484",
+"kind": "run",
+"zh": "配置",
+"files": [
+"studio/models.py",
+"web/audio-interaction.js",
+"web/communication-health.js"
+]
+},
+{
+"id": "r4485",
+"kind": "run",
+"zh": "需要",
+"files": [
+"studio/models.py",
+"web/settings-access.js"
+]
+},
+{
+"id": "r4486",
+"kind": "run",
+"zh": "预检",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "r4487",
+"kind": "run",
+"zh": "默认舵机",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "r4488",
+"kind": "run",
+"zh": "（内容不变）",
+"files": [
+"studio/models.py"
+]
+},
+{
+"id": "s4489",
+"kind": "static",
+"zh": "上次坐站尚无明确的新姿态回读，不能重试或反向切换",
+"files": [
+"studio/motion_posture.py"
+]
+},
+{
+"id": "s4490",
+"kind": "static",
+"zh": "不认识的坐站目标",
+"files": [
+"studio/motion_posture.py"
+]
+},
+{
+"id": "s4491",
+"kind": "static",
+"zh": "坐站尚未稳定或姿态不明确，不能切换",
+"files": [
+"studio/motion_posture.py"
+]
+},
+{
+"id": "s4492",
+"kind": "static",
+"zh": "坐站执行结果未知（",
+"files": [
+"studio/motion_posture.py"
+]
+},
+{
+"id": "s4493",
+"kind": "static",
+"zh": "坐站等待超过 15 秒：已取消后续动作，需新鲜完成回读或手动停下再开始走",
+"files": [
+"studio/motion_posture.py"
+]
+},
+{
+"id": "s4494",
+"kind": "static",
+"zh": "坐站策略阶段不明确，不能猜测或重试切换",
+"files": [
+"studio/motion_posture.py"
+]
+},
+{
+"id": "s4495",
+"kind": "static",
+"zh": "坐站缺少完整的实际 / 目标关节回读",
+"files": [
+"studio/motion_posture.py"
+]
+},
+{
+"id": "s4496",
+"kind": "static",
+"zh": "坐站需要新鲜的坐姿回读",
+"files": [
+"studio/motion_posture.py"
+]
+},
+{
+"id": "s4497",
+"kind": "static",
+"zh": "坐站需要新鲜的策略阶段和关节回读",
+"files": [
+"studio/motion_posture.py"
+]
+},
+{
+"id": "s4498",
+"kind": "static",
+"zh": "已在目标姿态，确认连续关节回读稳定",
+"files": [
+"studio/motion_posture.py"
+]
+},
+{
+"id": "s4499",
+"kind": "static",
+"zh": "当前坐站仍会完成：等新鲜回读确认后再操作",
+"files": [
+"studio/motion_posture.py"
+]
+},
+{
+"id": "s4500",
+"kind": "static",
+"zh": "正在坐下，等待关节稳定",
+"files": [
+"studio/motion_posture.py"
+]
+},
+{
+"id": "s4501",
+"kind": "static",
+"zh": "正在站起，等待策略恢复并站稳",
+"files": [
+"studio/motion_posture.py"
+]
+},
+{
+"id": "s4502",
+"kind": "static",
+"zh": "）：已取消后续动作，不会重试切换",
+"files": [
+"studio/motion_posture.py"
+]
+},
+{
+"id": "p4503",
+"kind": "pattern",
+"zh": "坐站执行结果未知（{0}）：已取消后续动作，不会重试切换",
+"files": [
+"studio/motion_posture.py"
+]
+},
+{
+"id": "r4504",
+"kind": "run",
+"zh": "坐站等待超过",
+"files": [
+"studio/motion_posture.py"
+]
+},
+{
+"id": "r4505",
+"kind": "run",
+"zh": "坐站缺少完整的实际",
+"files": [
+"studio/motion_posture.py"
+]
+},
+{
+"id": "r4506",
+"kind": "run",
+"zh": "目标关节回读",
+"files": [
+"studio/motion_posture.py"
+]
+},
+{
+"id": "r4507",
+"kind": "run",
+"zh": "秒：已取消后续动作，需新鲜完成回读或手动停下再开始走",
+"files": [
+"studio/motion_posture.py"
+]
+},
+{
+"id": "s4508",
+"kind": "static",
+"zh": "不认识的动作事件；模型技能尚无完成状态",
+"files": [
+"studio/motion_store.py"
+]
+},
+{
+"id": "s4509",
+"kind": "static",
+"zh": "不认识的声音事件",
+"files": [
+"studio/motion_store.py"
+]
+},
+{
+"id": "s4510",
+"kind": "static",
+"zh": "创建时间不对",
+"files": [
+"studio/motion_store.py"
+]
+},
+{
+"id": "s4511",
+"kind": "static",
+"zh": "动作事件字段不对",
+"files": [
+"studio/motion_store.py"
+]
+},
+{
+"id": "s4512",
+"kind": "static",
+"zh": "动作事件数量不对（最多 6,000 条）",
+"files": [
+"studio/motion_store.py"
+]
+},
+{
+"id": "s4513",
+"kind": "static",
+"zh": "动作事件时间逆序或超出时长",
+"files": [
+"studio/motion_store.py"
+]
+},
+{
+"id": "s4514",
+"kind": "static",
+"zh": "动作参数字段不对",
+"files": [
+"studio/motion_store.py"
+]
+},
+{
+"id": "s4515",
+"kind": "static",
+"zh": "动作参数要是对象",
+"files": [
+"studio/motion_store.py"
+]
+},
+{
+"id": "s4516",
+"kind": "static",
+"zh": "动作记录不能编码",
+"files": [
+"studio/motion_store.py"
+]
+},
+{
+"id": "s4517",
+"kind": "static",
+"zh": "动作记录删不掉：",
+"files": [
+"studio/motion_store.py"
+]
+},
+{
+"id": "s4518",
+"kind": "static",
+"zh": "动作记录存不进去：",
+"files": [
+"studio/motion_store.py"
+]
+},
+{
+"id": "s4519",
+"kind": "static",
+"zh": "动作记录版本或字段不对",
+"files": [
+"studio/motion_store.py"
+]
+},
+{
+"id": "s4520",
+"kind": "static",
+"zh": "动作记录编号不对",
+"files": [
+"studio/motion_store.py"
+]
+},
+{
+"id": "s4521",
+"kind": "static",
+"zh": "动作记录缺少模型和配置指纹",
+"files": [
+"studio/motion_store.py"
+]
+},
+{
+"id": "s4522",
+"kind": "static",
+"zh": "动作记录超过 1 MiB",
+"files": [
+"studio/motion_store.py"
+]
+},
+{
+"id": "s4523",
+"kind": "static",
+"zh": "动作记录里有越界或非有限数字",
+"files": [
+"studio/motion_store.py"
+]
+},
+{
+"id": "s4524",
+"kind": "static",
+"zh": "名称要有 1–32 个字符",
+"files": [
+"studio/motion_store.py"
+]
+},
+{
+"id": "s4525",
+"kind": "static",
+"zh": "坐站事件只能包含 sit / stand 目标",
+"files": [
+"studio/motion_store.py"
+]
+},
+{
+"id": "s4526",
+"kind": "static",
+"zh": "坐站事件需要 v2 动作记录",
+"files": [
+"studio/motion_store.py"
+]
+},
+{
+"id": "s4527",
+"kind": "static",
+"zh": "找不到这条动作记录",
+"files": [
+"studio/motion_store.py"
+]
+},
+{
+"id": "s4528",
+"kind": "static",
+"zh": "文件名和记录编号不符",
+"files": [
+"studio/motion_store.py"
+]
+},
+{
+"id": "s4529",
+"kind": "static",
+"zh": "文件名或大小不对",
+"files": [
+"studio/motion_store.py"
+]
+},
+{
+"id": "s4530",
+"kind": "static",
+"zh": "最多保存 20 条动作记录：先删一条",
+"files": [
+"studio/motion_store.py"
+]
+},
+{
+"id": "s4531",
+"kind": "static",
+"zh": "跳过损坏的网页动作记录",
+"files": [
+"studio/motion_store.py"
+]
+},
+{
+"id": "s4532",
+"kind": "static",
+"zh": "身体模式要明确写 active",
+"files": [
+"studio/motion_store.py"
+]
+},
+{
+"id": "p4533",
+"kind": "pattern",
+"zh": "动作记录删不掉：{0}",
+"files": [
+"studio/motion_store.py"
+]
+},
+{
+"id": "p4534",
+"kind": "pattern",
+"zh": "动作记录存不进去：{0}",
+"files": [
+"studio/motion_store.py"
+]
+},
+{
+"id": "r4535",
+"kind": "run",
+"zh": "动作事件数量不对（最多",
+"files": [
+"studio/motion_store.py"
+]
+},
+{
+"id": "r4536",
+"kind": "run",
+"zh": "动作记录",
+"files": [
+"studio/motion_store.py"
+]
+},
+{
+"id": "r4537",
+"kind": "run",
+"zh": "动作记录超过",
+"files": [
+"studio/motion_store.py"
+]
+},
+{
+"id": "r4538",
+"kind": "run",
+"zh": "名称要有",
+"files": [
+"studio/motion_store.py"
+]
+},
+{
+"id": "r4539",
+"kind": "run",
+"zh": "坐站事件只能包含",
+"files": [
+"studio/motion_store.py"
+]
+},
+{
+"id": "r4540",
+"kind": "run",
+"zh": "坐站事件需要",
+"files": [
+"studio/motion_store.py"
+]
+},
+{
+"id": "r4541",
+"kind": "run",
+"zh": "条动作记录：先删一条",
+"files": [
+"studio/motion_store.py"
+]
+},
+{
+"id": "r4542",
+"kind": "run",
+"zh": "条）",
+"files": [
+"studio/motion_store.py"
+]
+},
+{
+"id": "r4543",
+"kind": "run",
+"zh": "身体模式要明确写",
+"files": [
+"studio/motion_store.py"
+]
+},
+{
+"id": "s4544",
+"kind": "static",
+"zh": "Studio 关闭了",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4545",
+"kind": "static",
+"zh": "Studio 正在关闭",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4546",
+"kind": "static",
+"zh": "robotd 未配置",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4547",
+"kind": "static",
+"zh": "上个模型技能没有可验证的完成状态：先手动停下策略、再重新开始走，等新鲜回读确认准备好",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4548",
+"kind": "static",
+"zh": "不认识的动作录制操作：",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4549",
+"kind": "static",
+"zh": "主程序没有确认",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4550",
+"kind": "static",
+"zh": "会话已经结束或状态改变，不能继续",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4551",
+"kind": "static",
+"zh": "先在语音面板开启「听音乐」，等待服务连接",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4552",
+"kind": "static",
+"zh": "先松开动作和按住的键，等动作结束",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4553",
+"kind": "static",
+"zh": "先松开摇杆，站好后再开始",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4554",
+"kind": "static",
+"zh": "先让鸭子站稳并进入「准备好走」（策略在跑）",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4555",
+"kind": "static",
+"zh": "准备状态被改变，录制 / 回放已结束",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4556",
+"kind": "static",
+"zh": "动作会话已经改变，旧请求已丢弃",
+"files": [
+"studio/motion_studio.py",
+"studio/pad.py"
+]
+},
+{
+"id": "s4557",
+"kind": "static",
+"zh": "动作已保存",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4558",
+"kind": "static",
+"zh": "动作已删除",
+"files": [
+"studio/motion_studio.py",
+"web/actions.js"
+]
+},
+{
+"id": "s4559",
+"kind": "static",
+"zh": "动作录制 / 回放到达停止边界",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4560",
+"kind": "static",
+"zh": "动作指令没发出去：",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4561",
+"kind": "static",
+"zh": "名称已更新",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4562",
+"kind": "static",
+"zh": "回放坐下",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4563",
+"kind": "static",
+"zh": "回放完成",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4564",
+"kind": "static",
+"zh": "回放次数只能是 1、3 或 5",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4565",
+"kind": "static",
+"zh": "回放站起",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4566",
+"kind": "static",
+"zh": "坐站完成回读中断：",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4567",
+"kind": "static",
+"zh": "坐站需要实时策略启用和扭矩确认",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4568",
+"kind": "static",
+"zh": "多次循环需要最后录回站姿；请补录站起后再循环",
+"files": [
+"studio/motion_studio.py"
+]
+}
+]

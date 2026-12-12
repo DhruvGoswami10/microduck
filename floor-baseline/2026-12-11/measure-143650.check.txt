@@ -1,0 +1,17 @@
+measure-143650.jsonl: GOOD
+  seconds                595.7
+  frames                 18727
+  rate_hz                31.4
+  gaps                   0
+  max_gap_s              0.056
+  missed_ticks           18
+  missed_pct             0.06
+  policy_s               {'held': 530.9, 'homing': 1.9, 'walk': 63.6}
+  falls                  8
+  lean_first10s_deg      0.1
+  lean_by_policy_deg     {'held': -20.7, 'homing': -12.8, 'walk': -0.1}
+  odom_path_m            15.21
+  odom_yaw_change_deg    170.6
+  cpu_max_c              85.6
+  cpu_min_mhz            408
+  cpu_throttled_pct      18

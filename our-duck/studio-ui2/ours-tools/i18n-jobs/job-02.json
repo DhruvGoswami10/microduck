@@ -1,0 +1,6670 @@
+[
+{
+"id": "p1042",
+"kind": "pattern",
+"zh": "{0} 没应答（{1} ms 内没收到帧头）",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "p1043",
+"kind": "pattern",
+"zh": "← #{0} 状态0x{1} {2}",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "p1044",
+"kind": "pattern",
+"zh": "写 {0}",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "p1045",
+"kind": "pattern",
+"zh": "地址{0}",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "p1046",
+"kind": "pattern",
+"zh": "导出到地址 {0}：{1}",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "p1047",
+"kind": "pattern",
+"zh": "数据 {0}",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "p1048",
+"kind": "pattern",
+"zh": "等 id {0} 的应答，来的是 id {1}（ff ff {2}）",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "p1049",
+"kind": "pattern",
+"zh": "读 {0} 字节",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "r1050",
+"kind": "run",
+"zh": "内没收到帧头）",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "r1051",
+"kind": "run",
+"zh": "字节序",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "r1052",
+"kind": "run",
+"zh": "小端",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "r1053",
+"kind": "run",
+"zh": "应答断在",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "r1054",
+"kind": "run",
+"zh": "开环速度",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "r1055",
+"kind": "run",
+"zh": "当前温度",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "r1056",
+"kind": "run",
+"zh": "当前电压",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "r1057",
+"kind": "run",
+"zh": "当前电流",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "r1058",
+"kind": "run",
+"zh": "报警条件",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "r1059",
+"kind": "run",
+"zh": "无应答延时寄存器）",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "r1060",
+"kind": "run",
+"zh": "校验和不对（",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "r1061",
+"kind": "run",
+"zh": "的应答，来的是",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "r1062",
+"kind": "run",
+"zh": "等",
+"files": [
+"studio/bus/feetech.py",
+"studio/pad.py"
+]
+},
+{
+"id": "r1063",
+"kind": "run",
+"zh": "速度环",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "r1064",
+"kind": "run",
+"zh": "长度（收到",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "r1065",
+"kind": "run",
+"zh": "预留地址（",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s1066",
+"kind": "static",
+"zh": "robotctl 的回包看不懂",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1067",
+"kind": "static",
+"zh": "robotctl 超时了，已经停下",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1068",
+"kind": "static",
+"zh": "串口还被占着",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1069",
+"kind": "static",
+"zh": "主程序停不下来（KILL 也没停）",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1070",
+"kind": "static",
+"zh": "主程序停了，总线交给你了",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1071",
+"kind": "static",
+"zh": "主程序打不开舵机总线",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1072",
+"kind": "static",
+"zh": "主程序接手保持了（没卸力）",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1073",
+"kind": "static",
+"zh": "主程序更新保护标记存在，记录缺失",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1074",
+"kind": "static",
+"zh": "主程序更新记录读不回；先恢复主程序更新",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1075",
+"kind": "static",
+"zh": "主程序没停（策略在跑、正在回站姿，或者坐姿没放行）",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1076",
+"kind": "static",
+"zh": "主程序没认交接标记，照老规矩全卸了",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1077",
+"kind": "static",
+"zh": "主程序没起来，总线拿回来了（Studio 还保持着）",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1078",
+"kind": "static",
+"zh": "主程序现在不让写（鸭子可能在走 / 站着）",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1079",
+"kind": "static",
+"zh": "主程序现在的标定文件读不出来",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1080",
+"kind": "static",
+"zh": "主程序的标定模式不是镜像设的，不敢自动切",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1081",
+"kind": "static",
+"zh": "主程序起不来",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1082",
+"kind": "static",
+"zh": "主程序起来了",
+"files": [
+"studio/helper.py",
+"studio/app.py"
+]
+},
+{
+"id": "s1083",
+"kind": "static",
+"zh": "主程序进了运动模式，但标定读回来不一致",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1084",
+"kind": "static",
+"zh": "交接标记不对",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1085",
+"kind": "static",
+"zh": "交还被中止了（按了卸力）",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1086",
+"kind": "static",
+"zh": "交还起不来（systemd-run 失败）",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1087",
+"kind": "static",
+"zh": "会话文件内容不正确",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1088",
+"kind": "static",
+"zh": "会话文件或目录的属主 / 权限不安全",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1089",
+"kind": "static",
+"zh": "会话文件格式不正确",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1090",
+"kind": "static",
+"zh": "写出来的标定文件读回来对不上",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1091",
+"kind": "static",
+"zh": "写到一半出错，已经换回原来的文件",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1092",
+"kind": "static",
+"zh": "写进主程序了，主程序进了运动模式",
+"files": [
+"studio/helper.py",
+"studio/commit.py"
+]
+},
+{
+"id": "s1093",
+"kind": "static",
+"zh": "写进去了，但主程序没在 30 秒内进运动模式",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1094",
+"kind": "static",
+"zh": "写进去了，但主程序没起来：已经换回原来的文件",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1095",
+"kind": "static",
+"zh": "初次 IMU 校准会话读不回：",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1096",
+"kind": "static",
+"zh": "初次 IMU 校准切换没完成：",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1097",
+"kind": "static",
+"zh": "动词不认识",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1098",
+"kind": "static",
+"zh": "参数不对",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1099",
+"kind": "static",
+"zh": "备份原来的标定失败",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1100",
+"kind": "static",
+"zh": "小助手太旧，不会开 SSH：重装 deploy/install.sh（0.6.0 起才有）",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1101",
+"kind": "static",
+"zh": "小助手太旧，重装 deploy/install.sh",
+"files": [
+"studio/helper.py",
+"studio/net.py"
+]
+},
+{
+"id": "s1102",
+"kind": "static",
+"zh": "小助手正忙（另一个 WiFi 操作没做完）",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1103",
+"kind": "static",
+"zh": "小助手正忙（另一个操作没做完）",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1104",
+"kind": "static",
+"zh": "小助手正忙（另一个配对或忘掉没做完）",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1105",
+"kind": "static",
+"zh": "小助手正忙（板端脚本在跑，或者另一个总线操作没跑完）",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1106",
+"kind": "static",
+"zh": "小助手没能在独立单元里跑起来",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1107",
+"kind": "static",
+"zh": "小助手自己出错",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1108",
+"kind": "static",
+"zh": "忘掉了",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1109",
+"kind": "static",
+"zh": "总线没拿回来",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1110",
+"kind": "static",
+"zh": "更新记录格式不正确",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1111",
+"kind": "static",
+"zh": "更新记录的属主 / 权限不安全",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1112",
+"kind": "static",
+"zh": "更新记录超出大小限制",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1113",
+"kind": "static",
+"zh": "查不了现在的网络连接（nmcli 出错）",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1114",
+"kind": "static",
+"zh": "标定没通过主程序的检查",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1115",
+"kind": "static",
+"zh": "没忘掉",
+"files": [
+"studio/helper.py",
+"web/wifi.js"
+]
+},
+{
+"id": "s1116",
+"kind": "static",
+"zh": "没成",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1117",
+"kind": "static",
+"zh": "没有调舵机的会话（旗不在）",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1118",
+"kind": "static",
+"zh": "没权限（要用 root）",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1119",
+"kind": "static",
+"zh": "没装 robotd 的保护（drop-in），不肯停主程序",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1120",
+"kind": "static",
+"zh": "没配上（robotctl 说失败）",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1121",
+"kind": "static",
+"zh": "热点关了",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1122",
+"kind": "static",
+"zh": "热点开回来了",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1123",
+"kind": "static",
+"zh": "热点本来就开着",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1124",
+"kind": "static",
+"zh": "热点本来就没开",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1125",
+"kind": "static",
+"zh": "热点没关掉",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1126",
+"kind": "static",
+"zh": "热点没开起来",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1127",
+"kind": "static",
+"zh": "等了 180 秒小助手还没回最终结果",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1128",
+"kind": "static",
+"zh": "等超时了",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1129",
+"kind": "static",
+"zh": "舵机页还占着总线：先在舵机页点「交还主程序」",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1130",
+"kind": "static",
+"zh": "要写的内容没过校验",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1131",
+"kind": "static",
+"zh": "读不到现在的标定文件",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1132",
+"kind": "static",
+"zh": "这次的 15 颗跟主程序的标定文件对不上",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1133",
+"kind": "static",
+"zh": "配上了",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1134",
+"kind": "static",
+"zh": "重做初次 IMU 校准需要新版 root 小助手（0.7.0 起）和 sudoers：请更新 deploy/install.sh",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1135",
+"kind": "static",
+"zh": "预览好了（没写文件）",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1136",
+"kind": "static",
+"zh": "鸭子上找不到主程序的标定文件",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1137",
+"kind": "static",
+"zh": "鸭子上没有官方 robotctl（/usr/local/bin/robotctl）",
+"files": [
+"studio/helper.py",
+"studio/pad.py"
+]
+},
+{
+"id": "s1138",
+"kind": "static",
+"zh": "；会话可继续或取消",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "p1139",
+"kind": "pattern",
+"zh": "初次 IMU 校准会话读不回：{0}",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "p1140",
+"kind": "pattern",
+"zh": "初次 IMU 校准切换没完成：{0}；会话可继续或取消",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "r1141",
+"kind": "run",
+"zh": "主程序停不下来（",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "r1142",
+"kind": "run",
+"zh": "主程序没起来，总线拿回来了（",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "r1143",
+"kind": "run",
+"zh": "主程序现在不让写（鸭子可能在走",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "r1144",
+"kind": "run",
+"zh": "也没停）",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "r1145",
+"kind": "run",
+"zh": "交还起不来（",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "r1146",
+"kind": "run",
+"zh": "会话文件或目录的属主",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "r1147",
+"kind": "run",
+"zh": "写进去了，但主程序没在",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "r1148",
+"kind": "run",
+"zh": "出错）",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "r1149",
+"kind": "run",
+"zh": "初次",
+"files": [
+"studio/helper.py",
+"studio/imu.py"
+]
+},
+{
+"id": "r1150",
+"kind": "run",
+"zh": "失败）",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "r1151",
+"kind": "run",
+"zh": "小助手太旧，不会开",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "r1152",
+"kind": "run",
+"zh": "小助手太旧，重装",
+"files": [
+"studio/helper.py",
+"studio/net.py"
+]
+},
+{
+"id": "r1153",
+"kind": "run",
+"zh": "小助手正忙（另一个",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "r1154",
+"kind": "run",
+"zh": "小助手（",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "r1155",
+"kind": "run",
+"zh": "操作没做完）",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "r1156",
+"kind": "run",
+"zh": "更新记录的属主",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "r1157",
+"kind": "run",
+"zh": "权限不安全",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "r1158",
+"kind": "run",
+"zh": "查不了现在的网络连接（",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "r1159",
+"kind": "run",
+"zh": "校准会话读不回：",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "r1160",
+"kind": "run",
+"zh": "校准切换没完成：",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "r1161",
+"kind": "run",
+"zh": "校准需要新版",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "r1162",
+"kind": "run",
+"zh": "没权限（要用",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "r1163",
+"kind": "run",
+"zh": "没配上（",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "r1164",
+"kind": "run",
+"zh": "的保护（",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "r1165",
+"kind": "run",
+"zh": "的回包看不懂",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "r1166",
+"kind": "run",
+"zh": "秒内进运动模式",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "r1167",
+"kind": "run",
+"zh": "秒小助手还没回最终结果",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "r1168",
+"kind": "run",
+"zh": "站着）",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "r1169",
+"kind": "run",
+"zh": "等了",
+"files": [
+"studio/helper.py",
+"studio/commit.py",
+"studio/voice_components.py"
+]
+},
+{
+"id": "r1170",
+"kind": "run",
+"zh": "说失败）",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "r1171",
+"kind": "run",
+"zh": "起才有）",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "r1172",
+"kind": "run",
+"zh": "起）和",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "r1173",
+"kind": "run",
+"zh": "超时了，已经停下",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "r1174",
+"kind": "run",
+"zh": "还保持着）",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "r1175",
+"kind": "run",
+"zh": "这次的",
+"files": [
+"studio/helper.py",
+"studio/commit.py",
+"studio/imu.py"
+]
+},
+{
+"id": "r1176",
+"kind": "run",
+"zh": "重做初次",
+"files": [
+"studio/helper.py",
+"studio/imu.py"
+]
+},
+{
+"id": "r1177",
+"kind": "run",
+"zh": "颗跟主程序的标定文件对不上",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "r1178",
+"kind": "run",
+"zh": "鸭子上没有官方",
+"files": [
+"studio/helper.py",
+"studio/pad.py"
+]
+},
+{
+"id": "r1179",
+"kind": "run",
+"zh": "），不肯停主程序",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "r1180",
+"kind": "run",
+"zh": "：请更新",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "r1181",
+"kind": "run",
+"zh": "：重装",
+"files": [
+"studio/helper.py"
+]
+},
+{
+"id": "s1182",
+"kind": "static",
+"zh": ".verified 要是 true / false",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1183",
+"kind": "static",
+"zh": "15 颗的零位都记在 servo-centered.json 里了",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1184",
+"kind": "static",
+"zh": "15 颗都是 −1",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1185",
+"kind": "static",
+"zh": "IMU 总线板卡已改变，重校一次",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1186",
+"kind": "static",
+"zh": "IMU 总线板卡已改变：去 IMU 页重新标定",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1187",
+"kind": "static",
+"zh": "IMU 按默认装法写（",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1188",
+"kind": "static",
+"zh": "IMU 方向",
+"files": [
+"studio/commit.py",
+"studio/onboard.py"
+]
+},
+{
+"id": "s1189",
+"kind": "static",
+"zh": "IMU 方向是导入的（",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1190",
+"kind": "static",
+"zh": "IMU 方向有新校准还没写",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1191",
+"kind": "static",
+"zh": "IMU 方向要 verified",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1192",
+"kind": "static",
+"zh": "IMU 方向还没读到：等主程序报上来，或者去 IMU 页校一次",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1193",
+"kind": "static",
+"zh": "IMU 芯片换过了（现在用",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1194",
+"kind": "static",
+"zh": "IMU 芯片换过了，重校一次",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1195",
+"kind": "static",
+"zh": "IMU 页校过了（",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1196",
+"kind": "static",
+"zh": "Qinmo 只支持 Feetech",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1197",
+"kind": "static",
+"zh": "Studio 准备情况",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1198",
+"kind": "static",
+"zh": "Studio 出错：",
+"files": [
+"studio/commit.py",
+"studio/app.py",
+"studio/pad.py"
+]
+},
+{
+"id": "s1199",
+"kind": "static",
+"zh": "_rad 换成的读数",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1200",
+"kind": "static",
+"zh": "current_ma_per_count 要是有限数",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1201",
+"kind": "static",
+"zh": "fork 的默认装法",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1202",
+"kind": "static",
+"zh": "imu 要是一个对象",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1203",
+"kind": "static",
+"zh": "imu.source 只能是 bus / bno08x / lsm6dsv16x，现在是",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1204",
+"kind": "static",
+"zh": "imu_bus_profile 只能是 legacy 或 qinmo",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1205",
+"kind": "static",
+"zh": "imu_bus_protocol 只能是 feetech 或 dxl2",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1206",
+"kind": "static",
+"zh": "imu_bus_protocol 只能是 feetech 或 dxl2（由主程序验证后写入）",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1207",
+"kind": "static",
+"zh": "imu_mount_verified 要是 true / false",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1208",
+"kind": "static",
+"zh": "imu_mounts 里有不认识的来源：",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1209",
+"kind": "static",
+"zh": "joints 的每一行要是 {id: 整数, direction: 1 或 -1}",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1210",
+"kind": "static",
+"zh": "joints 要正好 15 个 {id, direction}",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1211",
+"kind": "static",
+"zh": "joints 里 id",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1212",
+"kind": "static",
+"zh": "motion_enabled = true 时 15 颗都要 calibrated 且有限位",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1213",
+"kind": "static",
+"zh": "motion_enabled = true 时正在用的",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1214",
+"kind": "static",
+"zh": "motion_enabled 要是 true / false",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1215",
+"kind": "static",
+"zh": "units_verified = true 时 current_ma_per_count 必须是正数",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1216",
+"kind": "static",
+"zh": "units_verified 要是 true / false",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1217",
+"kind": "static",
+"zh": "、读数已经不新了",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1218",
+"kind": "static",
+"zh": "。先看舵机电源和线",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1219",
+"kind": "static",
+"zh": "。照日志页的提示处理",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1220",
+"kind": "static",
+"zh": "上次写入没成",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1221",
+"kind": "static",
+"zh": "上次写入的结果",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1222",
+"kind": "static",
+"zh": "不在 0–4095（会跨过单圈边界）",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1223",
+"kind": "static",
+"zh": "不对：读不到 id",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1224",
+"kind": "static",
+"zh": "不是一个对象",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1225",
+"kind": "static",
+"zh": "不认识的 IMU 来源：",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1226",
+"kind": "static",
+"zh": "不认识的舵机标定写入方式",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1227",
+"kind": "static",
+"zh": "主程序在",
+"files": [
+"studio/commit.py",
+"studio/onboard.py",
+"studio/pad.py"
+]
+},
+{
+"id": "s1228",
+"kind": "static",
+"zh": "主程序在线",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1229",
+"kind": "static",
+"zh": "主程序模式",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1230",
+"kind": "static",
+"zh": "主程序正在写标定：请写完后再导入",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1231",
+"kind": "static",
+"zh": "主程序没在跑（或者还没连上）：等几秒；一直不好就去日志页看它为什么没起来",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1232",
+"kind": "static",
+"zh": "主程序现在没在用这份标定，下面是文件里的内容",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1233",
+"kind": "static",
+"zh": "主程序现在的标定文件不是 15 颗官方关节",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1234",
+"kind": "static",
+"zh": "主程序现在的标定文件不是一个对象",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1235",
+"kind": "static",
+"zh": "主程序现在的标定文件里",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1236",
+"kind": "static",
+"zh": "主程序现在的标定文件里有一行关节没有 name",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1237",
+"kind": "static",
+"zh": "主程序现在的标定文件里有不认识的关节：",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1238",
+"kind": "static",
+"zh": "主程序现在的标定文件里没有 joints",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1239",
+"kind": "static",
+"zh": "主程序的标定文件里",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1240",
+"kind": "static",
+"zh": "主程序还没报用的是哪颗 IMU",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1241",
+"kind": "static",
+"zh": "主程序还没报用的是哪颗 IMU：等几秒再试",
+"files": [
+"studio/commit.py",
+"studio/imu.py"
+]
+},
+{
+"id": "s1242",
+"kind": "static",
+"zh": "主程序里方向没确认、IMU 页也没校过",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1243",
+"kind": "static",
+"zh": "主程序里的 IMU 方向已经确认过（",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1244",
+"kind": "static",
+"zh": "你标了第 1 步已完成",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1245",
+"kind": "static",
+"zh": "你标了第 2 步已完成",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1246",
+"kind": "static",
+"zh": "你跳过了第 1 步",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1247",
+"kind": "static",
+"zh": "你跳过了第 2 步",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1248",
+"kind": "static",
+"zh": "写成功记录写不下来（不影响主程序里的标定）",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1249",
+"kind": "static",
+"zh": "写文件、切模式、重启主程序（最多 180 秒）",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1250",
+"kind": "static",
+"zh": "写进主程序时 Studio 出错",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1251",
+"kind": "static",
+"zh": "写进主程序没开始：",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1252",
+"kind": "static",
+"zh": "写进主程序没成：",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1253",
+"kind": "static",
+"zh": "写进主程序要在鸭子上做（装 deploy 里的小助手）",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1254",
+"kind": "static",
+"zh": "写进主程序（电脑演示，没有真的写）",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1255",
+"kind": "static",
+"zh": "准备写入",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1256",
+"kind": "static",
+"zh": "出现了两次",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1257",
+"kind": "static",
+"zh": "原来的文件没动；导出诊断包发出来",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1258",
+"kind": "static",
+"zh": "去 IMU 页",
+"files": [
+"studio/commit.py",
+"studio/onboard.py"
+]
+},
+{
+"id": "s1259",
+"kind": "static",
+"zh": "去核对方向",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1260",
+"kind": "static",
+"zh": "去看日志页",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1261",
+"kind": "static",
+"zh": "去舵机页",
+"files": [
+"studio/commit.py",
+"studio/onboard.py"
+]
+},
+{
+"id": "s1262",
+"kind": "static",
+"zh": "只写导入的 IMU 方向，保留全部舵机标定",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1263",
+"kind": "static",
+"zh": "四元数",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1264",
+"kind": "static",
+"zh": "四元数是零向量，没法归一化",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1265",
+"kind": "static",
+"zh": "复刻推荐装法，模块 x 朝下、z 朝前",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1266",
+"kind": "static",
+"zh": "官方装法",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1267",
+"kind": "static",
+"zh": "小助手没回要写的内容",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1268",
+"kind": "static",
+"zh": "小助手的结果会写进 /run/microduck-helper/last-result.json",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1269",
+"kind": "static",
+"zh": "已写入 IMU 方向，保留了全部舵机标定",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1270",
+"kind": "static",
+"zh": "已经在写了，等它跑完",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1271",
+"kind": "static",
+"zh": "总线 IMU 协议与安装方向标定不匹配：先去 IMU 页重新标定并验证",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1272",
+"kind": "static",
+"zh": "总线 IMU 协议与安装方向标定不匹配：去 IMU 页重新标定，并交给主程序验证",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1273",
+"kind": "static",
+"zh": "总线小板",
+"files": [
+"studio/commit.py",
+"web/imu.js"
+]
+},
+{
+"id": "s1274",
+"kind": "static",
+"zh": "总线小板（ID 200）",
+"files": [
+"studio/commit.py",
+"web/imu.js"
+]
+},
+{
+"id": "s1275",
+"kind": "static",
+"zh": "标定不是一个对象",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1276",
+"kind": "static",
+"zh": "标定模式，",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1277",
+"kind": "static",
+"zh": "标定模式，主程序一直报「启动中」（phase=",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1278",
+"kind": "static",
+"zh": "标定模式，主程序起来了，但读舵机出错",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1279",
+"kind": "static",
+"zh": "标定模式，主程序还在启动（phase=",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1280",
+"kind": "static",
+"zh": "标定模式，但 last_sample 里只有",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1281",
+"kind": "static",
+"zh": "标定模式：15 颗舵机都有新读数",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1282",
+"kind": "static",
+"zh": "标定模式：先在 IMU 页粗校一次，交给主程序验证",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1283",
+"kind": "static",
+"zh": "模式、",
+"files": [
+"studio/commit.py",
+"studio/onboard.py"
+]
+},
+{
+"id": "s1284",
+"kind": "static",
+"zh": "正在用的那颗",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1285",
+"kind": "static",
+"zh": "没包住官方 HOME",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1286",
+"kind": "static",
+"zh": "没在走、没站着，可以写",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1287",
+"kind": "static",
+"zh": "沿用主程序文件里每颗舵机的方向",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1288",
+"kind": "static",
+"zh": "电脑上不能写主程序",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1289",
+"kind": "static",
+"zh": "电脑演示：写好了（没有真的改文件）",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1290",
+"kind": "static",
+"zh": "电脑演示：没有真的写主程序",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1291",
+"kind": "static",
+"zh": "的 id 不是整数",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1292",
+"kind": "static",
+"zh": "的安装方向四元数不是单位长度（误差要 ≤ 1e-6，现在是",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1293",
+"kind": "static",
+"zh": "看日志里小助手的话",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1294",
+"kind": "static",
+"zh": "看日志里小助手附的主程序最后几行；原来的文件已经换回去了",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1295",
+"kind": "static",
+"zh": "秒了）：",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1296",
+"kind": "static",
+"zh": "第",
+"files": [
+"studio/commit.py",
+"studio/startup.py",
+"studio/battery.py"
+]
+},
+{
+"id": "s1297",
+"kind": "static",
+"zh": "等了 180 秒小助手还没回最终结果；它可能还在独立单元里跑。过一会儿看日志页或重新打开 Studio",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1298",
+"kind": "static",
+"zh": "舵机总线",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1299",
+"kind": "static",
+"zh": "舵机零位",
+"files": [
+"studio/commit.py",
+"studio/onboard.py"
+]
+},
+{
+"id": "s1300",
+"kind": "static",
+"zh": "舵机零位记录比上次成功写入新",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1301",
+"kind": "static",
+"zh": "舵机页",
+"files": [
+"studio/commit.py",
+"studio/app.py"
+]
+},
+{
+"id": "s1302",
+"kind": "static",
+"zh": "舵机页改过方向的会写进去：",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1303",
+"kind": "static",
+"zh": "舵机页正开着总线：先在舵机页点「交还主程序」",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1304",
+"kind": "static",
+"zh": "舵机页没开着总线",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1305",
+"kind": "static",
+"zh": "舵机页设的方向还没写进主程序：手柄站立、走路还在用旧方向",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1306",
+"kind": "static",
+"zh": "装得不一样的站起来会往一边倒：写完在 IMU 页站着校一次，再写一次主程序",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1307",
+"kind": "static",
+"zh": "装得不一样的，站起来会往一边倒——写完以后在 IMU 页站着校一次，再写一次主程序",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1308",
+"kind": "static",
+"zh": "要写成 +1 的有",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1309",
+"kind": "static",
+"zh": "要是 [w, x, y, z] 四个有限数",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1310",
+"kind": "static",
+"zh": "要正好 15 颗关节（官方顺序）",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1311",
+"kind": "static",
+"zh": "记下来的是",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1312",
+"kind": "static",
+"zh": "跟前面重复了",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1313",
+"kind": "static",
+"zh": "运动模式，",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1314",
+"kind": "static",
+"zh": "运动模式，但主程序还没进控制阶段（phase=",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1315",
+"kind": "static",
+"zh": "运动模式：总线已经打开",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1316",
+"kind": "static",
+"zh": "还有",
+"files": [
+"studio/commit.py",
+"web/app.js",
+"studio/app.py"
+]
+},
+{
+"id": "s1317",
+"kind": "static",
+"zh": "还没在 IMU 页校过安装方向",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1318",
+"kind": "static",
+"zh": "还没读到主程序的 15 颗标定：等几秒再试",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1319",
+"kind": "static",
+"zh": "这次的 15 颗（",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1320",
+"kind": "static",
+"zh": "连上主程序才判得出现在是什么模式",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1321",
+"kind": "static",
+"zh": "阶段",
+"files": [
+"studio/commit.py",
+"studio/onboard.py"
+]
+},
+{
+"id": "s1322",
+"kind": "static",
+"zh": "顶层有不认识的键：",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1323",
+"kind": "static",
+"zh": "颗没在一键中位校过：",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1324",
+"kind": "static",
+"zh": "颗舵机",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1325",
+"kind": "static",
+"zh": "颗要是",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1326",
+"kind": "static",
+"zh": "颗）不是一个对象",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1327",
+"kind": "static",
+"zh": "鸭子在标定模式站着（站姿使能）：先在 IMU 页点「失能」或者顶上「卸力」，扶好再写",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1328",
+"kind": "static",
+"zh": "鸭子在走 / 站着：先坐下或卸力再写",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1329",
+"kind": "static",
+"zh": "鸭子姿势",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1330",
+"kind": "static",
+"zh": "（15 颗必须按官方顺序）",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1331",
+"kind": "static",
+"zh": "（robotd 会拒绝整个文件）",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1332",
+"kind": "static",
+"zh": "（少了",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1333",
+"kind": "static",
+"zh": "（第",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1334",
+"kind": "static",
+"zh": "（舵机页没改过方向，沿用主程序文件里的）",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1335",
+"kind": "static",
+"zh": "（舵机页设过的用舵机页的，其余沿用主程序文件里的）",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1336",
+"kind": "static",
+"zh": "）对不上",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1337",
+"kind": "static",
+"zh": "）跟主程序文件里的（",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1338",
+"kind": "static",
+"zh": "），写的时候用这份",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1339",
+"kind": "static",
+"zh": "），写的时候用这份新方向",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1340",
+"kind": "static",
+"zh": "）：第 2 步标了已完成 / 跳过，",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1341",
+"kind": "static",
+"zh": "）：起来以后才有舵机读数，等几秒",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1342",
+"kind": "static",
+"zh": "）：重校一次",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1343",
+"kind": "static",
+"zh": "，但没法按默认装法写：",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1344",
+"kind": "static",
+"zh": "，已经",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1345",
+"kind": "static",
+"zh": "，现在是",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1346",
+"kind": "static",
+"zh": "：IMU 按默认装法写（",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1347",
+"kind": "static",
+"zh": "：calibrated 要是 true / false",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1348",
+"kind": "static",
+"zh": "：direction 只能是 1 或 -1，现在是",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1349",
+"kind": "static",
+"zh": "：id 要是小于 254 的整数、不能是 200（IMU 小板），现在是",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1350",
+"kind": "static",
+"zh": "：min_rad 要小于 max_rad（",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1351",
+"kind": "static",
+"zh": "：zero_raw 要是 0–4095，现在是",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1352",
+"kind": "static",
+"zh": "：先开舵机电源，等几秒",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1353",
+"kind": "static",
+"zh": "：标了 calibrated 就必须有限位",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1354",
+"kind": "static",
+"zh": "：核对一下方向对不对",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1355",
+"kind": "static",
+"zh": "：沿用主程序里每颗舵机原有的中位（方向照舵机页的写）",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1356",
+"kind": "static",
+"zh": "：限位",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1357",
+"kind": "static",
+"zh": "：限位要两个都有、都是有限数",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "s1358",
+"kind": "static",
+"zh": "；其余沿用主程序文件里的",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1359",
+"kind": "pattern",
+"zh": "IMU 按默认装法写（{0}：{1}）：第 2 步标了已完成 / 跳过，",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1360",
+"kind": "pattern",
+"zh": "IMU 方向是导入的（{0}），写的时候用这份",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1361",
+"kind": "pattern",
+"zh": "IMU 芯片换过了（现在用 {0}，",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1362",
+"kind": "pattern",
+"zh": "IMU 页校过了（{0}），写的时候用这份新方向",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1363",
+"kind": "pattern",
+"zh": "Studio 出错：{0}: {1}",
+"files": [
+"studio/commit.py",
+"studio/app.py",
+"studio/pad.py"
+]
+},
+{
+"id": "p1364",
+"kind": "pattern",
+"zh": "imu.source 只能是 bus / bno08x / lsm6dsv16x，现在是 {0}",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1365",
+"kind": "pattern",
+"zh": "imu_mounts 里有不认识的来源：{0}",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1366",
+"kind": "pattern",
+"zh": "imu_mounts.{0} 不是一个对象",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1367",
+"kind": "pattern",
+"zh": "imu_mounts.{0}.verified 要是 true / false",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1368",
+"kind": "pattern",
+"zh": "joints 里 id {0} 出现了两次",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1369",
+"kind": "pattern",
+"zh": "motion_enabled = true 时正在用的 {0} IMU 方向要 verified",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1370",
+"kind": "pattern",
+"zh": "{0} 的 id 不是整数",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1371",
+"kind": "pattern",
+"zh": "{0} 的安装方向四元数不是单位长度（误差要 ≤ 1e-6，现在是 {1}）",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1372",
+"kind": "pattern",
+"zh": "{0} 要是 [w, x, y, z] 四个有限数",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1373",
+"kind": "pattern",
+"zh": "{0}（第 {1} 颗）不是一个对象",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1374",
+"kind": "pattern",
+"zh": "{0}，但没法按默认装法写：{1}",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1375",
+"kind": "pattern",
+"zh": "{0}：IMU 按默认装法写（{1}：{2}）。",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1376",
+"kind": "pattern",
+"zh": "{0}：calibrated 要是 true / false",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1377",
+"kind": "pattern",
+"zh": "{0}：direction 只能是 1 或 -1，现在是 {1}",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1378",
+"kind": "pattern",
+"zh": "{0}：id {1} 跟前面重复了",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1379",
+"kind": "pattern",
+"zh": "{0}：id 要是小于 254 的整数、不能是 200（IMU 小板），现在是 {1}",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1380",
+"kind": "pattern",
+"zh": "{0}：min_rad 要小于 max_rad（{1} / {2}）",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1381",
+"kind": "pattern",
+"zh": "{0}：zero_raw 要是 0–4095，现在是 {1}",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1382",
+"kind": "pattern",
+"zh": "{0}：{1}_rad 换成的读数 {2} 不在 0–4095（会跨过单圈边界）",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1383",
+"kind": "pattern",
+"zh": "{0}：标了 calibrated 就必须有限位",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1384",
+"kind": "pattern",
+"zh": "{0}：限位 {1}–{2} 没包住官方 HOME {3}",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1385",
+"kind": "pattern",
+"zh": "{0}：限位要两个都有、都是有限数",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1386",
+"kind": "pattern",
+"zh": "不认识的 IMU 来源：{0}",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1387",
+"kind": "pattern",
+"zh": "主程序在 {0} 模式、{1} 阶段",
+"files": [
+"studio/commit.py",
+"studio/onboard.py"
+]
+},
+{
+"id": "p1388",
+"kind": "pattern",
+"zh": "主程序现在的标定文件里 {0} 出现了两次",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1389",
+"kind": "pattern",
+"zh": "主程序现在的标定文件里有不认识的关节：{0}",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1390",
+"kind": "pattern",
+"zh": "主程序的标定文件里 {0} 不对：读不到 id",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1391",
+"kind": "pattern",
+"zh": "主程序里的 IMU 方向已经确认过（{0}）",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1392",
+"kind": "pattern",
+"zh": "写进主程序没开始：{0}",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1393",
+"kind": "pattern",
+"zh": "写进主程序没成：{0}",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1394",
+"kind": "pattern",
+"zh": "标定模式，{0}（phase={1}）",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1395",
+"kind": "pattern",
+"zh": "标定模式，主程序一直报「启动中」（phase={0}，已经 {1} 秒了）：{2}",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1396",
+"kind": "pattern",
+"zh": "标定模式，主程序还在启动（phase={0}）：起来以后才有舵机读数，等几秒",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1397",
+"kind": "pattern",
+"zh": "标定模式，但 last_sample 里只有 {0} 颗舵机",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1398",
+"kind": "pattern",
+"zh": "第 {0} 颗要是 {1}，现在是 {2}（15 颗必须按官方顺序）",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1399",
+"kind": "pattern",
+"zh": "记下来的是 {0}）：重校一次",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1400",
+"kind": "pattern",
+"zh": "运动模式，{0}（phase={1}）",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1401",
+"kind": "pattern",
+"zh": "运动模式，但主程序还没进控制阶段（phase={0}）",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1402",
+"kind": "pattern",
+"zh": "还有 {0} 颗没在一键中位校过：{1}",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1403",
+"kind": "pattern",
+"zh": "这次的 15 颗（{0}）跟主程序文件里的（{1}）对不上",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1404",
+"kind": "pattern",
+"zh": "顶层有不认识的键：{0}（robotd 会拒绝整个文件）",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "p1405",
+"kind": "pattern",
+"zh": "（少了 {0}）",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1406",
+"kind": "run",
+"zh": "不对：读不到",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1407",
+"kind": "run",
+"zh": "不是整数",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1408",
+"kind": "run",
+"zh": "不认识的",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1409",
+"kind": "run",
+"zh": "且有限位",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1410",
+"kind": "run",
+"zh": "主程序现在的标定文件不是",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1411",
+"kind": "run",
+"zh": "主程序现在的标定文件里有一行关节没有",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1412",
+"kind": "run",
+"zh": "主程序现在的标定文件里没有",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1413",
+"kind": "run",
+"zh": "主程序还没报用的是哪颗",
+"files": [
+"studio/commit.py",
+"studio/imu.py"
+]
+},
+{
+"id": "r1414",
+"kind": "run",
+"zh": "主程序里方向没确认、",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1415",
+"kind": "run",
+"zh": "主程序里的",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1416",
+"kind": "run",
+"zh": "会拒绝整个文件）",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1417",
+"kind": "run",
+"zh": "你标了第",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1418",
+"kind": "run",
+"zh": "你跳过了第",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1419",
+"kind": "run",
+"zh": "写文件、切模式、重启主程序（最多",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1420",
+"kind": "run",
+"zh": "写进主程序时",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1421",
+"kind": "run",
+"zh": "写进主程序要在鸭子上做（装",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1422",
+"kind": "run",
+"zh": "准备情况",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1423",
+"kind": "run",
+"zh": "出错",
+"files": [
+"studio/commit.py",
+"studio/app.py",
+"studio/net.py"
+]
+},
+{
+"id": "r1424",
+"kind": "run",
+"zh": "协议与安装方向标定不匹配：先去",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1425",
+"kind": "run",
+"zh": "协议与安装方向标定不匹配：去",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1426",
+"kind": "run",
+"zh": "只写导入的",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1427",
+"kind": "run",
+"zh": "只支持",
+"files": [
+"studio/commit.py",
+"studio/models.py",
+"web/models.js"
+]
+},
+{
+"id": "r1428",
+"kind": "run",
+"zh": "四个有限数",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1429",
+"kind": "run",
+"zh": "复刻推荐装法，模块",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1430",
+"kind": "run",
+"zh": "小助手的结果会写进",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1431",
+"kind": "run",
+"zh": "小板），现在是",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1432",
+"kind": "run",
+"zh": "就必须有限位",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1433",
+"kind": "run",
+"zh": "已写入",
+"files": [
+"studio/commit.py",
+"web/tune.js"
+]
+},
+{
+"id": "r1434",
+"kind": "run",
+"zh": "必须是正数",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1435",
+"kind": "run",
+"zh": "总线小板（",
+"files": [
+"studio/commit.py",
+"web/imu.js"
+]
+},
+{
+"id": "r1436",
+"kind": "run",
+"zh": "总线板卡已改变，重校一次",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1437",
+"kind": "run",
+"zh": "总线板卡已改变：去",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1438",
+"kind": "run",
+"zh": "按默认装法写（",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1439",
+"kind": "run",
+"zh": "换成的读数",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1440",
+"kind": "run",
+"zh": "整数",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1441",
+"kind": "run",
+"zh": "方向已经确认过（",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1442",
+"kind": "run",
+"zh": "方向是导入的（",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1443",
+"kind": "run",
+"zh": "方向有新校准还没写",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1444",
+"kind": "run",
+"zh": "方向要",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1445",
+"kind": "run",
+"zh": "方向还没读到：等主程序报上来，或者去",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1446",
+"kind": "run",
+"zh": "方向，保留了全部舵机标定",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1447",
+"kind": "run",
+"zh": "方向，保留全部舵机标定",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1448",
+"kind": "run",
+"zh": "时正在用的",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1449",
+"kind": "run",
+"zh": "朝下、",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1450",
+"kind": "run",
+"zh": "朝前",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1451",
+"kind": "run",
+"zh": "标定模式，主程序一直报「启动中」（",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1452",
+"kind": "run",
+"zh": "标定模式，主程序还在启动（",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1453",
+"kind": "run",
+"zh": "标定模式，但",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1454",
+"kind": "run",
+"zh": "标定模式：",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1455",
+"kind": "run",
+"zh": "标定模式：先在",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1456",
+"kind": "run",
+"zh": "步已完成",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1457",
+"kind": "run",
+"zh": "步标了已完成",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1458",
+"kind": "run",
+"zh": "没包住官方",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1459",
+"kind": "run",
+"zh": "的安装方向四元数不是单位长度（误差要",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1460",
+"kind": "run",
+"zh": "的整数、不能是",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1461",
+"kind": "run",
+"zh": "的有",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1462",
+"kind": "run",
+"zh": "的每一行要是",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1463",
+"kind": "run",
+"zh": "的默认装法",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1464",
+"kind": "run",
+"zh": "秒小助手还没回最终结果；它可能还在独立单元里跑。过一会儿看日志页或重新打开",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1465",
+"kind": "run",
+"zh": "站着：先坐下或卸力再写",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1466",
+"kind": "run",
+"zh": "芯片换过了（现在用",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1467",
+"kind": "run",
+"zh": "芯片换过了，重校一次",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1468",
+"kind": "run",
+"zh": "装得不一样的站起来会往一边倒：写完在",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1469",
+"kind": "run",
+"zh": "装得不一样的，站起来会往一边倒——写完以后在",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1470",
+"kind": "run",
+"zh": "要写成",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1471",
+"kind": "run",
+"zh": "要小于",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1472",
+"kind": "run",
+"zh": "要是一个对象",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1473",
+"kind": "run",
+"zh": "要是小于",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1474",
+"kind": "run",
+"zh": "要是有限数",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1475",
+"kind": "run",
+"zh": "要正好",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1476",
+"kind": "run",
+"zh": "跳过，",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1477",
+"kind": "run",
+"zh": "运动模式，但主程序还没进控制阶段（",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1478",
+"kind": "run",
+"zh": "还没在",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1479",
+"kind": "run",
+"zh": "还没读到主程序的",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1480",
+"kind": "run",
+"zh": "里",
+"files": [
+"studio/commit.py",
+"studio/pad.py"
+]
+},
+{
+"id": "r1481",
+"kind": "run",
+"zh": "里了",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1482",
+"kind": "run",
+"zh": "里只有",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1483",
+"kind": "run",
+"zh": "里有不认识的来源：",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1484",
+"kind": "run",
+"zh": "里的小助手）",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1485",
+"kind": "run",
+"zh": "页",
+"files": [
+"studio/commit.py",
+"studio/onboard.py"
+]
+},
+{
+"id": "r1486",
+"kind": "run",
+"zh": "页也没校过",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1487",
+"kind": "run",
+"zh": "页校一次",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1488",
+"kind": "run",
+"zh": "页校过了（",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1489",
+"kind": "run",
+"zh": "页校过安装方向",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1490",
+"kind": "run",
+"zh": "页点「失能」或者顶上「卸力」，扶好再写",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1491",
+"kind": "run",
+"zh": "页站着校一次，再写一次主程序",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1492",
+"kind": "run",
+"zh": "页粗校一次，交给主程序验证",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1493",
+"kind": "run",
+"zh": "页重新标定",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1494",
+"kind": "run",
+"zh": "页重新标定并验证",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1495",
+"kind": "run",
+"zh": "页重新标定，并交给主程序验证",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1496",
+"kind": "run",
+"zh": "颗关节（官方顺序）",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1497",
+"kind": "run",
+"zh": "颗官方关节",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1498",
+"kind": "run",
+"zh": "颗必须按官方顺序）",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1499",
+"kind": "run",
+"zh": "颗标定：等几秒再试",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1500",
+"kind": "run",
+"zh": "颗的零位都记在",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1501",
+"kind": "run",
+"zh": "颗舵机都有新读数",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1502",
+"kind": "run",
+"zh": "颗都是",
+"files": [
+"studio/commit.py",
+"studio/onboard.py"
+]
+},
+{
+"id": "r1503",
+"kind": "run",
+"zh": "颗都要",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1504",
+"kind": "run",
+"zh": "鸭子在标定模式站着（站姿使能）：先在",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1505",
+"kind": "run",
+"zh": "鸭子在走",
+"files": [
+"studio/commit.py",
+"studio/pad.py"
+]
+},
+{
+"id": "r1506",
+"kind": "run",
+"zh": "（会跨过单圈边界）",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1507",
+"kind": "run",
+"zh": "（由主程序验证后写入）",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1508",
+"kind": "run",
+"zh": "）：第",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1509",
+"kind": "run",
+"zh": "：标了",
+"files": [
+"studio/commit.py"
+]
+},
+{
+"id": "r1510",
+"kind": "run",
+"zh": "：等几秒再试",
+"files": [
+"studio/commit.py",
+"studio/imu.py"
+]
+},
+{
+"id": "s1511",
+"kind": "static",
+"zh": "HOME 保持中断或反馈不再新鲜：扶稳后再验证",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1512",
+"kind": "static",
+"zh": "IMU 四元数读回无效",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1513",
+"kind": "static",
+"zh": "IMU 安装方向算出来了（还没写进主程序）",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1514",
+"kind": "static",
+"zh": "IMU 或关节读数不新鲜：等实时数据恢复再采数",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1515",
+"kind": "static",
+"zh": "IMU 方向已验证，但运动模式还没读回确认",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1516",
+"kind": "static",
+"zh": "IMU 方向核对过：跟主程序现在用的差",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1517",
+"kind": "static",
+"zh": "IMU 方向这次没算「核对过」：",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1518",
+"kind": "static",
+"zh": "IMU 校准没过：",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1519",
+"kind": "static",
+"zh": "IMU 核验或读回未确认",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1520",
+"kind": "static",
+"zh": "IMU 独立核验或标定读回未确认",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1521",
+"kind": "static",
+"zh": "IMU 类型只认自动识别现有板卡或 Qinmo",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1522",
+"kind": "static",
+"zh": "IMU 粗校采到「",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1523",
+"kind": "static",
+"zh": "IMU 粗校验证没通过：",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1524",
+"kind": "static",
+"zh": "IMU 粗校验证通过：主程序已把安装方向写进标定文件",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1525",
+"kind": "static",
+"zh": "IMU 验证后重做会话已改变：没有完成切回运动模式",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1526",
+"kind": "static",
+"zh": "IMU 验证期间上下文已改变：重新采数再验证",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1527",
+"kind": "static",
+"zh": "IMU 验证期间出现另一份重做会话：未完成",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1528",
+"kind": "static",
+"zh": "IMU 验证期间总线板卡已改变：重新采数再验证",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1529",
+"kind": "static",
+"zh": "IMU 验证连接已断开",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1530",
+"kind": "static",
+"zh": "°、站姿倾斜",
+"files": [
+"studio/imu.py",
+"web/imu.js",
+"studio/onboard.py"
+]
+},
+{
+"id": "s1531",
+"kind": "static",
+"zh": "°（要 <",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1532",
+"kind": "static",
+"zh": "°（要 ≤",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1533",
+"kind": "static",
+"zh": "°）：多半是腿的零位没校好、",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1534",
+"kind": "static",
+"zh": "°）：要写入新方向（写入要上鸭子再接）",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1535",
+"kind": "static",
+"zh": "。主程序什么都没存（Nothing saved）",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1536",
+"kind": "static",
+"zh": "」的方向，这只鸭子现在用的是「",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1537",
+"kind": "static",
+"zh": "」：不能导入",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1538",
+"kind": "static",
+"zh": "上一项采集或标定操作还没结束：等它完成再继续",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1539",
+"kind": "static",
+"zh": "不认识的校准方式：",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1540",
+"kind": "static",
+"zh": "个有效 IMU 读数（至少 15 个）：检查模块接线，或者重新接好再开机",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1541",
+"kind": "static",
+"zh": "个有效读数",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1542",
+"kind": "static",
+"zh": "个读数",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1543",
+"kind": "static",
+"zh": "个，最多",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1544",
+"kind": "static",
+"zh": "主程序 IMU 来源 / verified 没有准确读回",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1545",
+"kind": "static",
+"zh": "主程序不在标定模式：运动模式下用遥控卡的「站起来」",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1546",
+"kind": "static",
+"zh": "主程序使用的原 IMU 方向已改变：重新采静止和前倾",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1547",
+"kind": "static",
+"zh": "主程序存的方向还没确认过（verified 不是 true）：先粗校、写入，才谈得上核对",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1548",
+"kind": "static",
+"zh": "主程序尚不支持网页选择类型：请先由维护者更新主程序",
+"files": [
+"studio/imu.py",
+"web/imu.js"
+]
+},
+{
+"id": "s1549",
+"kind": "static",
+"zh": "主程序已经不在标定模式了",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1550",
+"kind": "static",
+"zh": "主程序已经在运动模式：站起来以后用站着校准",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1551",
+"kind": "static",
+"zh": "主程序已验证安装方向，但旧站姿校准结果没能清理：重新做站着校准后再写进主程序",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1552",
+"kind": "static",
+"zh": "主程序当前 IMU 来源没有准确读回",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1553",
+"kind": "static",
+"zh": "主程序当前 IMU 的原始标定字段读回不一致",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1554",
+"kind": "static",
+"zh": "主程序报告了不支持或不一致的 IMU 协议 / 类型：待确认，不能使用旧方向或继续标定",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1555",
+"kind": "static",
+"zh": "主程序报告了不支持的 IMU 类型：不能使用旧方向或继续标定，请由维护者检查主程序与配置",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1556",
+"kind": "static",
+"zh": "主程序未返回有效的独立直立 / 前倾核验结果：来源须一致、直立残差须在 0–5°、前倾须 ≥12°、朝前误差须 ≤20°。不能确认通过，请检查 API43 配套主程序后重新核验",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1557",
+"kind": "static",
+"zh": "主程序没在标定模式：等它回到标定模式再粗校",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1558",
+"kind": "static",
+"zh": "主程序没有 IMU 读数：检查模块接线，确认主程序在标定模式并且读数在更新",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1559",
+"kind": "static",
+"zh": "主程序没通过验证：",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1560",
+"kind": "static",
+"zh": "主程序版本太旧，标定模式还不会站：要更新主程序",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1561",
+"kind": "static",
+"zh": "主程序现在用的方向跟这次算的差",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1562",
+"kind": "static",
+"zh": "主程序读回的 IMU 四元数没有归一化",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1563",
+"kind": "static",
+"zh": "主程序读回的 IMU 方向与刚才验证的方向不一致",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1564",
+"kind": "static",
+"zh": "主程序验证回包后，标定没读回确认：",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1565",
+"kind": "static",
+"zh": "主程序验证没通过",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1566",
+"kind": "static",
+"zh": "主程序验证通过",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1567",
+"kind": "static",
+"zh": "主程序验证通过，安装方向已经写进标定文件",
+"files": [
+"studio/imu.py",
+"web/imu.js"
+]
+},
+{
+"id": "s1568",
+"kind": "static",
+"zh": "交给主程序验证",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1569",
+"kind": "static",
+"zh": "低头方向不对：模块装法可能反了，或者绕竖直轴转了约 90°。对照模块实际装法重做",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1570",
+"kind": "static",
+"zh": "保持 HOME 验证 IMU 方向",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1571",
+"kind": "static",
+"zh": "保持扶稳和失能，等待主程序切换",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1572",
+"kind": "static",
+"zh": "保持站姿验证 IMU 方向",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1573",
+"kind": "static",
+"zh": "先停下模型并保持 HOME：正在起身或策略接管时不能采数",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1574",
+"kind": "static",
+"zh": "先完成或取消当前安装方向标定会话",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1575",
+"kind": "static",
+"zh": "先扶稳并卸力，等主程序确认全部失能、临时增益已恢复",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1576",
+"kind": "static",
+"zh": "先扶稳并卸力，等待主程序处于可重连状态",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1577",
+"kind": "static",
+"zh": "先站姿使能并等 HOME 站稳，再验证和保存",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1578",
+"kind": "static",
+"zh": "出厂标定模式直接做粗校；只有运动模式需要进入重做会话",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1579",
+"kind": "static",
+"zh": "切换初次 IMU 校准",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1580",
+"kind": "static",
+"zh": "切换验证模式后 IMU 来源、板卡或原方向不一致：停止写入，重新采数",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1581",
+"kind": "static",
+"zh": "初次 IMU 校准会话已开着：继续或取消",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1582",
+"kind": "static",
+"zh": "初次 IMU 校准切换没完成",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1583",
+"kind": "static",
+"zh": "初次 IMU 校准正在切换：等这一步结束",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1584",
+"kind": "static",
+"zh": "初次 IMU 校准重做会话已经开着：继续或取消",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1585",
+"kind": "static",
+"zh": "双手扶稳鸭子，等站姿关节停稳或确认已卸力后再采数",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1586",
+"kind": "static",
+"zh": "只采到",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1587",
+"kind": "static",
+"zh": "安装方向已核验、保存并生效",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1588",
+"kind": "static",
+"zh": "安装方向正在验证：等当前操作结束，紧急时仍可卸力",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1589",
+"kind": "static",
+"zh": "安装方向验证未开始",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1590",
+"kind": "static",
+"zh": "实时读回的 IMU 来源、板卡、原方向或连接已改变：重新采静止和前倾",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1591",
+"kind": "static",
+"zh": "导入了 IMU 安装方向（还没写进主程序）",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1592",
+"kind": "static",
+"zh": "已恢复原类型和方向，保持标定模式；可重新选择并验证",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1593",
+"kind": "static",
+"zh": "已经写进标定文件，IMU 方向已确认",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1594",
+"kind": "static",
+"zh": "已采数据的安装方向或主程序连接已改变：重新采静止和前倾",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1595",
+"kind": "static",
+"zh": "已采结果保留；备份原方向并切换验证模式",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1596",
+"kind": "static",
+"zh": "当前 IMU 来源还没读回",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1597",
+"kind": "static",
+"zh": "当前不能在 HOME 原地采安装方向：先读取安装方向或进入初次标定模式",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1598",
+"kind": "static",
+"zh": "当前主程序不支持 ID200 独立直立 / 前倾核验：请安装 API43 配套主程序后重新验证。未发送验证或保存请求",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1599",
+"kind": "static",
+"zh": "当前使用 I²C IMU，无需选择总线板类型",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1600",
+"kind": "static",
+"zh": "当前总线 IMU 尚未连接，无法确认类型：不能使用旧方向或继续采数",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1601",
+"kind": "static",
+"zh": "往前低头",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1602",
+"kind": "static",
+"zh": "往后仰",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1603",
+"kind": "static",
+"zh": "总线 ID 200 的 IMU 由主程序启动时自动识别。I²C IMU 要在第一次开机前接好；之后才接的，要用 SSH 运行",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1604",
+"kind": "static",
+"zh": "摆正，别动",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1605",
+"kind": "static",
+"zh": "摆正，然后 20 秒内往前低头 15–30°",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1606",
+"kind": "static",
+"zh": "文件里是「",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1607",
+"kind": "static",
+"zh": "文件里没写清是哪种 IMU 的方向",
+"files": [
+"studio/imu.py",
+"web/imu.js"
+]
+},
+{
+"id": "s1608",
+"kind": "static",
+"zh": "文件里的方向不是单位四元数",
+"files": [
+"studio/imu.py",
+"web/imu.js"
+]
+},
+{
+"id": "s1609",
+"kind": "static",
+"zh": "文件里的方向不是四个数",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1610",
+"kind": "static",
+"zh": "新 IMU 方向已保存，旧的精校草稿未能清理",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1611",
+"kind": "static",
+"zh": "新的 IMU 方向已经记下了：去「上手清单」第 3 步点「写进主程序」",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1612",
+"kind": "static",
+"zh": "有关节转不到站姿（",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1613",
+"kind": "static",
+"zh": "标定模式正在切换，等当前操作完成",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1614",
+"kind": "static",
+"zh": "标定模式站姿使能没成：",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1615",
+"kind": "static",
+"zh": "标定模式站姿使能：站住了",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1616",
+"kind": "static",
+"zh": "核对原地 IMU 核验能力",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1617",
+"kind": "static",
+"zh": "核对独立 IMU 核验能力",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1618",
+"kind": "static",
+"zh": "核对验证前原方向",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1619",
+"kind": "static",
+"zh": "桌子不平或者静止时手碰着了",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1620",
+"kind": "static",
+"zh": "正在切换初次 IMU 校准模式",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1621",
+"kind": "static",
+"zh": "正在采数、验证或切换站姿：等当前操作完成再使能",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1622",
+"kind": "static",
+"zh": "没收到读数",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1623",
+"kind": "static",
+"zh": "没有可取消的初次 IMU 校准重做会话",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1624",
+"kind": "static",
+"zh": "没有摆正：双手托起鸭子，让主程序看到的倾角 ≤5°；如果怎么摆都超，安装方向可能不对",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1625",
+"kind": "static",
+"zh": "没有跟主程序的连接：等它起来再试",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1626",
+"kind": "static",
+"zh": "没站起来：",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1627",
+"kind": "static",
+"zh": "照页面上的提示重做那一步；还不行就导出诊断包",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1628",
+"kind": "static",
+"zh": "秒",
+"files": [
+"studio/imu.py",
+"web/imu.js",
+"web/app.js"
+]
+},
+{
+"id": "s1629",
+"kind": "static",
+"zh": "站姿使能",
+"files": [
+"studio/imu.py",
+"web/imu.js"
+]
+},
+{
+"id": "s1630",
+"kind": "static",
+"zh": "站姿使能或标定模式切换尚未结束：等当前操作完成",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1631",
+"kind": "static",
+"zh": "站姿使能或标定模式切换尚未结束：等站稳后再采数",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1632",
+"kind": "static",
+"zh": "站姿倾斜",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1633",
+"kind": "static",
+"zh": "站起来的途中被卸力打断了",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1634",
+"kind": "static",
+"zh": "等关节停稳后再采数，也可扶稳并卸力后采数",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1635",
+"kind": "static",
+"zh": "算安装方向",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1636",
+"kind": "static",
+"zh": "粗校请用页面上的「粗校」三步按钮：采静止、采前倾、交给主程序验证",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1637",
+"kind": "static",
+"zh": "粗校读数",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1638",
+"kind": "static",
+"zh": "粗校采数",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1639",
+"kind": "static",
+"zh": "粗校采数只认 still / fwd / back",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1640",
+"kind": "static",
+"zh": "粗校采数期间 IMU 上下文已改变：重新采数",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1641",
+"kind": "static",
+"zh": "粗校采数期间 IMU 来源 / 总线板卡 / 模式 / 会话改变：重新采数",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1642",
+"kind": "static",
+"zh": "粗校采数没完成",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1643",
+"kind": "static",
+"zh": "舵机页占着总线：先交还主程序",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1644",
+"kind": "static",
+"zh": "要先对照模块实际装法勾选确认，再交给主程序验证",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1645",
+"kind": "static",
+"zh": "要先确认扶稳鸭子、已卸力，再重做或取消初次 IMU 校准",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1646",
+"kind": "static",
+"zh": "要在主程序运动模式的控制阶段重做；出厂标定模式直接做粗校",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1647",
+"kind": "static",
+"zh": "记「IMU 核对过」时出错",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1648",
+"kind": "static",
+"zh": "请恢复 HOME 站姿并保持模型停止，再验证并保存这次精校结果",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1649",
+"kind": "static",
+"zh": "读数太多（",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1650",
+"kind": "static",
+"zh": "超时没看到往前低头：摆正以后要在 20 秒内往前低头 15–30° 并停住",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1651",
+"kind": "static",
+"zh": "这份方向不是刚刚标定算出来的：重新采数并确认后再验证",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1652",
+"kind": "static",
+"zh": "这份方向不是刚刚粗校算出来的：重新算一次再验证",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1653",
+"kind": "static",
+"zh": "这只鸭子没开「写进主程序」的后端，算不出 15 颗的方向",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1654",
+"kind": "static",
+"zh": "这是 Studio 的问题；校准结果照常能看",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1655",
+"kind": "static",
+"zh": "这次没算出差多少度",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1656",
+"kind": "static",
+"zh": "这次的 IMU 方向没记下来",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1657",
+"kind": "static",
+"zh": "进入安装方向验证",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1658",
+"kind": "static",
+"zh": "连接中断，未收到验证结果：重新连接后检查当前保存的方向",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1659",
+"kind": "static",
+"zh": "采好了",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1660",
+"kind": "static",
+"zh": "采数后 IMU 来源 / 总线板卡 / 模式 / 会话已改变：重新采数再算",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1661",
+"kind": "static",
+"zh": "采数已中止：重新采数或取消重做",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1662",
+"kind": "static",
+"zh": "采数时间要在 0.5–8 秒之间",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1663",
+"kind": "static",
+"zh": "采数期间原 IMU 方向已改变：重新采集站着校准",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1664",
+"kind": "static",
+"zh": "采数期间安装方向或主程序连接已改变：重新采静止",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1665",
+"kind": "static",
+"zh": "重做会话里的 IMU 来源已改变：先取消，重新开始",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1666",
+"kind": "static",
+"zh": "重做初次 IMU 校准期间用静止 / 前倾粗校，可卸力托住或站姿使能后等站稳",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1667",
+"kind": "static",
+"zh": "重做初次 IMU 校准的模式切换未完成：先取消或恢复会话",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1668",
+"kind": "static",
+"zh": "重做初次 IMU 校准要安装新版 root 小助手和 sudoers（deploy/install.sh）",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1669",
+"kind": "static",
+"zh": "重新标定正在进行：先取消重新标定，再导入",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1670",
+"kind": "static",
+"zh": "重标采数可以保持站姿；交给主程序验证前，请扶稳并先点「失能（卸力）」。已采集结果会保留",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1671",
+"kind": "static",
+"zh": "重校的时候还会再记一次；一直不行就导出诊断包",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1672",
+"kind": "static",
+"zh": "重读标定状态",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1673",
+"kind": "static",
+"zh": "重连后检查当前保存的方向",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1674",
+"kind": "static",
+"zh": "静止和前倾可以保持 HOME 采集；验证写入前先扶稳并卸力，已采结果会保留",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1675",
+"kind": "static",
+"zh": "验证 IMU 方向",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1676",
+"kind": "static",
+"zh": "验证写入需要新版 root 小助手和 sudoers",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1677",
+"kind": "static",
+"zh": "验证模式已进入，等待网页重新连上主程序后再继续",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1678",
+"kind": "static",
+"zh": "验证被卸力打断了：扶好鸭子，重新做一次",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1679",
+"kind": "static",
+"zh": "（要补做：",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1680",
+"kind": "static",
+"zh": "）：多半是方向反了或者被卡住，已经卸力。去舵机页核对方向",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1681",
+"kind": "static",
+"zh": "，保持当前站姿",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "p1682",
+"kind": "pattern",
+"zh": "IMU 方向核对过：跟主程序现在用的差 {0}°、站姿倾斜 {1}°",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "p1683",
+"kind": "pattern",
+"zh": "IMU 方向这次没算「核对过」：{0}",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "p1684",
+"kind": "pattern",
+"zh": "IMU 校准没过：{0}（要补做：{1}）",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "p1685",
+"kind": "pattern",
+"zh": "IMU 粗校采到「{0}」{1} 个读数",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "p1686",
+"kind": "pattern",
+"zh": "IMU 粗校验证没通过：{0}",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "p1687",
+"kind": "pattern",
+"zh": "{0}采好了",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "p1688",
+"kind": "pattern",
+"zh": "{0}：{1} 秒",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "p1689",
+"kind": "pattern",
+"zh": "不认识的校准方式：{0}",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "p1690",
+"kind": "pattern",
+"zh": "主程序没通过验证：{0}",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "p1691",
+"kind": "pattern",
+"zh": "主程序现在用的方向跟这次算的差 {0}°（要 < {1}°）：要写入新方向（写入要上鸭子再接）",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "p1692",
+"kind": "pattern",
+"zh": "主程序验证回包后，标定没读回确认：{0}",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "p1693",
+"kind": "pattern",
+"zh": "只采到 {0} 个有效 IMU 读数（至少 15 个）：检查模块接线，或者重新接好再开机",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "p1694",
+"kind": "pattern",
+"zh": "只采到 {0} 个有效读数",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "p1695",
+"kind": "pattern",
+"zh": "文件里是「{0}」的方向，这只鸭子现在用的是「{1}」：不能导入",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "p1696",
+"kind": "pattern",
+"zh": "有关节转不到站姿（{0}）：多半是方向反了或者被卡住，已经卸力。去舵机页核对方向",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "p1697",
+"kind": "pattern",
+"zh": "标定模式站姿使能没成：{0}",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "p1698",
+"kind": "pattern",
+"zh": "没站起来：{0}",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "p1699",
+"kind": "pattern",
+"zh": "站姿倾斜 {0}°（要 ≤ {1}°）：多半是腿的零位没校好、",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "p1700",
+"kind": "pattern",
+"zh": "读数太多（{0} 个，最多 {1}）",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1701",
+"kind": "run",
+"zh": "、前倾须",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1702",
+"kind": "run",
+"zh": "、朝前误差须",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1703",
+"kind": "run",
+"zh": "、站姿倾斜",
+"files": [
+"studio/imu.py",
+"web/imu.js",
+"studio/onboard.py"
+]
+},
+{
+"id": "r1704",
+"kind": "run",
+"zh": "。不能确认通过，请检查",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1705",
+"kind": "run",
+"zh": "。主程序什么都没存（",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1706",
+"kind": "run",
+"zh": "。对照模块实际装法重做",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1707",
+"kind": "run",
+"zh": "上下文已改变：重新采数",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1708",
+"kind": "run",
+"zh": "个有效",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1709",
+"kind": "run",
+"zh": "个）：检查模块接线，或者重新接好再开机",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1710",
+"kind": "run",
+"zh": "主程序使用的原",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1711",
+"kind": "run",
+"zh": "主程序存的方向还没确认过（",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1712",
+"kind": "run",
+"zh": "主程序当前",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1713",
+"kind": "run",
+"zh": "主程序报告了不支持或不一致的",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1714",
+"kind": "run",
+"zh": "主程序报告了不支持的",
+"files": [
+"studio/imu.py",
+"web/imu.js"
+]
+},
+{
+"id": "r1715",
+"kind": "run",
+"zh": "主程序未返回有效的独立直立",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1716",
+"kind": "run",
+"zh": "主程序没有",
+"files": [
+"studio/imu.py",
+"studio/robotd.py"
+]
+},
+{
+"id": "r1717",
+"kind": "run",
+"zh": "主程序读回的",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1718",
+"kind": "run",
+"zh": "会话已改变：重新采数再算",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1719",
+"kind": "run",
+"zh": "会话改变：重新采数",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1720",
+"kind": "run",
+"zh": "低头方向不对：模块装法可能反了，或者绕竖直轴转了约",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1721",
+"kind": "run",
+"zh": "保持中断或反馈不再新鲜：扶稳后再验证",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1722",
+"kind": "run",
+"zh": "保持站姿验证",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1723",
+"kind": "run",
+"zh": "先停下模型并保持",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1724",
+"kind": "run",
+"zh": "先站姿使能并等",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1725",
+"kind": "run",
+"zh": "切换初次",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1726",
+"kind": "run",
+"zh": "切换验证模式后",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1727",
+"kind": "run",
+"zh": "前倾核验结果：来源须一致、直立残差须在",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1728",
+"kind": "run",
+"zh": "前倾核验：请安装",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1729",
+"kind": "run",
+"zh": "前倾粗校，可卸力托住或站姿使能后等站稳",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1730",
+"kind": "run",
+"zh": "原地采安装方向：先读取安装方向或进入初次标定模式",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1731",
+"kind": "run",
+"zh": "四元数没有归一化",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1732",
+"kind": "run",
+"zh": "四元数读回无效",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1733",
+"kind": "run",
+"zh": "安装方向算出来了（还没写进主程序）",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1734",
+"kind": "run",
+"zh": "安装方向（还没写进主程序）",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1735",
+"kind": "run",
+"zh": "实时读回的",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1736",
+"kind": "run",
+"zh": "导入了",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1737",
+"kind": "run",
+"zh": "小助手和",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1738",
+"kind": "run",
+"zh": "尚未连接，无法确认类型：不能使用旧方向或继续采数",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1739",
+"kind": "run",
+"zh": "已经写进标定文件，",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1740",
+"kind": "run",
+"zh": "并停住",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1741",
+"kind": "run",
+"zh": "当前",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1742",
+"kind": "run",
+"zh": "当前不能在",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1743",
+"kind": "run",
+"zh": "当前使用",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1744",
+"kind": "run",
+"zh": "当前总线",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1745",
+"kind": "run",
+"zh": "总线板卡",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1746",
+"kind": "run",
+"zh": "或关节读数不新鲜：等实时数据恢复再采数",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1747",
+"kind": "run",
+"zh": "摆正，然后",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1748",
+"kind": "run",
+"zh": "文件里没写清是哪种",
+"files": [
+"studio/imu.py",
+"web/imu.js"
+]
+},
+{
+"id": "r1749",
+"kind": "run",
+"zh": "新的",
+"files": [
+"studio/imu.py",
+"web/settings-access.js"
+]
+},
+{
+"id": "r1750",
+"kind": "run",
+"zh": "方向与刚才验证的方向不一致",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1751",
+"kind": "run",
+"zh": "方向已保存，旧的精校草稿未能清理",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1752",
+"kind": "run",
+"zh": "方向已改变：重新采集站着校准",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1753",
+"kind": "run",
+"zh": "方向已改变：重新采静止和前倾",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1754",
+"kind": "run",
+"zh": "方向已经记下了：去「上手清单」第",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1755",
+"kind": "run",
+"zh": "方向已验证，但运动模式还没读回确认",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1756",
+"kind": "run",
+"zh": "方向核对过：跟主程序现在用的差",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1757",
+"kind": "run",
+"zh": "方向没记下来",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1758",
+"kind": "run",
+"zh": "方向这次没算「核对过」：",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1759",
+"kind": "run",
+"zh": "来源",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1760",
+"kind": "run",
+"zh": "来源、板卡、原方向或连接已改变：重新采静止和前倾",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1761",
+"kind": "run",
+"zh": "来源、板卡或原方向不一致：停止写入，重新采数",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1762",
+"kind": "run",
+"zh": "来源已改变：先取消，重新开始",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1763",
+"kind": "run",
+"zh": "来源没有准确读回",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1764",
+"kind": "run",
+"zh": "来源还没读回",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1765",
+"kind": "run",
+"zh": "校准会话已开着：继续或取消",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1766",
+"kind": "run",
+"zh": "校准切换没完成",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1767",
+"kind": "run",
+"zh": "校准期间用静止",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1768",
+"kind": "run",
+"zh": "校准模式",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1769",
+"kind": "run",
+"zh": "校准正在切换：等这一步结束",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1770",
+"kind": "run",
+"zh": "校准没过：",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1771",
+"kind": "run",
+"zh": "校准的模式切换未完成：先取消或恢复会话",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1772",
+"kind": "run",
+"zh": "校准要安装新版",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1773",
+"kind": "run",
+"zh": "校准重做会话",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1774",
+"kind": "run",
+"zh": "校准重做会话已经开着：继续或取消",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1775",
+"kind": "run",
+"zh": "核对原地",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1776",
+"kind": "run",
+"zh": "核对独立",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1777",
+"kind": "run",
+"zh": "核对过」时出错",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1778",
+"kind": "run",
+"zh": "核验或读回未确认",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1779",
+"kind": "run",
+"zh": "核验能力",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1780",
+"kind": "run",
+"zh": "正在切换初次",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1781",
+"kind": "run",
+"zh": "步点「写进主程序」",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1782",
+"kind": "run",
+"zh": "没有准确读回",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1783",
+"kind": "run",
+"zh": "没有可取消的初次",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1784",
+"kind": "run",
+"zh": "没有摆正：双手托起鸭子，让主程序看到的倾角",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1785",
+"kind": "run",
+"zh": "独立核验或标定读回未确认",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1786",
+"kind": "run",
+"zh": "独立直立",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1787",
+"kind": "run",
+"zh": "由主程序启动时自动识别。",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1788",
+"kind": "run",
+"zh": "的原始标定字段读回不一致",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1789",
+"kind": "run",
+"zh": "的方向",
+"files": [
+"studio/imu.py",
+"web/imu.js"
+]
+},
+{
+"id": "r1790",
+"kind": "run",
+"zh": "的问题；校准结果照常能看",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1791",
+"kind": "run",
+"zh": "秒之间",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1792",
+"kind": "run",
+"zh": "秒内往前低头",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1793",
+"kind": "run",
+"zh": "站姿并保持模型停止，再验证并保存这次精校结果",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1794",
+"kind": "run",
+"zh": "站稳，再验证和保存",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1795",
+"kind": "run",
+"zh": "类型只认自动识别现有板卡或",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1796",
+"kind": "run",
+"zh": "类型：不能使用旧方向或继续标定，请由维护者检查主程序与配置",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1797",
+"kind": "run",
+"zh": "类型：待确认，不能使用旧方向或继续标定",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1798",
+"kind": "run",
+"zh": "粗校采到「",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1799",
+"kind": "run",
+"zh": "粗校采数只认",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1800",
+"kind": "run",
+"zh": "粗校采数期间",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1801",
+"kind": "run",
+"zh": "粗校验证没通过：",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1802",
+"kind": "run",
+"zh": "粗校验证通过：主程序已把安装方向写进标定文件",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1803",
+"kind": "run",
+"zh": "要先确认扶稳鸭子、已卸力，再重做或取消初次",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1804",
+"kind": "run",
+"zh": "要在第一次开机前接好；之后才接的，要用",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1805",
+"kind": "run",
+"zh": "记「",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1806",
+"kind": "run",
+"zh": "请恢复",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1807",
+"kind": "run",
+"zh": "读数（至少",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1808",
+"kind": "run",
+"zh": "读数：检查模块接线，确认主程序在标定模式并且读数在更新",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1809",
+"kind": "run",
+"zh": "超时没看到往前低头：摆正以后要在",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1810",
+"kind": "run",
+"zh": "运行",
+"files": [
+"studio/imu.py",
+"studio/__main__.py",
+"web/communication-health.js"
+]
+},
+{
+"id": "r1811",
+"kind": "run",
+"zh": "这只鸭子没开「写进主程序」的后端，算不出",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1812",
+"kind": "run",
+"zh": "配套主程序后重新核验",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1813",
+"kind": "run",
+"zh": "配套主程序后重新验证。未发送验证或保存请求",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1814",
+"kind": "run",
+"zh": "采数后",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1815",
+"kind": "run",
+"zh": "采数时间要在",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1816",
+"kind": "run",
+"zh": "采数期间原",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1817",
+"kind": "run",
+"zh": "采集；验证写入前先扶稳并卸力，已采结果会保留",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1818",
+"kind": "run",
+"zh": "重做会话里的",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1819",
+"kind": "run",
+"zh": "静止和前倾可以保持",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1820",
+"kind": "run",
+"zh": "颗的方向",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1821",
+"kind": "run",
+"zh": "验证",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1822",
+"kind": "run",
+"zh": "验证写入需要新版",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1823",
+"kind": "run",
+"zh": "验证后重做会话已改变：没有完成切回运动模式",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1824",
+"kind": "run",
+"zh": "验证期间上下文已改变：重新采数再验证",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1825",
+"kind": "run",
+"zh": "验证期间出现另一份重做会话：未完成",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1826",
+"kind": "run",
+"zh": "验证期间总线板卡已改变：重新采数再验证",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1827",
+"kind": "run",
+"zh": "验证连接已断开",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1828",
+"kind": "run",
+"zh": "（要",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1829",
+"kind": "run",
+"zh": "）：先粗校、写入，才谈得上核对",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1830",
+"kind": "run",
+"zh": "）：多半是腿的零位没校好、",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1831",
+"kind": "run",
+"zh": "）：要写入新方向（写入要上鸭子再接）",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1832",
+"kind": "run",
+"zh": "，无需选择总线板类型",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1833",
+"kind": "run",
+"zh": "：正在起身或策略接管时不能采数",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "r1834",
+"kind": "run",
+"zh": "；如果怎么摆都超，安装方向可能不对",
+"files": [
+"studio/imu.py"
+]
+},
+{
+"id": "s1835",
+"kind": "static",
+"zh": "frame 只能是 body 或 sensor",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1836",
+"kind": "static",
+"zh": "home_gravity 是零向量",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1837",
+"kind": "static",
+"zh": "mode 只能是 full 或 coarse",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1838",
+"kind": "static",
+"zh": "°、左倾",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1839",
+"kind": "static",
+"zh": "°。多半是前后、左右都做反了（相当于鸭子转了个身）。",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1840",
+"kind": "static",
+"zh": "°（主程序自己验方向时直立只放",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1841",
+"kind": "static",
+"zh": "°（应该正",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1842",
+"kind": "static",
+"zh": "°（最多",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1843",
+"kind": "static",
+"zh": "°）：扶稳、别碰桌子，再来",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1844",
+"kind": "static",
+"zh": "°）：脚会滑，读数也不稳",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1845",
+"kind": "static",
+"zh": "°，会一起折进安装方向",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1846",
+"kind": "static",
+"zh": "°，太多了（最多",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1847",
+"kind": "static",
+"zh": "°，应该正好相反）：",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1848",
+"kind": "static",
+"zh": "°，朝向会错一半那么多）：",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1849",
+"kind": "static",
+"zh": "°，比较多：模块是不是装歪了、换过装法？确认了再写",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1850",
+"kind": "static",
+"zh": "°，至少要",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1851",
+"kind": "static",
+"zh": "°：上次粗校可能做反了（那次只验了「前」，没验左右）。",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1852",
+"kind": "static",
+"zh": "°：模块是斜着装的？",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1853",
+"kind": "static",
+"zh": "。对照模块实际怎么装的，对得上再写（做反了主程序验不出左右）",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1854",
+"kind": "static",
+"zh": "」倾了",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1855",
+"kind": "static",
+"zh": "」倾到位以后没停住（停住的读数只有",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1856",
+"kind": "static",
+"zh": "」倾的方向算不出来：重做这一步",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1857",
+"kind": "static",
+"zh": "」只倾了",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1858",
+"kind": "static",
+"zh": "」斜了",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1859",
+"kind": "static",
+"zh": "」没有读数",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1860",
+"kind": "static",
+"zh": "上",
+"files": [
+"studio/imu_calib.py",
+"web/pad.js"
+]
+},
+{
+"id": "s1861",
+"kind": "static",
+"zh": "下",
+"files": [
+"studio/imu_calib.py",
+"web/pad.js"
+]
+},
+{
+"id": "s1862",
+"kind": "static",
+"zh": "个（至少",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1863",
+"kind": "static",
+"zh": "个）：倾到位停 1 秒",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1864",
+"kind": "static",
+"zh": "个）：数据断了，或者采得太短",
+"files": [
+"studio/imu_calib.py"
+]
+},
+{
+"id": "s1865",
+"kind": "static",
+"zh": "倾了",
+"files": [
+"studio/imu_calib.py",
+"web/imu.js"
+]
+},
+{
+"id": "s1866",
+"kind": "static",
+"zh": "倾的时候手拧着了？照 3D 上的箭头，正前、正后、正左、正右",
+"files": [
+"studio/imu_calib.py"
+]
+}
+]

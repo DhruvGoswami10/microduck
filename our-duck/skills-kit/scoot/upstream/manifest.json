@@ -1,0 +1,51 @@
+{
+  "schema_version": 4,
+  "model_api": 1,
+  "name": "microduck-backwards-scoot",
+  "kind": "perpetual",
+  "obs_len": 61,
+  "action_len": 14,
+  "action_scale": 1.0,
+  "entry_pose": "seated",
+  "entry_note": "sitting, after the official alpha_sitstand policy sits the duck down",
+  "status": "tested-on-hardware",
+  "description": "Seated Microduck scooting backward on its seat on a twist command. Made to back into the MicroDock (a self-charging dock); also usable on its own. Same file as hardware/microdock-v2/policy/scoot_dock.onnx in Vottivott/microduck-playground.",
+  "same_as": {
+    "repository": "Vottivott/microduck-playground",
+    "path": "hardware/microdock-v2/policy/scoot_dock.onnx",
+    "revision": "e38206dbe3f7b75bfc074e3152a9cf4e604aa1c5"
+  },
+  "observation": {
+    "layout": "base_ang_vel(3), projected_gravity(3), joint_pos(14), joint_vel(14), previous_actions(14), twist(3), head(4), body(6)",
+    "normalizer_baked_into_onnx": true
+  },
+  "command": {
+    "twist": "[vx, vy, wz] in the trunk frame: vx -0.10 to +0.06 m/s (negative backs up), vy 0, wz -0.3 to 0.3 rad/s",
+    "head": "head pose, as the official policies",
+    "body": "zeros",
+    "idle": [0.0, 0.0, 0.0]
+  },
+  "robot": {
+    "model": "microduck",
+    "hw_rev": 1,
+    "servos": "14x Dynamixel XL330",
+    "control_hz": 50
+  },
+  "training": {
+    "task_id": "Mjlab-ButtWalk-Flat-MicroDuck",
+    "algorithm": "PPO (rsl_rl)",
+    "source": "Vottivott/microduck-playground hardware/microdock-v2/training (pollen-robotics/microduck_rl bae39f59 + butt_walk.patch)",
+    "environment": {"MICRODUCK_BW_HIP_LIMIT": "3"},
+    "envs": 4096,
+    "iteration": 1400,
+    "run": "2026-11-04_08-34-41_microduck_butt_walk"
+  },
+  "policy_sha256": "068569fb2a3972fef41138c8060c04a00df912476433af7c973403079d25890d",
+  "checkpoint_sha256": "074c2c0b321f96b8fe4d565f69a48a2e99a0d61e928522e60ff8cd2c7472415b",
+  "media": {
+    "real_robot": "replay.mp4",
+    "real_robot_credit": "Antoine Pirrone",
+    "preview": "media/preview.mp4",
+    "preview_note": "MuJoCo, CPU, BAM XL330 actuator model with the training's latencies; vx -0.05 m/s for 6 s with the heading held through wz, then a zero command"
+  }
+}

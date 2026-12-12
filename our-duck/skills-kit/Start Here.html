@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Duck Skills Kit</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, sans-serif;
+      color: #172220;
+      background: #f4f1e8;
+    }
+    * { box-sizing: border-box; }
+    body { max-width: 1020px; margin: 0 auto; padding: 48px 22px 56px; }
+    header { margin-bottom: 30px; }
+    h1 { margin: 0 0 .4rem; font-size: clamp(2.2rem, 7vw, 3.8rem); line-height: 1.05; letter-spacing: -.055em; }
+    h2 { margin: 0; font-size: 1.47rem; letter-spacing: -.035em; }
+    p { line-height: 1.55; margin: .6rem 0; }
+    header p { color: #4d5c57; }
+    main { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 15px; }
+    article { display: flex; flex-direction: column; gap: .7rem; padding: 22px; border: 1px solid #dedbcf; border-radius: 15px; background: #fffefa; }
+    article p { margin: 0; }
+    video { width: 100%; aspect-ratio: 16 / 9; border-radius: 8px; background: #172220; }
+    .links { display: flex; flex-wrap: wrap; gap: .65rem; margin-top: auto; padding-top: .6rem; }
+    a { color: #16483d; }
+    a.button { display: inline-block; border-radius: 8px; padding: .58rem .8rem; background: #206454; color: white; font-weight: 650; text-decoration: none; }
+    a.secondary { background: #e9f0e9; color: #16483d; }
+    a:hover { text-decoration: underline; }
+    a:focus-visible { outline: 3px solid #97510e; outline-offset: 3px; }
+    @media (max-width: 690px) {
+      body { padding-top: 28px; }
+      main { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Duck Skills Kit</h1>
+    <p>Preview the headstand, seated scoot, and one-leg pose in simulation. Use the motion builder to sketch a new dance.</p>
+  </header>
+  <main>
+    <article id="yoga">
+      <h2>Yoga headstand</h2>
+      <video controls playsinline preload="metadata" aria-label="Yoga headstand simulation">
+        <source src="yoga/Headstand%20simulation.mp4" type="video/mp4">
+      </video>
+      <p>The full move from standing is simulation only. The duck’s processor completed this preview with reference physics. With the estimated HD-1910 setup, none of eight attempts completed the full routine.</p>
+      <div class="links">
+        <a class="button" href="yoga/Headstand%20comparison.mp4">Compare simulations</a>
+        <a class="button secondary" href="yoga/processor-test/README.md">Processor test</a>
+        <a class="button secondary" href="yoga/README.md">Headstand notes</a>
+      </div>
+    </article>
+    <article id="scoot">
+      <h2>Seated scoot</h2>
+      <video controls playsinline preload="metadata" aria-label="Seated scoot simulation">
+        <source src="scoot/Scoot%20simulation.mp4" type="video/mp4">
+      </video>
+      <p>The duck scoots backward with its feet while seated. The simulator uses heading feedback to keep the movement straighter. The installed Studio needs a seated action path for a live trial.</p>
+      <div class="links">
+        <a class="button secondary" href="scoot/README.md">Scoot notes</a>
+      </div>
+    </article>
+    <article id="flamingo">
+      <h2>One-leg Flamingo</h2>
+      <video controls playsinline preload="metadata" aria-label="Right-foot Flamingo simulation">
+        <source src="balance/Flamingo%20simulation.mp4" type="video/mp4">
+      </video>
+      <p>The duck balances on its right foot, then returns to both feet. This run uses the estimated 20&nbsp;ms actuator delay. A longer delay caused a fall in the left-foot trial.</p>
+      <div class="links">
+        <a class="button secondary" href="balance/README.md">Flamingo notes</a>
+      </div>
+    </article>
+    <article id="dance">
+      <h2>Dance</h2>
+      <p>Use <strong>Poses</strong> to arrange the joints, then <strong>Motions</strong> to set the order and timing. Export the motion file to share your choreography.</p>
+      <div class="links">
+        <a class="button" href="https://www.microduckstudio.com/studio/">Find the browser motion builder</a>
+        <a class="button secondary" href="https://github.com/jonathanhawkins/microduck-lab#animate-keyframe-a-motion-then-make-it-real">Full-body editor on GitHub</a>
+        <a class="button secondary" href="dance/toca-toca/Open%20Toca%20Toca%20Dance.command">Open Toca Toca rehearsal</a>
+        <a class="button secondary" href="dance/Install%20Duck%20Dance.html">Open Duck Dance installer</a>
+        <a class="button secondary" href="dance/README.md">Dance instructions</a>
+      </div>
+    </article>
+  </main>
+</body>
+</html>

@@ -1,0 +1,65 @@
+diff --git a/web/pad.js b/web/pad.js
+--- a/web/pad.js
++++ b/web/pad.js
+@@ -1055,7 +1055,11 @@
+   const alive = useRef(false);
+   const pend = useRef(null);
+   const seq = useRef(0);
++  const danceShortcut = item.id === 'classic-duck-dance-v1';
++  const shortcutHeld = useRef(false);
++  const startShortcut = useRef(null);
+   const stop = useCallback(() => {
++    shortcutHeld.current = false;
+     if (pend.current) { const f = pend.current; pend.current = null; f(); }
+     if (!alive.current) return;
+     alive.current = false; setHeld(false);
+@@ -1093,6 +1097,34 @@
+     }, HOLD_MS);
+     timer.current = iv;
+   };
++  if (danceShortcut) startShortcut.current = () => {
++    if (!item.ok || locked || alive.current || pend.current) return false;
++    shortcutHeld.current = true;
++    void start();
++    return true;
++  };
++  useEffect(() => {
++    if (!danceShortcut) return;
++    const keydown = (e) => {
++      if ((e.code === 'Escape' || e.code === 'Space') && shortcutHeld.current) stop();
++      if (e.code !== 'KeyJ' || e.repeat || e.defaultPrevented || e.isComposing ||
++          e.ctrlKey || e.altKey || e.metaKey || e.shiftKey || typing(e.target) ||
++          !ACT.active || !document.hasFocus()) return;
++      if (startShortcut.current()) e.preventDefault();
++    };
++    const keyup = (e) => {
++      if (e.code !== 'KeyJ' || !shortcutHeld.current) return;
++      e.preventDefault();
++      stop();
++    };
++    window.addEventListener('keydown', keydown, true);
++    window.addEventListener('keyup', keyup, true);
++    return () => {
++      window.removeEventListener('keydown', keydown, true);
++      window.removeEventListener('keyup', keyup, true);
++      if (shortcutHeld.current) stop();
++    };
++  }, [danceShortcut, stop]);
+   useEffect(() => {
+     const vis = () => { if (document.visibilityState !== 'visible') stop(); };
+     // 滚出手柄这一块、切到别的页：马上停（总览一直挂着，不会卸载；藏起来也不会释放指针捕获：审查 O1）
+@@ -1102,11 +1134,13 @@
+     return () => { offAct(); window.removeEventListener('blur', stop); document.removeEventListener('visibilitychange', vis); stop(); };
+   }, []);
+   return html`<button class=${cx('pd-act', 'pd-hold', held && 'pd-held', lit && 'pd-lit')} disabled=${!item.ok || locked}
++    aria-keyshortcuts=${danceShortcut ? 'J' : null}
+     title=${item.ok ? `按住才做，松手就停：${item.text}` : item.why}
+     onPointerDown=${down} onPointerUp=${stop} onPointerCancel=${stop} onLostPointerCapture=${stop}
+     onKeyDown=${(e) => { if (e.key === 'Enter' && !e.repeat) start(); }} onKeyUp=${(e) => { if (e.key === 'Enter') stop(); }}
+     onContextMenu=${(e) => e.preventDefault()}>
+-    <b>${item.name}</b><small>${item.ok || quiet ? item.text : item.why}</small></button>`;
++    <b>${item.name}${danceShortcut ? html` <kbd>J</kbd>` : null}</b>
++    <small>${item.ok || quiet ? item.text : item.why}</small></button>`;
+ }
+ 
+ // 图下面一行：Start 现在会做什么、摇杆管什么、刚按的结果；再加一行完整说明

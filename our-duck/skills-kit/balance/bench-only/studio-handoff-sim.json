@@ -1,0 +1,32 @@
+[
+  {
+    "servo_simulation": "hd1910",
+    "support_foot": "left",
+    "command_delay_ms": 20,
+    "result": "fail",
+    "one_foot_hold_frames": 138,
+    "one_foot_hold_window_frames": 150,
+    "median_swing_clearance_mm": 56.1,
+    "settled_two_feet_frames": 25,
+    "settle_window_frames": 25,
+    "peak_trunk_tilt_deg": 28.5,
+    "peak_nonfoot_floor_force_n": 0.0,
+    "gait_handoff_settle_frames": 25,
+    "gait_handoff_window_frames": 25
+  },
+  {
+    "servo_simulation": "hd1910",
+    "support_foot": "right",
+    "command_delay_ms": 20,
+    "result": "pass",
+    "one_foot_hold_frames": 150,
+    "one_foot_hold_window_frames": 150,
+    "median_swing_clearance_mm": 54.0,
+    "settled_two_feet_frames": 25,
+    "settle_window_frames": 25,
+    "peak_trunk_tilt_deg": 27.4,
+    "peak_nonfoot_floor_force_n": 0.0,
+    "gait_handoff_settle_frames": 25,
+    "gait_handoff_window_frames": 25
+  }
+]

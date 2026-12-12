@@ -1,0 +1,17 @@
+after-cable-222639.jsonl: GOOD
+  seconds                67.9
+  frames                 2320
+  rate_hz                34.1
+  gaps                   0
+  max_gap_s              0.056
+  missed_ticks           41
+  missed_pct             1.21
+  policy_s               {'walk': 47.5, 'held': 20.5}
+  falls                  5
+  lean_first10s_deg      0.5
+  lean_by_policy_deg     {'walk': -0.0, 'held': 70.7}
+  odom_path_m            10.82
+  odom_yaw_change_deg    -188.4
+  cpu_max_c              73.3
+  cpu_min_mhz            816
+  cpu_throttled_pct      3

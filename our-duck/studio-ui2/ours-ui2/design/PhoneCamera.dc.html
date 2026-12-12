@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Camera on phone</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0E0F11}
+a{color:#A0A5AD}a:hover{color:#ECEDEF}
+button{font:inherit;cursor:pointer;touch-action:manipulation}
+button:disabled{cursor:not-allowed}
+button:focus-visible,a:focus-visible{outline:2px solid #F2B33D;outline-offset:2px}
+.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; display: flex; flex-direction: column; background: #0E0F11; color: #ECEDEF; font-family: Inter, system-ui, sans-serif; font-size: 14px; line-height: 1.4">
+<header style="flex: none; display: flex; align-items: center; gap: 8px; padding: 8px 16px; border-bottom: 1px solid #22252A">
+<img src="/_blob/efb6a4442e269b2b96830bf7b26c3be5" alt="" style="width: 28px; height: 28px; border-radius: 7px; object-fit: cover">
+<span style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 600; font-size: 15px">duck-7c42</span>
+<span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #3DD68C"></span>
+<span style="flex: 1 1 auto; font-size: 12px; color: #A0A5AD">41%</span>
+<button type="button" style="min-height: 44px; padding: 0 18px; border-radius: 10px; border: 1px solid #D93030; background: #D93030; color: #FFFFFF; font-weight: 600">Go limp</button>
+</header>
+<main style="flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; gap: 12px; padding: 12px 16px">
+<div style="display: flex; align-items: center; gap: 8px"><h1 style="margin: 0; flex: 1 1 auto; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 22px; font-weight: 600">Camera</h1><span aria-live="polite" style="font-size: 12px; font-weight: 500; padding: 3px 10px; border-radius: 999px; border: 1px solid {{ previewLine }}; color: {{ previewColor }}">Preview: {{ previewWord }}</span></div>
+<div style="position: relative; aspect-ratio: 16 / 9; box-sizing: border-box; border-radius: 12px; border: 1px solid #22252A; background: #0B0C0E; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; padding: 14px; text-align: center">
+<sc-if value="{{ lightOn }}" hint-placeholder-val="{{ false }}"><span style="position: absolute; right: 10px; top: 10px; font-size: 12px; font-weight: 600; padding: 3px 9px; border-radius: 999px; background: #16181B; border: 1px solid #2A2D32">Light on</span></sc-if>
+<div style="font-weight: 600">{{ stageTitle }}</div>
+<div style="font-size: 13px; color: #A0A5AD">{{ stageSub }}</div>
+</div>
+<div style="display: flex; justify-content: space-between; gap: 8px"><button type="button" role="switch" aria-checked="{{ camOn }}" onClick="{{ camToggle }}" style="min-height: 44px; display: flex; align-items: center; gap: 8px; padding: 0 4px; border: 0; background: transparent; color: #ECEDEF; font-weight: 500"><span aria-hidden="true" style="width: 36px; height: 20px; box-sizing: border-box; border-radius: 10px; padding: 2px; display: flex; justify-content: {{ camKnob }}; background: {{ camTrack }}"><span style="width: 16px; height: 16px; border-radius: 50%; background: #FFFFFF"></span></span>Camera {{ camWord }}</button><button type="button" role="switch" aria-checked="{{ lightOn }}" onClick="{{ lightToggle }}" style="min-height: 44px; display: flex; align-items: center; gap: 8px; padding: 0 4px; border: 0; background: transparent; color: #ECEDEF; font-weight: 500"><span aria-hidden="true" style="width: 36px; height: 20px; box-sizing: border-box; border-radius: 10px; padding: 2px; display: flex; justify-content: {{ lightKnob }}; background: {{ lightTrack }}"><span style="width: 16px; height: 16px; border-radius: 50%; background: #FFFFFF"></span></span>Light {{ lightWord }}</button></div>
+<button type="button" onClick="{{ start }}" disabled="{{ startBtn.off }}" style="min-height: 44px; padding: 0 8px; border-radius: 10px; font-weight: 600; background: {{ startBtn.bg }}; color: {{ startBtn.fg }}; border: 1px solid {{ startBtn.line }}">Start preview</button>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px"><button type="button" onClick="{{ stop }}" disabled="{{ stopBtn.off }}" style="min-height: 44px; padding: 0 8px; border-radius: 10px; font-weight: 600; background: {{ stopBtn.bg }}; color: {{ stopBtn.fg }}; border: 1px solid {{ stopBtn.line }}">Stop preview</button><button type="button" onClick="{{ reconnect }}" disabled="{{ reBtn.off }}" style="min-height: 44px; padding: 0 8px; border-radius: 10px; font-weight: 500; background: {{ reBtn.bg }}; color: {{ reBtn.fg }}; border: 1px solid {{ reBtn.line }}">Reconnect</button></div>
+<section aria-label="Camera status" style="display: flex; flex-direction: column">
+<sc-for list="{{ rows }}" as="r" hint-placeholder-count="3">
+<div style="display: flex; align-items: baseline; gap: 10px; padding: 9px 0; border-top: 1px solid #22252A"><span style="flex: 1 1 auto; color: #A0A5AD">{{ r.label }}</span><span style="display: flex; align-items: center; gap: 6px; font-weight: 600; text-align: right"><span aria-hidden="true" style="flex: none; width: 8px; height: 8px; border-radius: 50%; box-sizing: border-box; background: {{ r.dot }}; border: 2px solid {{ r.ring }}"></span>{{ r.value }}</span></div>
+</sc-for>
+</section>
+</main>
+<nav aria-label="Main" style="flex: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; padding: 6px 8px 14px; border-top: 1px solid #22252A; background: #111316">
+<a href="PhoneOverview.dc.html" style="min-height: 52px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; border-radius: 10px; text-decoration: none; font-size: 12px; font-weight: 500; color: #A0A5AD"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg>Overview</a>
+<a href="PhoneController.dc.html" style="min-height: 52px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; border-radius: 10px; text-decoration: none; font-size: 12px; font-weight: 500; color: #A0A5AD"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="6"></rect><path d="M6 12h4M8 10v4M15 13h.01M18 11h.01"></path></svg>Controller</a>
+<a href="#" aria-current="page" style="min-height: 52px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; border-radius: 10px; text-decoration: none; font-size: 12px; font-weight: 600; color: #ECEDEF"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="color: {{accent}}"><path d="M3 8a2 2 0 0 1 2-2h2.5l1.5-2h6l1.5 2H19a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><circle cx="12" cy="13" r="3.5"></circle></svg>Camera</a>
+<a href="PhoneMore.dc.html" style="min-height: 52px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; border-radius: 10px; text-decoration: none; font-size: 12px; font-weight: 500; color: #A0A5AD"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.4"></circle><circle cx="12" cy="12" r="1.4"></circle><circle cx="19" cy="12" r="1.4"></circle></svg>More</a>
+</nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#F2B33D","options":["#F2B33D","#F3A55B","#5CC8BE","#8AB4FF"]},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(...args) {
+    super(...args);
+    this.state = { down: true, cam: true, preview: false, light: false };
+  }
+  renderVals() {
+    const st = this.state || {};
+    const accent = this.props.accent ?? '#F2B33D';
+    const cam = st.cam !== false;
+    const down = st.down !== false;
+    const live = cam && !down && !!st.preview;
+    const primary = { off: false, bg: accent, fg: '#1B1206', line: accent };
+    const plain = { off: false, bg: '#1E2125', fg: '#ECEDEF', line: '#2A2D32' };
+    const disabled = { off: true, bg: '#16181B', fg: '#8A9099', line: '#22252A' };
+    const good = { dot: '#3DD68C', ring: '#3DD68C' }, warn = { dot: '#FFB547', ring: '#FFB547' }, idle = { dot: 'transparent', ring: '#8A9099' };
+    const sw = (key) => { const on = !!st[key]; return { [key + 'On']: on, [key + 'Word']: on ? 'on' : 'off', [key + 'Knob']: on ? 'flex-end' : 'flex-start', [key + 'Track']: on ? accent : '#3A3E45', [key + 'Toggle']: () => this.setState({ [key]: !on }) }; };
+    const word = !cam ? 'camera off' : down ? 'failed' : live ? 'live' : 'paused';
+    const titles = { 'camera off': 'Camera is off', failed: 'Waiting for a valid image', live: 'Live video shows here', paused: 'Preview paused' };
+    const subs = { 'camera off': 'Switch the camera on to start the video.', failed: "Can't reach camera signaling port 8443. Check mediad and the LAN connection.", live: 'Placeholder for the stream from the duck.', paused: 'Tap Start preview to watch.' };
+    return {
+      accent,
+      ...sw('light'),
+      camOn: cam, camWord: cam ? 'on' : 'off', camKnob: cam ? 'flex-end' : 'flex-start', camTrack: cam ? accent : '#3A3E45',
+      camToggle: () => this.setState({ cam: !cam, preview: false }),
+      previewWord: word,
+      previewColor: live ? '#3DD68C' : cam && down ? '#FFB547' : '#A0A5AD',
+      previewLine: live ? '#1F6B47' : cam && down ? '#6B4E1C' : '#2A2D32',
+      stageTitle: titles[word],
+      stageSub: subs[word],
+      start: () => this.setState({ preview: true }),
+      stop: () => this.setState({ preview: false }),
+      reconnect: () => this.setState({ down: false }),
+      startBtn: cam && !down && !live ? primary : disabled,
+      stopBtn: live ? plain : disabled,
+      reBtn: cam ? plain : disabled,
+      rows: [
+        { label: 'Signaling, port 8443', value: !cam ? 'Not checked' : down ? 'Not reachable' : 'Connected', ...(!cam ? idle : down ? warn : good) },
+        { label: 'Reception', value: live ? 'Receiving' : 'Waiting for an image', ...(live ? good : idle) },
+        { label: 'Config source', value: 'Unknown', ...idle }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

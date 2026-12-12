@@ -1,0 +1,23 @@
+{
+  "backroll": {
+    "valid": true
+  },
+  "fold": {
+    "valid": true
+  },
+  "legs-together": {
+    "valid": true
+  },
+  "microduck-policies": {
+    "valid": true
+  },
+  "split": {
+    "valid": true
+  },
+  "splitover": {
+    "valid": true
+  },
+  "switch": {
+    "valid": true
+  }
+}

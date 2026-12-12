@@ -1,0 +1,17 @@
+hip-forward-retest-160442.jsonl: GOOD
+  seconds                160.0
+  frames                 5173
+  rate_hz                32.3
+  gaps                   0
+  max_gap_s              0.056
+  missed_ticks           14
+  missed_pct             0.17
+  policy_s               {'held': 76.9, 'walk': 73.7, 'sit': 1.6, 'rise': 1.0, 'idle_chest': 3.1, 'roulade': 1.0, 'ground_pick': 2.8}
+  falls                  6
+  lean_first10s_deg      4.1
+  lean_by_policy_deg     {'held': 4.2, 'walk': 1.3, 'sit': 7.1, 'rise': -1.2, 'idle_chest': 1.3, 'roulade': 80.5, 'ground_pick': 31.0}
+  odom_path_m            7.16
+  odom_yaw_change_deg    -9.5
+  cpu_max_c              81.7
+  cpu_min_mhz            816
+  cpu_throttled_pct      6

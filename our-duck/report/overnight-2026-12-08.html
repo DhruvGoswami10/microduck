@@ -1,0 +1,293 @@
+<meta charset="utf-8">
+<title>MicroDuck Overnight Run</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one calm reading column; the summary first, evidence tables after, built things last.
+   Dark first (his taste), light on request. Marigold = the duck's bill, used sparingly. */
+:root {
+  --bg: #0e1013; --surface: #15181d; --raise: #1b1f26; --line: #262b33;
+  --fg: #e6e8eb; --muted: #98a1ad; --faint: #6b7380;
+  --accent: #f0b44c; --accent-ink: #1a1306;
+  --good: #5cc28b; --warn: #e3b341; --bad: #ef6b6b;
+  --good-bg: rgba(92,194,139,.12); --warn-bg: rgba(227,179,65,.12); --bad-bg: rgba(239,107,107,.12);
+  --f-head: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --f-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    --bg: #f6f6f3; --surface: #ffffff; --raise: #f0f0ec; --line: #e2e3de;
+    --fg: #16181b; --muted: #5a616c; --faint: #858b94;
+    --accent: #a8690f; --accent-ink: #ffffff;
+    --good: #1d8550; --warn: #946400; --bad: #c23b3b;
+    --good-bg: rgba(29,133,80,.10); --warn-bg: rgba(148,100,0,.10); --bad-bg: rgba(194,59,59,.10);
+    color-scheme: light;
+  }
+}
+:root[data-theme="light"] {
+  --bg: #f6f6f3; --surface: #ffffff; --raise: #f0f0ec; --line: #e2e3de;
+  --fg: #16181b; --muted: #5a616c; --faint: #858b94;
+  --accent: #a8690f; --accent-ink: #ffffff;
+  --good: #1d8550; --warn: #946400; --bad: #c23b3b;
+  --good-bg: rgba(29,133,80,.10); --warn-bg: rgba(148,100,0,.10); --bad-bg: rgba(194,59,59,.10);
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--fg); font: 15px/1.6 var(--f-body);
+  padding-block: 40px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+main { max-width: 940px; margin: 0 auto; display: grid; gap: 40px; }
+h1, h2, h3 { font-family: var(--f-head); font-weight: 600; text-wrap: balance; margin: 0; letter-spacing: -0.01em; }
+h1 { font-size: clamp(28px, 4.2vw, 38px); line-height: 1.15; }
+h2 { font-size: 21px; }
+h3 { font-size: 15px; }
+p { margin: 0; max-width: 68ch; }
+.eyebrow { font-size: 12.5px; color: var(--muted); letter-spacing: .04em; }
+.lede { color: var(--muted); font-size: 16px; margin-top: 10px; }
+header { display: grid; gap: 6px; }
+section { display: grid; gap: 14px; min-width: 0; }
+section > .sub { color: var(--muted); }
+code, .mono { font-family: var(--f-mono); font-size: 12.5px; }
+code { background: var(--raise); border: 1px solid var(--line); border-radius: 5px; padding: 1px 5px; word-break: break-word; }
+a { color: var(--accent); }
+.chip { display: inline-block; font-size: 11.5px; font-weight: 600; letter-spacing: .03em; border-radius: 999px; padding: 2px 9px; white-space: nowrap; }
+.chip.good { color: var(--good); background: var(--good-bg); }
+.chip.warn { color: var(--warn); background: var(--warn-bg); }
+.chip.bad { color: var(--bad); background: var(--bad-bg); }
+.chip.info { color: var(--accent); background: color-mix(in srgb, var(--accent) 14%, transparent); }
+
+/* the one-minute summary */
+.summary { display: grid; gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.summary .row { display: grid; grid-template-columns: 128px 1fr; gap: 16px; padding: 16px 18px; background: var(--surface); align-items: start; }
+.summary .row > div { min-width: 0; }
+.summary .k { padding-top: 1px; }
+.summary b { font-weight: 600; }
+@media (max-width: 560px) { .summary .row { grid-template-columns: 1fr; gap: 6px; } }
+
+/* checklist */
+ol.todo { margin: 0; padding: 0; list-style: none; counter-reset: t; display: grid; gap: 10px; }
+ol.todo li { counter-increment: t; display: grid; grid-template-columns: 30px 1fr; gap: 12px; align-items: start; }
+ol.todo li::before { content: counter(t); font: 600 13px/26px var(--f-head); text-align: center; width: 26px; height: 26px; border-radius: 50%; border: 1px solid var(--line); color: var(--muted); }
+ol.todo li > div { min-width: 0; }
+ol.todo .why { color: var(--muted); font-size: 13.5px; }
+ol.todo li.key::before { border-color: var(--accent); color: var(--accent); }
+
+/* tables */
+.tw { overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: 13.5px; font-variant-numeric: tabular-nums; }
+th, td { padding: 9px 12px; text-align: right; border-bottom: 1px solid var(--line); white-space: nowrap; }
+th:first-child, td:first-child { text-align: left; white-space: normal; min-width: 170px; }
+thead th { color: var(--muted); font-weight: 500; font-size: 12.5px; vertical-align: bottom; white-space: normal; }
+tbody tr:last-child td { border-bottom: 0; }
+td.real { color: var(--accent); font-weight: 600; }
+td.hit { background: var(--good-bg); }
+td.miss { background: var(--bad-bg); }
+.note { color: var(--muted); font-size: 13.5px; }
+
+/* built things */
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; display: grid; gap: 6px; align-content: start; min-width: 0; }
+.card p { color: var(--muted); font-size: 13.5px; }
+ul.plain { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
+ul.plain li { max-width: 72ch; }
+.theme { justify-self: start; background: transparent; color: var(--muted); border: 1px solid var(--line); border-radius: 8px; padding: 4px 10px; font: 500 12.5px var(--f-body); cursor: pointer; }
+.theme:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+footer { color: var(--faint); font-size: 12.5px; }
+.shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+.shots figure { margin: 0; display: grid; gap: 6px; min-width: 0; }
+.shots img { width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); display: block; }
+.shots figcaption { color: var(--muted); font-size: 13px; }
+</style>
+
+<main>
+<header>
+  <div class="eyebrow">8 Dec 2026 · night 00:50 – 04:30 and day 10:00 – 11:40 UAE · nothing touched on the duck</div>
+  <h1>MicroDuck Overnight Run</h1>
+  <p class="lede">Today: <b>Our Duck Studio</b> (every Studio function, in English, our design, your photos) and <b>our card image</b>. Last night: a twin of your duck, what makes it step back, and three training tries. The short version first.</p>
+  <button class="theme" id="theme" type="button">Light / dark</button>
+</header>
+
+<!-- added 2026-12-11 per Dhruv: correction after the raw logs were checked again and the twin was re-run -->
+<section>
+  <h2>Correction, 11 Dec 2026</h2>
+  <p class="note">Checked again on 11 Dec against the raw 7 Dec logs, then re-run in the twin (about 60 sweeps). Six things on this page are wrong or weaker than it says. Everything below this box is left as written on 8 Dec. This box itself was corrected once on 11 Dec at 12:20 UAE: its first version overstated the right-knee and turn-right results.</p>
+  <div class="summary">
+    <div class="row"><div class="k"><span class="chip bad">IMU number</span></div><div>
+      <b>Not solid.</b> "About 1° nose-down and 1° right-down" came from single stands that faced different ways, on a floor I assumed was level. A floor that slopes 1° gives the same spread. It needs four stands, two facing each way. Your 7 Dec recordings cannot settle it.</div></div>
+    <div class="row"><div class="k"><span class="chip bad">Best match</span></div><div>
+      <b>No body in the twin matches your duck in everything, and the twin never tested your right leg.</b> In 5 of the 6 walk logs of 6 and 7 Dec the right knee's push stops 5–8° short of the left's, although the walk asks both for the same (the 6 Dec raw files are gone since; the numbers are in my notes). It draws about twice the current in 2 of 3 servo logs. On the model body a right knee at 60% strength reproduces that pattern; the weight-back guess does not. The turn-right wobble is still not explained: with the weak knee the twin backed up after right turns anywhere from 8% to 84% of the time across runs.</div></div>
+    <div class="row"><div class="k"><span class="chip bad">The filter</span></div><div>
+      <b>Left out of this page.</b> Your duck runs its walk with a smoothing filter the walk was never trained with (legs 0.7, head 0.5). I saw it on 6 Dec and did not report it. In the twin the same walk without the filter steps back about half as often on the held-out drive (10.7 → 5.3 of 18, three runs each) and about the same on your own commands (7.7 → 7.0 of 23). On average it is never worse; single runs overlap. The unfiltered targets are 45–65% jumpier at the head, and the twin cannot judge tremor or heat.</div></div>
+    <div class="row"><div class="k"><span class="chip warn">Cheap fixes</span></div><div>
+      "Recalibrating the IMU cuts step-backs to 3–4" rests on the IMU number above. Do not rely on it until the IMU is measured again.</div></div>
+    <div class="row"><div class="k"><span class="chip warn">Level check</span></div><div>
+      "Three stands that agree" cannot see a sloping floor: three stands facing the same way agree and still carry the slope. The check now takes stands facing both ways and removes the slope (a tool that runs on a recording, nothing to install).</div></div>
+    <div class="row"><div class="k"><span class="chip warn">Smooth stop</span></div><div>
+      Tested again, this time sent from the controller side. With weight back only, step-backs fall from 45% to 13%. With the IMU tilt of this page they rise from 45% to 93%. So it waits for the IMU measurement.</div></div>
+  </div>
+  <p class="note">All twin numbers are simulator results on guessed bodies, 2–3 runs each. They swing a lot from run to run: the same setup scored 3 to 13 step-backs of 23. Nothing was changed on the duck.</p>
+</section>
+
+<section>
+  <h2>In one minute</h2>
+  <div class="summary">
+    <div class="row"><div class="k"><span class="chip good">Our app</span></div><div>
+      <b>Our Duck Studio</b>: the designer's whole Studio (calibration, IMU wizard, setup checklist, warnings, controller, camera, ToF, microphone, motions, Wi-Fi, logs, live 3D duck, phone page), in English (all 7,433 strings in Studio's code translate; clicking through every page in two duck states left one split-off character), dark by default with a light switch, your duck's orange, your photos, no emojis. Ours on top: Level check, open-on-phone QR codes, AI tools, a demo that replays your real 7 Dec walk. Try it: <a href="http://localhost:8090/">localhost:8090</a> on this Mac.</div></div>
+    <div class="row"><div class="k"><span class="chip good">Card image</span></div><div>
+      Built: <code>our-duck-2026.12.8-ours.1.img.xz</code> (755 MB, SHA-256 <code>6f145dd2…376e</code>), the designer's image plus Our Duck Studio. Filesystem check clean, every added file read back, our Studio started from the image's own copy. <b>Never booted on a duck</b>, and it is a fresh card (factory calibration, first-boot setup): <b>don't put it on your current card</b>. For your card, use the installer: it keeps everything.</div></div>
+    <div class="row"><div class="k"><span class="chip warn">Calibration</span></div><div>
+      <b>Not the whole fix.</b> In the twin, fixing the IMU cuts step-backs from 9 to 3–4 of 23. Getting to 0 also needs the balance (weight about 8 mm back). The E-turn wobble and the wobble at 85–86 °C are separate.</div></div>
+    <div class="row"><div class="k"><span class="chip good">Best match</span></div><div>
+      Two things together match your duck in the twin: its <b>weight sitting a little further back</b> than the model's (about 8 mm for the whole duck), and its <b>IMU reading about 1° nose-down and 1° right-down</b> more than the legs explain (measured from your 7 Dec stands; they spread from 0.3° to 2.5°, so this needs re-measuring). Together they reproduce your duck: <b>9–12 step-backs in 23 stops, yours 9</b>, with matching knee errors.</div></div>
+    <div class="row"><div class="k"><span class="chip info">Cheap fixes</span></div><div>
+      In the twin, recalibrating the IMU cuts step-backs from <b>9–12 to 3–4</b> of 23. Fixing the balance too takes it to <b>0</b> and stops the left curve. No training needed for either.</div></div>
+    <div class="row"><div class="k"><span class="chip bad">Training</span></div><div id="trainSummary">
+      Not fixed. Three fine-tunes, all worse in the twin: walking backward at a stop, then falling; with your walk as teacher, no falls but more stepping back. The stop penalty I added dominated the training score, so that is the first suspect, not yet proven. Nothing new goes on your duck: do the cheap fixes first.</div></div>
+  </div>
+</section>
+
+<section>
+  <h2>Tonight, when you start the duck</h2>
+  <ol class="todo">
+    <li class="key"><div><b>Put Our Duck Studio on your duck</b> (2 minutes, with me). <span class="why">Duck limp or held, not on the Servos page, nobody driving: Studio restarts for a few seconds. I copy the bundle over; you run one command that needs your duck's password: <code>sudo sh /tmp/install_on_duck.sh /tmp/our-duck-studio-2026.12.8-ours.1.tar.gz</code>. That is a dry run: we read the command line and drop-in it prints, then run it again with <code>--apply</code>. It backs up your calibration and Studio settings first, keeps robotd, the walk, Wi-Fi and calibration as they are, and only swaps the app on the same address (port 8000). One command takes it off again.</span></div></li>
+    <li class="key"><div><b>Camera off:</b> Camera → Turn off Camera. <span class="why">Less heat. It stays off after a reboot until you turn it on.</span></div></li>
+    <li class="key"><div><b>Level check:</b> IMU page → Level check. Three still stands on a flat floor, lifting the duck between them (a stand only counts after a lift). <span class="why">Tonight is measure only. How to write a fix (if the stands agree within 0.7° and the error is over 1°) we decide together after the numbers, with you holding the duck. Don't use the standing calibration alone: it puts any tilt from the legs into the IMU.</span></div></li>
+    <li><div><b>Take the M2×8 out of the neck servo.</b> <span class="why">Too long: it reaches into the servo.</span></div></li>
+    <li><div><b>One side photo at HOME</b> for the balance. <span class="why">The twin says the weight sits about 8 mm too far back.</span></div></li>
+    <li><div><b>Then the lean test again</b>, recorded, so we can count step-backs after the IMU fix.</div></li>
+  </ol>
+</section>
+
+<section>
+  <h2>Our Duck Studio</h2>
+  <div class="shots">
+    <figure><img src="shots/home.jpg" alt="Our Duck Studio home: your duck's photo next to the live 3D duck, status chips, setup steps"><figcaption>Home: your duck next to its live 3D twin, status, setup steps.</figcaption></figure>
+    <figure><img src="shots/level-check.jpg" alt="The IMU page with our Level check card"><figcaption>IMU page with our Level check under the designer's IMU wizard.</figcaption></figure>
+    <figure><img src="shots/controller.jpg" alt="The controller page in English with the on-screen gamepad"><figcaption>Controller: gamepad, on-screen pad and keyboard (WASD / QE), in English.</figcaption></figure>
+  </div>
+  <ul class="plain">
+    <li><b>Underneath it is the designer's code, unchanged where it matters.</b> His safety rules (go limp, servo bus hand-over, update locks, IMU wizard) run as he wrote them. English and our look are layers on top, so his updates can still be merged.</li>
+    <li><b>New this morning (ours):</b> English layer (<code>web/ours/i18n.js</code>), dark theme (<code>web/ours/theme.js</code>), home card, Level check (<code>/api/ours/level</code>; measures only), phone QR codes, the demo banner, AI tools (<code>ours-mcp/duck_mcp.py</code>: watch, logs, Level check, go limp; no driving), English pose names on the servo page.</li>
+    <li><b>Refused on purpose:</b> once installed, Studio's software-update "install / roll back" steps (they would swap the designer's app back in). Checks, downloads and driver updates still work.</li>
+    <li><b>Gone:</b> last night's duckhub app, with its <code>--allow-system</code> switch and walk-swap list. Studio's own Wi-Fi, camera, model and controller pages replace them, so one app owns each job. Moved to the Trash, not deleted.</li>
+    <li><b>Tests:</b> the designer's own 2,009 tests run on our fork with no new failures (Linux, his environment failures unchanged). 60 of ours pass: Level check vs MuJoCo, stands and lifts, routes, update block, AI tools, English coverage, theme guards. The installer passes an end-to-end run in a test folder.</li>
+    <li><b>Known limits:</b> voice commands are Chinese words (the duck's speech model only knows Chinese; the page shows them in pinyin). A few lines the designer builds from pieces read a little stiff.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Why it steps back: the twin</h2>
+  <p class="sub">The twin replays your exact 7 Dec lean-test commands (23 stops) through the real robotd 0.15.1 and your walk, on a MuJoCo body with HD-1910 servos (P 5, D 0), your 823 g and gear play. Ranges are four or five repeat runs. The weight shift and IMU tilt are injected and labelled; the twin's IMU tilt is +1.5° / +0.7°, the 7 Dec median corrected for the method's own reading in the twin.</p>
+  <div class="tw"><table>
+    <thead><tr><th></th><th>Your duck<br>7 Dec</th><th>Twin:<br>as designed</th><th>Twin:<br>weight back</th><th>Twin: weight back<br>+ your IMU tilt</th></tr></thead>
+    <tbody>
+      <tr><td>Stepped back ≥ 3 cm after a stop</td><td class="real">9 / 23</td><td>0 / 23</td><td>3–4 / 23</td><td class="hit">9–12 / 23</td></tr>
+      <tr><td>Tips back after a stop (median)</td><td class="real">−5.5°</td><td>−1.1 to −1.3°</td><td>−3.5 to −4.0°</td><td class="hit">−5 to −8°</td></tr>
+      <tr><td>Curve on a straight walk (+ = left)</td><td class="real">+4.5°/s</td><td>−0.3 to −3.5°/s</td><td class="miss">+17 to +23°/s</td><td class="miss">+13 to +20°/s</td></tr>
+      <tr><td>Time backing after a Q turn</td><td class="real">32 %</td><td>1–6 %</td><td>13–19 %</td><td>51–71 %</td></tr>
+      <tr><td>Knee error while walking, L / R</td><td class="real">13.4 / 15.9°</td><td>18.5–18.8 / 18.8–19.1°</td><td>15.6–15.7 / 16.5–16.8°</td><td class="hit">14.0–14.5 / 15.9–16.1°</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Matches: step-backs, tip-back and knees. Doesn't match: the twin curves too much once the weight goes back, and backs off more after a Q turn. The E-wobbles-but-Q-doesn't difference is not reproduced, so it may be a right-side servo or horn issue (re-test after the metal horns). These did NOT reproduce the step-back: the servo model alone, 30 ms delays, 1.5 % missed ticks, the IMU tilt alone (0 / 23), the weight back by half as much (0 / 23), and joint zero errors (neck ±5°, ankles ±3°, hips ±3°: all 0 / 23).</p>
+</section>
+
+<section>
+  <h2>Your IMU against your legs (measured)</h2>
+  <p>The designer's method: take the real joint angles while the duck stands still, keep both soles flat in the model, and work out how tilted the trunk must be. The IMU reading minus that is how far the IMU is off. In training, standing at HOME means a level trunk, so the walk balances on this number.</p>
+  <div class="tw"><table>
+    <thead><tr><th></th><th>Nose-down</th><th>Right-down</th><th>Stands used</th></tr></thead>
+    <tbody>
+      <tr><td>Your duck, 7 Dec (median, then the spread)</td><td class="real">+1.2° (0.3 to 2.5)</td><td class="real">+1.0° (0.3 to 2.3)</td><td>5 stands</td></tr>
+      <tr><td>Your steadiest stand (walking, no command, 2.5 s still)</td><td>+1.1°</td><td>+1.2°</td><td>1</td></tr>
+      <tr><td>Method check: twin with −2 / −4 / −6 / +3° injected</td><td>−2.3 / −4.3 / −6.2 / +2.5°</td><td>—</td><td>4–6 each</td></tr>
+      <tr><td>Method check: twin with no tilt</td><td>+0.1 to −0.5°</td><td>+0.4 to +0.6°</td><td>2–6</td></tr>
+      <tr><td>For scale: the designer's first duck (12 Oct)</td><td>+8.5°</td><td>+1.8°</td><td>—</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Small, but in the direction that makes it step back: in the twin it turns 3–4 step-backs into 9–12. Your stands disagree by up to 2°, more than the designer's 0.7° rule, so re-measure before changing anything. A leg zero error of the same size would look the same in this check. The IMU is the usual suspect: the designer's moved by 3.4° after a few falls. This check is now in Our Duck Studio (IMU page → Level check, and the <code>duck_level</code> AI tool). It is pure Python and matches MuJoCo to 0.0000° on all 13 of your stands.</p>
+</section>
+
+<section>
+  <h2>Training: fine-tuning your walk</h2>
+  <p class="sub">Each run starts from your walk itself (converted exactly: max difference 0.000006) and trains on the Spark in a world with the weight shifted back. Every checkpoint is judged in three twins against your walk: your duck now, after the IMU fix, and as designed. Repeat runs of the same twin differ by a few stops, so only big gaps count.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Run</th><th>What changed</th><th>Verdict in the twin</th></tr></thead>
+    <tbody>
+      <tr><td>fix3</td><td style="white-space:normal">weight back on every part, light stop penalty</td><td style="white-space:normal"><span class="chip bad">worse</span> steps back more: 20 / 23 (your walk in the same twin: 4 / 23)</td></tr>
+      <tr><td>fix4 · 100</td><td style="white-space:normal">weight back on the trunk only, strong stop penalty</td><td style="white-space:normal"><span class="chip bad">worse</span> walks backward about 0.1 m/s after a stop: 22 / 23 (your walk: 3 / 23). It did fix the curve: −1.0 vs +20.7°/s</td></tr>
+      <tr><td>fix4 · 200</td><td style="white-space:normal">same, 100 more iterations</td><td style="white-space:normal"><span class="chip bad">worse</span> falls on its back</td></tr>
+      <tr id="fix5row"><td>fix5 · 100</td><td style="white-space:normal">fix4 + your walk as teacher (weight 0.3)</td><td style="white-space:normal" id="fix5cell"><span class="chip bad">worse</span> no falls now, but steps back more: 11 / 23 (your walk: 4 / 23). As designed: 0 / 23, same as yours</td></tr>
+      <tr><td>fix5 · 200</td><td style="white-space:normal">same, 100 more iterations</td><td style="white-space:normal"><span class="chip bad">worse</span> steps back 18 / 22 (your walk: 3 / 23), and the training score kept falling. Stopped here</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Why it got worse is not proven. What the training score shows: with your walk still frozen, my stop penalty alone was −18 to −62 per episode, while all of kissqy's own terms together came to about −10, and the walking reward was nearly zero. So training was steered mostly by my penalty, which also charges for speed caused by the sim's pushes. That is the first suspect. Next: do the cheap fixes, record the lean test again, and retrain only if it still steps back, with a much smaller stop penalty and no pushes during stops.</p>
+</section>
+
+<section>
+  <h2>Smooth stop and heading hold (robotd)</h2>
+  <p>A small robotd change: ease the speed down instead of cutting it, and hold the heading when you walk straight. In the twin (weight back): smooth stop alone cut step-backs from 5 of 23 to 2 of 22; both together cut the curve from 23 to 10°/s. <span class="chip warn">blocked</span> Your duck runs a newer robotd (V164) whose source isn't public, so I won't put a different robotd on it. The patch waits for that source.</p>
+</section>
+
+<section>
+  <h2>What I built</h2>
+  <div class="grid">
+    <div class="card"><h3>Our Duck Studio</h3><p>The designer's Studio 2026.12.3 with all functions, in English, our dark design and your photos, plus Level check, phone QR and AI tools. Demo on this Mac: localhost:8090.</p><span class="mono">20 Our Duck/studio/ (OURS.md)</span></div>
+    <div class="card"><h3>Installer</h3><p>Our Studio on your current card: backup first, one systemd drop-in, same address. Dry run by default; tested end to end. Uninstaller included.</p><span class="mono">20 Our Duck/install/ · dist/</span></div>
+    <div class="card"><h3>Card image</h3><p>The designer's image + Our Duck Studio, built without root, checked clean. A fresh card, never booted yet.</p><span class="mono">20 Our Duck/image/</span></div>
+    <div class="card"><h3>The twin</h3><p>Real robotd 0.15.1 driving your duck in MuJoCo: HD-1910 servos, 823 g, gear play, delays, weight / IMU / joint-offset knobs, and a judge that scores any walk on your own commands.</p><span class="mono">20 Our Duck/twin/</span></div>
+    <div class="card"><h3>Run log</h3><p>Every step, number and decision, with times.</p><span class="mono">20 Our Duck/RUNLOG.md</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>Bugs found and fixed</h2>
+  <p class="sub">Each one has a test or a built-in check that fails on the old code (the last two of the night were found by review).</p>
+  <ul class="plain">
+    <li>Today: my dark theme froze the page, recolouring inline styles forever (its own write fired it again). It now remembers what it wrote, per property, and has a hard stop.</li>
+    <li>Today: a too-general translation pattern turned "limp ✓" into ": Go limp ✓, done". Patterns with two blanks now need text of their own.</li>
+    <li>Today: sentences the designer glues from pieces, or splits at quote marks to bold a word, showed Chinese. They are now translated by their pieces.</li>
+    <li>Today: on the Mac, the designer's update guard read macOS's /var link as an unfinished update and refused every command. In the demo it now reads the demo folder.</li>
+    <li>Today (review): the Level check counted three presses on one stand as three stands. A stand now counts only after the duck was lifted.</li>
+    <li>Today (review): translating the Logs category list broke its filter (the values go back to the page). Only what you read is translated now.</li>
+    <li>The converter counted the training normaliser's 0.01 twice, so "your walk" differed by up to 10.9. Our export now equals yours exactly.</li>
+    <li>fix2: the stop penalty also charged a duck getting up, so it learned not to get up. Now it only counts an upright duck.</li>
+    <li>fix5: the teacher step ran while the walk was frozen and crashed. It now waits.</li>
+    <li>Twin: robotd refused to walk without the duck's servo-board status, so a sim-only patch now reports it.</li>
+    <li>Judge loop: it looked for fix5's folder before training had made it, so fix5 went unjudged for 20 minutes. It now looks again on every check.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Still open</h2>
+  <ul class="plain">
+    <li>The card image has never booted on a Radxa. First boot on real hardware is the open check.</li>
+    <li>The IMU number: three fresh stands that agree within 0.7° before anything is written (tonight).</li>
+    <li>The twin still curves too much once the weight goes back; the direction is right, the size is not trusted.</li>
+    <li>The robotd patch (smooth stop, heading hold) waits for your duck's robotd source.</li>
+    <li>AI tools can watch and make the duck go limp; driving through Studio's controller rules is the next step.</li>
+  </ul>
+</section>
+
+<footer>All times UAE. Our Duck Studio is built on the designer's Microduck Studio (Apache-2.0; the 3D duck CC BY-NC-SA 4.0). "Your duck" numbers come from the 7 Dec recordings. Twin numbers are simulator results, and injected factors are labelled. Training ran on the Spark; other services on the box were checked before and after every step.</footer>
+</main>
+
+<script>
+(() => {
+  const root = document.documentElement, btn = document.getElementById('theme');
+  let saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  if (saved) root.dataset.theme = saved;
+  btn.addEventListener('click', () => {
+    const dark = root.dataset.theme ? root.dataset.theme === 'dark' : !matchMedia('(prefers-color-scheme: light)').matches;
+    root.dataset.theme = dark ? 'light' : 'dark';
+    try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {}
+  });
+})();
+</script>

@@ -1,0 +1,8 @@
+held preflight robot_t=971.300 policy=held pitch=+9.6 roll=-0.8 fallen=False
+ABORT: robot.enable: {'accepted': False, 'reason': '不能进入保持：关节实际位置尚未到 HOME（允许误差 5°）；请回 HOME、扶正后重新按键'}
+zero intent: {'accepted': True}
+zero intent, posture requires checking robot_t=971.700 policy=held pitch=+9.6 roll=-0.8 fallen=False
+held preflight robot_t=1012.039 policy=held pitch=+9.6 roll=-0.8 fallen=False
+ABORT: robot.enable: {'accepted': False, 'reason': '不能进入保持：关节实际位置尚未到 HOME（允许误差 5°）；请回 HOME、扶正后重新按键'}
+zero intent: {'accepted': True}
+zero intent, posture requires checking robot_t=1012.440 policy=held pitch=+9.6 roll=-0.8 fallen=False

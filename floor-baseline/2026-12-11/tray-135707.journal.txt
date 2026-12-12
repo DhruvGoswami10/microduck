@@ -1,0 +1,37 @@
+Dec 11 17:57:27 duck-7c42 robotd[1012]: 2026-12-11T09:57:27.416299Z  WARN robotd: bus read failed error=bus transaction failed: IMU not ready or stale (invalid reading / Feetech counter / DXL2 repeated core bytes) consecutive=1 also=10
+Dec 11 17:57:28 duck-7c42 robotd[1012]: 2026-12-11T09:57:28.634299Z  WARN duck_control::safety: the fall verdict changed fallen=false gravity_z=-0.5105403404086102
+Dec 11 17:57:32 duck-7c42 robotd[1012]: 2026-12-11T09:57:32.254080Z  WARN duck_control::safety: the fall verdict changed fallen=true gravity_z=-0.32803348136452604
+Dec 11 17:58:16 duck-7c42 robotd[1012]: 2026-12-11T09:58:16.131556Z  WARN robotd: service shutdown requested signal="SIGTERM"
+Dec 11 17:58:16 duck-7c42 systemd[1]: Stopping robotd.service - Robot control daemon...
+Dec 11 17:58:16 duck-7c42 robotd[1012]: 2026-12-11T09:58:16.134385Z  INFO robotd: control loop stopped
+Dec 11 17:58:16 duck-7c42 robotd-exit[3855]: result=success code=exited status=0
+Dec 11 17:58:16 duck-7c42 systemd[1]: robotd.service: Deactivated successfully.
+Dec 11 17:58:16 duck-7c42 systemd[1]: Stopped robotd.service - Robot control daemon.
+Dec 11 17:58:16 duck-7c42 systemd[1]: robotd.service: Consumed 14.805s CPU time, 56.1M memory peak.
+Dec 11 17:58:21 duck-7c42 systemd[1]: Starting robotd.service - Robot control daemon...
+Dec 11 17:58:21 duck-7c42 systemd[1]: Started robotd.service - Robot control daemon.
+Dec 11 17:58:21 duck-7c42 robotd[4094]: 2026-12-11T09:58:21.478512Z  INFO robotd: startup: read main configuration step=1 status="starting" path=/etc/robot/feetech-ft5/robotd.toml
+Dec 11 17:58:21 duck-7c42 robotd[4094]: 2026-12-11T09:58:21.480254Z  WARN robotd: starting service="robotd" build=0.15.1 (rev unknown, not a CI build) exe=/opt/robot/feetech-ft5-r5/robotd pid=4094
+Dec 11 17:58:21 duck-7c42 robotd[4094]: 2026-12-11T09:58:21.481509Z  INFO robotd: startup status step=1 status="success" detail="配置读取、实例锁、IPC socket、控制线程已启动"
+Dec 11 17:58:21 duck-7c42 robotd[4094]: 2026-12-11T09:58:21.481749Z  INFO robotd: serving robot IPC path=/run/robotd.sock mode="660" model_api=2
+Dec 11 17:58:21 duck-7c42 robotd[4094]: 2026-12-11T09:58:21.482164Z  INFO robotd: startup status step=2 status="starting" detail="读取保存标定、打开串口、关闭并确认扭矩、初始化 IMU"
+Dec 11 17:58:21 duck-7c42 robotd[4094]: 2026-12-11T09:58:21.487296Z  WARN robotd: native Feetech selected; startup torque OFF confirmed; init/enable remains explicit
+Dec 11 17:58:21 duck-7c42 robotd[4094]: 2026-12-11T09:58:21.487735Z  INFO robotd: startup status step=2 status="waiting" detail="等待第一份有效关节与 IMU 反馈；未发送目标"
+Dec 11 17:58:21 duck-7c42 robotd[4094]: 2026-12-11T09:58:21.494147Z  INFO robotd: startup status step=2 status="waiting" detail="关节反馈已有效；确认 IMU 融合就绪；未发送目标"
+Dec 11 17:58:22 duck-7c42 robotd[4094]: 2026-12-11T09:58:22.168049Z  INFO robotd: startup status step=2 status="success" detail="第一份有效关节与 IMU 反馈已读取"
+Dec 11 17:58:22 duck-7c42 robotd[4094]: 2026-12-11T09:58:22.168306Z  INFO robotd: startup status step=2 status="success" detail="硬件初始化与第一份有效反馈完成"
+Dec 11 17:58:22 duck-7c42 robotd[4094]: 2026-12-11T09:58:22.168358Z  INFO robotd: startup status step=3 status="starting" detail="加载随包模型配置与推理运行时"
+Dec 11 17:58:22 duck-7c42 robotd[4094]: 2026-12-11T09:58:22.210271Z  INFO robotd::selftrained_profile: self-trained HD1910 models loaded from disk contracts task=Mjlab-VelStand-Rough-Backlash-MicroDuck firmware_p=5
+Dec 11 17:58:22 duck-7c42 robotd[4094]: 2026-12-11T09:58:22.962655Z  WARN robotd: policy loaded mode="walk" walk=/opt/robot/feetech-ft5-r5/models/1cbf8730eadd75a5704332c9f3c10f60/policy.onnx stand=None sitstand=Some("/opt/robot/feetech-ft5-r5/models/1c94934c6421ec72ed48079cea749668/policy.onnx") ground_pick=Some("/opt/robot/feetech-ft5-r5/models/b14e3a8b56ddbb8d2d831e727774a168/policy.onnx") kicks=true roulade=Some("/opt/robot/feetech-ft5-r5/models/59e15d7b04d0c40e9b11b8a70bdecae6/policy.onnx") limp_fall=false
+Dec 11 17:58:22 duck-7c42 robotd[4094]: 2026-12-11T09:58:22.962963Z  INFO robotd: startup status step=3 status="success" detail="随包模型可用"
+Dec 11 17:58:22 duck-7c42 robotd[4094]: 2026-12-11T09:58:22.963322Z  INFO robotd: startup status step=4 status="starting" detail="等待首个 50 Hz 控制周期完成"
+Dec 11 17:58:22 duck-7c42 robotd[4094]: 2026-12-11T09:58:22.970760Z  WARN duck_control::feetech: Feetech retains native servo gains; XL330 gain requests are not written
+Dec 11 17:58:22 duck-7c42 robotd[4094]: 2026-12-11T09:58:22.971027Z  INFO robotd: startup status step=4 status="success" detail="首个控制周期完成；50 Hz 循环运行，运动需显式请求"
+Dec 11 17:58:23 duck-7c42 robotd[4094]: 2026-12-11T09:58:23.149863Z  WARN duck_control::safety: the fall verdict changed fallen=true gravity_z=0.050371630038680504
+Dec 11 17:58:27 duck-7c42 robotd[4094]: 2026-12-11T09:58:27.088791Z  WARN robotd: service shutdown requested signal="SIGTERM"
+Dec 11 17:58:27 duck-7c42 robotd[4094]: 2026-12-11T09:58:27.090041Z  INFO robotd: control loop stopped
+Dec 11 17:58:27 duck-7c42 systemd[1]: Stopping robotd.service - Robot control daemon...
+Dec 11 17:58:27 duck-7c42 robotd-exit[4323]: result=success code=exited status=0
+Dec 11 17:58:27 duck-7c42 systemd[1]: robotd.service: Deactivated successfully.
+Dec 11 17:58:27 duck-7c42 systemd[1]: Stopped robotd.service - Robot control daemon.
+Dec 11 17:58:27 duck-7c42 systemd[1]: robotd.service: Consumed 1.586s CPU time, 25.6M memory peak.

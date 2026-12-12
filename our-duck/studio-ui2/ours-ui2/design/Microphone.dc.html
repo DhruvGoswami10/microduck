@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Microphone</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0E0F11}
+a{color:#A0A5AD}a:hover{color:#ECEDEF}
+button{font:inherit;cursor:pointer}
+button:disabled{cursor:not-allowed}
+button:focus-visible,a:focus-visible{outline:2px solid #F2B33D;outline-offset:2px}
+.i{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+kbd{font:600 11px Inter,system-ui,sans-serif;padding:2px 6px;border-radius:5px;border:1px solid #3A3E45;background:#16181B;color:#A0A5AD}
+</style>
+</helmet>
+<div style="display: flex; flex-wrap: wrap; min-height: 100vh; background: #0E0F11; color: #ECEDEF; font-family: Inter, system-ui, sans-serif; font-size: 14px; line-height: 1.45">
+
+<nav aria-label="Main" style="flex: 1 1 200px; box-sizing: border-box; padding: 18px 12px; display: flex; flex-direction: column; gap: 18px; background: #111316; border-right: 1px solid #22252A">
+<div style="display: flex; align-items: center; gap: 10px; padding: 0 8px">
+<img src="/_blob/efb6a4442e269b2b96830bf7b26c3be5" alt="" style="width: 32px; height: 32px; border-radius: 8px; object-fit: cover">
+<span style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 600; font-size: 16px">Our Duck</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<a href="Overview.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg>Overview</a>
+<a href="Main.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="6"></rect><path d="M6 12h4M8 10v4M15 13h.01M18 11h.01"></path></svg>Controller</a>
+<a href="#" aria-current="page" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 600; background: #1E2125; color: #ECEDEF"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="color: {{accent}}"><rect x="9" y="2" width="6" height="12" rx="3"></rect><path d="M5 11a7 7 0 0 0 14 0M12 18v4"></path></svg>Microphone</a>
+<a href="Camera.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8a2 2 0 0 1 2-2h2.5l1.5-2h6l1.5 2H19a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><circle cx="12" cy="13" r="3.5"></circle></svg>Camera</a>
+<a href="ToF.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="2"></circle><path d="M11 8a6 6 0 0 1 0 8M15 5a10 10 0 0 1 0 14"></path></svg>ToF</a>
+<a href="Servos.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="14" height="10" rx="2"></rect><circle cx="10" cy="12" r="2.5"></circle><path d="M17 10h4v4h-4"></path></svg>Servos</a>
+<a href="IMU.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M3 12h18"></path><circle cx="12" cy="12" r="4"></circle></svg>IMU</a>
+<a href="Motion.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="m10 8.5 5 3.5-5 3.5z"></path></svg>Motion</a>
+<a href="Logs.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"></path></svg>Logs</a>
+</div>
+<div style="margin-top: auto; display: flex; flex-direction: column; gap: 2px; padding-top: 12px; border-top: 1px solid #22252A">
+<a href="OpenOnPhone.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"></rect><path d="M11 18h2"></path></svg>Open on phone</a>
+<a href="#" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"></path></svg>Light mode</a>
+<a href="Settings.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"></path><circle cx="16" cy="7" r="2"></circle><circle cx="10" cy="17" r="2"></circle></svg>Settings</a>
+</div>
+</nav>
+
+<main style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; padding: 0 24px 40px; display: flex; flex-direction: column; gap: 16px">
+
+<header style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 12px 0; border-bottom: 1px solid #22252A">
+<div style="flex: 1 1 260px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+<span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #3DD68C"></span>
+<span style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 600; font-size: 16px">duck-7c42</span>
+<span style="color: #A0A5AD">Connected · motion mode</span>
+<span style="font-size: 12px; font-weight: 500; padding: 3px 10px; border-radius: 999px; border: 1px solid #6B4E1C; color: #FFB547">Demo · nothing here moves your real duck</span>
+</div>
+<button type="button" disabled="{{ true }}" style="min-height: 44px; padding: 0 14px; border-radius: 10px; border: 1px solid #22252A; background: #16181B; color: #8A9099; font-weight: 500">Auto · robotd doesn't support it yet</button>
+<button type="button" style="min-height: 44px; padding: 0 16px; border-radius: 10px; border: 1px solid #2A2D32; background: #1E2125; color: #ECEDEF; font-weight: 500">Safe shutdown</button>
+<button type="button" style="min-height: 44px; padding: 0 16px; border-radius: 10px; border: 1px solid #D93030; background: #D93030; color: #FFFFFF; font-weight: 600; display: flex; align-items: center; gap: 10px">Go limp <kbd style="background: #B02222; border-color: #F08A8A; color: #FFFFFF">Space</kbd></button>
+</header>
+
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px; margin-top: 8px">
+<div style="flex: 1 1 320px">
+<h1 style="margin: 0; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 30px; font-weight: 600; letter-spacing: -0.01em; line-height: 1.15">Microphone</h1>
+<p style="margin: 6px 0 0; color: #A0A5AD">See which mics and speaker are connected, choose the mic input, and hear the real playback from the duck's speaker.</p>
+</div>
+<span style="font-size: 12px; font-weight: 500; padding: 3px 10px; border-radius: 999px; border: 1px solid {{ svcLine }}; color: {{ svcColor }}">Voice service: {{ svcWord }}</span>
+</div>
+
+<sc-if value="{{ down }}" hint-placeholder-val="{{ true }}">
+<section aria-label="Voice service problem" style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 14px 16px; border-radius: 12px; border: 1px solid #6B4E1C; background: #1D1810">
+<svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="color: #FFB547"><path d="M12 4 2.5 20h19z"></path><path d="M12 10v5M12 17.5h.01"></path></svg>
+<div style="flex: 1 1 320px"><div style="font-weight: 600">Can't reach the voice service</div><div style="font-size: 13px; color: #A0A5AD">Check duck-echo on the board. The input, Bluetooth and the self-test below wait for it.</div></div>
+<button type="button" onClick="{{ retry }}" style="min-height: 44px; padding: 0 16px; border-radius: 10px; border: 1px solid #2A2D32; background: #1E2125; color: #ECEDEF; font-weight: 500">Retry</button>
+</section>
+</sc-if>
+
+<section aria-label="Connected devices" style="background: #16181B; border: 1px solid #22252A; border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+<h2 style="margin: 0; flex: 1 1 auto; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 18px; font-weight: 600">Connected devices</h2>
+<span aria-live="polite" style="font-size: 12px; font-weight: 500; padding: 3px 10px; border-radius: 999px; border: 1px solid #2A2D32; color: #A0A5AD">{{ checkChip }}</span>
+<button type="button" onClick="{{ check }}" disabled="{{ checkBtn.off }}" style="min-height: 44px; padding: 0 16px; border-radius: 10px; font-weight: 600; background: {{ checkBtn.bg }}; color: {{ checkBtn.fg }}; border: 1px solid {{ checkBtn.line }}">Check devices</button>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{ devices }}" as="d" hint-placeholder-count="5">
+<div style="flex: 1 1 180px; min-width: 0; box-sizing: border-box; padding: 12px 14px; border-radius: 10px; background: #111316; border: 1px solid #22252A; display: flex; flex-direction: column; gap: 4px">
+<span style="display: flex; align-items: center; gap: 8px; font-size: 12px; color: #A0A5AD">
+<sc-if value="{{ d.isMic }}" hint-placeholder-val="{{ true }}"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"></rect><path d="M5 11a7 7 0 0 0 14 0M12 18v4"></path></svg></sc-if>
+<sc-if value="{{ d.isBt }}" hint-placeholder-val="{{ false }}"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10-5 5V2l5 5L7 17"></path></svg></sc-if>
+<sc-if value="{{ d.isSpk }}" hint-placeholder-val="{{ false }}"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"></path><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"></path></svg></sc-if>
+<span style="flex: 1 1 auto">{{ d.where }}</span><span style="font-weight: 600; color: {{accent}}">{{ d.use }}</span>
+</span>
+<span style="font-weight: 600; font-size: 15px">{{ d.name }}</span>
+<span style="display: flex; align-items: center; gap: 8px; font-size: 13px"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; box-sizing: border-box; background: {{ d.dot }}; border: 2px solid {{ d.ring }}"></span>{{ d.status }}</span>
+<span style="font-size: 12px; color: #A0A5AD">{{ d.how }}</span>
+</div>
+</sc-for>
+</div>
+<p style="margin: 0; font-size: 12px; color: #A0A5AD">The system can see the sound card and Bluetooth headsets by itself. A mic on J2 or J9 and the speaker carry no ID, so Check devices listens on each port for a moment and plays a short chirp to hear whether they respond.</p>
+</section>
+
+<div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start">
+
+<div style="flex: 3 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<section aria-label="Microphone input" style="background: #16181B; border: 1px solid #22252A; border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+<h2 style="margin: 0; flex: 1 1 auto; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 18px; font-weight: 600">Microphone input</h2>
+<span style="font-size: 12px; font-weight: 500; padding: 3px 10px; border-radius: 999px; border: 1px solid #2A2D32; color: #A0A5AD">{{ inputChip }}</span>
+</div>
+<div role="radiogroup" aria-label="Microphone input" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px">
+<sc-for list="{{ sources }}" as="o" hint-placeholder-count="6">
+<button type="button" role="radio" aria-checked="{{ o.on }}" onClick="{{ o.pick }}" style="min-height: 64px; display: flex; align-items: center; gap: 12px; padding: 10px 12px; border-radius: 10px; border: 1px solid {{ o.line }}; background: {{ o.bg }}; color: #ECEDEF; text-align: left">
+<span aria-hidden="true" style="width: 18px; height: 18px; flex: none; box-sizing: border-box; border-radius: 50%; border: 2px solid {{ o.ring }}; display: grid; place-items: center"><span style="width: 8px; height: 8px; border-radius: 50%; background: {{ o.dot }}"></span></span>
+<span style="display: flex; flex-direction: column; gap: 2px"><span style="font-weight: 600">{{ o.label }}</span><span style="font-size: 12px; color: #A0A5AD">{{ o.sub }}</span></span>
+</button>
+</sc-for>
+</div>
+<p style="margin: 0; font-size: 13px; color: #A0A5AD">With only one external mic, choose its port and the other port is turned off. For a Bluetooth headset, pair it first and connect its call mic. Your choice is kept after a restart.</p>
+<a href="#" style="align-self: flex-start">Compare pickup distance</a>
+</section>
+
+<section aria-label="Voice Bluetooth" style="background: #16181B; border: 1px solid #22252A; border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+<h2 style="margin: 0; flex: 1 1 auto; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 18px; font-weight: 600">Voice Bluetooth</h2>
+<span style="font-size: 12px; font-weight: 500; padding: 3px 10px; border-radius: 999px; border: 1px solid #2A2D32; color: #A0A5AD">{{ btStatus }}</span>
+</div>
+<p style="margin: 0; color: #A0A5AD">Put the headset in pairing mode, close to the duck. Once it is connected, sound comes in through the headset mic and still plays from the duck's speaker.</p>
+<button type="button" disabled="{{ bt.off }}" style="align-self: flex-start; min-height: 44px; padding: 0 16px; border-radius: 10px; font-weight: 500; background: {{ bt.bg }}; color: {{ bt.fg }}; border: 1px solid {{ bt.line }}">Search for Bluetooth headsets</button>
+<sc-if value="{{ down }}" hint-placeholder-val="{{ true }}"><p style="margin: 0; font-size: 12px; color: #FF8A8A">Voice Bluetooth action not finished: sudo: a password is required</p></sc-if>
+</section>
+</div>
+
+<section aria-label="Echo self-test" style="flex: 2 1 380px; min-width: 0; box-sizing: border-box; background: #16181B; border: 1px solid #22252A; border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+<h2 style="margin: 0; flex: 1 1 auto; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 18px; font-weight: 600">Echo self-test</h2>
+<span style="font-size: 12px; font-weight: 500; padding: 3px 10px; border-radius: 999px; border: 1px solid {{ testLine }}; color: {{ testColor }}">{{ testStatus }}</span>
+</div>
+<p style="margin: 0; color: #A0A5AD">Speak into the selected mic and the duck's speaker plays it back as is. Motion voice commands are paused during the self-test.</p>
+<div style="display: flex; flex-direction: column; gap: 8px; padding: 14px; border-radius: 10px; background: #111316; border: 1px solid #22252A">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px"><span style="flex: 1 1 auto; font-size: 12px; color: #A0A5AD">Mic input level</span><span style="font-size: 12px; color: #A0A5AD">Current mic input: <span style="color: #ECEDEF; font-weight: 600">{{ testInput }}</span></span></div>
+<div role="img" aria-label="Mic input level meter" style="display: flex; gap: 3px; height: 56px">
+<sc-for list="{{ bars }}" as="b" hint-placeholder-count="32">
+<span style="flex: 1 1 0; border-radius: 3px; background: {{ b.bg }}"></span>
+</sc-for>
+</div>
+<span aria-live="polite" style="font-size: 12px; color: #A0A5AD">{{ meterHint }}</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<button type="button" onClick="{{ start }}" disabled="{{ startBtn.off }}" style="min-height: 44px; padding: 0 16px; border-radius: 10px; font-weight: 600; background: {{ startBtn.bg }}; color: {{ startBtn.fg }}; border: 1px solid {{ startBtn.line }}">Start echo self-test</button>
+<button type="button" onClick="{{ stop }}" disabled="{{ stopBtn.off }}" style="min-height: 44px; padding: 0 16px; border-radius: 10px; font-weight: 600; background: {{ stopBtn.bg }}; color: {{ stopBtn.fg }}; border: 1px solid {{ stopBtn.line }}">Stop self-test</button>
+</div>
+<p style="margin: 0; font-size: 12px; color: #A0A5AD">After each sentence, wait for the duck to finish playing it back before saying the next. Stopping the self-test or leaving this page restores the original voice settings.</p>
+</section>
+
+</div>
+
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#F2B33D","options":["#F2B33D","#F3A55B","#5CC8BE","#8AB4FF"]},"$preview":{"width":1440,"height":1160}}'>
+class Component extends DCLogic {
+  constructor(...args) {
+    super(...args);
+    this.state = { down: true, src: 'onboard', testing: false, level: 0, checked: false };
+  }
+  componentWillUnmount() {
+    clearInterval(this.timer);
+  }
+  renderVals() {
+    const st = this.state || {};
+    const accent = this.props.accent ?? '#F2B33D';
+    const down = st.down !== false;
+    const testing = !!st.testing;
+    const src = st.src || 'onboard';
+    const primary = { off: false, bg: accent, fg: '#1B1206', line: accent };
+    const plain = { off: false, bg: '#1E2125', fg: '#ECEDEF', line: '#2A2D32' };
+    const disabled = { off: true, bg: '#16181B', fg: '#8A9099', line: '#22252A' };
+    const defs = [
+      ['onboard', 'Onboard mic', "The duck's own mic"],
+      ['bt', 'Bluetooth headset', 'Pair it below first'],
+      ['j2', 'External · J2 only', 'J9 is turned off'],
+      ['j9', 'External · J9 only', 'J2 is turned off'],
+      ['j2j9', 'External · J2+J9', 'Only when you need both ports'],
+      ['all', 'Onboard + external (J2+J9)', 'All three together']
+    ];
+    const current = defs.find((d) => d[0] === src) || defs[0];
+    const level = testing ? (st.level || 0) : 0;
+    const bars = [];
+    for (let i = 0; i < 32; i++) {
+      bars.push({ bg: i >= level ? '#22252A' : i < 20 ? '#3DD68C' : i < 28 ? '#FFB547' : '#FF6B6B' });
+    }
+    const checked = !!st.checked && !down;
+    const inUse = { onboard: ['onboard'], bt: ['bt'], j2: ['j2'], j9: ['j9'], j2j9: ['j2', 'j9'], all: ['onboard', 'j2', 'j9'] }[src] || [];
+    const dev = (id, kind, where, name, status, good, how) => ({
+      where, name, status, how,
+      isMic: kind === 'mic', isBt: kind === 'bt', isSpk: kind === 'spk',
+      use: id === 'spk' || inUse.includes(id) ? 'In use' : '',
+      dot: good ? '#3DD68C' : 'transparent', ring: good ? '#3DD68C' : '#8A9099'
+    });
+    return {
+      accent,
+      down,
+      devices: [
+        dev('onboard', 'mic', 'Mic · built in', 'Onboard mic', down ? 'Not checked' : 'Detected', !down, 'Seen by the system'),
+        dev('j2', 'mic', 'Mic · port J2', 'External mic J2', checked ? 'Signal heard' : 'Not checked', checked, 'Checked by listening'),
+        dev('j9', 'mic', 'Mic · port J9', 'External mic J9', checked ? 'Silent' : 'Not checked', false, 'Checked by listening'),
+        dev('bt', 'bt', 'Mic · Bluetooth', 'Bluetooth headset', down ? 'Not checked' : 'Not paired', false, 'Seen by the system'),
+        dev('spk', 'spk', 'Speaker', 'Duck speaker', checked ? 'Chirp heard' : 'Not checked', checked, 'Checked with a chirp')
+      ],
+      checkChip: down ? 'Waiting for the voice service' : checked ? 'Checked just now' : 'Not checked yet',
+      checkBtn: down ? disabled : checked ? plain : primary,
+      check: () => { if (!down) this.setState({ checked: true }); },
+      retry: () => this.setState({ down: false }),
+      svcWord: down ? 'not reachable' : 'connected',
+      svcColor: down ? '#FFB547' : '#3DD68C',
+      svcLine: down ? '#6B4E1C' : '#1F6B47',
+      inputChip: down ? 'Current input not confirmed' : 'Current input: ' + current[1],
+      sources: defs.map((d) => {
+        const on = d[0] === src;
+        return { label: d[1], sub: d[2], on, line: on ? accent : '#2A2D32', bg: on ? '#1E2125' : '#111316', ring: on ? accent : '#5A5F68', dot: on ? accent : 'transparent', pick: () => this.setState({ src: d[0] }) };
+      }),
+      btStatus: down ? 'Connection status unconfirmed' : 'No headset connected',
+      bt: down ? disabled : plain,
+      testStatus: testing ? 'Self-test running' : 'Self-test off',
+      testColor: testing ? '#3DD68C' : '#A0A5AD',
+      testLine: testing ? '#1F6B47' : '#2A2D32',
+      testInput: down ? 'Waiting for confirmation' : current[1],
+      meterHint: testing ? 'Speak now. The duck plays it back.' : 'Start the self-test to see the mic input level',
+      bars,
+      startBtn: !down && !testing ? primary : disabled,
+      stopBtn: testing ? plain : disabled,
+      start: () => {
+        if (down || testing) return;
+        clearInterval(this.timer);
+        this.setState({ testing: true, level: 14 });
+        this.timer = setInterval(() => this.setState({ level: 6 + Math.floor(Math.random() * 20) }), 160);
+      },
+      stop: () => {
+        clearInterval(this.timer);
+        this.setState({ testing: false, level: 0 });
+      }
+    };
+  }
+}
+</script>
+</body>
+</html>

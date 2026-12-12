@@ -1,0 +1,8516 @@
+[
+{
+"id": "s0",
+"kind": "static",
+"zh": "0x0B 位置校准",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s1",
+"kind": "static",
+"zh": "0x0B 和写偏移都没让偏移变（还是",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s2",
+"kind": "static",
+"zh": "0x0B 没让偏移变，改用写偏移",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s3",
+"kind": "static",
+"zh": "D（kd）要在 0–64",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s4",
+"kind": "static",
+"zh": "EEPROM 的 D",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s5",
+"kind": "static",
+"zh": "EEPROM 的 P",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s6",
+"kind": "static",
+"zh": "ID 要在 0–253 之间",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s7",
+"kind": "static",
+"zh": "ID：改了会撞号，总线上只能接这一颗再改",
+"files": [
+"studio/servo_ops.py",
+"web/servo.js"
+]
+},
+{
+"id": "s8",
+"kind": "static",
+"zh": "P/D/限力写不进去：寄存器",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s9",
+"kind": "static",
+"zh": "P（kp）要在 1–32",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s10",
+"kind": "static",
+"zh": "Studio 先按主程序默认上力。改好或删掉这个文件",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s11",
+"kind": "static",
+"zh": "kp_fw 要是 1–32 的整数，不是",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s12",
+"kind": "static",
+"zh": "model.actuators 要正好一个",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s13",
+"kind": "static",
+"zh": "° 以上：",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s14",
+"kind": "static",
+"zh": "· 失败：",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s15",
+"kind": "static",
+"zh": "· 限力",
+"files": [
+"studio/servo_ops.py",
+"web/servo.js"
+]
+},
+{
+"id": "s16",
+"kind": "static",
+"zh": "→ 速度单位",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s17",
+"kind": "static",
+"zh": "→读数",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s18",
+"kind": "static",
+"zh": "✗加锁：",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s19",
+"kind": "static",
+"zh": "✗收尾（写目标/恢复扭矩）：",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s20",
+"kind": "static",
+"zh": "。装舵盘时转了半圈没关系；要是方向 ± 设反了，这次校进去的零点是错的：上力用滑块推一点，",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s21",
+"kind": "static",
+"zh": "上力前 P/D/限力写成 P",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s22",
+"kind": "static",
+"zh": "上力前写 P/D/限力出错：",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s23",
+"kind": "static",
+"zh": "上力前写 P/D/限力（P",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s24",
+"kind": "static",
+"zh": "上力用的软硬：P",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s25",
+"kind": "static",
+"zh": "上着力的舵机软硬跟主程序不一样，没改：",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s26",
+"kind": "static",
+"zh": "下垂",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s27",
+"kind": "static",
+"zh": "不合法（",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s28",
+"kind": "static",
+"zh": "不是",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s29",
+"kind": "static",
+"zh": "不认识的姿态文件",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s30",
+"kind": "static",
+"zh": "不认识的官方姿势：",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s31",
+"kind": "static",
+"zh": "不认识的指令：",
+"files": [
+"studio/servo_ops.py",
+"studio/imu.py",
+"studio/app.py"
+]
+},
+{
+"id": "s32",
+"kind": "static",
+"zh": "主程序 V167：P 取走路模型合约的 kp_fw（",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s33",
+"kind": "static",
+"zh": "主程序默认",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s34",
+"kind": "static",
+"zh": "偏移",
+"files": [
+"studio/servo_ops.py",
+"web/servo.js"
+]
+},
+{
+"id": "s35",
+"kind": "static",
+"zh": "偏移 +1 → 读数",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s36",
+"kind": "static",
+"zh": "偏移 +1 读数没变（",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s37",
+"kind": "static",
+"zh": "偏移=",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s38",
+"kind": "static",
+"zh": "偏移」",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s39",
+"kind": "static",
+"zh": "偏移写了",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s40",
+"kind": "static",
+"zh": "偏移方向推不出来，没补下垂（校完的零位可能差几步：关扭矩、手扶到位再校一次）",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s41",
+"kind": "static",
+"zh": "偏移方向由这次校准推出：读数 = 原始",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s42",
+"kind": "static",
+"zh": "偏移符号探针失败：",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s43",
+"kind": "static",
+"zh": "偏移符号探针：#",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s44",
+"kind": "static",
+"zh": "兜底失败后还原偏移也失败了：",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s45",
+"kind": "static",
+"zh": "兜底：写偏移寄存器 31",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s46",
+"kind": "static",
+"zh": "关扭矩",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s47",
+"kind": "static",
+"zh": "关扭矩✓",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s48",
+"kind": "static",
+"zh": "关扭矩期间垂了",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s49",
+"kind": "static",
+"zh": "关扭矩没生效（回读不是 0），不敢写偏移",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s50",
+"kind": "static",
+"zh": "关扭矩没生效（回读不是 0），不敢往下做",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s51",
+"kind": "static",
+"zh": "写",
+"files": [
+"studio/servo_ops.py",
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s52",
+"kind": "static",
+"zh": "写 P/D/限力并开扭矩",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s53",
+"kind": "static",
+"zh": "写 P/D/限力时总线出错（",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s54",
+"kind": "static",
+"zh": "写偏移",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s55",
+"kind": "static",
+"zh": "写偏移31",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s56",
+"kind": "static",
+"zh": "写目标",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s57",
+"kind": "static",
+"zh": "写目标出错（",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s58",
+"kind": "static",
+"zh": "刚才全部卸了力：先点「全部扭矩开」或某颗的「保持」，再让它动",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s59",
+"kind": "static",
+"zh": "加锁✓",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s60",
+"kind": "static",
+"zh": "加锁后锁标志读回",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s61",
+"kind": "static",
+"zh": "加锁失败，舵机可能还是解锁状态：",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s62",
+"kind": "static",
+"zh": "加锁失败：",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s63",
+"kind": "static",
+"zh": "卡在「",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s64",
+"kind": "static",
+"zh": "卸力锁住了，后面的没校",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s65",
+"kind": "static",
+"zh": "卸载条件（保护开关）：关掉过热过流就不自动卸",
+"files": [
+"studio/servo_ops.py",
+"web/servo.js"
+]
+},
+{
+"id": "s66",
+"kind": "static",
+"zh": "原来的偏移、读数、扭矩、锁标志备份在",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s67",
+"kind": "static",
+"zh": "去姿态「",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s68",
+"kind": "static",
+"zh": "去官方姿势「",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s69",
+"kind": "static",
+"zh": "参数文件",
+"files": [
+"studio/servo_ops.py",
+"studio/tune.py"
+]
+},
+{
+"id": "s70",
+"kind": "static",
+"zh": "号是总线上 IMU 小板的编号：不改它，也别把舵机编成它",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s71",
+"kind": "static",
+"zh": "号：先点「找舵机」看看它现在是几号",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s72",
+"kind": "static",
+"zh": "在交还主程序，后面的没校",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s73",
+"kind": "static",
+"zh": "地址 0–86，字节 1 或 2",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s74",
+"kind": "static",
+"zh": "坐",
+"files": [
+"studio/servo_ops.py",
+"web/servo.js"
+]
+},
+{
+"id": "s75",
+"kind": "static",
+"zh": "垂了",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s76",
+"kind": "static",
+"zh": "备份时读不到，没动它",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s77",
+"kind": "static",
+"zh": "备份时读不到：",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s78",
+"kind": "static",
+"zh": "备份里没有偏移（",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s79",
+"kind": "static",
+"zh": "头部舵机不在线",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s80",
+"kind": "static",
+"zh": "姿态",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s81",
+"kind": "static",
+"zh": "姿态已删除：",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s82",
+"kind": "static",
+"zh": "姿态已存",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s83",
+"kind": "static",
+"zh": "姿态文件",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s84",
+"kind": "static",
+"zh": "存的姿态换算到新零点：",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s85",
+"kind": "static",
+"zh": "存的姿态换算回原来的零点：",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s86",
+"kind": "static",
+"zh": "安全",
+"files": [
+"studio/servo_ops.py",
+"web/servo.js",
+"studio/servo.py"
+]
+},
+{
+"id": "s87",
+"kind": "static",
+"zh": "官方零位 2048",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s88",
+"kind": "static",
+"zh": "寄存器",
+"files": [
+"studio/servo_ops.py",
+"web/servo.js"
+]
+},
+{
+"id": "s89",
+"kind": "static",
+"zh": "导出 #",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s90",
+"kind": "static",
+"zh": "已停止：目标改成当前位置",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s91",
+"kind": "static",
+"zh": "已改名 undone-",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s92",
+"kind": "static",
+"zh": "已经上着力，软硬是",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s93",
+"kind": "static",
+"zh": "已经有舵机在用，会撞号",
+"files": [
+"studio/servo_ops.py",
+"web/servo.js"
+]
+},
+{
+"id": "s94",
+"kind": "static",
+"zh": "应答级别=",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s95",
+"kind": "static",
+"zh": "应答级别：改成 0 写指令就不回包",
+"files": [
+"studio/servo_ops.py",
+"web/servo.js"
+]
+},
+{
+"id": "s96",
+"kind": "static",
+"zh": "开始撤销：把",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s97",
+"kind": "static",
+"zh": "开始校准",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s98",
+"kind": "static",
+"zh": "开扭矩",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s99",
+"kind": "static",
+"zh": "总线",
+"files": [
+"studio/servo_ops.py",
+"web/servo.js",
+"studio/servo.py"
+]
+},
+{
+"id": "s100",
+"kind": "static",
+"zh": "总线上找不到",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s101",
+"kind": "static",
+"zh": "手动上力：解除卸力锁定",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s102",
+"kind": "static",
+"zh": "手动改了",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s103",
+"kind": "static",
+"zh": "扫描",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s104",
+"kind": "static",
+"zh": "扭矩=",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s105",
+"kind": "static",
+"zh": "扭矩关 →",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s106",
+"kind": "static",
+"zh": "扭矩原来",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s107",
+"kind": "static",
+"zh": "扭矩已恢复",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s108",
+"kind": "static",
+"zh": "扭矩开 →",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s109",
+"kind": "static",
+"zh": "扭矩开关用页面上的开关，别在这里写",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s110",
+"kind": "static",
+"zh": "扭矩开关：用页面上的开关，别在这里写",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s111",
+"kind": "static",
+"zh": "找舵机 0–253：在线",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s112",
+"kind": "static",
+"zh": "折叠",
+"files": [
+"studio/servo_ops.py",
+"web/servo.js"
+]
+},
+{
+"id": "s113",
+"kind": "static",
+"zh": "撤销",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s114",
+"kind": "static",
+"zh": "撤销完（",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s115",
+"kind": "static",
+"zh": "撤销成功的",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s116",
+"kind": "static",
+"zh": "撤销成功的颗没能从 Studio 的中位记录里删掉：",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s117",
+"kind": "static",
+"zh": "撤销收尾失败，这颗可能卸着力：",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s118",
+"kind": "static",
+"zh": "收尾失败，这颗可能卸着力、目标寄存器指向旧位置：",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s119",
+"kind": "static",
+"zh": "改 ID",
+"files": [
+"studio/servo_ops.py",
+"web/servo.js"
+]
+},
+{
+"id": "s120",
+"kind": "static",
+"zh": "新 ID ping 不通",
+"files": [
+"studio/servo_ops.py",
+"web/servo.js"
+]
+},
+{
+"id": "s121",
+"kind": "static",
+"zh": "新 ID ping 得通",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s122",
+"kind": "static",
+"zh": "新 ID 要在 0–253",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s123",
+"kind": "static",
+"zh": "方向",
+"files": [
+"studio/servo_ops.py",
+"web/servo.js",
+"studio/commit.py"
+]
+},
+{
+"id": "s124",
+"kind": "static",
+"zh": "方向 #",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s125",
+"kind": "static",
+"zh": "时序测试：",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s126",
+"kind": "static",
+"zh": "最大角度限制",
+"files": [
+"studio/servo_ops.py",
+"web/servo.js",
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s127",
+"kind": "static",
+"zh": "最小角度限制",
+"files": [
+"studio/servo_ops.py",
+"web/servo.js",
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s128",
+"kind": "static",
+"zh": "有重复的键",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s129",
+"kind": "static",
+"zh": "校准",
+"files": [
+"studio/servo_ops.py",
+"web/servo.js",
+"studio/commit.py"
+]
+},
+{
+"id": "s130",
+"kind": "static",
+"zh": "校准完：成功",
+"files": [
+"studio/servo_ops.py",
+"web/servo.js"
+]
+},
+{
+"id": "s131",
+"kind": "static",
+"zh": "核对上着力的舵机的 P/D/限力出错：",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s132",
+"kind": "static",
+"zh": "模式=",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s133",
+"kind": "static",
+"zh": "正在交还主程序：卸力锁着，不许再上力",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s134",
+"kind": "static",
+"zh": "步",
+"files": [
+"studio/servo_ops.py",
+"web/imu.js",
+"web/app.js"
+]
+},
+{
+"id": "s135",
+"kind": "static",
+"zh": "步/秒，不限速写",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s136",
+"kind": "static",
+"zh": "步但补偿超量程，没补",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s137",
+"kind": "static",
+"zh": "步，偏移再补",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s138",
+"kind": "static",
+"zh": "没成，偏移已还原成",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s139",
+"kind": "static",
+"zh": "没找到 robotd.toml",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s140",
+"kind": "static",
+"zh": "没有可撤销的中位校准",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s141",
+"kind": "static",
+"zh": "没有要动的舵机",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s142",
+"kind": "static",
+"zh": "没有这个姿态：",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s143",
+"kind": "static",
+"zh": "没选要校准的舵机",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s144",
+"kind": "static",
+"zh": "波特率：改了就失联",
+"files": [
+"studio/servo_ops.py",
+"web/servo.js"
+]
+},
+{
+"id": "s145",
+"kind": "static",
+"zh": "灵动出错：",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s146",
+"kind": "static",
+"zh": "灵动开始，中心",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s147",
+"kind": "static",
+"zh": "灵动结束，头回中心",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s148",
+"kind": "static",
+"zh": "目标",
+"files": [
+"studio/servo_ops.py",
+"studio/state.py"
+]
+},
+{
+"id": "s149",
+"kind": "static",
+"zh": "目标写",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s150",
+"kind": "static",
+"zh": "目标回读：",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s151",
+"kind": "static",
+"zh": "相位 18 =",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s152",
+"kind": "static",
+"zh": "相位=",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s153",
+"kind": "static",
+"zh": "看 3D 里这个关节跟实物转的方向是不是一致，不一致就撤销、改 ±、重校",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s154",
+"kind": "static",
+"zh": "确认偏移变了",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s155",
+"kind": "static",
+"zh": "秒）",
+"files": [
+"studio/servo_ops.py",
+"studio/app.py",
+"studio/pad.py"
+]
+},
+{
+"id": "s156",
+"kind": "static",
+"zh": "秒，",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s157",
+"kind": "static",
+"zh": "站",
+"files": [
+"studio/servo_ops.py",
+"web/servo.js"
+]
+},
+{
+"id": "s158",
+"kind": "static",
+"zh": "算下垂并补偿",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s159",
+"kind": "static",
+"zh": "系统",
+"files": [
+"studio/servo_ops.py",
+"studio/onboard.py",
+"studio/app.py"
+]
+},
+{
+"id": "s160",
+"kind": "static",
+"zh": "舵机",
+"files": [
+"studio/servo_ops.py",
+"web/servo.js",
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s161",
+"kind": "static",
+"zh": "舵机参数文件",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s162",
+"kind": "static",
+"zh": "舵机总线没打开：先点「开始调舵机」",
+"files": [
+"studio/servo_ops.py",
+"studio/servo.py"
+]
+},
+{
+"id": "s163",
+"kind": "static",
+"zh": "要是整数，不是",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s164",
+"kind": "static",
+"zh": "要正好三个键 kp、kd、torque_limit",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s165",
+"kind": "static",
+"zh": "解锁",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s166",
+"kind": "static",
+"zh": "解除卸力锁定：可以再上力了",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s167",
+"kind": "static",
+"zh": "读不了：",
+"files": [
+"studio/servo_ops.py",
+"studio/tune.py"
+]
+},
+{
+"id": "s168",
+"kind": "static",
+"zh": "读不出 kp_fw（",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s169",
+"kind": "static",
+"zh": "读不到",
+"files": [
+"studio/servo_ops.py",
+"web/servo.js",
+"web/app.js"
+]
+},
+{
+"id": "s170",
+"kind": "static",
+"zh": "读不到 P/D/限力（寄存器 48–51 没回包）",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s171",
+"kind": "static",
+"zh": "读不到位置，没开扭矩（开了可能冲向旧目标）",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s172",
+"kind": "static",
+"zh": "读不到走路模型（",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s173",
+"kind": "static",
+"zh": "读回",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s174",
+"kind": "static",
+"zh": "读当前位置",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s175",
+"kind": "static",
+"zh": "读当前状态",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s176",
+"kind": "static",
+"zh": "读数",
+"files": [
+"studio/servo_ops.py",
+"web/servo.js",
+"web/imu.js"
+]
+},
+{
+"id": "s177",
+"kind": "static",
+"zh": "读相位失败，速度单位按 1 步/秒：",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s178",
+"kind": "static",
+"zh": "走路模型合约",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s179",
+"kind": "static",
+"zh": "超量程跳过",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s180",
+"kind": "static",
+"zh": "运动",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s181",
+"kind": "static",
+"zh": "运动出错：",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s182",
+"kind": "static",
+"zh": "运行模式：改成速度模式舵机会一直转",
+"files": [
+"studio/servo_ops.py",
+"web/servo.js"
+]
+},
+{
+"id": "s183",
+"kind": "static",
+"zh": "这几颗摆好的位置离零位差",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s184",
+"kind": "static",
+"zh": "这台机器上没有主程序的配置（",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s185",
+"kind": "static",
+"zh": "重启 0x08（先关了扭矩，约 0.8 s 后回来）",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s186",
+"kind": "static",
+"zh": "锁=",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s187",
+"kind": "static",
+"zh": "限力",
+"files": [
+"studio/servo_ops.py",
+"web/tune.js"
+]
+},
+{
+"id": "s188",
+"kind": "static",
+"zh": "限力高字节",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s189",
+"kind": "static",
+"zh": "限力（torque_limit）要在 200–1000",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s190",
+"kind": "static",
+"zh": "限速",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s191",
+"kind": "static",
+"zh": "零位",
+"files": [
+"studio/servo_ops.py",
+"web/servo.js"
+]
+},
+{
+"id": "s192",
+"kind": "static",
+"zh": "零位校好了，但没记进 Studio 的清单：",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s193",
+"kind": "static",
+"zh": "颗",
+"files": [
+"studio/servo_ops.py",
+"web/servo.js",
+"studio/battery.py"
+]
+},
+{
+"id": "s194",
+"kind": "static",
+"zh": "颗 4 轮后目标仍没写进去",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s195",
+"kind": "static",
+"zh": "颗也从「都已校过中位」的记录里删掉了：",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s196",
+"kind": "static",
+"zh": "颗偏移写回",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s197",
+"kind": "static",
+"zh": "颗到官方零位 2048：",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s198",
+"kind": "static",
+"zh": "颗）",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s199",
+"kind": "static",
+"zh": "（上着力换 P 带载关节会塌一下）；要改先松开再保持",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s200",
+"kind": "static",
+"zh": "（主程序",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s201",
+"kind": "static",
+"zh": "（主程序有这个文件时上力就写它）",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s202",
+"kind": "static",
+"zh": "（原始",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s203",
+"kind": "static",
+"zh": "（原来",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s204",
+"kind": "static",
+"zh": "（备份值",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s205",
+"kind": "static",
+"zh": "（寄存器",
+"files": [
+"studio/servo_ops.py",
+"web/servo.js"
+]
+},
+{
+"id": "s206",
+"kind": "static",
+"zh": "（已存 servo-directions.json）",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s207",
+"kind": "static",
+"zh": "（挪到回收站，要找回就挪回来）",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s208",
+"kind": "static",
+"zh": "（模拟模式只撤销模拟里做的校准）",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s209",
+"kind": "static",
+"zh": "（模拟：只改虚拟舵机，备份放临时目录，存的姿态不挪）",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s210",
+"kind": "static",
+"zh": "（没应答）",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s211",
+"kind": "static",
+"zh": "（状态 0x",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s212",
+"kind": "static",
+"zh": "（目标",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s213",
+"kind": "static",
+"zh": "（解锁写入，已重新加锁）",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s214",
+"kind": "static",
+"zh": "（读回跟写的不一样：只读？超范围？）",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s215",
+"kind": "static",
+"zh": "（跟主程序一样 ·",
+"files": [
+"studio/servo_ops.py",
+"web/servo.js"
+]
+},
+{
+"id": "s216",
+"kind": "static",
+"zh": "（运行中",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s217",
+"kind": "static",
+"zh": "） 读数",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s218",
+"kind": "static",
+"zh": "）不一样",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s219",
+"kind": "static",
+"zh": "）不一样：没改它",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s220",
+"kind": "static",
+"zh": "）写",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s221",
+"kind": "static",
+"zh": "）里的偏移写回去",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s222",
+"kind": "static",
+"zh": "），D0、限力 1000",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s223",
+"kind": "static",
+"zh": "），按主程序 V167 默认：P5、D0、限力 1000",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s224",
+"kind": "static",
+"zh": "），方向未知，兜底时两个方向都试",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s225",
+"kind": "static",
+"zh": "），没开扭矩",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s226",
+"kind": "static",
+"zh": "），读数",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s227",
+"kind": "static",
+"zh": "），跟主程序",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s228",
+"kind": "static",
+"zh": "），跳过",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s229",
+"kind": "static",
+"zh": "）：P 按主程序的默认 5，D0、限力 1000",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s230",
+"kind": "static",
+"zh": "）：主程序遇到它会停在「等总线」、不上力；",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s231",
+"kind": "static",
+"zh": "）；要改先松开再保持",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s232",
+"kind": "static",
+"zh": "，即「读数 = 原始",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s233",
+"kind": "static",
+"zh": "，差",
+"files": [
+"studio/servo_ops.py",
+"web/imu.js"
+]
+},
+{
+"id": "s234",
+"kind": "static",
+"zh": "，扭矩没恢复",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s235",
+"kind": "static",
+"zh": "，没存进去",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s236",
+"kind": "static",
+"zh": "，没开扭矩",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s237",
+"kind": "static",
+"zh": "，读回",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s238",
+"kind": "static",
+"zh": "，跟主程序（",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s239",
+"kind": "static",
+"zh": "，限力",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s240",
+"kind": "static",
+"zh": "：上着力就一直这样；这颗下次从松开到上力时，Studio 会写回主程序的值",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s241",
+"kind": "static",
+"zh": "：固件",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s242",
+"kind": "static",
+"zh": "：在线",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s243",
+"kind": "static",
+"zh": "：这是 EEPROM 里存的，上电后才用；Studio 上力时照样写运行中的（50 / 51 / 48）",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s244",
+"kind": "static",
+"zh": "；15 个位置里还缺",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s245",
+"kind": "static",
+"zh": "；不在线",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s246",
+"kind": "static",
+"zh": "；备份",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s247",
+"kind": "static",
+"zh": "；失败",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s248",
+"kind": "static",
+"zh": "；开之前目标对准当前位置：",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s249",
+"kind": "static",
+"zh": "；没开",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s250",
+"kind": "static",
+"zh": "；读不到",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s251",
+"kind": "static",
+"zh": "；还没编号的",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s252",
+"kind": "static",
+"zh": "；这几颗不上力",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s253",
+"kind": "static",
+"zh": "；这颗不上力",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p254",
+"kind": "pattern",
+"zh": "#{0} 上力前写 P/D/限力（P{1} · D{2} · 限力 {3}）：{4}；这颗不上力",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p255",
+"kind": "pattern",
+"zh": "#{0} 偏移 {1}→{2}（备份值 {3}） 读数 {4}→{5} ·",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p256",
+"kind": "pattern",
+"zh": "#{0} 兜底失败后还原偏移也失败了：{1}: {2}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p257",
+"kind": "pattern",
+"zh": "#{0} 写 {1}「{2}」{3} → {4}{5}，读回 {6}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p258",
+"kind": "pattern",
+"zh": "#{0} 加锁失败，舵机可能还是解锁状态：{1}: {2}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p259",
+"kind": "pattern",
+"zh": "#{0} 加锁失败：{1}: {2}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p260",
+"kind": "pattern",
+"zh": "#{0} 备份时读不到：{1}: {2}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p261",
+"kind": "pattern",
+"zh": "#{0} 备份里没有偏移（{1}），跳过",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p262",
+"kind": "pattern",
+"zh": "#{0} 手动改了{1}（寄存器 {2} = {3}），跟主程序",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p263",
+"kind": "pattern",
+"zh": "#{0} 撤销{1}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p264",
+"kind": "pattern",
+"zh": "#{0} 撤销收尾失败，这颗可能卸着力：{1}: {2}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p265",
+"kind": "pattern",
+"zh": "#{0} 收尾失败，这颗可能卸着力、目标寄存器指向旧位置：{1}: {2}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p266",
+"kind": "pattern",
+"zh": "#{0} 读数 {1}→{2}（目标 {3}{4}，{5}）",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p267",
+"kind": "pattern",
+"zh": "#{0} 重启 0x08（先关了扭矩，约 0.8 s 后回来）",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p268",
+"kind": "pattern",
+"zh": "#{0} 零位校好了，但没记进 Studio 的清单：{1}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p269",
+"kind": "pattern",
+"zh": "#{0}（原来 {1}）",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p270",
+"kind": "pattern",
+"zh": "0x0B 和写偏移都没让偏移变（还是 {0}），读数 {1} 不是 {2}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p271",
+"kind": "pattern",
+"zh": "ID {0} 已经有舵机在用，会撞号",
+"files": [
+"studio/servo_ops.py",
+"web/servo.js"
+]
+},
+{
+"id": "p272",
+"kind": "pattern",
+"zh": "P{0} · D{1} · 限力 {2}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p273",
+"kind": "pattern",
+"zh": "kp_fw 要是 1–32 的整数，不是 {0}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p274",
+"kind": "pattern",
+"zh": "{0} 号是总线上 IMU 小板的编号：不改它，也别把舵机编成它",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p275",
+"kind": "pattern",
+"zh": "{0} 要是整数，不是 {1}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p276",
+"kind": "pattern",
+"zh": "{0}（{1}）写 {2} 读回 {3}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p277",
+"kind": "pattern",
+"zh": "{0}（主程序有这个文件时上力就写它）",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p278",
+"kind": "pattern",
+"zh": "{0}（原始{1}）",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p279",
+"kind": "pattern",
+"zh": "· 失败：{0}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p280",
+"kind": "pattern",
+"zh": "✗{0}，扭矩没恢复",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p281",
+"kind": "pattern",
+"zh": "✗加锁：{0}: {1}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p282",
+"kind": "pattern",
+"zh": "✗收尾（写目标/恢复扭矩）：{0}: {1}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p283",
+"kind": "pattern",
+"zh": "上力前 P/D/限力写成 P{0} · D{1} · 限力 {2}（{3}）：",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p284",
+"kind": "pattern",
+"zh": "上力前写 P/D/限力出错：{0}；这几颗不上力 {1}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p285",
+"kind": "pattern",
+"zh": "上力用的软硬：P{0} · D{1} · 限力 {2}（跟主程序一样 · {3}：{4}）",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p286",
+"kind": "pattern",
+"zh": "下垂{0}步",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p287",
+"kind": "pattern",
+"zh": "不认识的姿态文件 {0}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p288",
+"kind": "pattern",
+"zh": "不认识的官方姿势：{0}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p289",
+"kind": "pattern",
+"zh": "不认识的指令：{0}",
+"files": [
+"studio/servo_ops.py",
+"studio/imu.py",
+"studio/app.py"
+]
+},
+{
+"id": "p290",
+"kind": "pattern",
+"zh": "主程序 V167：P 取走路模型合约的 kp_fw（{0}），D0、限力 1000",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p291",
+"kind": "pattern",
+"zh": "偏移 {0}→{1}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p292",
+"kind": "pattern",
+"zh": "偏移={0} 扭矩={1} 锁={2} 应答级别={3}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p293",
+"kind": "pattern",
+"zh": "偏移{0}超量程跳过",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p294",
+"kind": "pattern",
+"zh": "偏移写了 {0} 读回 {1}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p295",
+"kind": "pattern",
+"zh": "偏移方向由这次校准推出：读数 = 原始 {0} 偏移",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p296",
+"kind": "pattern",
+"zh": "偏移符号探针失败：{0}: {1}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p297",
+"kind": "pattern",
+"zh": "偏移符号探针：#{0} 偏移 +1 → 读数 {1}→{2}，即「读数 = 原始 {3} 偏移」",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p298",
+"kind": "pattern",
+"zh": "偏移符号探针：#{0} 偏移 +1 读数没变（{1}），方向未知，兜底时两个方向都试",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p299",
+"kind": "pattern",
+"zh": "关扭矩期间垂了{0}步，偏移再补{1}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p300",
+"kind": "pattern",
+"zh": "写 P/D/限力时总线出错（{0}）",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p301",
+"kind": "pattern",
+"zh": "写偏移{0}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p302",
+"kind": "pattern",
+"zh": "写偏移{0}→读数{1}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p303",
+"kind": "pattern",
+"zh": "写目标出错（{0}: {1}），没开扭矩",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p304",
+"kind": "pattern",
+"zh": "加锁后锁标志读回 {0}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p305",
+"kind": "pattern",
+"zh": "卡在「{0}」：{1}: {2}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p306",
+"kind": "pattern",
+"zh": "原来的偏移、读数、扭矩、锁标志备份在 {0}{1}{2}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p307",
+"kind": "pattern",
+"zh": "去姿态「{0}」（{1} 秒）",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p308",
+"kind": "pattern",
+"zh": "去官方姿势「{0}」（{1} 秒，{2}）",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p309",
+"kind": "pattern",
+"zh": "垂了{0}步但补偿超量程，没补",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p310",
+"kind": "pattern",
+"zh": "姿态已删除：{0}（挪到回收站，要找回就挪回来）",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p311",
+"kind": "pattern",
+"zh": "姿态已存 {0}（{1} 颗）",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p312",
+"kind": "pattern",
+"zh": "姿态文件 {0} 读不了：{1}: {2}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p313",
+"kind": "pattern",
+"zh": "存的姿态换算到新零点：{0}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p314",
+"kind": "pattern",
+"zh": "存的姿态换算回原来的零点：{0}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p315",
+"kind": "pattern",
+"zh": "导出 #{0}：固件 {1}.{2} 舵机 {3}.{4} 模式={5} 相位={6} P/D/I={7}/{8}/{9}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p316",
+"kind": "pattern",
+"zh": "已经上着力，软硬是 {0}，跟主程序（{1}）不一样：没改它",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p317",
+"kind": "pattern",
+"zh": "开始撤销：把 {0}（{1}）里的偏移写回去",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p318",
+"kind": "pattern",
+"zh": "开始校准 {0} 颗到官方零位 2048：{1}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p319",
+"kind": "pattern",
+"zh": "总线上找不到 {0} 号：先点「找舵机」看看它现在是几号",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p320",
+"kind": "pattern",
+"zh": "扫描 {0}..{1}：在线 {2} 颗 {3}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p321",
+"kind": "pattern",
+"zh": "扭矩关 → {0}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p322",
+"kind": "pattern",
+"zh": "扭矩原来{0}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p323",
+"kind": "pattern",
+"zh": "扭矩开 → {0}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p324",
+"kind": "pattern",
+"zh": "找舵机 0–253：在线 {0} 颗 {1}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p325",
+"kind": "pattern",
+"zh": "撤销完（{0} 已改名 undone-{1}）：{2} 颗偏移写回",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p326",
+"kind": "pattern",
+"zh": "撤销成功的 {0} 颗也从「都已校过中位」的记录里删掉了：{1}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p327",
+"kind": "pattern",
+"zh": "撤销成功的颗没能从 Studio 的中位记录里删掉：{0}: {1}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p328",
+"kind": "pattern",
+"zh": "改 ID {0} → {1}：",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p329",
+"kind": "pattern",
+"zh": "方向 #{0} → {1}（已存 servo-directions.json）",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p330",
+"kind": "pattern",
+"zh": "时序测试：{0}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p331",
+"kind": "pattern",
+"zh": "校准完：成功 {0} 颗 {1}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p332",
+"kind": "pattern",
+"zh": "核对上着力的舵机的 P/D/限力出错：{0}: {1}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p333",
+"kind": "pattern",
+"zh": "没成，偏移已还原成{0}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p334",
+"kind": "pattern",
+"zh": "没有这个姿态：{0}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p335",
+"kind": "pattern",
+"zh": "灵动出错：{0}: {1}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p336",
+"kind": "pattern",
+"zh": "灵动开始，中心 {0}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p337",
+"kind": "pattern",
+"zh": "目标{0}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p338",
+"kind": "pattern",
+"zh": "目标写 {0} 读回 {1}，没开扭矩",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p339",
+"kind": "pattern",
+"zh": "目标回读：{0} 颗 4 轮后目标仍没写进去 {1}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p340",
+"kind": "pattern",
+"zh": "相位 18 = {0} → 速度单位 {1} 步/秒，不限速写 {2}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p341",
+"kind": "pattern",
+"zh": "舵机参数文件 {0} 不合法（{1}）：主程序遇到它会停在「等总线」、不上力；",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p342",
+"kind": "pattern",
+"zh": "读不到走路模型（{0}）：P 按主程序的默认 5，D0、限力 1000",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p343",
+"kind": "pattern",
+"zh": "读相位失败，速度单位按 1 步/秒：{0}: {1}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p344",
+"kind": "pattern",
+"zh": "走路模型合约 {0} 读不出 kp_fw（{1}: {2}）：P 按主程序的默认 5，D0、限力 1000",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p345",
+"kind": "pattern",
+"zh": "运动出错：{0}: {1}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p346",
+"kind": "pattern",
+"zh": "这几颗摆好的位置离零位差 {0}° 以上：",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p347",
+"kind": "pattern",
+"zh": "这台机器上没有主程序的配置（{0}），按主程序 V167 默认：P5、D0、限力 1000",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p348",
+"kind": "pattern",
+"zh": "（P{0} · D{1} · 限力 {2}）不一样",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p349",
+"kind": "pattern",
+"zh": "（主程序 {0}）；要改先松开再保持",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p350",
+"kind": "pattern",
+"zh": "（状态 0x{0}）",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p351",
+"kind": "pattern",
+"zh": "（运行中 {0}/{1}/{2}，限力 {3}）",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p352",
+"kind": "pattern",
+"zh": "，差 {0}°",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p353",
+"kind": "pattern",
+"zh": "；15 个位置里还缺 {0}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p354",
+"kind": "pattern",
+"zh": "；不在线 {0}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p355",
+"kind": "pattern",
+"zh": "；备份 {0}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p356",
+"kind": "pattern",
+"zh": "；失败 {0}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p357",
+"kind": "pattern",
+"zh": "；失败 {0} 颗 {1}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p358",
+"kind": "pattern",
+"zh": "；读不到 {0}，没存进去",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "p359",
+"kind": "pattern",
+"zh": "；还没编号的 {0}",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r360",
+"kind": "run",
+"zh": "、重校",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r361",
+"kind": "run",
+"zh": "、限力",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r362",
+"kind": "run",
+"zh": "。装舵盘时转了半圈没关系；要是方向",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r363",
+"kind": "run",
+"zh": "上力前",
+"files": [
+"studio/servo_ops.py",
+"web/communication-health.js"
+]
+},
+{
+"id": "r364",
+"kind": "run",
+"zh": "上力前写",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r365",
+"kind": "run",
+"zh": "上力时照样写运行中的（",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r366",
+"kind": "run",
+"zh": "上力用的软硬：",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r367",
+"kind": "run",
+"zh": "不通",
+"files": [
+"studio/servo_ops.py",
+"web/servo.js"
+]
+},
+{
+"id": "r368",
+"kind": "run",
+"zh": "个位置里还缺",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r369",
+"kind": "run",
+"zh": "以上：",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r370",
+"kind": "run",
+"zh": "会写回主程序的值",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r371",
+"kind": "run",
+"zh": "偏移方向由这次校准推出：读数",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r372",
+"kind": "run",
+"zh": "偏移符号探针：",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r373",
+"kind": "run",
+"zh": "先按主程序默认上力。改好或删掉这个文件",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r374",
+"kind": "run",
+"zh": "兜底：写偏移寄存器",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r375",
+"kind": "run",
+"zh": "关扭矩没生效（回读不是",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r376",
+"kind": "run",
+"zh": "写指令就不回包",
+"files": [
+"studio/servo_ops.py",
+"web/servo.js"
+]
+},
+{
+"id": "r377",
+"kind": "run",
+"zh": "加锁",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r378",
+"kind": "run",
+"zh": "加锁：",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r379",
+"kind": "run",
+"zh": "原始",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r380",
+"kind": "run",
+"zh": "取走路模型合约的",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r381",
+"kind": "run",
+"zh": "号是总线上",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r382",
+"kind": "run",
+"zh": "后回来）",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r383",
+"kind": "run",
+"zh": "和写偏移都没让偏移变（还是",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r384",
+"kind": "run",
+"zh": "官方零位",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r385",
+"kind": "run",
+"zh": "导出",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r386",
+"kind": "run",
+"zh": "小板的编号：不改它，也别把舵机编成它",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r387",
+"kind": "run",
+"zh": "已改名",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r388",
+"kind": "run",
+"zh": "带载关节会塌一下）；要改先松开再保持",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r389",
+"kind": "run",
+"zh": "应答级别：改成",
+"files": [
+"studio/servo_ops.py",
+"web/servo.js"
+]
+},
+{
+"id": "r390",
+"kind": "run",
+"zh": "得通",
+"files": [
+"studio/servo_ops.py",
+"web/servo.js"
+]
+},
+{
+"id": "r391",
+"kind": "run",
+"zh": "恢复扭矩）：",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r392",
+"kind": "run",
+"zh": "或",
+"files": [
+"studio/servo_ops.py",
+"studio/commit.py",
+"studio/imu_calib.py"
+]
+},
+{
+"id": "r393",
+"kind": "run",
+"zh": "扭矩关",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r394",
+"kind": "run",
+"zh": "扭矩开",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r395",
+"kind": "run",
+"zh": "找舵机",
+"files": [
+"studio/servo_ops.py",
+"web/servo.js"
+]
+},
+{
+"id": "r396",
+"kind": "run",
+"zh": "按主程序的默认",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r397",
+"kind": "run",
+"zh": "撤销成功的颗没能从",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r398",
+"kind": "run",
+"zh": "收尾（写目标",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r399",
+"kind": "run",
+"zh": "改",
+"files": [
+"studio/servo_ops.py",
+"web/servo.js"
+]
+},
+{
+"id": "r400",
+"kind": "run",
+"zh": "核对上着力的舵机的",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r401",
+"kind": "run",
+"zh": "没回包）",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r402",
+"kind": "run",
+"zh": "没找到",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r403",
+"kind": "run",
+"zh": "没让偏移变，改用写偏移",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r404",
+"kind": "run",
+"zh": "的中位记录里删掉：",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r405",
+"kind": "run",
+"zh": "的整数，不是",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r406",
+"kind": "run",
+"zh": "的清单：",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r407",
+"kind": "run",
+"zh": "看",
+"files": [
+"studio/servo_ops.py",
+"studio/net.py"
+]
+},
+{
+"id": "r408",
+"kind": "run",
+"zh": "秒，不限速写",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r409",
+"kind": "run",
+"zh": "秒：",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r410",
+"kind": "run",
+"zh": "要是",
+"files": [
+"studio/servo_ops.py",
+"studio/commit.py"
+]
+},
+{
+"id": "r411",
+"kind": "run",
+"zh": "要正好一个",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r412",
+"kind": "run",
+"zh": "要正好三个键",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r413",
+"kind": "run",
+"zh": "设反了，这次校进去的零点是错的：上力用滑块推一点，",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r414",
+"kind": "run",
+"zh": "读数没变（",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r415",
+"kind": "run",
+"zh": "读相位失败，速度单位按",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r416",
+"kind": "run",
+"zh": "轮后目标仍没写进去",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r417",
+"kind": "run",
+"zh": "速度单位",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r418",
+"kind": "run",
+"zh": "里存的，上电后才用；",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r419",
+"kind": "run",
+"zh": "里这个关节跟实物转的方向是不是一致，不一致就撤销、改",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r420",
+"kind": "run",
+"zh": "锁",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r421",
+"kind": "run",
+"zh": "限力写不进去：寄存器",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r422",
+"kind": "run",
+"zh": "限力写成",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r423",
+"kind": "run",
+"zh": "限力出错：",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r424",
+"kind": "run",
+"zh": "限力并开扭矩",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r425",
+"kind": "run",
+"zh": "限力时总线出错（",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r426",
+"kind": "run",
+"zh": "限力（",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r427",
+"kind": "run",
+"zh": "限力（寄存器",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r428",
+"kind": "run",
+"zh": "零位校好了，但没记进",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r429",
+"kind": "run",
+"zh": "颗到官方零位",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r430",
+"kind": "run",
+"zh": "默认：",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r431",
+"kind": "run",
+"zh": "（上着力换",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r432",
+"kind": "run",
+"zh": "（先关了扭矩，约",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r433",
+"kind": "run",
+"zh": "（已存",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r434",
+"kind": "run",
+"zh": "（状态",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r435",
+"kind": "run",
+"zh": "（跟主程序一样",
+"files": [
+"studio/servo_ops.py",
+"web/servo.js"
+]
+},
+{
+"id": "r436",
+"kind": "run",
+"zh": "）要在",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r437",
+"kind": "run",
+"zh": "），不敢写偏移",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r438",
+"kind": "run",
+"zh": "），不敢往下做",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r439",
+"kind": "run",
+"zh": "），按主程序",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r440",
+"kind": "run",
+"zh": "，即「读数",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r441",
+"kind": "run",
+"zh": "，字节",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r442",
+"kind": "run",
+"zh": "：上着力就一直这样；这颗下次从松开到上力时，",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "r443",
+"kind": "run",
+"zh": "：改了会撞号，总线上只能接这一颗再改",
+"files": [
+"studio/servo_ops.py",
+"web/servo.js"
+]
+},
+{
+"id": "r444",
+"kind": "run",
+"zh": "：这是",
+"files": [
+"studio/servo_ops.py"
+]
+},
+{
+"id": "s445",
+"kind": "static",
+"zh": "/ 问",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s446",
+"kind": "static",
+"zh": "/> 解锁写",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s447",
+"kind": "static",
+"zh": "/> 跟随拖动",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s448",
+"kind": "static",
+"zh": "15 个位置都齐了。",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s449",
+"kind": "static",
+"zh": "3D 显示",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s450",
+"kind": "static",
+"zh": "3D 模型加载中…",
+"files": [
+"web/servo.js",
+"web/app.js"
+]
+},
+{
+"id": "s451",
+"kind": "static",
+"zh": "> 软硬：P",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s452",
+"kind": "static",
+"zh": ">一键校准",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s453",
+"kind": "static",
+"zh": ">下载 JSON",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s454",
+"kind": "static",
+"zh": ">中位校准这一颗",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s455",
+"kind": "static",
+"zh": ">全网扫描 0–253",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s456",
+"kind": "static",
+"zh": ">写",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s457",
+"kind": "static",
+"zh": ">写 ID",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s458",
+"kind": "static",
+"zh": ">去",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s459",
+"kind": "static",
+"zh": ">取消",
+"files": [
+"web/servo.js",
+"web/actions.js"
+]
+},
+{
+"id": "s460",
+"kind": "static",
+"zh": ">回正",
+"files": [
+"web/servo.js",
+"web/imu.js",
+"web/app.js"
+]
+},
+{
+"id": "s461",
+"kind": "static",
+"zh": ">复制 Markdown 表",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s462",
+"kind": "static",
+"zh": ">复制 robotd 方向表",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s463",
+"kind": "static",
+"zh": ">存当前位置",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s464",
+"kind": "static",
+"zh": ">导出寄存器",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s465",
+"kind": "static",
+"zh": ">扫描",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s466",
+"kind": "static",
+"zh": ">找舵机",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s467",
+"kind": "static",
+"zh": ">撤销上一次",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s468",
+"kind": "static",
+"zh": ">时序测试 ×200",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s469",
+"kind": "static",
+"zh": ">滑块对齐当前位置",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s470",
+"kind": "static",
+"zh": ">知道了",
+"files": [
+"web/servo.js",
+"web/imu.js",
+"web/app.js"
+]
+},
+{
+"id": "s471",
+"kind": "static",
+"zh": ">确认，校准",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s472",
+"kind": "static",
+"zh": ">重启",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s473",
+"kind": "static",
+"zh": ">重新扫描",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s474",
+"kind": "static",
+"zh": "IMU 小板",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s475",
+"kind": "static",
+"zh": "aria-label=\"加速度\" />",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s476",
+"kind": "static",
+"zh": "ms · 平均",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s477",
+"kind": "static",
+"zh": "ms · 最慢",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s478",
+"kind": "static",
+"zh": "ms · 漏读",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s479",
+"kind": "static",
+"zh": "placeholder=\"值\" style=\"width:80px\" />",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s480",
+"kind": "static",
+"zh": "title=\"中位校准：把这颗现在的位置设成零位 2048，校完自动保持\">中位",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s481",
+"kind": "static",
+"zh": "title=\"先对准当前位置再上力，不会冲\">全部扭矩开",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s482",
+"kind": "static",
+"zh": "title=\"头部随机小动作：歪头、摇头、点头、张嘴、左右看，只动 30–34\">",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s483",
+"kind": "static",
+"zh": "title=\"存的姿态里名字带「站姿」的（实机调好的）；没有才用官方站姿\">站姿",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s484",
+"kind": "static",
+"zh": "title=\"存的姿态里名字带「缩起来」的\">缩起来",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s485",
+"kind": "static",
+"zh": "title=\"打断正在走的过渡和灵动，停在原地\">停",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s486",
+"kind": "static",
+"zh": "title=\"方向 ±：这颗舵机转的方向跟模型反了就点这里。改完要在第 3 步「写进主程序」，手柄站立和走路才会跟着变（不动舵机本身）\">",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s487",
+"kind": "static",
+"zh": "title=\"这一页的急停（空格键也是）：15 颗全部卸力并回读确认；卸完后台不会再自动上力，自己点「全部扭矩开」或「保持」就恢复\">全部扭矩关",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s488",
+"kind": "static",
+"zh": "title=\"零位 = 腿伸直、脚板垂直、头平视、嘴闭上，官方定义这时每颗都是 2048\">全部回零位（2048）",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s489",
+"kind": "static",
+"zh": "unit=\"°\" aria-label=\"每点转多少度\" />",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s490",
+"kind": "static",
+"zh": "unit=\"秒\" aria-label=\"用时\" />",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s491",
+"kind": "static",
+"zh": "| 地址 | 名称 | 区 | 值 |",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s492",
+"kind": "static",
+"zh": "° 以上。装舵盘时转了半圈没关系；要是方向 ± 设反了，校进去的零点是错的。",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s493",
+"kind": "static",
+"zh": "° 以上，确定照现在的位置校？",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s494",
+"kind": "static",
+"zh": "°（顶上「每点」改）",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s495",
+"kind": "static",
+"zh": "· 丢",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s496",
+"kind": "static",
+"zh": "· 主程序停着，手柄不能用",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s497",
+"kind": "static",
+"zh": "· 主程序启动诊断 · 原始反馈",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s498",
+"kind": "static",
+"zh": "· 回",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s499",
+"kind": "static",
+"zh": "· 已全部卸力",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s500",
+"kind": "static",
+"zh": "· 报警",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s501",
+"kind": "static",
+"zh": "· 最多连丢",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s502",
+"kind": "static",
+"zh": "· 离开这页舵机照样保持；点「交还主程序」才交还 <",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s503",
+"kind": "static",
+"zh": "→ 读回",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s504",
+"kind": "static",
+"zh": "⏹ 停灵动",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s505",
+"kind": "static",
+"zh": "」的",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s506",
+"kind": "static",
+"zh": "」的姿态：先摆好，在「更多」里存一个叫「",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s507",
+"kind": "static",
+"zh": "」，写进舵机里。",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s508",
+"kind": "static",
+"zh": "一键校准",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s509",
+"kind": "static",
+"zh": "一颗都没找到：看看舵机线和电池接好没有。",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s510",
+"kind": "static",
+"zh": "上着力但软硬不一样（先松开再保持就改成这个）",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s511",
+"kind": "static",
+"zh": "丢",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s512",
+"kind": "static",
+"zh": "丢帧",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s513",
+"kind": "static",
+"zh": "中位校准（官方零位 2048）",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s514",
+"kind": "static",
+"zh": "中位校准：把这颗现在的位置设成零位 2048，校完自动保持",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s515",
+"kind": "static",
+"zh": "为什么要人去摆、去标零位",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s516",
+"kind": "static",
+"zh": "也可以点每行的「中位」",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s517",
+"kind": "static",
+"zh": "交还主程序",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s518",
+"kind": "static",
+"zh": "交还：马上把 15 颗全部松开，鸭子会软下来——先扶住或放平",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s519",
+"kind": "static",
+"zh": "会话标记没写进去",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s520",
+"kind": "static",
+"zh": "位置环 P / D（寄存器 21 / 22）",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s521",
+"kind": "static",
+"zh": "位置环D",
+"files": [
+"web/servo.js",
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s522",
+"kind": "static",
+"zh": "位置环D（运行中）",
+"files": [
+"web/servo.js",
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s523",
+"kind": "static",
+"zh": "位置环I",
+"files": [
+"web/servo.js",
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s524",
+"kind": "static",
+"zh": "位置环P",
+"files": [
+"web/servo.js",
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s525",
+"kind": "static",
+"zh": "位置环P（运行中）",
+"files": [
+"web/servo.js",
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s526",
+"kind": "static",
+"zh": "位置（拖动）",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s527",
+"kind": "static",
+"zh": "保护电流",
+"files": [
+"web/servo.js",
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s528",
+"kind": "static",
+"zh": "保持",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s529",
+"kind": "static",
+"zh": "值",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s530",
+"kind": "static",
+"zh": "先对准当前位置再上力，不会冲",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s531",
+"kind": "static",
+"zh": "全部以 2048 为零",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s532",
+"kind": "static",
+"zh": "写了，但",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s533",
+"kind": "static",
+"zh": "写寄存器",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s534",
+"kind": "static",
+"zh": "写成",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s535",
+"kind": "static",
+"zh": "删除姿态「",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s536",
+"kind": "static",
+"zh": "删除（挪进回收站，能找回）",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s537",
+"kind": "static",
+"zh": "刷新",
+"files": [
+"web/servo.js",
+"web/models.js"
+]
+},
+{
+"id": "s538",
+"kind": "static",
+"zh": "加速度",
+"files": [
+"web/servo.js",
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s539",
+"kind": "static",
+"zh": "加速度 <",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s540",
+"kind": "static",
+"zh": "单颗中位",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s541",
+"kind": "static",
+"zh": "危险：",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s542",
+"kind": "static",
+"zh": "卸载条件",
+"files": [
+"web/servo.js",
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s543",
+"kind": "static",
+"zh": "原来",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s544",
+"kind": "static",
+"zh": "去折叠：膝只折 88°（官方 90° 会顶到零件）。零点没校准的话别用：膝差几度就顶上零件了。继续？",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s545",
+"kind": "static",
+"zh": "参数文件不合法，先按主程序默认（看日志）",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s546",
+"kind": "static",
+"zh": "参考姿势 · 不是鸭子现在的样子",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s547",
+"kind": "static",
+"zh": "右腿",
+"files": [
+"web/servo.js",
+"web/communication-health.js",
+"web/tune.js"
+]
+},
+{
+"id": "s548",
+"kind": "static",
+"zh": "号",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s549",
+"kind": "static",
+"zh": "号 ping 不通：再点一次「找舵机」看它现在是几号。",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s550",
+"kind": "static",
+"zh": "号。",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s551",
+"kind": "static",
+"zh": "号改成",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s552",
+"kind": "static",
+"zh": "号（",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s553",
+"kind": "static",
+"zh": "名字，比如 缩起来",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s554",
+"kind": "static",
+"zh": "启动诊断只有原始反馈，暂不显示标定姿态",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s555",
+"kind": "static",
+"zh": "启动诊断：只显示应答情况，扭矩状态未知",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s556",
+"kind": "static",
+"zh": "命令",
+"files": [
+"web/servo.js",
+"studio/app.py",
+"studio/log.py"
+]
+},
+{
+"id": "s557",
+"kind": "static",
+"zh": "在保持：点一下松开",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s558",
+"kind": "static",
+"zh": "在线",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s559",
+"kind": "static",
+"zh": "头部随机小动作：歪头、摇头、点头、张嘴、左右看，只动 30–34",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s560",
+"kind": "static",
+"zh": "头颈",
+"files": [
+"web/servo.js",
+"web/communication-health.js"
+]
+},
+{
+"id": "s561",
+"kind": "static",
+"zh": "字节",
+"files": [
+"web/servo.js",
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s562",
+"kind": "static",
+"zh": "存的姿态",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s563",
+"kind": "static",
+"zh": "存的姿态里名字带「站姿」的（实机调好的）；没有才用官方站姿",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s564",
+"kind": "static",
+"zh": "存的姿态里名字带「缩起来」的",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s565",
+"kind": "static",
+"zh": "官方姿势",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s566",
+"kind": "static",
+"zh": "实时",
+"files": [
+"web/servo.js",
+"web/pad.js"
+]
+},
+{
+"id": "s567",
+"kind": "static",
+"zh": "寄存器 31：舵机里存的零位偏移",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s568",
+"kind": "static",
+"zh": "就是照上面这张图，把鸭子摆成官方零位（腿伸直、头摆正、嘴闭上），告诉每颗舵机「你现在这个位置就是",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s569",
+"kind": "static",
+"zh": "左腿",
+"files": [
+"web/servo.js",
+"web/communication-health.js",
+"web/tune.js"
+]
+},
+{
+"id": "s570",
+"kind": "static",
+"zh": "差",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s571",
+"kind": "static",
+"zh": "已复制：",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s572",
+"kind": "static",
+"zh": "平均电压",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s573",
+"kind": "static",
+"zh": "平滑（舵机自己走梯形曲线）",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s574",
+"kind": "static",
+"zh": "应答级别",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s575",
+"kind": "static",
+"zh": "手动改过，跟主程序不一样：",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s576",
+"kind": "static",
+"zh": "打不开舵机总线",
+"files": [
+"web/servo.js",
+"studio/servo.py"
+]
+},
+{
+"id": "s577",
+"kind": "static",
+"zh": "打断正在走的过渡和灵动，停在原地",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s578",
+"kind": "static",
+"zh": "扭矩",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s579",
+"kind": "static",
+"zh": "扭矩没开：拖滑块舵机不会动（先打开它的「保持」）",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s580",
+"kind": "static",
+"zh": "扭矩没开：点了舵机也不会动（先打开它的「保持」）",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s581",
+"kind": "static",
+"zh": "扭矩没开：输了数舵机也不会动（先打开它的「保持」）",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s582",
+"kind": "static",
+"zh": "找到",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s583",
+"kind": "static",
+"zh": "找到的其他编号",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s584",
+"kind": "static",
+"zh": "把",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s585",
+"kind": "static",
+"zh": "把鸭子摆成官方零位（腿伸直、头摆正、嘴闭上）再点：现在的位置设成 2048。先出预览，确认了才写；校完自动保持住。",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s586",
+"kind": "static",
+"zh": "拖动转视角 · 点舵机选中",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s587",
+"kind": "static",
+"zh": "换这个",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s588",
+"kind": "static",
+"zh": "撤销上一次校准：把那次备份的偏移写回去？",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s589",
+"kind": "static",
+"zh": "改好了，新 ID ping 得通",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s590",
+"kind": "static",
+"zh": "改成",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s591",
+"kind": "static",
+"zh": "新舵机出厂都是 1 号，一起接会撞号：一次只接一颗新的，编好再换下一颗。",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s592",
+"kind": "static",
+"zh": "新舵机编号",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s593",
+"kind": "static",
+"zh": "方向 ±：这颗舵机转的方向跟模型反了就点这里。改完要在第 3 步「写进主程序」，手柄站立和走路才会跟着变（不动舵机本身）",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s594",
+"kind": "static",
+"zh": "无",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s595",
+"kind": "static",
+"zh": "日志",
+"files": [
+"web/servo.js",
+"web/app.js"
+]
+},
+{
+"id": "s596",
+"kind": "static",
+"zh": "时序：",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s597",
+"kind": "static",
+"zh": "更多：新舵机编号、运动方式、存的姿态、高级工具、日志",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s598",
+"kind": "static",
+"zh": "最高温度上限",
+"files": [
+"web/servo.js",
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s599",
+"kind": "static",
+"zh": "有",
+"files": [
+"web/servo.js",
+"studio/onboard.py",
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s600",
+"kind": "static",
+"zh": "机器自己不知道零件装成了什么样，只能由人照官方零位摆好，所以这一步要人来做。",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s601",
+"kind": "static",
+"zh": "来算角度。",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s602",
+"kind": "static",
+"zh": "松",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s603",
+"kind": "static",
+"zh": "松着：点一下保持（先对准当前位置再上力，不会冲）",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s604",
+"kind": "static",
+"zh": "标好以后，机器读到 2048 就知道这个关节正好在零位。官方程序、训练出来的走路策略、Studio，",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s605",
+"kind": "static",
+"zh": "标定",
+"files": [
+"web/servo.js",
+"studio/onboard.py"
+]
+},
+{
+"id": "s606",
+"kind": "static",
+"zh": "校准哪些舵机",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s607",
+"kind": "static",
+"zh": "次 · 现在连丢",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s608",
+"kind": "static",
+"zh": "次 ×",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s609",
+"kind": "static",
+"zh": "次（主程序统计）",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s610",
+"kind": "static",
+"zh": "正在接管舵机总线…",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s611",
+"kind": "static",
+"zh": "正在等待当前位置回读，请稍后再微调",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s612",
+"kind": "static",
+"zh": "每点 <",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s613",
+"kind": "static",
+"zh": "每点转多少度",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s614",
+"kind": "static",
+"zh": "每行读数两边的「−」「+」点一下转多少度",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s615",
+"kind": "static",
+"zh": "每颗舵机里有一个编码器，转一圈是 0–4095 共 4096 格。舵盘是一齿一齿装上去的，每颗装进去的角度都不一样，差一两齿就是好几度。",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s616",
+"kind": "static",
+"zh": "没交还成",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s617",
+"kind": "static",
+"zh": "没成功",
+"files": [
+"web/servo.js",
+"studio/sensors_auto.py",
+"web/pad.js"
+]
+},
+{
+"id": "s618",
+"kind": "static",
+"zh": "没接管 · 只读",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s619",
+"kind": "static",
+"zh": "没标好的话，策略以为腿是直的，实际弯了几度：走起来会歪、会蹭地、容易摔。",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s620",
+"kind": "static",
+"zh": "波特率",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s621",
+"kind": "static",
+"zh": "流式（这边一步步发）",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s622",
+"kind": "static",
+"zh": "温度",
+"files": [
+"web/servo.js",
+"studio/bus/feetech.py",
+"web/communication-health.js"
+]
+},
+{
+"id": "s623",
+"kind": "static",
+"zh": "滑块已对齐当前位置",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s624",
+"kind": "static",
+"zh": "演示（没接舵机，先看看页面）",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s625",
+"kind": "static",
+"zh": "点进去输 0–4095，回车转过去",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s626",
+"kind": "static",
+"zh": "状态位",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s627",
+"kind": "static",
+"zh": "现在",
+"files": [
+"web/servo.js",
+"studio/battery.py",
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s628",
+"kind": "static",
+"zh": "用时",
+"files": [
+"web/servo.js",
+"studio/app.py"
+]
+},
+{
+"id": "s629",
+"kind": "static",
+"zh": "用时 <",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s630",
+"kind": "static",
+"zh": "电压",
+"files": [
+"web/servo.js",
+"studio/bus/feetech.py",
+"web/communication-health.js"
+]
+},
+{
+"id": "s631",
+"kind": "static",
+"zh": "电流",
+"files": [
+"web/servo.js",
+"studio/bus/feetech.py",
+"web/communication-health.js"
+]
+},
+{
+"id": "s632",
+"kind": "static",
+"zh": "电流原始值",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s633",
+"kind": "static",
+"zh": "的寄存器",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s634",
+"kind": "static",
+"zh": "目标位置",
+"files": [
+"web/servo.js",
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s635",
+"kind": "static",
+"zh": "目标位置，0 到 4095",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s636",
+"kind": "static",
+"zh": "确定把",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s637",
+"kind": "static",
+"zh": "站姿",
+"files": [
+"web/servo.js",
+"web/imu.js"
+]
+},
+{
+"id": "s638",
+"kind": "static",
+"zh": "累计丢",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s639",
+"kind": "static",
+"zh": "编成",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s640",
+"kind": "static",
+"zh": "缩起来",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s641",
+"kind": "static",
+"zh": "自定义",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s642",
+"kind": "static",
+"zh": "角度",
+"files": [
+"web/servo.js",
+"web/communication-health.js"
+]
+},
+{
+"id": "s643",
+"kind": "static",
+"zh": "读数减",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s644",
+"kind": "static",
+"zh": "读数加",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s645",
+"kind": "static",
+"zh": "调舵机中",
+"files": [
+"web/servo.js",
+"web/imu.js",
+"web/app.js"
+]
+},
+{
+"id": "s646",
+"kind": "static",
+"zh": "调舵机中不能换串口：先交还主程序",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s647",
+"kind": "static",
+"zh": "负载",
+"files": [
+"web/servo.js",
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s648",
+"kind": "static",
+"zh": "转矩限制",
+"files": [
+"web/servo.js",
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s649",
+"kind": "static",
+"zh": "输 0–4095，回车转过去；Esc 取消",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s650",
+"kind": "static",
+"zh": "运动方式",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s651",
+"kind": "static",
+"zh": "运行中的 P / D / 限力（回读 RAM 50 / 51 / 48；上力前 Studio 写成跟主程序一样，标黄 = 不一样）。EEPROM 里存的 P / D（21 / 22）：",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s652",
+"kind": "static",
+"zh": "运行模式",
+"files": [
+"web/servo.js",
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s653",
+"kind": "static",
+"zh": "运行速度",
+"files": [
+"web/servo.js",
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s654",
+"kind": "static",
+"zh": "还差",
+"files": [
+"web/servo.js",
+"studio/onboard.py"
+]
+},
+{
+"id": "s655",
+"kind": "static",
+"zh": "还没有",
+"files": [
+"web/servo.js",
+"web/imu.js"
+]
+},
+{
+"id": "s656",
+"kind": "static",
+"zh": "还没有叫「",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s657",
+"kind": "static",
+"zh": "还没编号",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s658",
+"kind": "static",
+"zh": "这一页的急停（空格键也是）：15 颗全部卸力并回读确认；卸完后台不会再自动上力，自己点「全部扭矩开」或「保持」就恢复",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s659",
+"kind": "static",
+"zh": "这颗现在是",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s660",
+"kind": "static",
+"zh": "这颗的温度上限",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s661",
+"kind": "static",
+"zh": "连接",
+"files": [
+"web/servo.js",
+"studio/app.py",
+"studio/auth.py"
+]
+},
+{
+"id": "s662",
+"kind": "static",
+"zh": "选一颗舵机",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s663",
+"kind": "static",
+"zh": "选串口…",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s664",
+"kind": "static",
+"zh": "选它要装的位置",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s665",
+"kind": "static",
+"zh": "选新 ID",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s666",
+"kind": "static",
+"zh": "选要改的那颗",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s667",
+"kind": "static",
+"zh": "通信",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s668",
+"kind": "static",
+"zh": "速度原始值",
+"files": [
+"web/servo.js",
+"web/communication-health.js"
+]
+},
+{
+"id": "s669",
+"kind": "static",
+"zh": "重启",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s670",
+"kind": "static",
+"zh": "问",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s671",
+"kind": "static",
+"zh": "零位 = 腿伸直、脚板垂直、头平视、嘴闭上，官方定义这时每颗都是 2048",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s672",
+"kind": "static",
+"zh": "颗 · 最快",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s673",
+"kind": "static",
+"zh": "颗差",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s674",
+"kind": "static",
+"zh": "颗还没编号的。编号相同的两颗会一起被改，先确认它们编号各不相同。",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s675",
+"kind": "static",
+"zh": "颗（",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s676",
+"kind": "static",
+"zh": "颗：",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s677",
+"kind": "static",
+"zh": "高级",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s678",
+"kind": "static",
+"zh": "鸭子要摆成官方零位：腿伸直、头摆正、嘴闭上。每颗只关几毫秒扭矩；校完自动保持住。",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s679",
+"kind": "static",
+"zh": "（robotd.toml 的 [bus.feetech] directions，顺序 20–24、30–34、10–14）",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s680",
+"kind": "static",
+"zh": "（先关扭矩，约 0.8 秒后回来）？",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s681",
+"kind": "static",
+"zh": "（已占用）",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s682",
+"kind": "static",
+"zh": "（已有）",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s683",
+"kind": "static",
+"zh": "（总线、校准、安全；全部在左边「日志」页）",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s684",
+"kind": "static",
+"zh": "（演示：没接舵机，校的是假的）",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s685",
+"kind": "static",
+"zh": "（看日志）",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s686",
+"kind": "static",
+"zh": "（读回跟写的不一样）",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s687",
+"kind": "static",
+"zh": "）：断电换下一颗，再点「找舵机」。",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s688",
+"kind": "static",
+"zh": "）？改的时候总线上只能有一颗",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s689",
+"kind": "static",
+"zh": "，失败",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s690",
+"kind": "static",
+"zh": "；不在线：",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s691",
+"kind": "static",
+"zh": "；成功的已经保持住",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s692",
+"kind": "static",
+"zh": "？改的时候总线上最好只接这一颗。",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s693",
+"kind": "static",
+"zh": "🦆 灵动",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "p694",
+"kind": "pattern",
+"zh": "#{0} {1}={2}（寄存器 {3}）",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "p695",
+"kind": "pattern",
+"zh": "/ 问 {0}",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "p696",
+"kind": "pattern",
+"zh": "{0} {1} 扭矩没开：拖滑块舵机不会动（先打开它的「保持」）",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "p697",
+"kind": "pattern",
+"zh": "{0} {1} 扭矩没开：点了舵机也不会动（先打开它的「保持」）",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "p698",
+"kind": "pattern",
+"zh": "{0} {1} 扭矩没开：输了数舵机也不会动（先打开它的「保持」）",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "p699",
+"kind": "pattern",
+"zh": "{0} {1} 正在等待当前位置回读，请稍后再微调",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "p700",
+"kind": "pattern",
+"zh": "{0} 目标位置",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "p701",
+"kind": "pattern",
+"zh": "{0} 目标位置，0 到 4095",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "p702",
+"kind": "pattern",
+"zh": "{0} 读数减 {1}°",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "p703",
+"kind": "pattern",
+"zh": "{0} 读数加 {1}°",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "p704",
+"kind": "pattern",
+"zh": "· 报警 {0}",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "p705",
+"kind": "pattern",
+"zh": "丢 {0}{1}",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "p706",
+"kind": "pattern",
+"zh": "写了，但 {0} 号 ping 不通：再点一次「找舵机」看它现在是几号。",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "p707",
+"kind": "pattern",
+"zh": "删除姿态「{0}」？",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "p708",
+"kind": "pattern",
+"zh": "危险：{0} 确定把 {1} 的寄存器 {2} 写成 {3}？",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "p709",
+"kind": "pattern",
+"zh": "已复制：{0}（robotd.toml 的 [bus.feetech] directions，顺序 20–24、30–34、10–14）",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "p710",
+"kind": "pattern",
+"zh": "把 {0} 号改成 {1} 号（{2}）？改的时候总线上只能有一颗 {3} 号。",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "p711",
+"kind": "pattern",
+"zh": "把 {0} 改成 {1}？改的时候总线上最好只接这一颗。",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "p712",
+"kind": "pattern",
+"zh": "有 {0} 颗差 {1}° 以上，确定照现在的位置校？",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "p713",
+"kind": "pattern",
+"zh": "校准完：成功 {0} 颗{1}；成功的已经保持住",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "p714",
+"kind": "pattern",
+"zh": "累计丢 {0} 次 · 现在连丢 {1} 次（主程序统计）",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "p715",
+"kind": "pattern",
+"zh": "读数减 {0}°（顶上「每点」改）",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "p716",
+"kind": "pattern",
+"zh": "读数加 {0}°（顶上「每点」改）",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "p717",
+"kind": "pattern",
+"zh": "运行中的 P / D / 限力（回读 RAM 50 / 51 / 48；上力前 Studio 写成跟主程序一样，标黄 = 不一样）。EEPROM 里存的 P / D（21 / 22）：{0} / {1}",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "p718",
+"kind": "pattern",
+"zh": "还差 {0} 颗（{1}）：断电换下一颗，再点「找舵机」。",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "p719",
+"kind": "pattern",
+"zh": "还没有叫「{0}」的姿态：先摆好，在「更多」里存一个叫「{1}」的",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "p720",
+"kind": "pattern",
+"zh": "这颗现在是 {0} 号{1}。{2}",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "p721",
+"kind": "pattern",
+"zh": "这颗的温度上限 {0} °C",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "p722",
+"kind": "pattern",
+"zh": "重启 {0}（先关扭矩，约 0.8 秒后回来）？",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "p723",
+"kind": "pattern",
+"zh": "问 {0} · 回 {1} · 丢 {2} · 最多连丢 {3}{4}",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "p724",
+"kind": "pattern",
+"zh": "，失败 {0}（看日志）",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "p725",
+"kind": "pattern",
+"zh": "；不在线：{0}",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r726",
+"kind": "run",
+"zh": "。先出预览，确认了才写；校完自动保持住。",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r727",
+"kind": "run",
+"zh": "」点一下转多少度",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r728",
+"kind": "run",
+"zh": "下载",
+"files": [
+"web/servo.js",
+"web/certificate-download.js"
+]
+},
+{
+"id": "r729",
+"kind": "run",
+"zh": "不一样）。",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r730",
+"kind": "run",
+"zh": "不是鸭子现在的样子",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r731",
+"kind": "run",
+"zh": "不通：再点一次「找舵机」看它现在是几号。",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r732",
+"kind": "run",
+"zh": "个位置都齐了。",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r733",
+"kind": "run",
+"zh": "中位校准这一颗",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r734",
+"kind": "run",
+"zh": "中位校准（官方零位",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r735",
+"kind": "run",
+"zh": "中位校准：把这颗现在的位置设成零位",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r736",
+"kind": "run",
+"zh": "串口",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r737",
+"kind": "run",
+"zh": "为零",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r738",
+"kind": "run",
+"zh": "主程序停着，手柄不能用",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r739",
+"kind": "run",
+"zh": "主程序启动诊断",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r740",
+"kind": "run",
+"zh": "交还中…",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r741",
+"kind": "run",
+"zh": "交还：马上把",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r742",
+"kind": "run",
+"zh": "以上。装舵盘时转了半圈没关系；要是方向",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r743",
+"kind": "run",
+"zh": "以上，确定照现在的位置校？",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r744",
+"kind": "run",
+"zh": "会顶到零件）。零点没校准的话别用：膝差几度就顶上零件了。继续？",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r745",
+"kind": "run",
+"zh": "位置环",
+"files": [
+"web/servo.js",
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "r746",
+"kind": "run",
+"zh": "停灵动",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r747",
+"kind": "run",
+"zh": "全网扫描",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r748",
+"kind": "run",
+"zh": "全部以",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r749",
+"kind": "run",
+"zh": "全部回零位（",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r750",
+"kind": "run",
+"zh": "全部扭矩关",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r751",
+"kind": "run",
+"zh": "全部扭矩开",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r752",
+"kind": "run",
+"zh": "共",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r753",
+"kind": "run",
+"zh": "写成跟主程序一样，标黄",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r754",
+"kind": "run",
+"zh": "到",
+"files": [
+"web/servo.js",
+"studio/state.py",
+"studio/models.py"
+]
+},
+{
+"id": "r755",
+"kind": "run",
+"zh": "区",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r756",
+"kind": "run",
+"zh": "原始反馈",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r757",
+"kind": "run",
+"zh": "去",
+"files": [
+"web/servo.js",
+"studio/commit.py",
+"studio/onboard.py"
+]
+},
+{
+"id": "r758",
+"kind": "run",
+"zh": "去折叠：膝只折",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r759",
+"kind": "run",
+"zh": "参考姿势",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r760",
+"kind": "run",
+"zh": "号，一起接会撞号：一次只接一颗新的，编好再换下一颗。",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r761",
+"kind": "run",
+"zh": "名字，比如",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r762",
+"kind": "run",
+"zh": "名称",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r763",
+"kind": "run",
+"zh": "回",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r764",
+"kind": "run",
+"zh": "回正",
+"files": [
+"web/servo.js",
+"web/imu.js",
+"web/app.js"
+]
+},
+{
+"id": "r765",
+"kind": "run",
+"zh": "头部随机小动作：歪头、摇头、点头、张嘴、左右看，只动",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r766",
+"kind": "run",
+"zh": "存当前位置",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r767",
+"kind": "run",
+"zh": "导出寄存器",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r768",
+"kind": "run",
+"zh": "小板",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r769",
+"kind": "run",
+"zh": "就知道这个关节正好在零位。官方程序、训练出来的走路策略、",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r770",
+"kind": "run",
+"zh": "已全部卸力",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r771",
+"kind": "run",
+"zh": "平均",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r772",
+"kind": "run",
+"zh": "把鸭子摆成官方零位（腿伸直、头摆正、嘴闭上）再点：现在的位置设成",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r773",
+"kind": "run",
+"zh": "报警",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r774",
+"kind": "run",
+"zh": "拖动转视角",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r775",
+"kind": "run",
+"zh": "撤销上一次",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r776",
+"kind": "run",
+"zh": "改好了，新",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r777",
+"kind": "run",
+"zh": "新舵机出厂都是",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r778",
+"kind": "run",
+"zh": "方向表",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r779",
+"kind": "run",
+"zh": "时序测试",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r780",
+"kind": "run",
+"zh": "显示",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r781",
+"kind": "run",
+"zh": "最多连丢",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r782",
+"kind": "run",
+"zh": "最快",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r783",
+"kind": "run",
+"zh": "最慢",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r784",
+"kind": "run",
+"zh": "标好以后，机器读到",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r785",
+"kind": "run",
+"zh": "格。舵盘是一齿一齿装上去的，每颗装进去的角度都不一样，差一两齿就是好几度。",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r786",
+"kind": "run",
+"zh": "模型加载中…",
+"files": [
+"web/servo.js",
+"web/app.js"
+]
+},
+{
+"id": "r787",
+"kind": "run",
+"zh": "步「写进主程序」，手柄站立和走路才会跟着变（不动舵机本身）",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r788",
+"kind": "run",
+"zh": "每点",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r789",
+"kind": "run",
+"zh": "每行读数两边的「",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r790",
+"kind": "run",
+"zh": "每颗舵机里有一个编码器，转一圈是",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r791",
+"kind": "run",
+"zh": "没接管",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r792",
+"kind": "run",
+"zh": "滑块对齐当前位置",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r793",
+"kind": "run",
+"zh": "漏读",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r794",
+"kind": "run",
+"zh": "点舵机选中",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r795",
+"kind": "run",
+"zh": "点进去输",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r796",
+"kind": "run",
+"zh": "现在连丢",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r797",
+"kind": "run",
+"zh": "目标位置，",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r798",
+"kind": "run",
+"zh": "知道了",
+"files": [
+"web/servo.js",
+"web/imu.js",
+"web/app.js"
+]
+},
+{
+"id": "r799",
+"kind": "run",
+"zh": "确认，校准",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r800",
+"kind": "run",
+"zh": "离开这页舵机照样保持；点「交还主程序」才交还",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r801",
+"kind": "run",
+"zh": "秒后回来）？",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r802",
+"kind": "run",
+"zh": "腿伸直、脚板垂直、头平视、嘴闭上，官方定义这时每颗都是",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r803",
+"kind": "run",
+"zh": "表",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r804",
+"kind": "run",
+"zh": "解锁写",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r805",
+"kind": "run",
+"zh": "设反了，校进去的零点是错的。",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r806",
+"kind": "run",
+"zh": "跟随拖动",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r807",
+"kind": "run",
+"zh": "软硬：",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r808",
+"kind": "run",
+"zh": "输",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r809",
+"kind": "run",
+"zh": "运行中的",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r810",
+"kind": "run",
+"zh": "这一页的急停（空格键也是）：",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r811",
+"kind": "run",
+"zh": "选新",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r812",
+"kind": "run",
+"zh": "里存的",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r813",
+"kind": "run",
+"zh": "限力（回读",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r814",
+"kind": "run",
+"zh": "颗全部卸力并回读确认；卸完后台不会再自动上力，自己点「全部扭矩开」或「保持」就恢复",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r815",
+"kind": "run",
+"zh": "颗全部松开，鸭子会软下来——先扶住或放平",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r816",
+"kind": "run",
+"zh": "（先关扭矩，约",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r817",
+"kind": "run",
+"zh": "（官方",
+"files": [
+"web/servo.js",
+"studio/pad.py"
+]
+},
+{
+"id": "r818",
+"kind": "run",
+"zh": "（运行中）",
+"files": [
+"web/servo.js",
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "r819",
+"kind": "run",
+"zh": "（顶上「每点」改）",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r820",
+"kind": "run",
+"zh": "，回车转过去",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r821",
+"kind": "run",
+"zh": "，回车转过去；",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r822",
+"kind": "run",
+"zh": "，校完自动保持",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r823",
+"kind": "run",
+"zh": "，顺序",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r824",
+"kind": "run",
+"zh": "：舵机里存的零位偏移",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r825",
+"kind": "run",
+"zh": "：这颗舵机转的方向跟模型反了就点这里。改完要在第",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "r826",
+"kind": "run",
+"zh": "；上力前",
+"files": [
+"web/servo.js"
+]
+},
+{
+"id": "s827",
+"kind": "static",
+"zh": "/15 颗有应答",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s828",
+"kind": "static",
+"zh": "15 颗都已卸力（总线回读）",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s829",
+"kind": "static",
+"zh": "41/46 基线写回没对上：#",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s830",
+"kind": "static",
+"zh": "41/46 基线写回：#",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s831",
+"kind": "static",
+"zh": "41/46 基线没写回：没交还",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s832",
+"kind": "static",
+"zh": "41/46 基线没写进文件（这次进程里还记着）",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s833",
+"kind": "static",
+"zh": "41/46 基线：#",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s834",
+"kind": "static",
+"zh": "sync_read 40 回读",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s835",
+"kind": "static",
+"zh": "主程序",
+"files": [
+"studio/servo.py",
+"studio/commit.py",
+"studio/state.py"
+]
+},
+{
+"id": "s836",
+"kind": "static",
+"zh": "主程序 robotd 还在用舵机总线。先停主程序（下一步做成网页上一键接管）",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s837",
+"kind": "static",
+"zh": "主程序启动时还会再卸一次；不放心就关电源",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s838",
+"kind": "static",
+"zh": "主程序起来时也管不了它",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s839",
+"kind": "static",
+"zh": "交接：",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s840",
+"kind": "static",
+"zh": "交还前卸力没全部确认",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s841",
+"kind": "static",
+"zh": "先选一个串口（电脑上插 USB 转 TTL）或者「演示（没接舵机）」",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s842",
+"kind": "static",
+"zh": "关掉舵机总线",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s843",
+"kind": "static",
+"zh": "写/回读 41/46",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s844",
+"kind": "static",
+"zh": "动作在跑",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s845",
+"kind": "static",
+"zh": "卸力中…",
+"files": [
+"studio/servo.py",
+"studio/estop.py",
+"web/app.js"
+]
+},
+{
+"id": "s846",
+"kind": "static",
+"zh": "可能是线松了没应答；关电源最保险",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s847",
+"kind": "static",
+"zh": "右膝",
+"files": [
+"studio/servo.py",
+"studio/state.py",
+"web/labels.js"
+]
+},
+{
+"id": "s848",
+"kind": "static",
+"zh": "右踝",
+"files": [
+"studio/servo.py",
+"studio/state.py",
+"web/labels.js"
+]
+},
+{
+"id": "s849",
+"kind": "static",
+"zh": "右髋俯仰",
+"files": [
+"studio/servo.py",
+"studio/state.py",
+"web/labels.js"
+]
+},
+{
+"id": "s850",
+"kind": "static",
+"zh": "右髋偏航",
+"files": [
+"studio/servo.py",
+"web/labels.js"
+]
+},
+{
+"id": "s851",
+"kind": "static",
+"zh": "右髋横滚",
+"files": [
+"studio/servo.py",
+"studio/state.py",
+"web/labels.js"
+]
+},
+{
+"id": "s852",
+"kind": "static",
+"zh": "嘴巴",
+"files": [
+"studio/servo.py",
+"web/labels.js"
+]
+},
+{
+"id": "s853",
+"kind": "static",
+"zh": "回读 41/46",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s854",
+"kind": "static",
+"zh": "回读 41=",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s855",
+"kind": "static",
+"zh": "回读不对就不交还，再点一次「交还主程序」",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s856",
+"kind": "static",
+"zh": "头部俯仰",
+"files": [
+"studio/servo.py",
+"web/labels.js"
+]
+},
+{
+"id": "s857",
+"kind": "static",
+"zh": "头部偏航",
+"files": [
+"studio/servo.py",
+"web/labels.js"
+]
+},
+{
+"id": "s858",
+"kind": "static",
+"zh": "头部横滚",
+"files": [
+"studio/servo.py",
+"web/labels.js"
+]
+},
+{
+"id": "s859",
+"kind": "static",
+"zh": "左膝",
+"files": [
+"studio/servo.py",
+"studio/state.py",
+"web/labels.js"
+]
+},
+{
+"id": "s860",
+"kind": "static",
+"zh": "左踝",
+"files": [
+"studio/servo.py",
+"studio/state.py",
+"web/labels.js"
+]
+},
+{
+"id": "s861",
+"kind": "static",
+"zh": "左髋俯仰",
+"files": [
+"studio/servo.py",
+"studio/state.py",
+"web/labels.js"
+]
+},
+{
+"id": "s862",
+"kind": "static",
+"zh": "左髋偏航",
+"files": [
+"studio/servo.py",
+"web/labels.js"
+]
+},
+{
+"id": "s863",
+"kind": "static",
+"zh": "左髋横滚",
+"files": [
+"studio/servo.py",
+"studio/state.py",
+"web/labels.js"
+]
+},
+{
+"id": "s864",
+"kind": "static",
+"zh": "当场读扭矩没读到",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s865",
+"kind": "static",
+"zh": "总线卸力出错",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s866",
+"kind": "static",
+"zh": "总线卸力：",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s867",
+"kind": "static",
+"zh": "总线卸力：15 颗全部确认（",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s868",
+"kind": "static",
+"zh": "打开舵机总线：",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s869",
+"kind": "static",
+"zh": "查不了主程序在不在（systemctl 出错）：为了不跟它抢串口，先不开",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s870",
+"kind": "static",
+"zh": "正在交还主程序：舵机操作不收了",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s871",
+"kind": "static",
+"zh": "正在写寄存器",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s872",
+"kind": "static",
+"zh": "正在扫全网",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s873",
+"kind": "static",
+"zh": "正在扫描",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s874",
+"kind": "static",
+"zh": "正在找舵机",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s875",
+"kind": "static",
+"zh": "正在撤销校准",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s876",
+"kind": "static",
+"zh": "正在改 ID",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s877",
+"kind": "static",
+"zh": "正在校准",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s878",
+"kind": "static",
+"zh": "正在测总线时序",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s879",
+"kind": "static",
+"zh": "正在重启舵机",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s880",
+"kind": "static",
+"zh": "没应答，没确认",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s881",
+"kind": "static",
+"zh": "没应答：",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s882",
+"kind": "static",
+"zh": "没有基线：",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s883",
+"kind": "static",
+"zh": "没确认卸力：主程序起来时会再卸一次；不放心就关电源",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s884",
+"kind": "static",
+"zh": "没确认：",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s885",
+"kind": "static",
+"zh": "演示（没接舵机）",
+"files": [
+"studio/servo.py",
+"studio/state.py"
+]
+},
+{
+"id": "s886",
+"kind": "static",
+"zh": "演示（没接舵机，软件里假装有 15 颗）",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s887",
+"kind": "static",
+"zh": "灵动在跑",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s888",
+"kind": "static",
+"zh": "用手捏住鸭子，关电源",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s889",
+"kind": "static",
+"zh": "看看 state 目录满没满、有没有权限",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s890",
+"kind": "static",
+"zh": "看那颗的线有没有插好、有没有电",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s891",
+"kind": "static",
+"zh": "秒：没交还。等它做完再点「交还主程序」",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s892",
+"kind": "static",
+"zh": "舵机总线打开了：",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s893",
+"kind": "static",
+"zh": "舵机总线没打开",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s894",
+"kind": "static",
+"zh": "舵机总线没打开，只能关电源",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s895",
+"kind": "static",
+"zh": "读 41/46 基线",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s896",
+"kind": "static",
+"zh": "读不到，跳过",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s897",
+"kind": "static",
+"zh": "读舵机出错",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s898",
+"kind": "static",
+"zh": "调舵机中不能换串口：先点「交还主程序」，再换",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s899",
+"kind": "static",
+"zh": "调舵机中：卸力直接走总线",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s900",
+"kind": "static",
+"zh": "还有舵机操作没做完（",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s901",
+"kind": "static",
+"zh": "这颗这次可能不在总线上",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s902",
+"kind": "static",
+"zh": "颈部俯仰",
+"files": [
+"studio/servo.py",
+"web/labels.js"
+]
+},
+{
+"id": "s903",
+"kind": "static",
+"zh": "颗保持着",
+"files": [
+"studio/servo.py",
+"web/app.js"
+]
+},
+{
+"id": "s904",
+"kind": "static",
+"zh": "颗加速度/速度没写回（",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s905",
+"kind": "static",
+"zh": "颗没有 41/46 基线（这次开机接管时没应答），跳过",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s906",
+"kind": "static",
+"zh": "颗没确认",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s907",
+"kind": "static",
+"zh": "颗没确认：",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s908",
+"kind": "static",
+"zh": "颗读不到扭矩（可能也在保持）",
+"files": [
+"studio/servo.py",
+"web/app.js"
+]
+},
+{
+"id": "s909",
+"kind": "static",
+"zh": "鸭子上要先停主程序；电脑上要接好 USB 转 TTL；端口写对了吗",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s910",
+"kind": "static",
+"zh": "），等了",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s911",
+"kind": "static",
+"zh": "）：没交还。舵机已经松了；再点一次「交还主程序」重试",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s912",
+"kind": "static",
+"zh": "，要的是",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "p913",
+"kind": "pattern",
+"zh": "41/46 基线写回没对上：#{0}",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "p914",
+"kind": "pattern",
+"zh": "41/46 基线写回：#{0} 没应答，没确认",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "p915",
+"kind": "pattern",
+"zh": "41/46 基线：#{0} 读不到，跳过",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "p916",
+"kind": "pattern",
+"zh": "{0} 没确认卸力：主程序起来时会再卸一次；不放心就关电源",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "p917",
+"kind": "pattern",
+"zh": "{0} 颗保持着",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "p918",
+"kind": "pattern",
+"zh": "{0} 颗加速度/速度没写回（{1}）：没交还。舵机已经松了；再点一次「交还主程序」重试",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "p919",
+"kind": "pattern",
+"zh": "{0} 颗没确认：{1}",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "p920",
+"kind": "pattern",
+"zh": "{0} 颗读不到扭矩（可能也在保持）",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "p921",
+"kind": "pattern",
+"zh": "交接：{0} 颗没有 41/46 基线（这次开机接管时没应答），跳过",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "p922",
+"kind": "pattern",
+"zh": "回读 41={0}、46={1}，要的是 {2}、{3}",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "p923",
+"kind": "pattern",
+"zh": "总线卸力：15 颗全部确认（{0} ms）",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "p924",
+"kind": "pattern",
+"zh": "总线卸力：{0} 颗没确认",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "p925",
+"kind": "pattern",
+"zh": "打开舵机总线：{0}",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "p926",
+"kind": "pattern",
+"zh": "没应答：{0}",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "p927",
+"kind": "pattern",
+"zh": "没有基线：{0}",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "p928",
+"kind": "pattern",
+"zh": "没确认：{0}",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "p929",
+"kind": "pattern",
+"zh": "舵机总线打开了：{0}/15 颗有应答",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "p930",
+"kind": "pattern",
+"zh": "还有舵机操作没做完（{0}）",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "p931",
+"kind": "pattern",
+"zh": "还有舵机操作没做完（{0}），等了 {1} 秒：没交还。等它做完再点「交还主程序」",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "r932",
+"kind": "run",
+"zh": "先选一个串口（电脑上插",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "r933",
+"kind": "run",
+"zh": "出错）：为了不跟它抢串口，先不开",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "r934",
+"kind": "run",
+"zh": "回读",
+"files": [
+"studio/servo.py",
+"studio/bus/feetech.py",
+"studio/robotd.py"
+]
+},
+{
+"id": "r935",
+"kind": "run",
+"zh": "基线",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "r936",
+"kind": "run",
+"zh": "基线写回没对上：",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "r937",
+"kind": "run",
+"zh": "基线写回：",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "r938",
+"kind": "run",
+"zh": "基线没写回：没交还",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "r939",
+"kind": "run",
+"zh": "基线没写进文件（这次进程里还记着）",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "r940",
+"kind": "run",
+"zh": "基线（这次开机接管时没应答），跳过",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "r941",
+"kind": "run",
+"zh": "基线：",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "r942",
+"kind": "run",
+"zh": "查不了主程序在不在（",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "r943",
+"kind": "run",
+"zh": "正在改",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "r944",
+"kind": "run",
+"zh": "演示（没接舵机，软件里假装有",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "r945",
+"kind": "run",
+"zh": "目录满没满、有没有权限",
+"files": [
+"studio/servo.py",
+"studio/app.py",
+"studio/net.py"
+]
+},
+{
+"id": "r946",
+"kind": "run",
+"zh": "看看",
+"files": [
+"studio/servo.py",
+"studio/app.py"
+]
+},
+{
+"id": "r947",
+"kind": "run",
+"zh": "转",
+"files": [
+"studio/servo.py",
+"studio/__main__.py"
+]
+},
+{
+"id": "r948",
+"kind": "run",
+"zh": "还在用舵机总线。先停主程序（下一步做成网页上一键接管）",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "r949",
+"kind": "run",
+"zh": "速度没写回（",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "r950",
+"kind": "run",
+"zh": "颗全部确认（",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "r951",
+"kind": "run",
+"zh": "颗加速度",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "r952",
+"kind": "run",
+"zh": "颗有应答",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "r953",
+"kind": "run",
+"zh": "颗没有",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "r954",
+"kind": "run",
+"zh": "颗都已卸力（总线回读）",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "r955",
+"kind": "run",
+"zh": "鸭子上要先停主程序；电脑上要接好",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "r956",
+"kind": "run",
+"zh": "）或者「演示（没接舵机）」",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "r957",
+"kind": "run",
+"zh": "；端口写对了吗",
+"files": [
+"studio/servo.py"
+]
+},
+{
+"id": "s958",
+"kind": "static",
+"zh": "15 颗都已卸力",
+"files": [
+"studio/estop.py"
+]
+},
+{
+"id": "s959",
+"kind": "static",
+"zh": "主程序不在，",
+"files": [
+"studio/estop.py"
+]
+},
+{
+"id": "s960",
+"kind": "static",
+"zh": "主程序还在启动，",
+"files": [
+"studio/estop.py"
+]
+},
+{
+"id": "s961",
+"kind": "static",
+"zh": "只能关电源",
+"files": [
+"studio/estop.py",
+"web/app.js"
+]
+},
+{
+"id": "s962",
+"kind": "static",
+"zh": "用手柄 − 或关电源",
+"files": [
+"studio/estop.py",
+"web/app.js"
+]
+},
+{
+"id": "s963",
+"kind": "static",
+"zh": "读不到鸭子的状态，按了照样会发",
+"files": [
+"studio/estop.py"
+]
+},
+{
+"id": "p964",
+"kind": "pattern",
+"zh": "主程序不在，{0}",
+"files": [
+"studio/estop.py"
+]
+},
+{
+"id": "p965",
+"kind": "pattern",
+"zh": "主程序还在启动，{0}",
+"files": [
+"studio/estop.py"
+]
+},
+{
+"id": "r966",
+"kind": "run",
+"zh": "或关电源",
+"files": [
+"studio/estop.py",
+"web/imu.js",
+"web/app.js"
+]
+},
+{
+"id": "r967",
+"kind": "run",
+"zh": "用手柄",
+"files": [
+"studio/estop.py",
+"web/app.js"
+]
+},
+{
+"id": "r968",
+"kind": "run",
+"zh": "颗都已卸力",
+"files": [
+"studio/estop.py"
+]
+},
+{
+"id": "s969",
+"kind": "static",
+"zh": "END 字节序(0=小端)",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s970",
+"kind": "static",
+"zh": "LED报警条件",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s971",
+"kind": "static",
+"zh": "PWM开环速度",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s972",
+"kind": "static",
+"zh": "ms 内没收到帧头）",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s973",
+"kind": "static",
+"zh": "位置偏移",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s974",
+"kind": "static",
+"zh": "位置校准",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s975",
+"kind": "static",
+"zh": "位置环I（运行中）",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s976",
+"kind": "static",
+"zh": "保护时间",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s977",
+"kind": "static",
+"zh": "保持扭矩",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s978",
+"kind": "static",
+"zh": "出厂",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s979",
+"kind": "static",
+"zh": "加速度倍数",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s980",
+"kind": "static",
+"zh": "加速度限制",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s981",
+"kind": "static",
+"zh": "参数备份",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s982",
+"kind": "static",
+"zh": "参数恢复",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s983",
+"kind": "static",
+"zh": "反馈",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s984",
+"kind": "static",
+"zh": "只收到",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s985",
+"kind": "static",
+"zh": "只读",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s986",
+"kind": "static",
+"zh": "固件主版本",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s987",
+"kind": "static",
+"zh": "固件次版本",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s988",
+"kind": "static",
+"zh": "地址",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s989",
+"kind": "static",
+"zh": "字节，只回了",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s990",
+"kind": "static",
+"zh": "导出到地址",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s991",
+"kind": "static",
+"zh": "应答不完整：长度",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s992",
+"kind": "static",
+"zh": "应答断在 ID/长度（收到 ff ff",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s993",
+"kind": "static",
+"zh": "应答状态级别",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s994",
+"kind": "static",
+"zh": "异步写标志",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s995",
+"kind": "static",
+"zh": "当前位置",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s996",
+"kind": "static",
+"zh": "当前温度(°C)",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s997",
+"kind": "static",
+"zh": "当前电压(0.1V)",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s998",
+"kind": "static",
+"zh": "当前电流(6.5mA)",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s999",
+"kind": "static",
+"zh": "当前负载",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s1000",
+"kind": "static",
+"zh": "当前速度",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s1001",
+"kind": "static",
+"zh": "扭矩开关",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s1002",
+"kind": "static",
+"zh": "数据",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s1003",
+"kind": "static",
+"zh": "最低输入电压",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s1004",
+"kind": "static",
+"zh": "最大扭矩",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s1005",
+"kind": "static",
+"zh": "最大速度限制",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s1006",
+"kind": "static",
+"zh": "最小启动扭矩",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s1007",
+"kind": "static",
+"zh": "最小速度限制",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s1008",
+"kind": "static",
+"zh": "最高输入电压",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s1009",
+"kind": "static",
+"zh": "校验和不对（ff ff",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s1010",
+"kind": "static",
+"zh": "正向不灵敏区",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s1011",
+"kind": "static",
+"zh": "没应答（",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s1012",
+"kind": "static",
+"zh": "波特率(0=1M)",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s1013",
+"kind": "static",
+"zh": "清圈数",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s1014",
+"kind": "static",
+"zh": "状态0x",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s1015",
+"kind": "static",
+"zh": "的应答，来的是 id",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s1016",
+"kind": "static",
+"zh": "目标位置(回读)",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s1017",
+"kind": "static",
+"zh": "相位",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s1018",
+"kind": "static",
+"zh": "磁编码",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s1019",
+"kind": "static",
+"zh": "积分限制值",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s1020",
+"kind": "static",
+"zh": "移动标志",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s1021",
+"kind": "static",
+"zh": "移动速度阀值",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s1022",
+"kind": "static",
+"zh": "等 id",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s1023",
+"kind": "static",
+"zh": "舵机主版本",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s1024",
+"kind": "static",
+"zh": "舵机次版本",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s1025",
+"kind": "static",
+"zh": "舵机状态位",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s1026",
+"kind": "static",
+"zh": "角度分辨率",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s1027",
+"kind": "static",
+"zh": "读",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s1028",
+"kind": "static",
+"zh": "读地址",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s1029",
+"kind": "static",
+"zh": "负向不灵敏区",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s1030",
+"kind": "static",
+"zh": "起",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s1031",
+"kind": "static",
+"zh": "过流保护时间",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s1032",
+"kind": "static",
+"zh": "过载扭矩",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s1033",
+"kind": "static",
+"zh": "速度单位系数",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s1034",
+"kind": "static",
+"zh": "速度环I",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s1035",
+"kind": "static",
+"zh": "速度环P",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s1036",
+"kind": "static",
+"zh": "锁标志",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "s1037",
+"kind": "static",
+"zh": "预留地址（STS 无应答延时寄存器）",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "p1038",
+"kind": "pattern",
+"zh": "id {0} 读地址 {1} 起 {2} 字节，只回了 {3} 字节",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "p1039",
+"kind": "pattern",
+"zh": "{0} 应答不完整：长度 {1} 只收到 {2}（ff ff {3}）",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "p1040",
+"kind": "pattern",
+"zh": "{0} 应答断在 ID/长度（收到 ff ff {1}）",
+"files": [
+"studio/bus/feetech.py"
+]
+},
+{
+"id": "p1041",
+"kind": "pattern",
+"zh": "{0} 校验和不对（ff ff {1}）",
+"files": [
+"studio/bus/feetech.py"
+]
+}
+]

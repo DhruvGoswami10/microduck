@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Controller (light)</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background: #F1F3F6}
+a{color:#5B626C}a:hover{color:#15171A}
+button{font:inherit;cursor:pointer}
+button:disabled{cursor:not-allowed}
+button:focus-visible,a:focus-visible{outline:2px solid #8A5A00;outline-offset:2px}
+.i{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+kbd{font:600 11px Inter,system-ui,sans-serif;padding:2px 6px;border-radius:5px;border:1px solid #BFC5CE;background:#FFFFFF;color:#5B626C}
+</style>
+</helmet>
+<div style="display: flex; flex-wrap: wrap; min-height: 100vh; background: #F1F3F6; color: #15171A; font-family: Inter, system-ui, sans-serif; font-size: 14px; line-height: 1.45">
+
+<nav aria-label="Main" style="flex: 1 1 200px; box-sizing: border-box; padding: 18px 12px; display: flex; flex-direction: column; gap: 18px; background: #F6F7F9; border-right: 1px solid #E1E5EA">
+<div style="display: flex; align-items: center; gap: 10px; padding: 0 8px">
+<img src="/_blob/efb6a4442e269b2b96830bf7b26c3be5" alt="" style="width: 32px; height: 32px; border-radius: 8px; object-fit: cover">
+<span style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 600; font-size: 16px">Our Duck</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<a href="OverviewLight.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg>Overview</a>
+<a href="#" aria-current="page" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 600; background: #E1E6EC; color: #15171A"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="color: #8A5A00"><rect x="2" y="6" width="20" height="12" rx="6"></rect><path d="M6 12h4M8 10v4M15 13h.01M18 11h.01"></path></svg>Controller</a>
+<a href="MicrophoneLight.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"></rect><path d="M5 11a7 7 0 0 0 14 0M12 18v4"></path></svg>Microphone</a>
+<a href="CameraLight.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8a2 2 0 0 1 2-2h2.5l1.5-2h6l1.5 2H19a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><circle cx="12" cy="13" r="3.5"></circle></svg>Camera</a>
+<a href="ToFLight.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="2"></circle><path d="M11 8a6 6 0 0 1 0 8M15 5a10 10 0 0 1 0 14"></path></svg>ToF</a>
+<a href="ServosLight.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="14" height="10" rx="2"></rect><circle cx="10" cy="12" r="2.5"></circle><path d="M17 10h4v4h-4"></path></svg>Servos</a>
+<a href="IMULight.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M3 12h18"></path><circle cx="12" cy="12" r="4"></circle></svg>IMU</a>
+<a href="MotionLight.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="m10 8.5 5 3.5-5 3.5z"></path></svg>Motion</a>
+<a href="LogsLight.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"></path></svg>Logs</a>
+</div>
+<div style="margin-top: auto; display: flex; flex-direction: column; gap: 2px; padding-top: 12px; border-top: 1px solid #E1E5EA">
+<a href="OpenOnPhoneLight.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"></rect><path d="M11 18h2"></path></svg>Open on phone</a>
+<a href="Main.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"></path></svg>Dark mode</a>
+<a href="SettingsLight.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"></path><circle cx="16" cy="7" r="2"></circle><circle cx="10" cy="17" r="2"></circle></svg>Settings</a>
+</div>
+</nav>
+
+<main style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; padding: 0 24px 40px; display: flex; flex-direction: column; gap: 16px">
+
+<header style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 12px 0; border-bottom: 1px solid #E1E5EA">
+<div style="flex: 1 1 260px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+<span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #17804D"></span>
+<span style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 600; font-size: 16px">duck-7c42</span>
+<span style="color: #5B626C">Connected · motion mode</span>
+<span style="font-size: 12px; font-weight: 500; padding: 3px 10px; border-radius: 999px; border: 1px solid #E2C283; color: #9A5B00">Demo · nothing here moves your real duck</span>
+</div>
+<button type="button" disabled="{{ true }}" style="min-height: 44px; padding: 0 14px; border-radius: 10px; border: 1px solid #E1E5EA; background: #FFFFFF; color: #757C86; font-weight: 500">Auto · robotd doesn't support it yet</button>
+<button type="button" style="min-height: 44px; padding: 0 16px; border-radius: 10px; border: 1px solid #D3D8DF; background: #ECEFF3; color: #15171A; font-weight: 500">Safe shutdown</button>
+<button type="button" onClick="{{ goLimp }}" style="min-height: 44px; padding: 0 16px; border-radius: 10px; border: 1px solid #D93030; background: #D93030; color: #FFFFFF; font-weight: 600; display: flex; align-items: center; gap: 10px">Go limp <kbd style="background: #B02222; border-color: #F08A8A; color: #FFFFFF">Space</kbd></button>
+</header>
+
+<section aria-label="Health" style="display: flex; flex-wrap: wrap; gap: 1px; background: #E1E5EA; border: 1px solid #E1E5EA; border-radius: 12px; overflow: hidden">
+<sc-for list="{{ health }}" as="h" hint-placeholder-count="7">
+<a href="#" style="flex: 1 1 140px; box-sizing: border-box; background: #FFFFFF; padding: 10px 14px; text-decoration: none; color: #15171A; display: flex; flex-direction: column; gap: 2px">
+<span style="font-size: 12px; color: #5B626C">{{ h.label }}</span>
+<span style="display: flex; align-items: center; gap: 8px; font-weight: 600; font-size: 15px"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; box-sizing: border-box; background: {{ h.dot }}; border: 2px solid {{ h.ring }}"></span>{{ h.value }}</span>
+<span style="font-size: 12px; color: #5B626C">{{ h.sub }}</span>
+</a>
+</sc-for>
+</section>
+
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px; margin-top: 8px">
+<div style="flex: 1 1 320px">
+<h1 style="margin: 0; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 30px; font-weight: 600; letter-spacing: -0.01em; line-height: 1.15">Controller</h1>
+<p style="margin: 6px 0 0; color: #5B626C">Drive with the on-screen controls or the keyboard. Every key and every button does one thing. <a href="OverviewLight.dc.html" style="color: #15171A">Setup: 1 of 4 steps done</a></p>
+</div>
+<button type="button" style="min-height: 44px; padding: 0 16px; border-radius: 10px; border: 1px solid #D3D8DF; background: #ECEFF3; color: #15171A; font-weight: 500">Edit key map</button>
+<a href="OpenOnPhoneLight.dc.html" style="display: inline-flex; align-items: center; gap: 8px; box-sizing: border-box; min-height: 44px; padding: 0 16px; border-radius: 10px; border: 1px solid {{accent}}; background: {{accent}}; color: #1B1206; font-weight: 600; text-decoration: none"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"></rect><path d="M11 18h2"></path></svg>Open on phone</a>
+</div>
+
+<section aria-label="Duck state" style="background: #FFFFFF; border: 1px solid #E1E5EA; border-radius: 14px; padding: 16px 20px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px">
+<ol style="list-style: none; margin: 0; padding: 0; flex: 1 1 480px; display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{ steps }}" as="s" hint-placeholder-count="3">
+<li style="flex: 1 1 150px; display: flex; align-items: center; gap: 10px; padding: 9px 12px; border-radius: 10px; background: {{ s.bg }}; border: 1px solid {{ s.line }}">
+<span style="width: 26px; height: 26px; flex: none; border-radius: 50%; display: grid; place-items: center; font-weight: 600; font-size: 13px; background: {{ s.numBg }}; color: {{ s.numFg }}">{{ s.n }}</span>
+<span style="display: flex; flex-direction: column"><span style="font-weight: 600; color: {{ s.text }}">{{ s.label }}</span><span style="font-size: 12px; color: #5B626C">{{ s.sub }}</span></span>
+</li>
+</sc-for>
+</ol>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<button type="button" onClick="{{ standUp }}" disabled="{{ stand.off }}" style="min-height: 44px; padding: 0 14px; display: flex; align-items: center; gap: 8px; border-radius: 10px; font-weight: 600; background: {{ stand.bg }}; color: {{ stand.fg }}; border: 1px solid {{ stand.line }}">Stand up <kbd>Z</kbd></button>
+<button type="button" onClick="{{ startWalk }}" disabled="{{ walk.off }}" style="min-height: 44px; padding: 0 14px; display: flex; align-items: center; gap: 8px; border-radius: 10px; font-weight: 600; background: {{ walk.bg }}; color: {{ walk.fg }}; border: 1px solid {{ walk.line }}">Start walking <kbd>X</kbd></button>
+<button type="button" onClick="{{ stopWalk }}" disabled="{{ stop.off }}" style="min-height: 44px; padding: 0 14px; display: flex; align-items: center; gap: 8px; border-radius: 10px; font-weight: 600; background: {{ stop.bg }}; color: {{ stop.fg }}; border: 1px solid {{ stop.line }}">Stop walking <kbd>C</kbd></button>
+<button type="button" onClick="{{ sitDown }}" disabled="{{ sit.off }}" style="min-height: 44px; padding: 0 14px; display: flex; align-items: center; gap: 8px; border-radius: 10px; font-weight: 600; background: {{ sit.bg }}; color: {{ sit.fg }}; border: 1px solid {{ sit.line }}">Sit down <kbd>V</kbd></button>
+</div>
+</div>
+<p aria-live="polite" style="margin: 0; color: #5B626C">{{ stateHint }}</p>
+</section>
+
+<div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start">
+
+<div style="flex: 3 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<section aria-label="Drive" style="background: #FFFFFF; border: 1px solid #E1E5EA; border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
+<h2 style="margin: 0; flex: 1 1 auto; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 18px; font-weight: 600">Drive</h2>
+<div role="group" aria-label="View" style="display: flex; gap: 4px; padding: 4px; border-radius: 12px; background: #F6F7F9; border: 1px solid #E1E5EA">
+<button type="button" onClick="{{ showPoseView }}" style="min-height: 36px; padding: 0 12px; border-radius: 8px; border: 0; font-weight: 500; background: {{ poseTab.bg }}; color: {{ poseTab.fg }}">3D pose</button>
+<button type="button" onClick="{{ showCamView }}" style="min-height: 36px; padding: 0 12px; border-radius: 8px; border: 0; font-weight: 500; background: {{ camTab.bg }}; color: {{ camTab.fg }}">Video</button>
+</div>
+<span style="font-size: 12px; font-weight: 500; padding: 3px 10px; border-radius: 999px; border: 1px solid #D3D8DF; color: #5B626C">In control: {{ inControl }}</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<div style="flex: 0 1 270px; min-width: 220px; display: flex; flex-direction: column">
+<sc-if value="{{ showPose }}" hint-placeholder-val="{{ true }}">
+<div style="position: relative; flex: 1 1 auto; min-height: 380px">
+<div aria-hidden="true" style="position: absolute; left: -20px; right: -20px; bottom: 0; height: 190px; overflow: hidden; background: radial-gradient(ellipse 50% 50% at 50% 55%, #DDE1E7 0%, rgba(221, 225, 231, 0) 72%); mask-image: radial-gradient(ellipse 50% 50% at 50% 55%, #000 35%, transparent 100%)">
+<div style="position: absolute; left: -40%; right: -40%; top: -160px; height: 510px; transform: perspective(520px) rotateX(70deg); background-image: linear-gradient(#A9B0BA 1px, transparent 1px), linear-gradient(90deg, #A9B0BA 1px, transparent 1px); background-size: 32px 32px"></div>
+</div>
+<img src="/_blob/92ed8f98c7155e6cd63d7299157b15ae" alt="Live 3D view of the duck in its current pose, standing on the floor" style="position: absolute; left: 50%; bottom: 58px; height: calc(100% - 70px); max-height: 420px; width: auto; max-width: none; transform: translateX(-50%)">
+<span style="position: absolute; left: 50%; bottom: 0; transform: translateX(-50%); white-space: nowrap; font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: #F1F3F6; border: 1px solid #D3D8DF">{{ poseLabel }}</span>
+</div>
+</sc-if>
+<sc-if value="{{ showCam }}" hint-placeholder-val="{{ false }}">
+<div style="flex: 1 1 auto; min-height: 380px; box-sizing: border-box; border-radius: 12px; border: 1px dashed #BFC5CE; padding: 20px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; text-align: center">
+<p style="margin: 0; color: #5B626C">{{ camMsg }}</p>
+<sc-if value="{{ camOn }}" hint-placeholder-val="{{ false }}"><button type="button" style="min-height: 44px; padding: 0 16px; border-radius: 10px; border: 1px solid #D3D8DF; background: #ECEFF3; color: #15171A; font-weight: 500">Reconnect</button></sc-if>
+</div>
+</sc-if>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 0 16px; margin-top: 8px">
+<button type="button" role="switch" aria-checked="{{ camOn }}" onClick="{{ toggleCam }}" style="min-height: 44px; display: flex; align-items: center; gap: 8px; padding: 0 4px; border: 0; background: transparent; color: #15171A; font-weight: 500"><span aria-hidden="true" style="width: 36px; height: 20px; box-sizing: border-box; border-radius: 10px; padding: 2px; display: flex; justify-content: {{ camKnob }}; background: {{ camTrack }}"><span style="width: 16px; height: 16px; border-radius: 50%; background: #FFFFFF"></span></span>Camera {{ camWord }}</button>
+<button type="button" role="switch" aria-checked="{{ lightOn }}" onClick="{{ toggleLight }}" style="min-height: 44px; display: flex; align-items: center; gap: 8px; padding: 0 4px; border: 0; background: transparent; color: #15171A; font-weight: 500"><span aria-hidden="true" style="width: 36px; height: 20px; box-sizing: border-box; border-radius: 10px; padding: 2px; display: flex; justify-content: {{ lightKnob }}; background: {{ lightTrack }}"><span style="width: 16px; height: 16px; border-radius: 50%; background: #FFFFFF"></span></span>Light {{ lightWord }}</button>
+</div>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px">
+<div style="background: #F6F7F9; border: 1px solid #E1E5EA; border-radius: 10px; padding: 10px"><div style="font-size: 12px; color: #5B626C">Forward/back</div><div style="font-family: 'Space Grotesk', Inter, sans-serif; font-size: 18px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap">0.00 <span style="font-size: 12px; color: #5B626C">m/s</span></div></div>
+<div style="background: #F6F7F9; border: 1px solid #E1E5EA; border-radius: 10px; padding: 10px"><div style="font-size: 12px; color: #5B626C">Sideways</div><div style="font-family: 'Space Grotesk', Inter, sans-serif; font-size: 18px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap">0.00 <span style="font-size: 12px; color: #5B626C">m/s</span></div></div>
+<div style="background: #F6F7F9; border: 1px solid #E1E5EA; border-radius: 10px; padding: 10px"><div style="font-size: 12px; color: #5B626C">Turn</div><div style="font-family: 'Space Grotesk', Inter, sans-serif; font-size: 18px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap">0.00 <span style="font-size: 12px; color: #5B626C">rad/s</span></div></div>
+<div style="background: #F6F7F9; border: 1px solid #E1E5EA; border-radius: 10px; padding: 10px"><div style="font-size: 12px; color: #5B626C">Body tilt</div><div style="font-family: 'Space Grotesk', Inter, sans-serif; font-size: 18px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap">3.8° <span style="font-size: 12px; color: #5B626C">/ 10°</span></div></div>
+<div style="background: #F6F7F9; border: 1px solid #E1E5EA; border-radius: 10px; padding: 10px"><div style="font-size: 12px; color: #5B626C">Loop rate</div><div style="font-family: 'Space Grotesk', Inter, sans-serif; font-size: 18px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap">50.0 <span style="font-size: 12px; color: #5B626C">Hz</span></div></div>
+<div style="background: #F6F7F9; border: 1px solid #E1E5EA; border-radius: 10px; padding: 10px"><div style="font-size: 12px; color: #5B626C">Hottest: Mouth</div><div style="font-family: 'Space Grotesk', Inter, sans-serif; font-size: 18px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap">44 <span style="font-size: 12px; color: #5B626C">°C</span></div></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<div style="flex: 1 1 96px; display: flex; flex-direction: column; align-items: center; gap: 8px">
+<div aria-hidden="true" style="width: 96px; height: 96px; border-radius: 50%; border: 1px solid #BFC5CE; background: #E9EDF2; display: grid; place-items: center; opacity: {{ stickOpacity }}"><div style="width: 40px; height: 40px; border-radius: 50%; background: #FFFFFF; border: 1px solid #9AA1AB; box-shadow: 0 2px 6px rgba(20, 30, 45, 0.22)"></div></div>
+<div style="text-align: center"><div style="font-weight: 600">Move</div><div style="font-size: 12px; margin-top: 4px"><kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd></div></div>
+</div>
+<div style="flex: 1 1 96px; display: flex; flex-direction: column; align-items: center; gap: 8px">
+<div aria-hidden="true" style="height: 96px; display: grid; place-items: center; opacity: {{ stickOpacity }}"><div style="width: 96px; height: 44px; border-radius: 22px; border: 1px solid #D3D8DF; background: #F6F7F9; display: grid; place-items: center"><div style="width: 34px; height: 34px; border-radius: 50%; background: #FFFFFF; border: 1px solid #9AA1AB; box-shadow: 0 2px 6px rgba(20, 30, 45, 0.22)"></div></div></div>
+<div style="text-align: center"><div style="font-weight: 600">Turn</div><div style="font-size: 12px; margin-top: 4px"><kbd>Q</kbd> <kbd>E</kbd></div></div>
+</div>
+<div style="flex: 1 1 96px; display: flex; flex-direction: column; align-items: center; gap: 8px">
+<div aria-hidden="true" style="width: 96px; height: 96px; border-radius: 50%; border: 1px solid #BFC5CE; background: #E9EDF2; display: grid; place-items: center; opacity: {{ stickOpacity }}"><div style="width: 40px; height: 40px; border-radius: 50%; background: #FFFFFF; border: 1px solid #9AA1AB; box-shadow: 0 2px 6px rgba(20, 30, 45, 0.22)"></div></div>
+<div style="text-align: center"><div style="font-weight: 600">Head</div><div style="font-size: 12px; margin-top: 4px"><kbd>←</kbd> <kbd>↑</kbd> <kbd>↓</kbd> <kbd>→</kbd></div></div>
+</div>
+</div>
+<p style="margin: 0; font-weight: 500; color: {{ stickNoteColor }}">{{ stickNote }}</p>
+<p style="margin: 0; font-size: 12px; color: #5B626C">Drag a pad with the mouse or hold its keys. Full speed is 0.30 m/s and 1.5 rad/s, head 2.5 rad (official defaults). <kbd>Esc</kbd> releases everything without going limp.</p>
+</div>
+</div>
+</section>
+
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<section aria-label="Voice and music" style="flex: 1 1 280px; min-width: 0; background: #FFFFFF; border: 1px solid #E1E5EA; border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+<h2 style="margin: 0; flex: 1 1 auto; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 18px; font-weight: 600">Voice and music</h2>
+<span style="font-size: 12px; font-weight: 500; padding: 3px 10px; border-radius: 999px; border: 1px solid #E2C283; color: #9A5B00">Voice service not connected</span>
+</div>
+<p style="margin: 0; color: #5B626C">Can't reach the voice service. Check duck-echo, then come back here.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<button type="button" style="min-height: 44px; padding: 0 14px; border-radius: 10px; border: 1px solid #D3D8DF; background: #ECEFF3; color: #15171A; font-weight: 500">Set up AI chat</button>
+<button type="button" disabled="{{ true }}" style="min-height: 44px; padding: 0 14px; border-radius: 10px; border: 1px solid #E1E5EA; background: #FFFFFF; color: #757C86; font-weight: 500">Start listening</button>
+<button type="button" disabled="{{ true }}" style="min-height: 44px; padding: 0 14px; border-radius: 10px; border: 1px solid #E1E5EA; background: #FFFFFF; color: #757C86; font-weight: 500">Listen to music</button>
+</div>
+<p style="margin: 0; font-size: 12px; color: #5B626C">Voice commands are spoken in Chinese. <a href="#">See the commands and how listening works</a></p>
+</section>
+<section aria-label="Record and playback" style="flex: 1 1 280px; min-width: 0; background: #FFFFFF; border: 1px solid #E1E5EA; border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+<h2 style="margin: 0; flex: 1 1 auto; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 18px; font-weight: 600">Record and playback</h2>
+<span style="font-size: 12px; font-weight: 500; padding: 3px 10px; border-radius: 999px; border: 1px solid #D3D8DF; color: #5B626C">0 / 20 clips</span>
+</div>
+<p style="margin: 0; color: #5B626C">No saved motions yet. Record a clip, then give it a name.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{ recActions }}" as="a" hint-placeholder-count="3">
+<button type="button" onClick="{{ a.run }}" disabled="{{ a.off }}" style="min-height: 44px; padding: 0 14px; border-radius: 10px; border: 1px solid #D3D8DF; background: #ECEFF3; color: {{ a.fg }}; font-weight: 500">{{ a.label }}</button>
+</sc-for>
+</div>
+<p style="margin: 0; font-size: 12px; color: #5B626C">Clips run up to 60 s and replay your movement, head, body, mouth, quack, sit and stand. <a href="#">What recording does and doesn't capture</a></p>
+</section>
+</div>
+</div>
+
+<section aria-label="Actions" style="flex: 2 1 380px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E1E5EA; border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px">
+<h2 style="margin: 0; flex: 1 1 auto; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 18px; font-weight: 600">Actions</h2>
+<span aria-live="polite" style="font-size: 12px; color: #5B626C">Last: {{ last }}</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px"><h3 style="margin: 0; font-size: 14px; font-weight: 600">Skills</h3><span style="font-size: 12px; color: #5B626C">Click to run once</span><span style="margin-left: auto; font-size: 12px; font-weight: 500; color: {{ lockColor }}">{{ lockText }}</span></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 8px">
+<sc-for list="{{ skills }}" as="a" hint-placeholder-count="5">
+<button type="button" onClick="{{ a.run }}" disabled="{{ a.off }}" style="min-height: 44px; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 10px; border-radius: 10px; border: 1px solid #D3D8DF; background: #ECEFF3; color: {{ a.fg }}; font-weight: 500; text-align: left"><span>{{ a.label }}</span><sc-if value="{{ a.key }}" hint-placeholder-val="{{ true }}"><kbd>{{ a.key }}</kbd></sc-if></button>
+</sc-for>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px"><h3 style="margin: 0; font-size: 14px; font-weight: 600">Quack</h3><span style="font-size: 12px; color: #5B626C">Sound only</span></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 8px">
+<sc-for list="{{ quacks }}" as="a" hint-placeholder-count="6">
+<button type="button" onClick="{{ a.run }}" style="min-height: 44px; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 10px; border-radius: 10px; border: 1px solid #D3D8DF; background: #ECEFF3; color: #15171A; font-weight: 500; text-align: left"><span>{{ a.label }}</span><sc-if value="{{ a.key }}" hint-placeholder-val="{{ false }}"><kbd>{{ a.key }}</kbd></sc-if></button>
+</sc-for>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px"><h3 style="margin: 0; font-size: 14px; font-weight: 600">Hold to move</h3><span style="font-size: 12px; color: #5B626C">Runs while held, stops on release</span></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 8px">
+<sc-for list="{{ holds }}" as="a" hint-placeholder-count="4">
+<button type="button" onClick="{{ a.run }}" disabled="{{ a.off }}" style="min-height: 44px; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 10px; border-radius: 10px; border: 1px solid #D3D8DF; background: #ECEFF3; color: {{ a.fg }}; font-weight: 500; text-align: left"><span>{{ a.label }}</span><sc-if value="{{ a.key }}" hint-placeholder-val="{{ false }}"><kbd>{{ a.key }}</kbd></sc-if></button>
+</sc-for>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px"><h3 style="margin: 0; font-size: 14px; font-weight: 600">Routines</h3><span style="font-size: 12px; color: #5B626C">Several motions in a row, only while held</span></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px">
+<sc-for list="{{ combos }}" as="a" hint-placeholder-count="5">
+<button type="button" onClick="{{ a.run }}" disabled="{{ a.off }}" style="min-height: 44px; display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; padding: 9px 10px; border-radius: 10px; border: 1px solid #D3D8DF; background: #ECEFF3; color: {{ a.fg }}; font-weight: 500; text-align: left"><span style="display: flex; flex-direction: column; gap: 2px"><span>{{ a.label }}</span><span style="font-size: 12px; font-weight: 400; color: #5B626C">{{ a.sub }}</span></span><kbd>{{ a.key }}</kbd></button>
+</sc-for>
+</div>
+</div>
+<p style="margin: 0; font-size: 12px; color: #5B626C">One key or one button per action: no long presses, no key combinations. Held motions stop the moment you release, switch page or lose focus. <a href="#">Edit key map</a></p>
+</section>
+
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start">
+
+<section aria-label="Emergency stop check" style="flex: 1 1 320px; min-width: 0; background: #FFFFFF; border: 1px solid #E1E5EA; border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+<h2 style="margin: 0; flex: 1 1 auto; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 18px; font-weight: 600">Emergency stop</h2>
+<span style="font-size: 12px; font-weight: 500; padding: 3px 10px; border-radius: 999px; border: 1px solid #9AD3B6; color: #17804D">Always on</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<sc-for list="{{ checks }}" as="c" hint-placeholder-count="4">
+<div style="display: flex; gap: 10px; align-items: flex-start">
+<sc-if value="{{ c.ok }}" hint-placeholder-val="{{ true }}"><svg class="i" viewBox="0 0 24 24" role="img" aria-label="OK" style="color: #17804D; margin-top: 1px"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg></sc-if>
+<sc-if value="{{ c.bad }}" hint-placeholder-val="{{ false }}"><svg class="i" viewBox="0 0 24 24" role="img" aria-label="Missing" style="color: #C0302F; margin-top: 1px"><path d="M6 6l12 12M18 6 6 18"></path></svg></sc-if>
+<div><div style="font-weight: 500">{{ c.label }}</div><div style="font-size: 12px; color: #5B626C">{{ c.sub }}</div></div>
+</div>
+</sc-for>
+</div>
+<p style="margin: 0; font-size: 12px; color: #5B626C">Go limp makes all 15 servos slack, so hold the duck when you press it.</p>
+</section>
+
+<section aria-label="Feel tuning" style="flex: 1 1 320px; min-width: 0; background: #FFFFFF; border: 1px solid #E1E5EA; border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+<h2 style="margin: 0; flex: 1 1 auto; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 18px; font-weight: 600">Feel tuning</h2>
+<span style="font-size: 12px; font-weight: 500; padding: 3px 10px; border-radius: 999px; border: 1px solid #D3D8DF; color: #5B626C">View only</span>
+</div>
+<div style="display: flex; flex-direction: column">
+<sc-for list="{{ tuning }}" as="t" hint-placeholder-count="8">
+<div style="display: flex; align-items: baseline; gap: 12px; padding: 8px 0; border-bottom: 1px solid #E1E5EA"><span style="flex: 1 1 auto">{{ t.label }}</span><span style="font-weight: 600; font-variant-numeric: tabular-nums">{{ t.value }}</span><span style="flex: 0 0 96px; font-size: 12px; color: #5B626C; text-align: right">{{ t.note }}</span></div>
+</sc-for>
+</div>
+<p style="margin: 0; font-size: 12px; color: #5B626C">Install the root helper on the duck to change these here. Stiffness values are V167 stock, taken from the walk contract.</p>
+</section>
+
+<section aria-label="Motion models" style="flex: 1 1 320px; min-width: 0; background: #FFFFFF; border: 1px solid #E1E5EA; border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+<h2 style="margin: 0; flex: 1 1 auto; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 18px; font-weight: 600">Motion models</h2>
+<a href="#" style="color: #15171A; font-weight: 500">Manage</a>
+</div>
+<div style="display: flex; flex-direction: column">
+<sc-for list="{{ models }}" as="m" hint-placeholder-count="8">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; padding: 8px 0; border-bottom: 1px solid #E1E5EA"><span style="flex: 1 1 auto">{{ m.name }}</span><span style="font-size: 12px; color: #5B626C; font-variant-numeric: tabular-nums">{{ m.note }}</span><span style="font-size: 12px; font-weight: 600; color: {{ m.color }}">{{ m.status }}</span></div>
+</sc-for>
+</div>
+</section>
+
+</div>
+
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#F2B33D","options":["#F2B33D","#F3A55B","#5CC8BE","#8AB4FF"]},"$preview":{"width":1440,"height":1780}}'>
+class Component extends DCLogic {
+  constructor(...args) {
+    super(...args);
+    this.state = { mode: 'standing', view: 'pose', cam: false, light: false, last: 'nothing yet' };
+  }
+  renderVals() {
+    const st = this.state || {};
+    const mode = st.mode || 'standing';
+    const view = st.view || 'pose';
+    const accent = this.props.accent ?? '#F2B33D';
+    const ready = mode === 'ready';
+    const limp = mode === 'limp';
+    const standing = mode === 'standing';
+    const primary = { off: false, bg: accent, fg: '#1B1206', line: accent };
+    const plain = { off: false, bg: '#ECEFF3', fg: '#15171A', line: '#D3D8DF' };
+    const disabled = { off: true, bg: '#FFFFFF', fg: '#757C86', line: '#E1E5EA' };
+    const step = (n, id, label, sub) => {
+      const cur = mode === id;
+      return { n, label, sub, bg: cur ? '#ECEFF3' : '#FFFFFF', line: cur ? '#8A5A00' : '#E1E5EA', numBg: cur ? accent : '#ECEFF3', numFg: cur ? '#1B1206' : '#5B626C', text: cur ? '#15171A' : '#5B626C' };
+    };
+    const act = (label, key, needsReady, sub) => {
+      const off = !!needsReady && !ready;
+      return { label, key: key || '', sub: sub || '', off, fg: off ? '#757C86' : '#15171A', run: () => this.setState({ last: label }) };
+    };
+    const tab = (on) => ({ bg: on ? '#D3D8DF' : 'transparent', fg: on ? '#15171A' : '#5B626C' });
+    const dot = (kind) => kind === 'ok' ? { dot: '#17804D', ring: '#17804D' } : kind === 'warn' ? { dot: '#C77700', ring: '#9A5B00' } : { dot: 'transparent', ring: '#757C86' };
+    const hints = {
+      limp: 'Servos are slack. Hold the duck, then stand it up.',
+      standing: 'Standing and holding. Pads and skills unlock once you start walking.',
+      ready: 'Walking policy is running at 50 Hz. Pads and skills are live.'
+    };
+    return {
+      accent,
+      health: [
+        { label: 'Battery', value: '41%', sub: '7.54 V', ...dot('ok') },
+        { label: 'Servos', value: '15 / 15', sub: 'Hottest 44 °C · Mouth', ...dot('ok') },
+        { label: 'IMU', value: 'OK', sub: 'Orientation confirmed', ...dot('ok') },
+        { label: 'Board', value: '77 °C', sub: 'OK', ...dot('ok') },
+        { label: 'Camera', value: 'Not checked', sub: 'Open for details', ...dot('off') },
+        { label: 'ToF', value: 'Not connected', sub: 'Service not connected', ...dot('off') },
+        { label: 'Input', value: 'Keyboard on', sub: 'On-screen pads ready', ...dot('ok') }
+      ],
+      steps: [
+        step(1, 'limp', 'Limp or sitting', 'Servos slack'),
+        step(2, 'standing', 'Standing', 'Pads locked'),
+        step(3, 'ready', 'Ready to walk', 'Policy running')
+      ],
+      stand: limp ? primary : disabled,
+      walk: standing ? primary : disabled,
+      stop: ready ? plain : disabled,
+      sit: ready ? plain : disabled,
+      stateHint: hints[mode],
+      standUp: () => this.setState({ mode: 'standing', last: 'Stand up' }),
+      startWalk: () => this.setState({ mode: 'ready', last: 'Start walking' }),
+      stopWalk: () => this.setState({ mode: 'standing', last: 'Stop walking' }),
+      sitDown: () => this.setState({ mode: 'limp', last: 'Sit down' }),
+      goLimp: () => this.setState({ mode: 'limp', last: 'Go limp' }),
+      camOn: !!st.cam,
+      camWord: st.cam ? 'on' : 'off',
+      camKnob: st.cam ? 'flex-end' : 'flex-start',
+      camTrack: st.cam ? '#8A5A00' : '#8D949E',
+      camMsg: st.cam ? 'Waiting for a valid image. The camera source is not confirmed yet; check it on the Camera page.' : 'Camera is off. Switch it on to see the live video here.',
+      toggleCam: () => this.setState({ cam: !st.cam, view: st.cam ? 'pose' : 'cam' }),
+      lightOn: !!st.light,
+      lightWord: st.light ? 'on' : 'off',
+      lightKnob: st.light ? 'flex-end' : 'flex-start',
+      lightTrack: st.light ? '#8A5A00' : '#8D949E',
+      toggleLight: () => this.setState({ light: !st.light }),
+      showPose: view === 'pose',
+      showCam: view === 'cam',
+      showPoseView: () => this.setState({ view: 'pose' }),
+      showCamView: () => this.setState({ view: 'cam' }),
+      poseTab: tab(view === 'pose'),
+      camTab: tab(view === 'cam'),
+      inControl: ready ? 'this page' : 'nobody (paused)',
+      poseLabel: limp ? 'Limp' : standing ? 'Standing (holding)' : 'Ready to walk',
+      stickOpacity: ready ? 1 : 0.45,
+      stickNote: ready ? 'Pads are live. Release to stop.' : 'Pads are locked until the duck is ready to walk.',
+      stickNoteColor: ready ? '#17804D' : '#9A5B00',
+      lockText: ready ? 'Unlocked' : 'Locked: start walking first',
+      lockColor: ready ? '#17804D' : '#9A5B00',
+      last: st.last || 'nothing yet',
+      skills: [act('Ground pick', '1', true), act('Forward roll', '2', true), act('Left kick', '3', true), act('Right kick', '4', true), act('Roller get-up', '5', true)],
+      quacks: [act('Quack', '6'), act('Greet', '7'), act('Question', '8'), act('Coo (cute)', '9'), act('Shout', '0'), act('Goodbye', '-')],
+      holds: [act('Nod', 'N', true), act('Shake head', 'H', true), act('Tilt head', 'T', true), act('Open mouth', 'M')],
+      combos: [
+        act('Greet', 'Y', true, 'Quack, nod twice, open mouth'),
+        act('Happy', 'U', true, 'Quack, talk 3 times, nod'),
+        act('Question', 'I', true, 'Quack, tilt head right'),
+        act('No', 'O', true, 'Shake head 3 times, coo'),
+        act('Kick left and right', 'P', true, 'Left kick, 0.6 s stop, right kick')
+      ],
+      recActions: [act('Start recording', '', true), act('Lively mode', '', true), act('Dance to music', '', true)],
+      checks: [
+        { ok: true, bad: false, label: 'Space or the red Go limp button', sub: 'Same path for both, works anywhere on this page' },
+        { ok: true, bad: false, label: 'Esc releases all', sub: 'Stops the duck but does not go limp' },
+        { ok: true, bad: false, label: 'Stops if the page disconnects', sub: 'After 0.5 s with no command' },
+        { ok: true, bad: false, label: 'One driver at a time', sub: 'Only one page can drive the duck' }
+      ],
+      tuning: [
+        { label: 'Walk scale', value: '1.00', note: 'Default 1.00' },
+        { label: 'Head smoothing', value: '0.50', note: 'Default 0.50' },
+        { label: 'Leg smoothing', value: '0.70', note: 'Default 0.70' },
+        { label: 'Mouth opening', value: '100%', note: '' },
+        { label: 'Head range', value: '2.5 rad', note: '' },
+        { label: 'Servo stiffness P', value: '5', note: 'Advanced' },
+        { label: 'Servo stiffness D', value: '0', note: 'Advanced' },
+        { label: 'Torque limit', value: '1000', note: 'Advanced' }
+      ],
+      models: [
+        { name: 'Walk / hold', note: '1cbf8730eadd', status: 'Loaded', color: '#17804D' },
+        { name: 'Sit down / stand up', note: '1c94934c6421', status: 'Loaded', color: '#17804D' },
+        { name: 'Nose down to pick up', note: 'b14e3a8b56dd', status: 'Loaded', color: '#17804D' },
+        { name: 'Left kick', note: 'ee0376c92704', status: 'Loaded', color: '#17804D' },
+        { name: 'Right kick', note: '67ad09d82f48', status: 'Loaded', color: '#17804D' },
+        { name: 'Forward roll', note: '59e15d7b04d0', status: 'Loaded', color: '#17804D' },
+        { name: 'Standing (standalone)', note: '', status: 'Not installed', color: '#5B626C' },
+        { name: 'Skating', note: 'Only with wheels fitted', status: 'Not installed', color: '#5B626C' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

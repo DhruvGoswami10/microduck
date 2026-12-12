@@ -1,0 +1,4191 @@
+[
+{
+"id": "s8200",
+"kind": "static",
+"zh": "只在打开着的网页上响（页面关了就听不到）；跟 IMU 页的静音开关是同一个",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "s8201",
+"kind": "static",
+"zh": "只显示电压",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "s8202",
+"kind": "static",
+"zh": "只警告：没电时鸭子不会自己停，用完关电源、拔电池（挂着卸力也在耗电）。忘了关会把电池抽到过放， 保护板（如果有）大约 5 V 断电，主板跟着掉电",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "s8203",
+"kind": "static",
+"zh": "台架电源（可调电源供电）：只显示电压，不算百分比、不报电量。电压连续 30 秒低于下面的负载电压线照样提醒（电源限流了、线太细时会掉下去）",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "s8204",
+"kind": "static",
+"zh": "型号",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "s8205",
+"kind": "static",
+"zh": "已保存，马上生效",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "s8206",
+"kind": "static",
+"zh": "我量了电池电压",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "s8207",
+"kind": "static",
+"zh": "提示音",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "s8208",
+"kind": "static",
+"zh": "提醒线（黄）",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "s8209",
+"kind": "static",
+"zh": "没存：",
+"files": [
+"web/settings-battery.js",
+"web/tune.js"
+]
+},
+{
+"id": "s8210",
+"kind": "static",
+"zh": "现在读不到舵机电压",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "s8211",
+"kind": "static",
+"zh": "现在：估算中",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "s8212",
+"kind": "static",
+"zh": "现在：舵机读数",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "s8213",
+"kind": "static",
+"zh": "用这个校准（",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "s8214",
+"kind": "static",
+"zh": "电池端电压 − 舵机读数，默认 0。15 颗舵机各有 ±0.1 V 的偏差，整体可能偏低一点",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "s8215",
+"kind": "static",
+"zh": "确定，",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "s8216",
+"kind": "static",
+"zh": "设置存在鸭子上（",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "s8217",
+"kind": "static",
+"zh": "读不到电池设置：",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "s8218",
+"kind": "static",
+"zh": "读取中…",
+"files": [
+"web/settings-battery.js",
+"web/wifi.js"
+]
+},
+{
+"id": "s8219",
+"kind": "static",
+"zh": "通用查表",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "s8220",
+"kind": "static",
+"zh": "默认",
+"files": [
+"web/settings-battery.js",
+"web/tune.js"
+]
+},
+{
+"id": "s8221",
+"kind": "static",
+"zh": "），换电脑、换手机都一样",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "s8222",
+"kind": "static",
+"zh": "，电量约",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "p8223",
+"kind": "pattern",
+"zh": "没存：{0}",
+"files": [
+"web/settings-battery.js",
+"web/tune.js"
+]
+},
+{
+"id": "p8224",
+"kind": "pattern",
+"zh": "现在：舵机读数 {0} V（{1}）{2}",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "p8225",
+"kind": "pattern",
+"zh": "读不到电池设置：{0}",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "p8226",
+"kind": "pattern",
+"zh": "，电量约 {0}%",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "r8227",
+"kind": "run",
+"zh": "。到红线也照样能站能走，只是提醒",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "r8228",
+"kind": "run",
+"zh": "。查表的",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "r8229",
+"kind": "run",
+"zh": "。电量是舵机电压查表估的（没有电量计），误差约",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "r8230",
+"kind": "run",
+"zh": "保存",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "r8231",
+"kind": "run",
+"zh": "保护板（如果有）大约",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "r8232",
+"kind": "run",
+"zh": "先让鸭子卸力静置",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "r8233",
+"kind": "run",
+"zh": "只在打开着的网页上响（页面关了就听不到）；跟",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "r8234",
+"kind": "run",
+"zh": "只警告：没电时鸭子不会自己停，用完关电源、拔电池（挂着卸力也在耗电）。忘了关会把电池抽到过放，",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "r8235",
+"kind": "run",
+"zh": "台架电源（可调电源供电）：只显示电压，不算百分比、不报电量。电压连续",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "r8236",
+"kind": "run",
+"zh": "对",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "r8237",
+"kind": "run",
+"zh": "接可调电源时，看电源屏上的电压跟这里对一下也行（鸭子不动时）",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "r8238",
+"kind": "run",
+"zh": "断电，主板跟着掉电",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "r8239",
+"kind": "run",
+"zh": "电压高（",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "r8240",
+"kind": "run",
+"zh": "电池端电压",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "r8241",
+"kind": "run",
+"zh": "的偏差，整体可能偏低一点",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "r8242",
+"kind": "run",
+"zh": "的电池输入端，填进来，自动算出读数校准。",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "r8243",
+"kind": "run",
+"zh": "秒以上，用万用表量",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "r8244",
+"kind": "run",
+"zh": "秒低于下面的负载电压线照样提醒（电源限流了、线太细时会掉下去）",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "r8245",
+"kind": "run",
+"zh": "秒低于这个就出最醒目的提醒",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "r8246",
+"kind": "run",
+"zh": "算一下",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "r8247",
+"kind": "run",
+"zh": "舵机读数，默认",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "r8248",
+"kind": "run",
+"zh": "过红线、电压很低时响一声",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "r8249",
+"kind": "run",
+"zh": "页的静音开关是同一个",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "r8250",
+"kind": "run",
+"zh": "颗舵机各有",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "r8251",
+"kind": "run",
+"zh": "（每芯",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "r8252",
+"kind": "run",
+"zh": "）。电压连续",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "r8253",
+"kind": "run",
+"zh": "），黄条会比以前早亮",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "r8254",
+"kind": "run",
+"zh": "，只能用",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "r8255",
+"kind": "run",
+"zh": "，至少比提醒线低",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "s8256",
+"kind": "static",
+"zh": "切换麦克风失败。",
+"files": [
+"web/settings-microphone.js"
+]
+},
+{
+"id": "s8257",
+"kind": "static",
+"zh": "只接一颗外置麦克风时，选择它所在的 J2 或 J9；另一个接口会关闭。两口都需要时再选 J2＋J9。蓝牙耳机需先完成配对并连接通话麦克风。选择会在重启后保留。",
+"files": [
+"web/settings-microphone.js"
+]
+},
+{
+"id": "s8258",
+"kind": "static",
+"zh": "在总览的「语音与音乐互动」开启监听。外接麦放在壳外，避开风扇出风口。保持风扇正常运转，先看不说话时的电平，再在 0.5 米、1 米、2 米处用平常音量说“叫一声”。每处试 5 次，两次间等鸭子回应完。",
+"files": [
+"web/settings-microphone.js"
+]
+},
+{
+"id": "s8259",
+"kind": "static",
+"zh": "当前输入 ·",
+"files": [
+"web/settings-microphone.js"
+]
+},
+{
+"id": "s8260",
+"kind": "static",
+"zh": "当前输入未确认",
+"files": [
+"web/settings-microphone.js"
+]
+},
+{
+"id": "s8261",
+"kind": "static",
+"zh": "录音已中断，可在下方重试自测",
+"files": [
+"web/settings-microphone.js"
+]
+},
+{
+"id": "s8262",
+"kind": "static",
+"zh": "无法读取麦克风设置。",
+"files": [
+"web/settings-microphone.js"
+]
+},
+{
+"id": "s8263",
+"kind": "static",
+"zh": "正在切换输入源…",
+"files": [
+"web/settings-microphone.js"
+]
+},
+{
+"id": "s8264",
+"kind": "static",
+"zh": "正在恢复收音…",
+"files": [
+"web/settings-microphone.js"
+]
+},
+{
+"id": "s8265",
+"kind": "static",
+"zh": "正在读取输入源…",
+"files": [
+"web/settings-microphone.js"
+]
+},
+{
+"id": "s8266",
+"kind": "static",
+"zh": "比较收音距离",
+"files": [
+"web/settings-microphone.js"
+]
+},
+{
+"id": "s8267",
+"kind": "static",
+"zh": "监听中，等待输入电平…",
+"files": [
+"web/settings-microphone.js"
+]
+},
+{
+"id": "s8268",
+"kind": "static",
+"zh": "要比较的输入各试一轮，保持位置、朝向和风扇转速一致。记下每处成功回应的次数，例如“外接，2 米，4/5”。可以把至少成功 4 次的最远距离当作本机参考距离，2 米仍稳定就继续往后测。",
+"files": [
+"web/settings-microphone.js"
+]
+},
+{
+"id": "s8269",
+"kind": "static",
+"zh": "选择麦克风输入源",
+"files": [
+"web/settings-microphone.js"
+]
+},
+{
+"id": "s8270",
+"kind": "static",
+"zh": "麦克风输入",
+"files": [
+"web/settings-microphone.js"
+]
+},
+{
+"id": "r8271",
+"kind": "run",
+"zh": "”。可以把至少成功",
+"files": [
+"web/settings-microphone.js"
+]
+},
+{
+"id": "r8272",
+"kind": "run",
+"zh": "。蓝牙耳机需先完成配对并连接通话麦克风。选择会在重启后保留。",
+"files": [
+"web/settings-microphone.js"
+]
+},
+{
+"id": "r8273",
+"kind": "run",
+"zh": "只接一颗外置麦克风时，选择它所在的",
+"files": [
+"web/settings-microphone.js"
+]
+},
+{
+"id": "r8274",
+"kind": "run",
+"zh": "在总览的「语音与音乐互动」开启监听。外接麦放在壳外，避开风扇出风口。保持风扇正常运转，先看不说话时的电平，再在",
+"files": [
+"web/settings-microphone.js"
+]
+},
+{
+"id": "r8275",
+"kind": "run",
+"zh": "当前输入",
+"files": [
+"web/settings-microphone.js"
+]
+},
+{
+"id": "r8276",
+"kind": "run",
+"zh": "次的最远距离当作本机参考距离，",
+"files": [
+"web/settings-microphone.js"
+]
+},
+{
+"id": "r8277",
+"kind": "run",
+"zh": "次，两次间等鸭子回应完。",
+"files": [
+"web/settings-microphone.js"
+]
+},
+{
+"id": "r8278",
+"kind": "run",
+"zh": "米、",
+"files": [
+"web/settings-microphone.js"
+]
+},
+{
+"id": "r8279",
+"kind": "run",
+"zh": "米仍稳定就继续往后测。",
+"files": [
+"web/settings-microphone.js"
+]
+},
+{
+"id": "r8280",
+"kind": "run",
+"zh": "米处用平常音量说“叫一声”。每处试",
+"files": [
+"web/settings-microphone.js"
+]
+},
+{
+"id": "r8281",
+"kind": "run",
+"zh": "米，",
+"files": [
+"web/settings-microphone.js"
+]
+},
+{
+"id": "r8282",
+"kind": "run",
+"zh": "要比较的输入各试一轮，保持位置、朝向和风扇转速一致。记下每处成功回应的次数，例如“外接，",
+"files": [
+"web/settings-microphone.js"
+]
+},
+{
+"id": "r8283",
+"kind": "run",
+"zh": "；另一个接口会关闭。两口都需要时再选",
+"files": [
+"web/settings-microphone.js"
+]
+},
+{
+"id": "s8284",
+"kind": "static",
+"zh": ">上传离线包",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8285",
+"kind": "static",
+"zh": ">下载更新",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8286",
+"kind": "static",
+"zh": ">恢复旧配套驱动",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8287",
+"kind": "static",
+"zh": ">恢复未完成的",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8288",
+"kind": "static",
+"zh": ">检查更新",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8289",
+"kind": "static",
+"zh": ">确认安装",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8290",
+"kind": "static",
+"zh": ">立即更新",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8291",
+"kind": "static",
+"zh": ">退回上一版网页 / 语音",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8292",
+"kind": "static",
+"zh": ">重新验证",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8293",
+"kind": "static",
+"zh": "· 包含网页控制台、匹配的小助手和本地坐站语音。",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8294",
+"kind": "static",
+"zh": "· 查看更新",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8295",
+"kind": "static",
+"zh": "① 网页 / 语音软件",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8296",
+"kind": "static",
+"zh": "。以这里的实际状态为准，急停仍可使用。",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8297",
+"kind": "static",
+"zh": "「追激光」要用新版配套驱动（主程序 robotd、手柄 padd、摄像头 mediad，基于官方 0.21.1）。不装也照常能用，只是追激光用不了。第一步只更新网页 / 语音；这里单独安装配套驱动，装完可以在这里恢复旧的。新驱动还没有在真鸭子上验证过。",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8298",
+"kind": "static",
+"zh": "上传未完成",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8299",
+"kind": "static",
+"zh": "上次检查 ·",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8300",
+"kind": "static",
+"zh": "主程序更新（可选）",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8301",
+"kind": "static",
+"zh": "事务：",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8302",
+"kind": "static",
+"zh": "仅支持已知的 20261027 和 20261104 出厂基线，其他版本请维护者核对。",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8303",
+"kind": "static",
+"zh": "任务：",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8304",
+"kind": "static",
+"zh": "先扶稳、承托鸭子并卸力，关闭策略、语音、音乐和所有录制 / 标定会话。确认后才会启动独立主程序任务；中途断开网页可重连继续看。第二步保持承托卸力即可。",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8305",
+"kind": "static",
+"zh": "原版 1104 需按正式发布页说明完成一次性准备并重启，才能在这里一键更新。已有手动更新服务的设备也可继续使用离线包。",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8306",
+"kind": "static",
+"zh": "发现新版本",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8307",
+"kind": "static",
+"zh": "可用版本",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8308",
+"kind": "static",
+"zh": "失败时会尝试恢复整套旧驱动和原服务配置。退回旧网页 / 语音前，先在这里恢复旧配套驱动；自定义映射文件会保留，旧语音需等完整恢复后才可启动。",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8309",
+"kind": "static",
+"zh": "失败时会尝试恢复旧主程序；网页 / 语音回退单独进行。",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8310",
+"kind": "static",
+"zh": "安装已验证的软件包",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8311",
+"kind": "static",
+"zh": "实际运行：",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8312",
+"kind": "static",
+"zh": "尚未登记",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8313",
+"kind": "static",
+"zh": "已核验",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8314",
+"kind": "static",
+"zh": "已验证",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8315",
+"kind": "static",
+"zh": "当前网页 / 语音版本：",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8316",
+"kind": "static",
+"zh": "待验证",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8317",
+"kind": "static",
+"zh": "我已扶稳承托鸭子、确认卸力并关闭上述活动；同意安装或恢复",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8318",
+"kind": "static",
+"zh": "控制模式",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8319",
+"kind": "static",
+"zh": "暂时无法读取更新状态",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8320",
+"kind": "static",
+"zh": "更新",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8321",
+"kind": "static",
+"zh": "更新进度",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8322",
+"kind": "static",
+"zh": "未核验",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8323",
+"kind": "static",
+"zh": "本版整机升级仍待实机验收。",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8324",
+"kind": "static",
+"zh": "正在提交请求…",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8325",
+"kind": "static",
+"zh": "此版本未提供更新说明。",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8326",
+"kind": "static",
+"zh": "用于 Qinmo 手动类型选择；现有板卡可继续用自动识别。",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8327",
+"kind": "static",
+"zh": "离线更新与缓存",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8328",
+"kind": "static",
+"zh": "立即更新",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8329",
+"kind": "static",
+"zh": "缓存版本",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8330",
+"kind": "static",
+"zh": "网页连接中断，正在重新读取独立更新服务的任务状态…",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8331",
+"kind": "static",
+"zh": "请选择 160 MiB 以内的软件更新包",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8332",
+"kind": "static",
+"zh": "软件更新",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8333",
+"kind": "static",
+"zh": "软件更新包",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8334",
+"kind": "static",
+"zh": "退出运动模型后即可更新，保持站姿或卸力都可以。安装时网页和语音会短暂重启，重连后可查看结果。",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8335",
+"kind": "static",
+"zh": "配套驱动",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8336",
+"kind": "static",
+"zh": "配套驱动更新",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "r8337",
+"kind": "run",
+"zh": "、手柄",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "r8338",
+"kind": "run",
+"zh": "、摄像头",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "r8339",
+"kind": "run",
+"zh": "「追激光」要用新版配套驱动（主程序",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "r8340",
+"kind": "run",
+"zh": "上传离线包",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "r8341",
+"kind": "run",
+"zh": "上次检查",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "r8342",
+"kind": "run",
+"zh": "下载更新",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "r8343",
+"kind": "run",
+"zh": "仅支持已知的",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "r8344",
+"kind": "run",
+"zh": "以内的软件更新包",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "r8345",
+"kind": "run",
+"zh": "先扶稳、承托鸭子并卸力，关闭策略、语音、音乐和所有录制",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "r8346",
+"kind": "run",
+"zh": "出厂基线，其他版本请维护者核对。",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "r8347",
+"kind": "run",
+"zh": "包含网页控制台、匹配的小助手和本地坐站语音。",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "r8348",
+"kind": "run",
+"zh": "原版",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "r8349",
+"kind": "run",
+"zh": "失败时会尝试恢复整套旧驱动和原服务配置。退回旧网页",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "r8350",
+"kind": "run",
+"zh": "失败时会尝试恢复旧主程序；网页",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "r8351",
+"kind": "run",
+"zh": "当前网页",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "r8352",
+"kind": "run",
+"zh": "恢复旧配套驱动",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "r8353",
+"kind": "run",
+"zh": "恢复未完成的",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "r8354",
+"kind": "run",
+"zh": "手动类型选择；现有板卡可继续用自动识别。",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "r8355",
+"kind": "run",
+"zh": "查看更新",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "r8356",
+"kind": "run",
+"zh": "标定会话。确认后才会启动独立主程序任务；中途断开网页可重连继续看。第二步保持承托卸力即可。",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "r8357",
+"kind": "run",
+"zh": "检查更新",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "r8358",
+"kind": "run",
+"zh": "用于",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "r8359",
+"kind": "run",
+"zh": "确认安装",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "r8360",
+"kind": "run",
+"zh": "语音前，先在这里恢复旧配套驱动；自定义映射文件会保留，旧语音需等完整恢复后才可启动。",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "r8361",
+"kind": "run",
+"zh": "语音回退单独进行。",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "r8362",
+"kind": "run",
+"zh": "语音版本：",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "r8363",
+"kind": "run",
+"zh": "语音软件",
+"files": [
+"web/settings-updates.js",
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "r8364",
+"kind": "run",
+"zh": "语音；这里单独安装配套驱动，装完可以在这里恢复旧的。新驱动还没有在真鸭子上验证过。",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "r8365",
+"kind": "run",
+"zh": "退回上一版网页",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "r8366",
+"kind": "run",
+"zh": "重新验证",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "r8367",
+"kind": "run",
+"zh": "需按正式发布页说明完成一次性准备并重启，才能在这里一键更新。已有手动更新服务的设备也可继续使用离线包。",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "r8368",
+"kind": "run",
+"zh": "）。不装也照常能用，只是追激光用不了。第一步只更新网页",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "r8369",
+"kind": "run",
+"zh": "，基于官方",
+"files": [
+"web/settings-updates.js"
+]
+},
+{
+"id": "s8370",
+"kind": "static",
+"zh": "aria-label=\"安全关机：卸力并关闭鸭子\">",
+"files": [
+"web/shutdown-button.js"
+]
+},
+{
+"id": "s8371",
+"kind": "static",
+"zh": "关机中…",
+"files": [
+"web/shutdown-button.js"
+]
+},
+{
+"id": "s8372",
+"kind": "static",
+"zh": "关机已安排，请等待至少20秒、确认设备停止运行后再断电。",
+"files": [
+"web/shutdown-button.js"
+]
+},
+{
+"id": "s8373",
+"kind": "static",
+"zh": "关机未确认",
+"files": [
+"web/shutdown-button.js"
+]
+},
+{
+"id": "s8374",
+"kind": "static",
+"zh": "关机未确认，请检查连接",
+"files": [
+"web/shutdown-button.js"
+]
+},
+{
+"id": "s8375",
+"kind": "static",
+"zh": "安全关机",
+"files": [
+"web/shutdown-button.js"
+]
+},
+{
+"id": "s8376",
+"kind": "static",
+"zh": "安全关机：卸力并关闭鸭子",
+"files": [
+"web/shutdown-button.js"
+]
+},
+{
+"id": "s8377",
+"kind": "static",
+"zh": "已安排关机",
+"files": [
+"web/shutdown-button.js"
+]
+},
+{
+"id": "s8378",
+"kind": "static",
+"zh": "确定安全关机？请先放稳或扶住鸭子，关机会卸力。收到确认后等待至少20秒再断电。",
+"files": [
+"web/shutdown-button.js"
+]
+},
+{
+"id": "s8379",
+"kind": "static",
+"zh": "连接中断，未收到关机回执。请查看主板运行状态，确认系统已停止后再断电。",
+"files": [
+"web/shutdown-button.js"
+]
+},
+{
+"id": "r8380",
+"kind": "run",
+"zh": "关机已安排，请等待至少",
+"files": [
+"web/shutdown-button.js"
+]
+},
+{
+"id": "r8381",
+"kind": "run",
+"zh": "确定安全关机？请先放稳或扶住鸭子，关机会卸力。收到确认后等待至少",
+"files": [
+"web/shutdown-button.js"
+]
+},
+{
+"id": "r8382",
+"kind": "run",
+"zh": "秒、确认设备停止运行后再断电。",
+"files": [
+"web/shutdown-button.js"
+]
+},
+{
+"id": "s8383",
+"kind": "static",
+"zh": "减",
+"files": [
+"web/stepper.js"
+]
+},
+{
+"id": "s8384",
+"kind": "static",
+"zh": "加",
+"files": [
+"web/stepper.js"
+]
+},
+{
+"id": "s8385",
+"kind": "static",
+"zh": "数值",
+"files": [
+"web/stepper.js"
+]
+},
+{
+"id": "s8386",
+"kind": "static",
+"zh": ".tune { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; align-items: start; } /* 宽屏：运行状态占一整行，下面调手感、模型左右两列（用户 10-19：「这块做得不好」——以前三张都铺满整宽、字挤在左边） */ @media (min-width: 1100px) { .tune { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .tune > .tn-run { grid-column: 1 / -1; } } .tune .card { padding: 14px 16px; } /* 三列对齐的表：名字 | 值 | 说明。每格自己画上边线，列间距用右内边距（gap 会把线断开） */ .tune .tbl { display: grid; grid-template-columns: max-content max-content minmax(0, 1fr); font-size: 13.5px; line-height: 1.6; } .tune .tbl > * { padding: 7px 18px 7px 0; border-top: 1px solid var(--line); min-width: 0; } .tune .tbl > :nth-child(-n+3) { border-top: 0; } .tune .tbl > :nth-child(3n) { padding-right: 0; } .tune .tbl .k { color: var(--text); } .tune .tbl .v { font-weight: 600; font-variant-numeric: tabular-nums; } .tune .tbl .d { color: var(--text-2); } .tune .tbl .warn { color: var(--warn); } .tune .tbl .bad { color: var(--danger); } .tune .tn-tag { display: inline-block; white-space: nowrap; font-size: 12px; line-height: 18px; padding: 0 8px; border-radius: 999px; font-weight: 600; background: #EFEFF4; color: var(--text-2); } .tune .tn-tag.on { background: #E7F5EC; color: var(--ok); } .tune .tn-tag.err { background: #FDEBEC; color: var(--danger); } .tune .cap { font-size: 13px; color: var(--text-2); margin: 0 0 10px; } .tune .cap.bad { color: var(--warn); } .tune h3 { margin: 0 0 10px; font-size: 15px; font-weight: 600; display: flex; align-items: center; gap: 8px; } .tune .summary { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px 12px; font-size: 14px; } .tune .summary .ph { font-weight: 600; } .tune .summary .ph.warn { color: var(--warn); } .tune .summary .ph.bad { color: var(--danger); } .tune .group { margin-top: 12px; } .tune .group > b { font-size: 13px; color: var(--text-2); font-weight: 600; } .tune .kv { display: grid; grid-template-columns: 150px 1fr; gap: 3px 12px; font-size: 13.5px; line-height: 1.6; } .tune .kv > span:first-child { color: var(--text-2); } .tune .kv .warn { color: var(--warn); } .tune .kv .bad { color: var(--danger); } .tune .kv .ok { color: var(--ok); } .tune .row { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 14px; font-size: 13.5px; line-height: 1.7; padding: 5px 0; border-top: 1px solid var(--line); } .tune .row:first-child { border-top: 0; } .tune .row .k { color: var(--text); font-weight: 500; } .tune .row .d { color: var(--text-2); } .tune .row .v { font-weight: 500; } .tune .row .warn { color: var(--warn); } .tune .row .bad { color: var(--danger); } .tune .fold { margin-top: 10px; border-top: 1px solid var(--line); padding-top: 10px; } .tune .fold > button { all: unset; cursor: pointer; font-size: 13px; color: var(--text-2); } .tune .fold > button:hover { color: var(--text); } .tune .foot { margin-top: 10px; font-size: 12.5px; color: var(--text-2); } .tune .steps { display: flex; flex-direction: column; gap: 2px; font-size: 13px; } .tune .steps .step { display: flex; gap: 8px; line-height: 1.6; } .tune .steps .mk { width: 16px; text-align: center; font-weight: 700; } .tune .steps .mk.s { color: var(--ok); } .tune .steps .mk.f { color: var(--danger); } .tune .steps .mk.p { color: var(--blue); } .tune .steps .mk.w { color: var(--text-2); } .tune .steps .dt { color: var(--text-2); } /* 设置页模型 */ .mmod { padding: 16px 20px; display: flex; flex-direction: column; gap: 12px; } .mmod h2 { margin: 0; font-size: 15px; font-weight: 600; } .mmod .slot { border-top: 1px solid var(--line); padding-top: 10px; font-size: 13.5px; line-height: 1.7; } .mmod .slot:first-of-type { border-top: 0; padding-top: 0; } .mmod .slot .nm { font-weight: 600; } .mmod .slot .meta { color: var(--text-2); font-size: 12.5px; } .mmod .slot.err .nm { color: var(--danger); } .mmod .rol { font-size: 13px; color: var(--text-2); display: flex; flex-wrap: wrap; gap: 4px 16px; } .mmod .body { display: grid; grid-template-columns: 120px 1fr; gap: 6px 14px; align-items: center; } .mmod .body > label, .mmod .body > .k { font-size: 14px; } .mmod .body .note { grid-column: 2; font-size: 13px; line-height: 1.55; color: var(--text-2); } .mmod input[type=number], .mmod input[type=text] { width: 120px; height: 32px; padding: 0 8px; border: 1px solid #D2D2D7; border-radius: 8px; font: inherit; font-size: 15px; } .mmod input[type=text] { width: 100%; max-width: 340px; } .mmod .btn { height: 34px; padding: 0 16px; border: 0; border-radius: 999px; background: #E5E5EA; font: inherit; font-size: 14px; cursor: pointer; } .mmod .btn.primary { background: var(--blue); color: #FFF; } .mmod .btn:disabled { opacity: .45; cursor: default; } .mmod .msg { font-size: 13px; line-height: 1.55; } .mmod .msg.bad { color: var(--danger); } .mmod .msg.ok { color: var(--ok); } @media (max-width: 560px) { .tune .kv { grid-template-columns: 1fr; } .tune .kv > span:first-child { color: var(--text); font-weight: 500; } .tune .tbl { grid-template-columns: max-content minmax(0, 1fr); } .tune .tbl > * { padding-right: 12px; } .tune .tbl > :nth-child(-n+3) { border-top: 1px solid var(--line); } .tune .tbl > :nth-child(-n+2) { border-top: 0; } .tune .tbl > .d { grid-column: 1 / -1; border-top: 0; padding-top: 0; } .mmod .body { grid-template-columns: 1fr; } .mmod .body .note { grid-column: 1; } }",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8387",
+"kind": "static",
+"zh": "= 基础",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8388",
+"kind": "static",
+"zh": ">保存重量",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8389",
+"kind": "static",
+"zh": "° / 容差",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8390",
+"kind": "static",
+"zh": "· 在用",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8391",
+"kind": "static",
+"zh": "· 头",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8392",
+"kind": "static",
+"zh": "· 已写入",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8393",
+"kind": "static",
+"zh": "· 已加载",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8394",
+"kind": "static",
+"zh": "· 没装",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8395",
+"kind": "static",
+"zh": "· 缺包",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8396",
+"kind": "static",
+"zh": "· 腿",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8397",
+"kind": "static",
+"zh": "· 融合",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8398",
+"kind": "static",
+"zh": "× 电压",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8399",
+"kind": "static",
+"zh": "上力前舵机里",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8400",
+"kind": "static",
+"zh": "上力时写入的 P",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8401",
+"kind": "static",
+"zh": "上次被拒",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8402",
+"kind": "static",
+"zh": "主板温度",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8403",
+"kind": "static",
+"zh": "关节最大偏差",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8404",
+"kind": "static",
+"zh": "几乎张不开：网页手柄 LT / RT 张嘴会乘这个比例；「张嘴」动作不受影响",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8405",
+"kind": "static",
+"zh": "原因",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8406",
+"kind": "static",
+"zh": "启动四步",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8407",
+"kind": "static",
+"zh": "嘴巴开度",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8408",
+"kind": "static",
+"zh": "在用哪个网络",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8409",
+"kind": "static",
+"zh": "备注",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8410",
+"kind": "static",
+"zh": "头",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8411",
+"kind": "static",
+"zh": "头平滑",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8412",
+"kind": "static",
+"zh": "头部幅度",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8413",
+"kind": "static",
+"zh": "导出鸭子档案（JSON）",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8414",
+"kind": "static",
+"zh": "就绪",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8415",
+"kind": "static",
+"zh": "已保存（只存在 Studio 里，导出档案时带上）",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8416",
+"kind": "static",
+"zh": "已加载",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8417",
+"kind": "static",
+"zh": "已装",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8418",
+"kind": "static",
+"zh": "幅度 · 头 · 腿",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8419",
+"kind": "static",
+"zh": "手柄键：",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8420",
+"kind": "static",
+"zh": "打开模型管理，导入模型或设置按键 →",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8421",
+"kind": "static",
+"zh": "执行配置：幅度",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8422",
+"kind": "static",
+"zh": "控制",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8423",
+"kind": "static",
+"zh": "收起 ▲",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8424",
+"kind": "static",
+"zh": "整鸭重量",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8425",
+"kind": "static",
+"zh": "文件指纹（sha256 前 12 位）",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8426",
+"kind": "static",
+"zh": "文件里改成了",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8427",
+"kind": "static",
+"zh": "最近一拍多久前",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8428",
+"kind": "static",
+"zh": "机身倾角",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8429",
+"kind": "static",
+"zh": "模型与机器档案",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8430",
+"kind": "static",
+"zh": "次启动失败",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8431",
+"kind": "static",
+"zh": "次连续失败",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8432",
+"kind": "static",
+"zh": "没加载",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8433",
+"kind": "static",
+"zh": "没就绪",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8434",
+"kind": "static",
+"zh": "生效来源：",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8435",
+"kind": "static",
+"zh": "目标 / 实际频率",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8436",
+"kind": "static",
+"zh": "硬件",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8437",
+"kind": "static",
+"zh": "管理…",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8438",
+"kind": "static",
+"zh": "给训练用：鸭子的 IMU 方向、舵机零位、P/D/限力、走路模型和下面的重量",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8439",
+"kind": "static",
+"zh": "能不能走",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8440",
+"kind": "static",
+"zh": "能开始走",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8441",
+"kind": "static",
+"zh": "脚底材料",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8442",
+"kind": "static",
+"zh": "腿平滑",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8443",
+"kind": "static",
+"zh": "舵机软硬 · 高级",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8444",
+"kind": "static",
+"zh": "装了",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8445",
+"kind": "static",
+"zh": "装了轮子才用",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8446",
+"kind": "static",
+"zh": "详情 ▼",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8447",
+"kind": "static",
+"zh": "读不到模型说明",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8448",
+"kind": "static",
+"zh": "读不到重量：",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8449",
+"kind": "static",
+"zh": "调手感",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8450",
+"kind": "static",
+"zh": "走路幅度",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8451",
+"kind": "static",
+"zh": "走路模型",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8452",
+"kind": "static",
+"zh": "超时拍数",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8453",
+"kind": "static",
+"zh": "超时最多的舵机",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8454",
+"kind": "static",
+"zh": "躯干",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8455",
+"kind": "static",
+"zh": "轮",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8456",
+"kind": "static",
+"zh": "轮滑（",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8457",
+"kind": "static",
+"zh": "运行和调参",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8458",
+"kind": "static",
+"zh": "运行状态",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8459",
+"kind": "static",
+"zh": "还不能走",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8460",
+"kind": "static",
+"zh": "还在读鸭子的配置…",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8461",
+"kind": "static",
+"zh": "这一拍倍率",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8462",
+"kind": "static",
+"zh": "这一拍实际用的",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8463",
+"kind": "static",
+"zh": "重量在导出的档案里，读不到就写 null（不写 0）。填个大概就行，训练用。",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8464",
+"kind": "static",
+"zh": "（开机",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8465",
+"kind": "static",
+"zh": "（最近一分钟 +",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8466",
+"kind": "static",
+"zh": "（超时",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8467",
+"kind": "static",
+"zh": "（重启主程序才生效）",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8468",
+"kind": "static",
+"zh": "，主程序还在用",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "p8469",
+"kind": "pattern",
+"zh": "{0} 轮",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "p8470",
+"kind": "pattern",
+"zh": "{0}文件里改成了 {1}，主程序还在用 {2}（重启主程序才生效）",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "p8471",
+"kind": "pattern",
+"zh": "{0}（超时 {1} · 缺包 {2}）",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "p8472",
+"kind": "pattern",
+"zh": "· {0} ms 前",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "p8473",
+"kind": "pattern",
+"zh": "· {0} 次启动失败",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "p8474",
+"kind": "pattern",
+"zh": "· {0} 轮",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "p8475",
+"kind": "pattern",
+"zh": "· 融合 {0}",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "p8476",
+"kind": "pattern",
+"zh": "幅度 · 头 · 腿{0}",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "p8477",
+"kind": "pattern",
+"zh": "生效来源：{0}",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "p8478",
+"kind": "pattern",
+"zh": "装了 {0} 个",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "p8479",
+"kind": "pattern",
+"zh": "读不到重量：{0}",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "p8480",
+"kind": "pattern",
+"zh": "默认 {0}",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "p8481",
+"kind": "pattern",
+"zh": "（最近一分钟 +{0}）",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "r8482",
+"kind": "run",
+"zh": "三列对齐的表：名字",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "r8483",
+"kind": "run",
+"zh": "上力时写入的",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "r8484",
+"kind": "run",
+"zh": "会把线断开）",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "r8485",
+"kind": "run",
+"zh": "位）",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "r8486",
+"kind": "run",
+"zh": "保存重量",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "r8487",
+"kind": "run",
+"zh": "几乎张不开：网页手柄",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "r8488",
+"kind": "run",
+"zh": "在用",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "r8489",
+"kind": "run",
+"zh": "基础",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "r8490",
+"kind": "run",
+"zh": "实际频率",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "r8491",
+"kind": "run",
+"zh": "容差",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "r8492",
+"kind": "run",
+"zh": "宽屏：运行状态占一整行，下面调手感、模型左右两列（用户",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "r8493",
+"kind": "run",
+"zh": "已保存（只存在",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "r8494",
+"kind": "run",
+"zh": "张嘴会乘这个比例；「张嘴」动作不受影响",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "r8495",
+"kind": "run",
+"zh": "打开模型管理，导入模型或设置按键",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "r8496",
+"kind": "run",
+"zh": "文件指纹（",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "r8497",
+"kind": "run",
+"zh": "方向、舵机零位、",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "r8498",
+"kind": "run",
+"zh": "给训练用：鸭子的",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "r8499",
+"kind": "run",
+"zh": "缺包",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "r8500",
+"kind": "run",
+"zh": "腿",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "r8501",
+"kind": "run",
+"zh": "舵机软硬",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "r8502",
+"kind": "run",
+"zh": "融合",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "r8503",
+"kind": "run",
+"zh": "设置页模型",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "r8504",
+"kind": "run",
+"zh": "说明。每格自己画上边线，列间距用右内边距（",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "r8505",
+"kind": "run",
+"zh": "里，导出档案时带上）",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "r8506",
+"kind": "run",
+"zh": "重量在导出的档案里，读不到就写",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "r8507",
+"kind": "run",
+"zh": "限力、走路模型和下面的重量",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "r8508",
+"kind": "run",
+"zh": "（不写",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "r8509",
+"kind": "run",
+"zh": "（最近一分钟",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "r8510",
+"kind": "run",
+"zh": "）。填个大概就行，训练用。",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "r8511",
+"kind": "run",
+"zh": "：「这块做得不好」——以前三张都铺满整宽、字挤在左边）",
+"files": [
+"web/tune.js"
+]
+},
+{
+"id": "s8512",
+"kind": "static",
+"zh": "上传中",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8513",
+"kind": "static",
+"zh": "下载中",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8514",
+"kind": "static",
+"zh": "主程序已替换，等待实际启动核验",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8515",
+"kind": "static",
+"zh": "主程序更新保护仍在，请核对或恢复",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8516",
+"kind": "static",
+"zh": "主程序更新待安装；网页 / 语音版本不代表主程序已更新。",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8517",
+"kind": "static",
+"zh": "主程序更新未完成，请扶稳卸力后恢复",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8518",
+"kind": "static",
+"zh": "事务已记录完成",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8519",
+"kind": "static",
+"zh": "任务失败",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8520",
+"kind": "static",
+"zh": "任务完成",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8521",
+"kind": "static",
+"zh": "任务完成。",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8522",
+"kind": "static",
+"zh": "任务曾中断，需核对结果",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8523",
+"kind": "static",
+"zh": "任务未完成",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8524",
+"kind": "static",
+"zh": "切换版本",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8525",
+"kind": "static",
+"zh": "发现新的正式版本。",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8526",
+"kind": "static",
+"zh": "发现软件更新，下载后由升级引擎验证。",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8527",
+"kind": "static",
+"zh": "启动匹配的网页和语音服务",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8528",
+"kind": "static",
+"zh": "安装失败，已恢复并核验旧主程序",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8529",
+"kind": "static",
+"zh": "安装失败，已恢复并核验旧主程序。",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8530",
+"kind": "static",
+"zh": "实际控制进程已核验，仍保持卸力",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8531",
+"kind": "static",
+"zh": "尚无发布的软件更新。",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8532",
+"kind": "static",
+"zh": "已下载",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8533",
+"kind": "static",
+"zh": "已下载，等待重新验证",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8534",
+"kind": "static",
+"zh": "已备份，准备保护控制服务",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8535",
+"kind": "static",
+"zh": "已退回上一版网页 / 语音软件。",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8536",
+"kind": "static",
+"zh": "已退回网页 / 语音软件",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8537",
+"kind": "static",
+"zh": "当前主程序实际运行身份未核验，不能自动安装，请联系维护者核对版本。",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8538",
+"kind": "static",
+"zh": "当前小助手未提供主程序更新服务，请先更新网页 / 语音。",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8539",
+"kind": "static",
+"zh": "当前已是发布源中的最新软件版本。",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8540",
+"kind": "static",
+"zh": "手动检查软件更新，或上传离线软件包。",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8541",
+"kind": "static",
+"zh": "控制服务已隔离，核对卸力",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8542",
+"kind": "static",
+"zh": "旧主程序已恢复，等待实际运行核验",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8543",
+"kind": "static",
+"zh": "旧配套驱动与原服务配置已恢复并核验，可以退回旧网页 / 语音。手柄映射配置已保留。",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8544",
+"kind": "static",
+"zh": "暂时无法核对本机当前版本，请稍后重新检查。",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8545",
+"kind": "static",
+"zh": "更新任务进行中",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8546",
+"kind": "static",
+"zh": "更新失败，已恢复旧版",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8547",
+"kind": "static",
+"zh": "更新失败，已恢复旧版。",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8548",
+"kind": "static",
+"zh": "本软件包没有可安装的主程序更新。",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8549",
+"kind": "static",
+"zh": "标定模式实际运行已核验",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8550",
+"kind": "static",
+"zh": "检查发布源",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8551",
+"kind": "static",
+"zh": "检查网页与本地语音",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8552",
+"kind": "static",
+"zh": "检查运动模型接管状态",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8553",
+"kind": "static",
+"zh": "正在交给首次标定流程",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8554",
+"kind": "static",
+"zh": "正在向独立小助手提交请求；请等待实际运行状态，刷新页面可继续查看。",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8555",
+"kind": "static",
+"zh": "正在安全恢复主程序",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8556",
+"kind": "static",
+"zh": "正在安装主程序",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8557",
+"kind": "static",
+"zh": "正在建立持久保护",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8558",
+"kind": "static",
+"zh": "正在恢复上一版",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8559",
+"kind": "static",
+"zh": "正在恢复原控制模式",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8560",
+"kind": "static",
+"zh": "正在核对升级引擎保存的结果",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8561",
+"kind": "static",
+"zh": "正在读取更新状态…",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8562",
+"kind": "static",
+"zh": "目标主程序实际运行身份已核验。",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8563",
+"kind": "static",
+"zh": "目标配套驱动的实际运行身份、映射接口和服务权限已核验。本机没有可恢复的旧配套驱动备份。",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8564",
+"kind": "static",
+"zh": "目标配套驱动的实际运行身份、映射接口和服务权限已核验。退回旧网页 / 语音前，请先恢复旧配套驱动。",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8565",
+"kind": "static",
+"zh": "秦墨实物仍待验收，使用前完成 IMU 方向验证。",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8566",
+"kind": "static",
+"zh": "等待任务启动",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8567",
+"kind": "static",
+"zh": "签名和运行文件已由升级引擎验证，可安装。",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8568",
+"kind": "static",
+"zh": "网络检查失败，请稍后重试；尚未确认是否有更新。",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8569",
+"kind": "static",
+"zh": "网页 / 语音软件已更新。",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8570",
+"kind": "static",
+"zh": "网页 / 语音软件已更新至",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8571",
+"kind": "static",
+"zh": "记录安装结果",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8572",
+"kind": "static",
+"zh": "请继续 IMU 选择和方向验证。",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8573",
+"kind": "static",
+"zh": "请重试",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8574",
+"kind": "static",
+"zh": "读取独立的主程序状态…",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8575",
+"kind": "static",
+"zh": "配套驱动待安装；完成后启用手柄映射所需接口与服务权限。网页 / 语音版本不代表驱动已更新。",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8576",
+"kind": "static",
+"zh": "验证签名与软件包",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8577",
+"kind": "static",
+"zh": "验证运行文件",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "p8578",
+"kind": "pattern",
+"zh": "已退回网页 / 语音软件 {0}。",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "p8579",
+"kind": "pattern",
+"zh": "网页 / 语音软件已更新至 {0}。",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "r8580",
+"kind": "run",
+"zh": "主程序更新待安装；网页",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "r8581",
+"kind": "run",
+"zh": "已退回上一版网页",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "r8582",
+"kind": "run",
+"zh": "已退回网页",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "r8583",
+"kind": "run",
+"zh": "当前小助手未提供主程序更新服务，请先更新网页",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "r8584",
+"kind": "run",
+"zh": "方向验证。",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "r8585",
+"kind": "run",
+"zh": "旧配套驱动与原服务配置已恢复并核验，可以退回旧网页",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "r8586",
+"kind": "run",
+"zh": "目标配套驱动的实际运行身份、映射接口和服务权限已核验。退回旧网页",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "r8587",
+"kind": "run",
+"zh": "秦墨实物仍待验收，使用前完成",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "r8588",
+"kind": "run",
+"zh": "语音。",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "r8589",
+"kind": "run",
+"zh": "语音。手柄映射配置已保留。",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "r8590",
+"kind": "run",
+"zh": "语音前，请先恢复旧配套驱动。",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "r8591",
+"kind": "run",
+"zh": "语音版本不代表主程序已更新。",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "r8592",
+"kind": "run",
+"zh": "语音版本不代表驱动已更新。",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "r8593",
+"kind": "run",
+"zh": "语音软件。",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "r8594",
+"kind": "run",
+"zh": "语音软件已更新。",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "r8595",
+"kind": "run",
+"zh": "语音软件已更新至",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "r8596",
+"kind": "run",
+"zh": "请继续",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "r8597",
+"kind": "run",
+"zh": "选择和方向验证。",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "r8598",
+"kind": "run",
+"zh": "配套驱动待安装；完成后启用手柄映射所需接口与服务权限。网页",
+"files": [
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s8599",
+"kind": "static",
+"zh": "/> 显示密码",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8600",
+"kind": "static",
+"zh": ">连接",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8601",
+"kind": "static",
+"zh": "HTTPS 请使用上方的主机名。手机无法解析主机名时，可以连接鸭子热点，再用热点地址。",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8602",
+"kind": "static",
+"zh": "WiFi 名字",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8603",
+"kind": "static",
+"zh": "WiFi 设置",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8604",
+"kind": "static",
+"zh": "Windows 电脑：",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8605",
+"kind": "static",
+"zh": "· 密码",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8606",
+"kind": "static",
+"zh": "」。你的手机会断开。",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8607",
+"kind": "static",
+"zh": "」以后鸭子会断开；没有别的 WiFi 可连的话，1 分钟后开热点。",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8608",
+"kind": "static",
+"zh": "」没成功：",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8609",
+"kind": "static",
+"zh": "」（电脑插着网线的不用管），找到鸭子会自动打开。",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8610",
+"kind": "static",
+"zh": "」，这个页面会断开。",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8611",
+"kind": "static",
+"zh": "上次连「",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8612",
+"kind": "static",
+"zh": "企业认证",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8613",
+"kind": "static",
+"zh": "信号不知道",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8614",
+"kind": "static",
+"zh": "先填 WiFi 名字",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8615",
+"kind": "static",
+"zh": "其他网络（手动输入名字）",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8616",
+"kind": "static",
+"zh": "分钟前扫的",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8617",
+"kind": "static",
+"zh": "加密",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8618",
+"kind": "static",
+"zh": "复制",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8619",
+"kind": "static",
+"zh": "复制不了，长按地址复制",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8620",
+"kind": "static",
+"zh": "安卓手机打不开带名字的地址就用 IP。",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8621",
+"kind": "static",
+"zh": "安卓手机，或者上面都打不开：去路由器的设备列表找",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8622",
+"kind": "static",
+"zh": "家里 WiFi 的密码",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8623",
+"kind": "static",
+"zh": "密码（开放网络留空）",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8624",
+"kind": "static",
+"zh": "就能看到原因。",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8625",
+"kind": "static",
+"zh": "已保存的网络",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8626",
+"kind": "static",
+"zh": "已保存；鸭子每次连都要密码（官方配网程序的规矩）。",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8627",
+"kind": "static",
+"zh": "已复制",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8628",
+"kind": "static",
+"zh": "开放",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8629",
+"kind": "static",
+"zh": "忘掉「",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8630",
+"kind": "static",
+"zh": "忘掉了「",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8631",
+"kind": "static",
+"zh": "打开 Studio 的地址见上面「这只鸭子的地址」（按设备挑一个，能复制）。",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8632",
+"kind": "static",
+"zh": "找不到时：去路由器设备列表找",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8633",
+"kind": "static",
+"zh": "找了 3 分钟还没找到鸭子：自己打开吧",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8634",
+"kind": "static",
+"zh": "换一个 WiFi",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8635",
+"kind": "static",
+"zh": "断开去连「",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8636",
+"kind": "static",
+"zh": "正在切换……手机马上会断开",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8637",
+"kind": "static",
+"zh": "正在扫描…",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8638",
+"kind": "static",
+"zh": "正在用",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8639",
+"kind": "static",
+"zh": "没连上：热点马上就回来，手机重新连",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8640",
+"kind": "static",
+"zh": "没连上：这个页面会断开；热点马上就回来，手机重新连鸭子热点就能看到原因。",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8641",
+"kind": "static",
+"zh": "没连着 WiFi",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8642",
+"kind": "static",
+"zh": "热点",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8643",
+"kind": "static",
+"zh": "热点密码大家都知道，附近的人也能连上控制鸭子；在外面演示前，去「更多」设个登录密码",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8644",
+"kind": "static",
+"zh": "热点马上就回来，手机重新连",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8645",
+"kind": "static",
+"zh": "现在不知道 IP（没连上 WiFi，或者读不到配网程序）：去路由器的设备列表找",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8646",
+"kind": "static",
+"zh": "现在是鸭子自己的热点（",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8647",
+"kind": "static",
+"zh": "现在是鸭子自己的热点：连着热点的手机用 IP 那一个。",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8648",
+"kind": "static",
+"zh": "现在没连着 WiFi。",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8649",
+"kind": "static",
+"zh": "电脑开着 Clash 的 TUN 模式还打不开：在 Clash 里把局域网（192.168.0.0/16）设成直连",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8650",
+"kind": "static",
+"zh": "电脑开着 Clash 的 TUN 模式还打不开：在 Clash 里把局域网（192.168.0.0/16）设成直连。",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8651",
+"kind": "static",
+"zh": "的 IP。",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8652",
+"kind": "static",
+"zh": "苹果手机、Mac：",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8653",
+"kind": "static",
+"zh": "请把这台设备连回「",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8654",
+"kind": "static",
+"zh": "跟鸭子在同一个 WiFi 里，按设备挑一个。",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8655",
+"kind": "static",
+"zh": "还没有已保存的 WiFi。",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8656",
+"kind": "static",
+"zh": "这个 WiFi",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8657",
+"kind": "static",
+"zh": "这个 WiFi 加密了，要填密码",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8658",
+"kind": "static",
+"zh": "这只鸭子的地址",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8659",
+"kind": "static",
+"zh": "这是",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8660",
+"kind": "static",
+"zh": "这是开放网络，不用密码。",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8661",
+"kind": "static",
+"zh": "连上以后，手机（或电脑）连回家里的 WiFi，按设备打开：",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8662",
+"kind": "static",
+"zh": "重新扫描",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8663",
+"kind": "static",
+"zh": "鸭子会关掉热点，去连「",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8664",
+"kind": "static",
+"zh": "鸭子会断开现在的 WiFi 去连「",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8665",
+"kind": "static",
+"zh": "鸭子本来就没记着「",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8666",
+"kind": "static",
+"zh": "鸭子正在连「",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8667",
+"kind": "static",
+"zh": "鸭子热点",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8668",
+"kind": "static",
+"zh": "鸭子自己的热点",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8669",
+"kind": "static",
+"zh": "（Windows 电脑）",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8670",
+"kind": "static",
+"zh": "（开着代理也能打开）",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8671",
+"kind": "static",
+"zh": "（苹果手机、Mac）",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8672",
+"kind": "static",
+"zh": "）。 选家里的 WiFi、填密码，鸭子就连过去；连上以后手机（或电脑）连回家里的 WiFi，按设备打开：",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "s8673",
+"kind": "static",
+"zh": "，用它的 IP 打开",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "p8674",
+"kind": "pattern",
+"zh": "Windows 电脑：{0}（开着代理也能打开）",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "p8675",
+"kind": "pattern",
+"zh": "安卓手机，或者上面都打不开：去路由器的设备列表找 {0}，用它的 IP 打开",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "p8676",
+"kind": "pattern",
+"zh": "忘掉「{0}」以后鸭子会断开；没有别的 WiFi 可连的话，1 分钟后开热点。",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "p8677",
+"kind": "pattern",
+"zh": "忘掉了「{0}」",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "p8678",
+"kind": "pattern",
+"zh": "没连上：热点马上就回来，手机重新连 {0} 就能看到原因。",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "p8679",
+"kind": "pattern",
+"zh": "苹果手机、Mac：{0}",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "p8680",
+"kind": "pattern",
+"zh": "鸭子会关掉热点，去连「{0}」。你的手机会断开。",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "p8681",
+"kind": "pattern",
+"zh": "鸭子会断开现在的 WiFi 去连「{0}」，这个页面会断开。",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "p8682",
+"kind": "pattern",
+"zh": "鸭子本来就没记着「{0}」",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "r8683",
+"kind": "run",
+"zh": "、填密码，鸭子就连过去；连上以后手机（或电脑）连回家里的",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "r8684",
+"kind": "run",
+"zh": "」以后鸭子会断开；没有别的",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "r8685",
+"kind": "run",
+"zh": "先填",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "r8686",
+"kind": "run",
+"zh": "分钟后开热点。",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "r8687",
+"kind": "run",
+"zh": "分钟还没找到鸭子：自己打开吧",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "r8688",
+"kind": "run",
+"zh": "加密了，要填密码",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "r8689",
+"kind": "run",
+"zh": "去连「",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "r8690",
+"kind": "run",
+"zh": "可连的话，",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "r8691",
+"kind": "run",
+"zh": "名字",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "r8692",
+"kind": "run",
+"zh": "安卓手机打不开带名字的地址就用",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "r8693",
+"kind": "run",
+"zh": "家里",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "r8694",
+"kind": "run",
+"zh": "找了",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "r8695",
+"kind": "run",
+"zh": "换一个",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "r8696",
+"kind": "run",
+"zh": "显示密码",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "r8697",
+"kind": "run",
+"zh": "模式还打不开：在",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "r8698",
+"kind": "run",
+"zh": "没连着",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "r8699",
+"kind": "run",
+"zh": "现在不知道",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "r8700",
+"kind": "run",
+"zh": "现在是鸭子自己的热点：连着热点的手机用",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "r8701",
+"kind": "run",
+"zh": "现在没连着",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "r8702",
+"kind": "run",
+"zh": "电脑开着",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "r8703",
+"kind": "run",
+"zh": "电脑）",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "r8704",
+"kind": "run",
+"zh": "电脑：",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "r8705",
+"kind": "run",
+"zh": "的地址见上面「这只鸭子的地址」（按设备挑一个，能复制）。",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "r8706",
+"kind": "run",
+"zh": "的密码",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "r8707",
+"kind": "run",
+"zh": "请使用上方的主机名。手机无法解析主机名时，可以连接鸭子热点，再用热点地址。",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "r8708",
+"kind": "run",
+"zh": "跟鸭子在同一个",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "r8709",
+"kind": "run",
+"zh": "还没有已保存的",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "r8710",
+"kind": "run",
+"zh": "连上以后，手机（或电脑）连回家里的",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "r8711",
+"kind": "run",
+"zh": "选家里的",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "r8712",
+"kind": "run",
+"zh": "那一个。",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "r8713",
+"kind": "run",
+"zh": "里把局域网（",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "r8714",
+"kind": "run",
+"zh": "里，按设备挑一个。",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "r8715",
+"kind": "run",
+"zh": "鸭子会断开现在的",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "r8716",
+"kind": "run",
+"zh": "（没连上",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "r8717",
+"kind": "run",
+"zh": "（苹果手机、",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "r8718",
+"kind": "run",
+"zh": "）设成直连",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "r8719",
+"kind": "run",
+"zh": "）设成直连。",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "r8720",
+"kind": "run",
+"zh": "，或者读不到配网程序）：去路由器的设备列表找",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "r8721",
+"kind": "run",
+"zh": "，按设备打开：",
+"files": [
+"web/wifi.js"
+]
+},
+{
+"id": "r8722",
+"kind": "run",
+"zh": "，用它的",
+"files": [
+"web/wifi.js"
+]
+}
+]

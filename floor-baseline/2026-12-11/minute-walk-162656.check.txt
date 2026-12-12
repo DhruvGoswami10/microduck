@@ -1,0 +1,18 @@
+minute-walk-162656.jsonl: GOOD
+  seconds                104.0
+  frames                 3362
+  rate_hz                32.3
+  gaps                   0
+  max_gap_s              0.043
+  missed_ticks           5
+  missed_pct             0.1
+  policy_s               {'held': 6.0, 'walk': 98.1}
+  falls                  0
+  lean_first10s_deg      3.7
+  lean_by_policy_deg     {'held': 3.7, 'walk': 0.4}
+  odom_path_m            4.74
+  odom_yaw_change_deg    258.4
+  cpu_max_c              85.6
+  cpu_min_mhz            408
+  cpu_throttled_pct      77
+  note: CPU below full clock 77 % of the time

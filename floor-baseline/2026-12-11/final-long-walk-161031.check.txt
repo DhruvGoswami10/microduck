@@ -1,0 +1,17 @@
+final-long-walk-161031.jsonl: GOOD
+  seconds                66.8
+  frames                 2103
+  rate_hz                31.4
+  gaps                   0
+  max_gap_s              0.042
+  missed_ticks           4
+  missed_pct             0.12
+  policy_s               {'held': 60.0, 'walk': 7.0}
+  falls                  0
+  lean_first10s_deg      2.5
+  lean_by_policy_deg     {'held': 2.6, 'walk': 0.4}
+  odom_path_m            1.16
+  odom_yaw_change_deg    -40.3
+  cpu_max_c              85.0
+  cpu_min_mhz            816
+  cpu_throttled_pct      7

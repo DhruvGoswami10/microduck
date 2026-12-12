@@ -1,0 +1,17 @@
+keyboard-ui-163401.jsonl: GOOD
+  seconds                136.0
+  frames                 4488
+  rate_hz                33.0
+  gaps                   0
+  max_gap_s              0.055
+  missed_ticks           15
+  missed_pct             0.22
+  policy_s               {'held': 7.9, 'walk': 122.1, 'sit': 2.9, 'rise': 2.1, 'roulade': 1.0}
+  falls                  4
+  lean_first10s_deg      4.6
+  lean_by_policy_deg     {'held': 4.6, 'walk': 1.0, 'sit': 5.9, 'rise': 2.4, 'roulade': 42.7}
+  odom_path_m            12.87
+  odom_yaw_change_deg    54.2
+  cpu_max_c              85.0
+  cpu_min_mhz            408
+  cpu_throttled_pct      21

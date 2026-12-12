@@ -1,0 +1,17 @@
+full routine, 4 standing starts, 18 s, resets inside rollout: 0
+  1. fold      -> pike     :  4/4 done, at  0.91 s median
+  2. legs_together -> legs_together:  0/4 done, at   nan s median
+  3. roll      -> standing :  0/4 done, at   nan s median
+  4. settle    -> standing :  0/4 done, at   nan s median
+  5. fold2     -> pike     :  0/4 done, at   nan s median
+  6. split     -> split    :  0/4 done, at   nan s median
+  7. switch    -> mirrored :  0/4 done, at   nan s median
+  8. splitover -> standing :  0/4 done, at   nan s median
+  9. settle2   -> standing :  0/4 done, at   nan s median
+  end states: {'other': 1, 'tripod': 3}
+    episode  0: stalled at stage 2 (legs_together), ended tripod, touching head 1 feet
+    episode  1: stalled at stage 2 (legs_together), ended tripod, touching head 1 feet
+    episode  2: stalled at stage 2 (legs_together), ended tripod, touching head 1 feet
+    episode  3: stalled at stage 2 (legs_together), ended other, touching 0 feet
+  strict success (all holds and final standing): 0/4
+Simulated frames, wall-clock round trip in ms 900 [  14.91     24.7061 2005.306 ]

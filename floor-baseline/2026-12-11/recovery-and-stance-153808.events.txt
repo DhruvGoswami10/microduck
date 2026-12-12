@@ -1,0 +1,35 @@
+held preflight robot_t=766.160 policy=held pitch=+5.0 roll=-1.2 fallen=False
+enable response: {'accepted': True, 'reason': 'enabled — driving'}
+walk ready at zero input robot_t=767.401 policy=walk pitch=+1.1 roll=-0.5 fallen=False
+sit command robot_t=767.401 policy=walk pitch=+1.1 roll=-0.5 fallen=False
+sit response: {'accepted': True}
+seated stable robot_t=769.021 policy=sit pitch=+4.9 roll=+0.7 fallen=False
+rise response: {'accepted': True}
+rise completed robot_t=771.042 policy=walk pitch=+1.0 roll=+0.6 fallen=False
+roulade command robot_t=771.042 policy=walk pitch=+1.0 roll=+0.6 fallen=False
+roulade response: {'accepted': True}
+roulade phase robot_t=771.082 policy=roulade pitch=+1.1 roll=+0.6 fallen=False
+roulade phase robot_t=772.062 policy=walk pitch=-43.4 roll=+1.0 fallen=False
+roulade settled robot_t=774.041 policy=walk pitch=+1.2 roll=+0.1 fallen=False
+roulade peak tilt=169.8° gyro=7.55 rad/s fall_flag=True modes=['roulade', 'walk']
+crouch command robot_t=774.041 policy=walk pitch=+1.2 roll=+0.1 fallen=False
+crouch response: {'accepted': True}
+crouch phase robot_t=774.061 policy=crouch pitch=+1.3 roll=+0.1 fallen=False
+crouch phase robot_t=777.061 policy=crouch:unwind pitch=-62.5 roll=-2.2 fallen=True
+crouch phase robot_t=778.581 policy=walk pitch=-62.3 roll=-2.2 fallen=True
+ABORT: crouch did not settle within 8.5 s
+zero intent: {'accepted': True}
+zero intent, posture requires checking robot_t=782.941 policy=walk pitch=+41.3 roll=-7.9 fallen=False
+post-crouch ready check robot_t=819.641 policy=walk fallen=False
+post-crouch stable return to hold: {'accepted': True, 'reason': 'disabled — returning to the home pose'}
+held preflight robot_t=835.920 policy=held pitch=+6.2 roll=+1.1 fallen=False
+enable response: {'accepted': True, 'reason': 'enabled — driving'}
+walk ready at zero input robot_t=837.201 policy=walk pitch=+1.8 roll=+2.1 fallen=False
+ground_pick command robot_t=837.201 policy=walk pitch=+1.8 roll=+2.1 fallen=False
+ground_pick response: {'accepted': True}
+ground_pick phase robot_t=837.222 policy=ground_pick pitch=+2.0 roll=+2.1 fallen=False
+ground_pick phase robot_t=840.022 policy=walk pitch=+5.7 roll=+4.8 fallen=False
+ABORT: ground_pick did not settle within 8.5 s
+zero intent: {'accepted': True}
+motors relax on ground: {'accepted': True}
+Operator observed and assisted the post-crouch recovery. No unassisted ground recovery was verified in that trial.

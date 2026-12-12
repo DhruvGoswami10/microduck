@@ -1,0 +1,37 @@
+{
+  "_note": "Our hand fixes on top of the translators' output (added 2026-12-08 per Dhruv). They win over everything. Includes robotd's own startup messages (mirrored in dev/fake_tune.py) and fragments the page splits off at run time.",
+  "static": {
+    "舵机": "Servos",
+    "卸力（急停）": "Go limp",
+    "站立 / 模型接管": "Stand / model",
+    "名字，比如 缩起来": "Name, e.g. tuck",
+    "存的姿态里名字带「站姿」的（实机调好的）；没有才用官方站姿": "Your saved pose with \"stand\" in its name (tuned on the real duck); if none, the official standing pose",
+    "存的姿态里名字带「缩起来」的": "Your saved pose with \"tuck\" in its name",
+    "鸭鸭": "Your duck",
+    "坐着": "sitting",
+    "标定模式不加载策略模型": "Calibration mode doesn't load the policy model",
+    "标定模式第一个周期完成；运动策略关闭": "Calibration mode: first cycle done; motion policy off",
+    "标定模式：第一份有效反馈读到了": "Calibration mode: first valid feedback read",
+    "标定模式：读取已有标定，关闭并确认扭矩，初始化 IMU": "Calibration mode: reading the saved calibration, turning torque off and confirming it, starting the IMU",
+    "第一个控制周期完成": "First control cycle done",
+    "第一份有效关节和 IMU 反馈读到了": "First valid joint and IMU feedback read",
+    "等全部关节的新鲜反馈；没发目标": "Waiting for fresh feedback from all joints; no targets sent",
+    "配置、实例锁、IPC、控制线程都起来了": "Config, instance lock, IPC and control thread are up",
+    "随包模型可用": "Bundled model available",
+    "没有看到": "not seen",
+    "轮滑模式另有作用": "roller mode has another use",
+    "读不到它是不是": "Can't tell whether it is",
+    "真按一次 Select": "really pressing Select once",
+    "真按一次 Select 测过": "tested by really pressing Select once"
+  },
+  "patterns": {
+    "没有看到 {0}": "{0} not seen"
+  },
+  "runs": {
+    "开": "on",
+    "平滑": "smooth",
+    "流式": "streaming",
+    "写入": "write",
+    "作用": "effect"
+  }
+}

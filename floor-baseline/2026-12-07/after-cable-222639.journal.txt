@@ -1,0 +1,1 @@
+ssh: connect to host duck-7c42.local port 22: Network is unreachable

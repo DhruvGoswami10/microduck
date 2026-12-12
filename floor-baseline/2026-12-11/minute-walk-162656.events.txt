@@ -1,0 +1,28 @@
+{"event": "hold baseline", "t": 417.585, "pitch": 3.67, "roll": 0.02, "policy": "held", "fallen": false}
+{"event": "enable", "reply": {"accepted": true, "reason": "enabled \u2014 driving"}}
+{"event": "continuous forward", "t": 418.786, "pitch": 1.22, "roll": 0.27, "policy": "walk", "fallen": false, "speed": 0.13, "target_seconds": 60.0}
+{"event": "release", "t": 419.928, "pitch": -1.71, "roll": -9.44, "policy": "walk", "fallen": false, "speed": 0.13, "duration": 1.142, "reason": "tilt limit", "max_applied": 0.13, "taper": 0.0}
+{"event": "zero requested", "t": 419.928, "pitch": -1.71, "roll": -9.44, "policy": "walk", "fallen": false, "speed": 0.13}
+{"event": "continuous stop observed", "t": 425.446, "pitch": -2.8, "roll": -2.9, "policy": "walk", "fallen": false}
+{"event": "zero intent", "reply": {"accepted": true}}
+{"event": "post-test state", "t": 425.927, "pitch": -3.88, "roll": -3.7, "policy": "walk", "fallen": false}
+{"event": "zero input; verify physical pose"}
+{"event": "release comparison start", "t": 453.507, "pitch": 0.56, "roll": -0.07, "policy": "walk", "fallen": false, "speed": 0.15, "index": 1, "taper": 0.0}
+{"event": "release", "t": 456.927, "pitch": -2.67, "roll": 4.18, "policy": "walk", "fallen": false, "speed": 0.15, "duration": 3.419, "reason": "scheduled release", "max_applied": 0.15, "taper": 0.0}
+{"event": "zero requested", "t": 456.927, "pitch": -2.67, "roll": 4.18, "policy": "walk", "fallen": false, "speed": 0.15}
+{"event": "release comparison stop", "t": 463.927, "pitch": 0.5, "roll": -0.93, "policy": "walk", "fallen": false, "index": 1, "taper": 0.0}
+{"event": "release comparison start", "t": 464.807, "pitch": 0.5, "roll": -0.92, "policy": "walk", "fallen": false, "speed": 0.15, "index": 2, "taper": 1.1}
+{"event": "release", "t": 468.226, "pitch": -1.86, "roll": 4.8, "policy": "walk", "fallen": false, "speed": 0.15, "duration": 3.419, "reason": "scheduled release", "max_applied": 0.15, "taper": 1.1}
+{"event": "zero requested", "t": 469.326, "pitch": 0.38, "roll": 1.94, "policy": "walk", "fallen": false, "speed": 0.15}
+{"event": "release comparison stop", "t": 476.326, "pitch": 0.25, "roll": 0.35, "policy": "walk", "fallen": false, "index": 2, "taper": 1.1}
+{"event": "release comparison start", "t": 477.206, "pitch": 0.25, "roll": 0.36, "policy": "walk", "fallen": false, "speed": 0.15, "index": 3, "taper": 1.1}
+{"event": "release", "t": 480.626, "pitch": 0.12, "roll": 5.41, "policy": "walk", "fallen": false, "speed": 0.15, "duration": 3.42, "reason": "scheduled release", "max_applied": 0.15, "taper": 1.1}
+{"event": "zero requested", "t": 481.747, "pitch": 0.25, "roll": 1.37, "policy": "walk", "fallen": false, "speed": 0.15}
+{"event": "release comparison stop", "t": 488.767, "pitch": 0.33, "roll": 0.58, "policy": "walk", "fallen": false, "index": 3, "taper": 1.1}
+{"event": "release comparison start", "t": 489.666, "pitch": 0.33, "roll": 0.58, "policy": "walk", "fallen": false, "speed": 0.15, "index": 4, "taper": 0.0}
+{"event": "release", "t": 493.087, "pitch": -0.2, "roll": 5.42, "policy": "walk", "fallen": false, "speed": 0.15, "duration": 3.421, "reason": "scheduled release", "max_applied": 0.15, "taper": 0.0}
+{"event": "zero requested", "t": 493.087, "pitch": -0.2, "roll": 5.42, "policy": "walk", "fallen": false, "speed": 0.15}
+{"event": "release comparison stop", "t": 500.106, "pitch": 0.13, "roll": 0.78, "policy": "walk", "fallen": false, "index": 4, "taper": 0.0}
+{"event": "zero intent", "reply": {"accepted": true}}
+{"event": "post-test state", "t": 500.627, "pitch": 0.96, "roll": 0.79, "policy": "walk", "fallen": false}
+{"event": "kept Walk active at zero input"}

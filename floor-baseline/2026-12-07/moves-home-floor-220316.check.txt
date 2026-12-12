@@ -1,0 +1,17 @@
+moves-home-floor-220316.jsonl: REDO
+  seconds                120.0
+  frames                 4031
+  rate_hz                33.6
+  gaps                   0
+  max_gap_s              0.056
+  policy_s               {'walk': 116.2, 'roulade': 3.8}
+  falls                  4
+  lean_first10s_deg      0.0
+  lean_by_policy_deg     {'walk': -1.2, 'roulade': 24.9}
+  odom_path_m            15.72
+  odom_yaw_change_deg    242.0
+  cpu_max_c              83.3
+  cpu_min_mhz            1800
+  cpu_throttled_pct      0
+  REDO because: feed rate 33.6 Hz, asked 50
+  note: no control_loop.missed in the feed

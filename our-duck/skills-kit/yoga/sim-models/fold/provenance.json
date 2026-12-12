@@ -1,0 +1,11 @@
+{
+  "task": "Mjlab-HeadstandFold-Flat-MicroDuck",
+  "wandb_run": "zachgarner-ai/mjlab_microduck/vorty4kb",
+  "checkpoint": "model_1000.pt",
+  "checkpoint_sha256": "82a97cbc871c718f82a467682c014555f64c78e9e9ce33438a2bc3a75636eec5",
+  "onnx_sha256": "1a94aaab05326085ca9af8c5b54f7e5d82bfe6111989d2c1902bb4b0e8967b78",
+  "evaluated_training_commit": "d0680f3d94774d612e7e90bea2eb1635e4eed869",
+  "evaluation_repository": "https://github.com/zachgarner/microduck-headstand/tree/71ad395",
+  "exporter": "mjlab_microduck.export.run_export (observation normalizer included)",
+  "scope": "Simulation artifacts; not a robot-daemon installation package."
+}

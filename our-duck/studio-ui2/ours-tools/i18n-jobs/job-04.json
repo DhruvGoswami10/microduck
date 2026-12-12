@@ -1,0 +1,7673 @@
+[
+{
+"id": "r2690",
+"kind": "run",
+"zh": "上手清单：已核对并沿用",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2691",
+"kind": "run",
+"zh": "上手清单：舵机页的标定记录跟主程序文件对上了（",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2692",
+"kind": "run",
+"zh": "上手清单：记下",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2693",
+"kind": "run",
+"zh": "上没确认连站都不让",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2694",
+"kind": "run",
+"zh": "主程序不让上力（标定或",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2695",
+"kind": "run",
+"zh": "主程序不让上力：标定或",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2696",
+"kind": "run",
+"zh": "主程序存的",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2697",
+"kind": "run",
+"zh": "主程序文件里写着标过（可能是随包的一号鸭数值或手改的），",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2698",
+"kind": "run",
+"zh": "主程序文件里的舵机",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2699",
+"kind": "run",
+"zh": "主程序没在跑：连不上",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2700",
+"kind": "run",
+"zh": "主程序没确认",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2701",
+"kind": "run",
+"zh": "主程序说标定没做完：",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2702",
+"kind": "run",
+"zh": "也不会变好用",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2703",
+"kind": "run",
+"zh": "也不会变好用，先把它弄好",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2704",
+"kind": "run",
+"zh": "也会显示已确认：去",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2705",
+"kind": "run",
+"zh": "以前用",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2706",
+"kind": "run",
+"zh": "会沿用每颗舵机原有的中位，请确认与这只鸭子相符",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2707",
+"kind": "run",
+"zh": "先拨到",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2708",
+"kind": "run",
+"zh": "先记下，读到以后再核对",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2709",
+"kind": "run",
+"zh": "写进主程序了：",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2710",
+"kind": "run",
+"zh": "判这一步时出错：",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2711",
+"kind": "run",
+"zh": "到卸力",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2712",
+"kind": "run",
+"zh": "和这",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2713",
+"kind": "run",
+"zh": "坏文件改名也没成功，看看",
+"files": [
+"studio/onboard.py",
+"studio/battery.py"
+]
+},
+{
+"id": "r2714",
+"kind": "run",
+"zh": "就是装歪",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2715",
+"kind": "run",
+"zh": "把准备情况读出来",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2716",
+"kind": "run",
+"zh": "把舵机零位、方向、",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2717",
+"kind": "run",
+"zh": "文件里写着已确认；装歪",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2718",
+"kind": "run",
+"zh": "方向也确认了，开机直接就能站、能走",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2719",
+"kind": "run",
+"zh": "方向写进主程序。出厂镜像是标定模式；写完会切到运动模式并重启（约",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2720",
+"kind": "run",
+"zh": "方向没过",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2721",
+"kind": "run",
+"zh": "方向没过（它报的是同一句话，分不出是哪个）",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2722",
+"kind": "run",
+"zh": "方向没过）：",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2723",
+"kind": "run",
+"zh": "方向还没确认（",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2724",
+"kind": "run",
+"zh": "方向（",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2725",
+"kind": "run",
+"zh": "方向（或芯片）",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2726",
+"kind": "run",
+"zh": "方向（或芯片）改过了：去",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2727",
+"kind": "run",
+"zh": "方向：",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2728",
+"kind": "run",
+"zh": "有记录），不用再标",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2729",
+"kind": "run",
+"zh": "标定模式下主程序说",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2730",
+"kind": "run",
+"zh": "标定模式：做完",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2731",
+"kind": "run",
+"zh": "核对不了，就按你说的算",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2732",
+"kind": "run",
+"zh": "核对以后",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2733",
+"kind": "run",
+"zh": "核对（差",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2734",
+"kind": "run",
+"zh": "档",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2735",
+"kind": "run",
+"zh": "步写完会自动切运动模式",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2736",
+"kind": "run",
+"zh": "没测过",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2737",
+"kind": "run",
+"zh": "没连（打开手柄就会自己连上）",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2738",
+"kind": "run",
+"zh": "测过：松开",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2739",
+"kind": "run",
+"zh": "的安装方向还没确认：装歪了走路会往前冲",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2740",
+"kind": "run",
+"zh": "的手柄状态（有的鸭子关着它）",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2741",
+"kind": "run",
+"zh": "的舵机页校过就点「已完成」",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2742",
+"kind": "run",
+"zh": "的问题，导出诊断包发出来；不影响站和走",
+"files": [
+"studio/onboard.py",
+"studio/app.py",
+"studio/battery_svc.py"
+]
+},
+{
+"id": "r2743",
+"kind": "run",
+"zh": "目录满了或者没权限；不影响站和走，下次再试",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2744",
+"kind": "run",
+"zh": "目录的权限",
+"files": [
+"studio/onboard.py",
+"studio/app.py",
+"studio/battery.py"
+]
+},
+{
+"id": "r2745",
+"kind": "run",
+"zh": "秒），以后开机直接就能站、能走，不开网页也行。",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2746",
+"kind": "run",
+"zh": "粗校，第",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2747",
+"kind": "run",
+"zh": "能不能停住它没验过",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2748",
+"kind": "run",
+"zh": "舵机页标过；主程序文件里",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2749",
+"kind": "run",
+"zh": "要等交还主程序以后才显示",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2750",
+"kind": "run",
+"zh": "读不到主程序存的",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2751",
+"kind": "run",
+"zh": "读不到）",
+"files": [
+"studio/onboard.py",
+"studio/pad.py",
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r2752",
+"kind": "run",
+"zh": "走路也会往前冲（一号鸭",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2753",
+"kind": "run",
+"zh": "还没写进主程序：等",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2754",
+"kind": "run",
+"zh": "还没真按一次",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2755",
+"kind": "run",
+"zh": "这一步已经完成了（",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2756",
+"kind": "run",
+"zh": "这一步现在读不到（",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2757",
+"kind": "run",
+"zh": "这次连上以后还没读到主程序存的",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2758",
+"kind": "run",
+"zh": "这次连上以后还没读到主程序的标定文件（",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2759",
+"kind": "run",
+"zh": "这边没有记录：",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2760",
+"kind": "run",
+"zh": "页站着再核一次",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2761",
+"kind": "run",
+"zh": "页站着核一次",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2762",
+"kind": "run",
+"zh": "页站着核过：跟主程序用的方向差",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2763",
+"kind": "run",
+"zh": "顶上红按钮，以后配了手柄要再测",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2764",
+"kind": "run",
+"zh": "颗关节对不上",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2765",
+"kind": "run",
+"zh": "颗舵机原有的中位（",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2766",
+"kind": "run",
+"zh": "颗都标好、",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2767",
+"kind": "run",
+"zh": "鸭子也站不起来",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2768",
+"kind": "run",
+"zh": "（要差",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2769",
+"kind": "run",
+"zh": "？主程序升级过：升级以后",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2770",
+"kind": "run",
+"zh": "？只用网页的话急停是空格",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2771",
+"kind": "run",
+"zh": "？在调舵机：清单停在调之前的样子，",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2772",
+"kind": "run",
+"zh": "？急停现在不管用（",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2773",
+"kind": "run",
+"zh": "？换了手柄：这只手柄的",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "r2774",
+"kind": "run",
+"zh": "？没测过：手柄",
+"files": [
+"studio/onboard.py"
+]
+},
+{
+"id": "s2775",
+"kind": "static",
+"zh": "/4 步失败",
+"files": [
+"studio/startup.py"
+]
+},
+{
+"id": "s2776",
+"kind": "static",
+"zh": "/4 步（",
+"files": [
+"studio/startup.py"
+]
+},
+{
+"id": "s2777",
+"kind": "static",
+"zh": "主程序不报启动步骤（老版本没有 robot.startupSubscribe）",
+"files": [
+"studio/startup.py"
+]
+},
+{
+"id": "s2778",
+"kind": "static",
+"zh": "主程序启动第",
+"files": [
+"studio/startup.py"
+]
+},
+{
+"id": "s2779",
+"kind": "static",
+"zh": "主程序没有加载走路模型（loaded_models 里没有 walk）",
+"files": [
+"studio/startup.py"
+]
+},
+{
+"id": "s2780",
+"kind": "static",
+"zh": "主程序说「策略按配置关闭」，走路模型没加载",
+"files": [
+"studio/startup.py"
+]
+},
+{
+"id": "s2781",
+"kind": "static",
+"zh": "主程序起来了，但走路策略没加载（第 3 步：策略按配置关闭）",
+"files": [
+"studio/startup.py"
+]
+},
+{
+"id": "s2782",
+"kind": "static",
+"zh": "加载模型",
+"files": [
+"studio/startup.py"
+]
+},
+{
+"id": "s2783",
+"kind": "static",
+"zh": "多半是走路模型目录里的执行配置或合同不对；能站不能走",
+"files": [
+"studio/startup.py"
+]
+},
+{
+"id": "s2784",
+"kind": "static",
+"zh": "看日志页里 robotd 的那几行；导出诊断包发出来",
+"files": [
+"studio/startup.py"
+]
+},
+{
+"id": "s2785",
+"kind": "static",
+"zh": "第一个控制周期",
+"files": [
+"studio/startup.py"
+]
+},
+{
+"id": "s2786",
+"kind": "static",
+"zh": "策略按配置关闭",
+"files": [
+"studio/startup.py"
+]
+},
+{
+"id": "s2787",
+"kind": "static",
+"zh": "舵机总线和 IMU",
+"files": [
+"studio/startup.py"
+]
+},
+{
+"id": "s2788",
+"kind": "static",
+"zh": "订阅启动步骤没成：",
+"files": [
+"studio/startup.py"
+]
+},
+{
+"id": "s2789",
+"kind": "static",
+"zh": "请求没发出去：",
+"files": [
+"studio/startup.py"
+]
+},
+{
+"id": "s2790",
+"kind": "static",
+"zh": "走路槽加载失败：",
+"files": [
+"studio/startup.py"
+]
+},
+{
+"id": "s2791",
+"kind": "static",
+"zh": "走路模型没加载",
+"files": [
+"studio/startup.py"
+]
+},
+{
+"id": "s2792",
+"kind": "static",
+"zh": "这一版主程序不报启动步骤（",
+"files": [
+"studio/startup.py"
+]
+},
+{
+"id": "s2793",
+"kind": "static",
+"zh": "配置和控制线程",
+"files": [
+"studio/startup.py"
+]
+},
+{
+"id": "s2794",
+"kind": "static",
+"zh": "；能站不能走，看总览下面「运行和调参」",
+"files": [
+"studio/startup.py"
+]
+},
+{
+"id": "p2795",
+"kind": "pattern",
+"zh": "{0}；能站不能走，看总览下面「运行和调参」",
+"files": [
+"studio/startup.py"
+]
+},
+{
+"id": "p2796",
+"kind": "pattern",
+"zh": "主程序启动第 {0}/4 步失败",
+"files": [
+"studio/startup.py"
+]
+},
+{
+"id": "p2797",
+"kind": "pattern",
+"zh": "原文：{0}",
+"files": [
+"studio/startup.py",
+"studio/state.py",
+"studio/log.py"
+]
+},
+{
+"id": "p2798",
+"kind": "pattern",
+"zh": "第 {0}/4 步（{1}）：{2}",
+"files": [
+"studio/startup.py"
+]
+},
+{
+"id": "p2799",
+"kind": "pattern",
+"zh": "订阅启动步骤没成：{0}",
+"files": [
+"studio/startup.py"
+]
+},
+{
+"id": "p2800",
+"kind": "pattern",
+"zh": "请求没发出去：{0}: {1}",
+"files": [
+"studio/startup.py"
+]
+},
+{
+"id": "p2801",
+"kind": "pattern",
+"zh": "走路槽加载失败：{0}",
+"files": [
+"studio/startup.py"
+]
+},
+{
+"id": "p2802",
+"kind": "pattern",
+"zh": "这一版主程序不报启动步骤（{0}）",
+"files": [
+"studio/startup.py"
+]
+},
+{
+"id": "r2803",
+"kind": "run",
+"zh": "主程序不报启动步骤（老版本没有",
+"files": [
+"studio/startup.py"
+]
+},
+{
+"id": "r2804",
+"kind": "run",
+"zh": "主程序没有加载走路模型（",
+"files": [
+"studio/startup.py"
+]
+},
+{
+"id": "r2805",
+"kind": "run",
+"zh": "主程序起来了，但走路策略没加载（第",
+"files": [
+"studio/startup.py"
+]
+},
+{
+"id": "r2806",
+"kind": "run",
+"zh": "步失败",
+"files": [
+"studio/startup.py"
+]
+},
+{
+"id": "r2807",
+"kind": "run",
+"zh": "步（",
+"files": [
+"studio/startup.py"
+]
+},
+{
+"id": "r2808",
+"kind": "run",
+"zh": "步：策略按配置关闭）",
+"files": [
+"studio/startup.py"
+]
+},
+{
+"id": "r2809",
+"kind": "run",
+"zh": "的那几行；导出诊断包发出来",
+"files": [
+"studio/startup.py"
+]
+},
+{
+"id": "r2810",
+"kind": "run",
+"zh": "看日志页里",
+"files": [
+"studio/startup.py"
+]
+},
+{
+"id": "r2811",
+"kind": "run",
+"zh": "舵机总线和",
+"files": [
+"studio/startup.py"
+]
+},
+{
+"id": "r2812",
+"kind": "run",
+"zh": "里没有",
+"files": [
+"studio/startup.py"
+]
+},
+{
+"id": "s2813",
+"kind": "static",
+"zh": "等待 IMU 数据",
+"files": [
+"studio/startup_status.py"
+]
+},
+{
+"id": "s2814",
+"kind": "static",
+"zh": "等待总线设备响应",
+"files": [
+"studio/startup_status.py",
+"studio/tune.py"
+]
+},
+{
+"id": "s2815",
+"kind": "static",
+"zh": "（来源：",
+"files": [
+"studio/startup_status.py"
+]
+},
+{
+"id": "p2816",
+"kind": "pattern",
+"zh": "（来源：{0}）",
+"files": [
+"studio/startup_status.py"
+]
+},
+{
+"id": "r2817",
+"kind": "run",
+"zh": "等待",
+"files": [
+"studio/startup_status.py"
+]
+},
+{
+"id": "s2818",
+"kind": "static",
+"zh": "去日志页",
+"files": [
+"web/startup-status.js",
+"web/app.js"
+]
+},
+{
+"id": "s2819",
+"kind": "static",
+"zh": "去日志页看主程序最后说了什么。",
+"files": [
+"web/startup-status.js"
+]
+},
+{
+"id": "s2820",
+"kind": "static",
+"zh": "已收到可解码读数；采样是否持续更新仍以主程序检查为准。",
+"files": [
+"web/startup-status.js"
+]
+},
+{
+"id": "s2821",
+"kind": "static",
+"zh": "已经",
+"files": [
+"web/startup-status.js",
+"web/app.js",
+"studio/state.py"
+]
+},
+{
+"id": "s2822",
+"kind": "static",
+"zh": "已识别 · 有数据",
+"files": [
+"web/startup-status.js"
+]
+},
+{
+"id": "s2823",
+"kind": "static",
+"zh": "已识别 · 等待数据",
+"files": [
+"web/startup-status.js"
+]
+},
+{
+"id": "s2824",
+"kind": "static",
+"zh": "有应答",
+"files": [
+"web/startup-status.js"
+]
+},
+{
+"id": "s2825",
+"kind": "static",
+"zh": "有应答 · 类型待确认",
+"files": [
+"web/startup-status.js"
+]
+},
+{
+"id": "s2826",
+"kind": "static",
+"zh": "未应答",
+"files": [
+"web/startup-status.js",
+"web/communication-health.js"
+]
+},
+{
+"id": "s2827",
+"kind": "static",
+"zh": "未知",
+"files": [
+"web/startup-status.js"
+]
+},
+{
+"id": "s2828",
+"kind": "static",
+"zh": "本次只读查询没有收到 ID 200 的应答，请检查接线和所选类型。",
+"files": [
+"web/startup-status.js"
+]
+},
+{
+"id": "s2829",
+"kind": "static",
+"zh": "板卡有应答，但传感器尚未就绪或读数无效。",
+"files": [
+"web/startup-status.js"
+]
+},
+{
+"id": "s2830",
+"kind": "static",
+"zh": "板卡有应答，但身份或所选类型尚未确认。",
+"files": [
+"web/startup-status.js"
+]
+},
+{
+"id": "s2831",
+"kind": "static",
+"zh": "没有当前有效的诊断证据；旧版主程序可能不提供此字段。",
+"files": [
+"web/startup-status.js"
+]
+},
+{
+"id": "s2832",
+"kind": "static",
+"zh": "秒了。",
+"files": [
+"web/startup-status.js",
+"studio/state.py"
+]
+},
+{
+"id": "s2833",
+"kind": "static",
+"zh": "等待当前诊断证据。",
+"files": [
+"web/startup-status.js"
+]
+},
+{
+"id": "s2834",
+"kind": "static",
+"zh": "诊断已过期",
+"files": [
+"web/startup-status.js"
+]
+},
+{
+"id": "s2835",
+"kind": "static",
+"zh": "诊断或采样证据已过期，等待新的只读查询。",
+"files": [
+"web/startup-status.js"
+]
+},
+{
+"id": "s2836",
+"kind": "static",
+"zh": "诊断未知",
+"files": [
+"web/startup-status.js"
+]
+},
+{
+"id": "p2837",
+"kind": "pattern",
+"zh": "{0}{1}去日志页看主程序最后说了什么。",
+"files": [
+"web/startup-status.js"
+]
+},
+{
+"id": "p2838",
+"kind": "pattern",
+"zh": "原文：{0}。",
+"files": [
+"web/startup-status.js"
+]
+},
+{
+"id": "p2839",
+"kind": "pattern",
+"zh": "已经 {0} 秒了。",
+"files": [
+"web/startup-status.js",
+"studio/state.py"
+]
+},
+{
+"id": "r2840",
+"kind": "run",
+"zh": "已识别",
+"files": [
+"web/startup-status.js"
+]
+},
+{
+"id": "r2841",
+"kind": "run",
+"zh": "有数据",
+"files": [
+"web/startup-status.js"
+]
+},
+{
+"id": "r2842",
+"kind": "run",
+"zh": "本次只读查询没有收到",
+"files": [
+"web/startup-status.js"
+]
+},
+{
+"id": "r2843",
+"kind": "run",
+"zh": "的应答，请检查接线和所选类型。",
+"files": [
+"web/startup-status.js"
+]
+},
+{
+"id": "s2844",
+"kind": "static",
+"zh": "/> 只看警告和错误",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2845",
+"kind": "static",
+"zh": "/> 记住我（30 天）",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2846",
+"kind": "static",
+"zh": "> 自主",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2847",
+"kind": "static",
+"zh": ">卸力 · 不一定有效",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2848",
+"kind": "static",
+"zh": ">已卸力 ✓",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2849",
+"kind": "static",
+"zh": ">登录",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2850",
+"kind": "static",
+"zh": ">重新做",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2851",
+"kind": "static",
+"zh": ">重新连接",
+"files": [
+"web/app.js",
+"web/sensors.js"
+]
+},
+{
+"id": "s2852",
+"kind": "static",
+"zh": "ID 200 · 只读诊断",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2853",
+"kind": "static",
+"zh": "MHz（不是热的）",
+"files": [
+"web/app.js",
+"studio/state.py"
+]
+},
+{
+"id": "s2854",
+"kind": "static",
+"zh": "Studio 已经关掉舵机总线（没写舵机）。下次别手动起 robotd：先在页面上点「交还主程序」",
+"files": [
+"web/app.js",
+"studio/app.py"
+]
+},
+{
+"id": "s2855",
+"kind": "static",
+"zh": "Studio 重启时没接管上",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2856",
+"kind": "static",
+"zh": "Studio 重启过，接着上次的会话管着。",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2857",
+"kind": "static",
+"zh": "aria-label=\"上手清单\">",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2858",
+"kind": "static",
+"zh": "aria-label=\"按分类看\">",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2859",
+"kind": "static",
+"zh": "style=\"align-self:flex-start;height:40px;padding:0 18px;border:0;border-radius:999px;background:#E5E5EA\">退出登录",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2860",
+"kind": "static",
+"zh": "style=\"height:34px;padding:0 14px;border:0;border-radius:999px;background:#E5E5EA\">复制",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2861",
+"kind": "static",
+"zh": "title=\"上次 Studio 退出时舵机会话开着、这次没接管上：先去舵机页接管总线，才能在总线上卸力\">卸力 · 先去舵机页接管",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2862",
+"kind": "static",
+"zh": "title=\"让 15 颗舵机全部卸力。鸭子会软下来，扶住。\">",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2863",
+"kind": "static",
+"zh": "what=\"这一页\" />",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2864",
+"kind": "static",
+"zh": "· Studio 自己读的",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2865",
+"kind": "static",
+"zh": "· 主程序停着（手柄、遥控、站走都不能用）",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2866",
+"kind": "static",
+"zh": "· 原文：",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2867",
+"kind": "static",
+"zh": "· 建议：",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2868",
+"kind": "static",
+"zh": "· 手柄急停有效",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2869",
+"kind": "static",
+"zh": "。去日志页看主程序最后说了什么。",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2870",
+"kind": "static",
+"zh": "。软件现在管不到它。",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2871",
+"kind": "static",
+"zh": "一直报启动中",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2872",
+"kind": "static",
+"zh": "上手 6 步都完成了",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2873",
+"kind": "static",
+"zh": "上手清单",
+"files": [
+"web/app.js",
+"studio/app.py"
+]
+},
+{
+"id": "s2874",
+"kind": "static",
+"zh": "上次 Studio 退出时舵机会话开着、这次没接管上：先去舵机页接管总线，才能在总线上卸力",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2875",
+"kind": "static",
+"zh": "上次退出时可能还有舵机保持着，去舵机页接管后才能卸力",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2876",
+"kind": "static",
+"zh": "中位",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2877",
+"kind": "static",
+"zh": "中灰（推荐）",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2878",
+"kind": "static",
+"zh": "主导航",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2879",
+"kind": "static",
+"zh": "主板",
+"files": [
+"web/app.js",
+"studio/state.py"
+]
+},
+{
+"id": "s2880",
+"kind": "static",
+"zh": "主程序一直报「启动中」",
+"files": [
+"web/app.js",
+"studio/state.py"
+]
+},
+{
+"id": "s2881",
+"kind": "static",
+"zh": "主程序停着（手柄、遥控、站走都不能用）。离开舵机页舵机照样保持，点顶上的「交还主程序」才交还。",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2882",
+"kind": "static",
+"zh": "主程序在重启，页面暂时没连着",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2883",
+"kind": "static",
+"zh": "主程序暂不支持",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2884",
+"kind": "static",
+"zh": "主程序正在启动",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2885",
+"kind": "static",
+"zh": "主程序被手动起来了：它会把舵机全部松开、跟 Studio 抢串口",
+"files": [
+"web/app.js",
+"studio/app.py"
+]
+},
+{
+"id": "s2886",
+"kind": "static",
+"zh": "主程序连上以后这条就收起。一直没连上（主程序是手动停的）就在鸭子上起来：",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2887",
+"kind": "static",
+"zh": "会重启主程序，鸭子会先卸力，扶好鸭子",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2888",
+"kind": "static",
+"zh": "先只站着",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2889",
+"kind": "static",
+"zh": "先看看要写什么",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2890",
+"kind": "static",
+"zh": "全部分类",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2891",
+"kind": "static",
+"zh": "关节",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2892",
+"kind": "static",
+"zh": "关闭",
+"files": [
+"web/app.js",
+"studio/pad_drive.py",
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s2893",
+"kind": "static",
+"zh": "写进主程序进度",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2894",
+"kind": "static",
+"zh": "写进主程序：好了",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2895",
+"kind": "static",
+"zh": "写进主程序：没成",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2896",
+"kind": "static",
+"zh": "准备情况还没全绿：照上面的清单补齐",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2897",
+"kind": "static",
+"zh": "出厂第一次：先粗校 IMU、再一键中位，第 3 步写进主程序会自动切到运动模式。",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2898",
+"kind": "static",
+"zh": "动作",
+"files": [
+"web/app.js",
+"web/actions.js",
+"web/pad.js"
+]
+},
+{
+"id": "s2899",
+"kind": "static",
+"zh": "卡在",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2900",
+"kind": "static",
+"zh": "卡在：",
+"files": [
+"web/app.js",
+"studio/log.py"
+]
+},
+{
+"id": "s2901",
+"kind": "static",
+"zh": "卸力",
+"files": [
+"web/app.js",
+"studio/battery.py",
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s2902",
+"kind": "static",
+"zh": "卸力 · 不可用",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2903",
+"kind": "static",
+"zh": "去做",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2904",
+"kind": "static",
+"zh": "去校准",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2905",
+"kind": "static",
+"zh": "去舵机页接管",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2906",
+"kind": "static",
+"zh": "去配对",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2907",
+"kind": "static",
+"zh": "双手托起它，往下滑到「遥控」点「站起来」（或者按手柄 +）。",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2908",
+"kind": "static",
+"zh": "取消",
+"files": [
+"web/app.js",
+"web/actions.js"
+]
+},
+{
+"id": "s2909",
+"kind": "static",
+"zh": "只影响这台电脑或手机上的显示。",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2910",
+"kind": "static",
+"zh": "可能正在重启（约 2 秒）。注意：主程序停了不会卸力，舵机可能还顶着。",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2911",
+"kind": "static",
+"zh": "可能还有舵机保持着",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2912",
+"kind": "static",
+"zh": "含鸭子的序列号和局域网 IP",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2913",
+"kind": "static",
+"zh": "启动中",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2914",
+"kind": "static",
+"zh": "和 Studio 的连接断了",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2915",
+"kind": "static",
+"zh": "回舵机页",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2916",
+"kind": "static",
+"zh": "在写…",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2917",
+"kind": "static",
+"zh": "在站起来",
+"files": [
+"web/app.js",
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s2918",
+"kind": "static",
+"zh": "在调舵机：清单停在调之前的样子；这时标的「已完成」「跳过」要等交还主程序以后才显示",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2919",
+"kind": "static",
+"zh": "坑：",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2920",
+"kind": "static",
+"zh": "完成",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2921",
+"kind": "static",
+"zh": "导出诊断包",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2922",
+"kind": "static",
+"zh": "导出诊断包（发群里求助用）",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2923",
+"kind": "static",
+"zh": "小助手会把原来的标定文件和模式换回去；等主程序回来再看第 3 步。",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2924",
+"kind": "static",
+"zh": "展开",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2925",
+"kind": "static",
+"zh": "已交还。",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2926",
+"kind": "static",
+"zh": "已交还，但主程序没起来",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2927",
+"kind": "static",
+"zh": "已完成",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2928",
+"kind": "static",
+"zh": "已连",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2929",
+"kind": "static",
+"zh": "建议：",
+"files": [
+"web/app.js",
+"studio/log.py"
+]
+},
+{
+"id": "s2930",
+"kind": "static",
+"zh": "开启",
+"files": [
+"web/app.js",
+"web/pad.js"
+]
+},
+{
+"id": "s2931",
+"kind": "static",
+"zh": "开始写了：主程序会重启，等它回来",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2932",
+"kind": "static",
+"zh": "当前操控:",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2933",
+"kind": "static",
+"zh": "当前操控: 未知",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2934",
+"kind": "static",
+"zh": "往下滑到「遥控」点「开始走」（或者按手柄 +），再推摇杆。",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2935",
+"kind": "static",
+"zh": "急停用顶上红按钮或空格（手柄 Select 这时不管用）；别手动起 robotd，先点「交还主程序」",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2936",
+"kind": "static",
+"zh": "总览",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2937",
+"kind": "static",
+"zh": "手柄急停无效",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2938",
+"kind": "static",
+"zh": "手柄急停有效 ✓",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2939",
+"kind": "static",
+"zh": "手柄急停没核对完",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2940",
+"kind": "static",
+"zh": "扶着它，别松手。",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2941",
+"kind": "static",
+"zh": "按分类看",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2942",
+"kind": "static",
+"zh": "控制台",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2943",
+"kind": "static",
+"zh": "推摇杆就走（往下有网页手柄）；点「停下（站好）」或按手柄 + 回到站好。",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2944",
+"kind": "static",
+"zh": "摄像头",
+"files": [
+"web/app.js",
+"studio/app.py",
+"studio/sensors.py"
+]
+},
+{
+"id": "s2945",
+"kind": "static",
+"zh": "收起",
+"files": [
+"web/app.js",
+"web/pad.js",
+"web/runtime-diagnostics.js"
+]
+},
+{
+"id": "s2946",
+"kind": "static",
+"zh": "收起要写的内容",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2947",
+"kind": "static",
+"zh": "断线前它",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2948",
+"kind": "static",
+"zh": "断线时不检查",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2949",
+"kind": "static",
+"zh": "无人",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2950",
+"kind": "static",
+"zh": "日志和诊断",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2951",
+"kind": "static",
+"zh": "时间不准（鸭子没联网）",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2952",
+"kind": "static",
+"zh": "时间不知道",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2953",
+"kind": "static",
+"zh": "更多",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2954",
+"kind": "static",
+"zh": "最热",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2955",
+"kind": "static",
+"zh": "有点热（80 °C 起提醒）",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2956",
+"kind": "static",
+"zh": "未设置",
+"files": [
+"web/app.js",
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s2957",
+"kind": "static",
+"zh": "条 ›",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2958",
+"kind": "static",
+"zh": "松开摇杆它会停下、继续站着。",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2959",
+"kind": "static",
+"zh": "标定模式",
+"files": [
+"web/app.js",
+"web/settings-updates.js"
+]
+},
+{
+"id": "s2960",
+"kind": "static",
+"zh": "标定模式 ·",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2961",
+"kind": "static",
+"zh": "正在把主程序起回来…",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2962",
+"kind": "static",
+"zh": "正在站起来…",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2963",
+"kind": "static",
+"zh": "正在调舵机",
+"files": [
+"web/app.js",
+"studio/state.py",
+"web/pad.js"
+]
+},
+{
+"id": "s2964",
+"kind": "static",
+"zh": "正在走",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2965",
+"kind": "static",
+"zh": "正在连接",
+"files": [
+"web/app.js",
+"web/sensors.js"
+]
+},
+{
+"id": "s2966",
+"kind": "static",
+"zh": "正常",
+"files": [
+"web/app.js",
+"web/runtime-diagnostics.js"
+]
+},
+{
+"id": "s2967",
+"kind": "static",
+"zh": "没做",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2968",
+"kind": "static",
+"zh": "没发出去",
+"files": [
+"web/app.js",
+"studio/pad_drive.py",
+"web/pad.js"
+]
+},
+{
+"id": "s2969",
+"kind": "static",
+"zh": "没开始写",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2970",
+"kind": "static",
+"zh": "没有要处理的事",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2971",
+"kind": "static",
+"zh": "没记成",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2972",
+"kind": "static",
+"zh": "没读到",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2973",
+"kind": "static",
+"zh": "没连",
+"files": [
+"web/app.js",
+"web/pad.js"
+]
+},
+{
+"id": "s2974",
+"kind": "static",
+"zh": "浅灰",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2975",
+"kind": "static",
+"zh": "点遥控里的「站起来」，或者按手柄十字键下。",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2976",
+"kind": "static",
+"zh": "状态",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2977",
+"kind": "static",
+"zh": "状态不明",
+"files": [
+"web/app.js",
+"web/models.js",
+"web/settings-battery.js"
+]
+},
+{
+"id": "s2978",
+"kind": "static",
+"zh": "状态不明，仍可按",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2979",
+"kind": "static",
+"zh": "现在该做",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2980",
+"kind": "static",
+"zh": "登录没成功",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2981",
+"kind": "static",
+"zh": "的状态不清楚",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2982",
+"kind": "static",
+"zh": "石墨",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2983",
+"kind": "static",
+"zh": "确定取消？",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2984",
+"kind": "static",
+"zh": "确定？IMU 按默认装法写",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2985",
+"kind": "static",
+"zh": "秒了。主程序可能其实起来了、只是状态没更新（旧版主程序的毛病），也可能卡在启动：去日志页看主程序最后说了什么。",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2986",
+"kind": "static",
+"zh": "秒了，卡在：",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2987",
+"kind": "static",
+"zh": "秒前 ·",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2988",
+"kind": "static",
+"zh": "秒前查过",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2989",
+"kind": "static",
+"zh": "秒没响应",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2990",
+"kind": "static",
+"zh": "空格",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2991",
+"kind": "static",
+"zh": "站好了",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2992",
+"kind": "static",
+"zh": "站着的鸭子会停下、继续站着。",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2993",
+"kind": "static",
+"zh": "站着，准备好走了",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2994",
+"kind": "static",
+"zh": "等待状态",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2995",
+"kind": "static",
+"zh": "算不出来",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2996",
+"kind": "static",
+"zh": "自主",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2997",
+"kind": "static",
+"zh": "自主模式 ·",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2998",
+"kind": "static",
+"zh": "自主模式：无人操控时鸭子自己活动；手柄一碰立即接管",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s2999",
+"kind": "static",
+"zh": "舞台背景",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s3000",
+"kind": "static",
+"zh": "被限频到",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s3001",
+"kind": "static",
+"zh": "要写的文件",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s3002",
+"kind": "static",
+"zh": "让 15 颗舵机全部卸力。鸭子会软下来，扶住。",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s3003",
+"kind": "static",
+"zh": "设置",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s3004",
+"kind": "static",
+"zh": "该做",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s3005",
+"kind": "static",
+"zh": "读不出它现在的姿势。",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s3006",
+"kind": "static",
+"zh": "读不到手柄状态",
+"files": [
+"web/app.js",
+"web/pad.js"
+]
+},
+{
+"id": "s3007",
+"kind": "static",
+"zh": "读不到手柄状态（configd）",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s3008",
+"kind": "static",
+"zh": "调舵机中 ·",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s3009",
+"kind": "static",
+"zh": "运动模式 ·",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s3010",
+"kind": "static",
+"zh": "还不行",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s3011",
+"kind": "static",
+"zh": "还在判…",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s3012",
+"kind": "static",
+"zh": "还没有日志。",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s3013",
+"kind": "static",
+"zh": "还没设管理员密码。在鸭子上运行：",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s3014",
+"kind": "static",
+"zh": "这一页在后面的切片里做。",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s3015",
+"kind": "static",
+"zh": "连上鸭子",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s3016",
+"kind": "static",
+"zh": "连不上",
+"files": [
+"web/app.js",
+"studio/pad.py",
+"studio/rpc.py"
+]
+},
+{
+"id": "s3017",
+"kind": "static",
+"zh": "连不上鸭子上的 Studio，正在重试…",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s3018",
+"kind": "static",
+"zh": "连不上鸭子，检查网络后再试",
+"files": [
+"web/app.js",
+"web/settings-access.js"
+]
+},
+{
+"id": "s3019",
+"kind": "static",
+"zh": "连接中",
+"files": [
+"web/app.js",
+"web/pad.js"
+]
+},
+{
+"id": "s3020",
+"kind": "static",
+"zh": "通常 10 秒内完成。",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s3021",
+"kind": "static",
+"zh": "配过：打开手柄就会自己连上",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s3022",
+"kind": "static",
+"zh": "重新做",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s3023",
+"kind": "static",
+"zh": "降频了：",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s3024",
+"kind": "static",
+"zh": "降频情况读不到",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s3025",
+"kind": "static",
+"zh": "限位",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s3026",
+"kind": "static",
+"zh": "页面",
+"files": [
+"web/app.js",
+"studio/app.py",
+"studio/log.py"
+]
+},
+{
+"id": "s3027",
+"kind": "static",
+"zh": "鸭子",
+"files": [
+"web/app.js",
+"studio/phone_bridge.py"
+]
+},
+{
+"id": "s3028",
+"kind": "static",
+"zh": "鸭子开着、跟这台设备在同一个 WiFi 里就行。",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s3029",
+"kind": "static",
+"zh": "鸭子没回话（超时）",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s3030",
+"kind": "static",
+"zh": "鸭子现在",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s3031",
+"kind": "static",
+"zh": "麦克风",
+"files": [
+"web/app.js",
+"web/microphone.js"
+]
+},
+{
+"id": "s3032",
+"kind": "static",
+"zh": "麦克风：输入选择、语音蓝牙与复读自测 →",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s3033",
+"kind": "static",
+"zh": "（其他）",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s3034",
+"kind": "static",
+"zh": "（按默认装法写：",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s3035",
+"kind": "static",
+"zh": "（暂停）",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "s3036",
+"kind": "static",
+"zh": "；急的话关电源",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "p3037",
+"kind": "pattern",
+"zh": "{0} {1} 秒没响应",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "p3038",
+"kind": "pattern",
+"zh": "{0} 秒前 ·",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "p3039",
+"kind": "pattern",
+"zh": "{0} 秒前查过",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "p3040",
+"kind": "pattern",
+"zh": "{0}坐着",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "p3041",
+"kind": "pattern",
+"zh": "{0}站好了",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "p3042",
+"kind": "pattern",
+"zh": "{0}站着，准备好走了",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "p3043",
+"kind": "pattern",
+"zh": "{0}软着",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "p3044",
+"kind": "pattern",
+"zh": "{0}（其他）",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "p3045",
+"kind": "pattern",
+"zh": "· {0} 颗读不到扭矩（可能也在保持）",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "p3046",
+"kind": "pattern",
+"zh": "· 原文：{0}",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "p3047",
+"kind": "pattern",
+"zh": "· 建议：{0}",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "p3048",
+"kind": "pattern",
+"zh": "上手 6 步都完成了{0}",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "p3049",
+"kind": "pattern",
+"zh": "卡在：{0}",
+"files": [
+"web/app.js",
+"studio/log.py"
+]
+},
+{
+"id": "p3050",
+"kind": "pattern",
+"zh": "已经 {0} 秒了。主程序可能其实起来了、只是状态没更新（旧版主程序的毛病），也可能卡在启动：去日志页看主程序最后说了什么。",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "p3051",
+"kind": "pattern",
+"zh": "已经 {0} 秒了，卡在：{1}。去日志页看主程序最后说了什么。",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "p3052",
+"kind": "pattern",
+"zh": "当前操控: {0}",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "p3053",
+"kind": "pattern",
+"zh": "断线前它{0}。软件现在管不到它。",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "p3054",
+"kind": "pattern",
+"zh": "最热 {0} °C · {1}",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "p3055",
+"kind": "pattern",
+"zh": "有点热（80 °C 起提醒）{0}",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "p3056",
+"kind": "pattern",
+"zh": "标了已完成 {0} 步",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "p3057",
+"kind": "pattern",
+"zh": "标定模式 · {0}",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "p3058",
+"kind": "pattern",
+"zh": "正在连接{0}…",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "p3059",
+"kind": "pattern",
+"zh": "正常{0}",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "p3060",
+"kind": "pattern",
+"zh": "现在：{0}",
+"files": [
+"web/app.js",
+"web/models.js"
+]
+},
+{
+"id": "p3061",
+"kind": "pattern",
+"zh": "自主模式 · {0}",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "p3062",
+"kind": "pattern",
+"zh": "被限频到 {0} MHz（不是热的）{1}",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "p3063",
+"kind": "pattern",
+"zh": "跳过 {0} 步",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "p3064",
+"kind": "pattern",
+"zh": "运动模式 · {0}",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "p3065",
+"kind": "pattern",
+"zh": "降频了：{0} / {1} MHz{2}",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "p3066",
+"kind": "pattern",
+"zh": "降频情况读不到{0}",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "p3067",
+"kind": "pattern",
+"zh": "（按默认装法写：{0}）",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3068",
+"kind": "run",
+"zh": "、再一键中位，第",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3069",
+"kind": "run",
+"zh": "上手",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3070",
+"kind": "run",
+"zh": "上次",
+"files": [
+"web/app.js",
+"studio/state.py",
+"studio/app.py"
+]
+},
+{
+"id": "r3071",
+"kind": "run",
+"zh": "不一定有效",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3072",
+"kind": "run",
+"zh": "不可用",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3073",
+"kind": "run",
+"zh": "主程序停着（手柄、遥控、站走都不能用）",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3074",
+"kind": "run",
+"zh": "主程序被手动起来了：它会把舵机全部松开、跟",
+"files": [
+"web/app.js",
+"studio/app.py"
+]
+},
+{
+"id": "r3075",
+"kind": "run",
+"zh": "先去舵机页接管",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3076",
+"kind": "run",
+"zh": "出厂第一次：先粗校",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3077",
+"kind": "run",
+"zh": "双手托起它，往下滑到「遥控」点「站起来」（或者按手柄",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3078",
+"kind": "run",
+"zh": "只看警告和错误",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3079",
+"kind": "run",
+"zh": "可能正在重启（约",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3080",
+"kind": "run",
+"zh": "含鸭子的序列号和局域网",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3081",
+"kind": "run",
+"zh": "回到站好。",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3082",
+"kind": "run",
+"zh": "天）",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3083",
+"kind": "run",
+"zh": "小助手会把原来的标定文件和模式换回去；等主程序回来再看第",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3084",
+"kind": "run",
+"zh": "已卸力",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3085",
+"kind": "run",
+"zh": "已经关掉舵机总线（没写舵机）。下次别手动起",
+"files": [
+"web/app.js",
+"studio/app.py"
+]
+},
+{
+"id": "r3086",
+"kind": "run",
+"zh": "当前操控",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3087",
+"kind": "run",
+"zh": "往下滑到「遥控」点「开始走」（或者按手柄",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3088",
+"kind": "run",
+"zh": "急停用顶上红按钮或空格（手柄",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3089",
+"kind": "run",
+"zh": "手柄急停有效",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3090",
+"kind": "run",
+"zh": "抢串口",
+"files": [
+"web/app.js",
+"studio/app.py"
+]
+},
+{
+"id": "r3091",
+"kind": "run",
+"zh": "按默认装法写",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3092",
+"kind": "run",
+"zh": "推摇杆就走（往下有网页手柄）；点「停下（站好）」或按手柄",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3093",
+"kind": "run",
+"zh": "有点热（",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3094",
+"kind": "run",
+"zh": "条",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3095",
+"kind": "run",
+"zh": "步。",
+"files": [
+"web/app.js",
+"web/settings-access.js"
+]
+},
+{
+"id": "r3096",
+"kind": "run",
+"zh": "步写进主程序会自动切到运动模式。",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3097",
+"kind": "run",
+"zh": "步都完成了",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3098",
+"kind": "run",
+"zh": "登录",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3099",
+"kind": "run",
+"zh": "的连接断了",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3100",
+"kind": "run",
+"zh": "确定？",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3101",
+"kind": "run",
+"zh": "秒内完成。",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3102",
+"kind": "run",
+"zh": "秒）。注意：主程序停了不会卸力，舵机可能还顶着。",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3103",
+"kind": "run",
+"zh": "管理员密码",
+"files": [
+"web/app.js",
+"studio/auth.py"
+]
+},
+{
+"id": "r3104",
+"kind": "run",
+"zh": "自己读的",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3105",
+"kind": "run",
+"zh": "让",
+"files": [
+"web/app.js",
+"web/pad.js",
+"web/settings-access.js"
+]
+},
+{
+"id": "r3106",
+"kind": "run",
+"zh": "记住我（",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3107",
+"kind": "run",
+"zh": "读不到手柄状态（",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3108",
+"kind": "run",
+"zh": "起提醒）",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3109",
+"kind": "run",
+"zh": "运动模式",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3110",
+"kind": "run",
+"zh": "这一页",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3111",
+"kind": "run",
+"zh": "这时不管用）；别手动起",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3112",
+"kind": "run",
+"zh": "连不上鸭子上的",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3113",
+"kind": "run",
+"zh": "退出时舵机会话开着、这次没接管上：先去舵机页接管总线，才能在总线上卸力",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3114",
+"kind": "run",
+"zh": "退出登录",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3115",
+"kind": "run",
+"zh": "通常",
+"files": [
+"web/app.js",
+"studio/state.py"
+]
+},
+{
+"id": "r3116",
+"kind": "run",
+"zh": "里就行。",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3117",
+"kind": "run",
+"zh": "重启时没接管上",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3118",
+"kind": "run",
+"zh": "重启过，接着上次的会话管着。",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3119",
+"kind": "run",
+"zh": "重新连接",
+"files": [
+"web/app.js",
+"web/sensors.js"
+]
+},
+{
+"id": "r3120",
+"kind": "run",
+"zh": "颗舵机全部卸力。鸭子会软下来，扶住。",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3121",
+"kind": "run",
+"zh": "鸭子开着、跟这台设备在同一个",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3122",
+"kind": "run",
+"zh": "麦克风：输入选择、语音蓝牙与复读自测",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3123",
+"kind": "run",
+"zh": "（不是热的）",
+"files": [
+"web/app.js",
+"studio/state.py"
+]
+},
+{
+"id": "r3124",
+"kind": "run",
+"zh": "），再推摇杆。",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3125",
+"kind": "run",
+"zh": "，先点「交还主程序」",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3126",
+"kind": "run",
+"zh": "，正在重试…",
+"files": [
+"web/app.js"
+]
+},
+{
+"id": "r3127",
+"kind": "run",
+"zh": "：先在页面上点「交还主程序」",
+"files": [
+"web/app.js",
+"studio/app.py"
+]
+},
+{
+"id": "s3128",
+"kind": "static",
+"zh": "Hz；看主板温度和负载",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3129",
+"kind": "static",
+"zh": "IMU 的安装方向还没确认",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3130",
+"kind": "static",
+"zh": "IMU 读数冻住了",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3131",
+"kind": "static",
+"zh": "°C，有点热",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3132",
+"kind": "static",
+"zh": "。去日志页看主程序最后说了什么",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3133",
+"kind": "static",
+"zh": "一直没读到",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3134",
+"kind": "static",
+"zh": "上次 Studio 退出时可能还有舵机保持着：去舵机页接管后才能卸力",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3135",
+"kind": "static",
+"zh": "主板被限频到",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3136",
+"kind": "static",
+"zh": "主板过热降频了",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3137",
+"kind": "static",
+"zh": "主程序停着，手柄、遥控、站走都不能用；离开舵机页舵机照样保持，点「交还主程序」才交还",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3138",
+"kind": "static",
+"zh": "主程序可能其实起来了、只是状态没更新（旧版主程序的毛病），也可能卡在启动：去日志页看主程序最后说了什么",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3139",
+"kind": "static",
+"zh": "主程序没报温度",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3140",
+"kind": "static",
+"zh": "停掉 robotd 不会卸力，舵机可能还顶着",
+"files": [
+"studio/state.py",
+"studio/tune.py"
+]
+},
+{
+"id": "s3141",
+"kind": "static",
+"zh": "健康检查",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3142",
+"kind": "static",
+"zh": "再热就会降频，控制会变慢；加散热片或小风扇",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3143",
+"kind": "static",
+"zh": "到 6.6 V 它会自己坐下关机",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3144",
+"kind": "static",
+"zh": "去日志页看主程序最后说了什么",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3145",
+"kind": "static",
+"zh": "右髋转向",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3146",
+"kind": "static",
+"zh": "嘴",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3147",
+"kind": "static",
+"zh": "在调舵机：主程序按计划停着，不报温度",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3148",
+"kind": "static",
+"zh": "多半是线松了或者没电",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3149",
+"kind": "static",
+"zh": "头俯仰",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3150",
+"kind": "static",
+"zh": "头横滚",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3151",
+"kind": "static",
+"zh": "头转向",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3152",
+"kind": "static",
+"zh": "姿态数据不更新，别走路；检查 IMU 的线",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3153",
+"kind": "static",
+"zh": "左髋转向",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3154",
+"kind": "static",
+"zh": "快没电了",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3155",
+"kind": "static",
+"zh": "快没电了；robotd 停着，没电它不会自己坐下",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3156",
+"kind": "static",
+"zh": "控制会变慢；加散热片或小风扇",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3157",
+"kind": "static",
+"zh": "控制频率只有",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3158",
+"kind": "static",
+"zh": "有程序（或系统设置）把 CPU 最高频率压低了；控制可能变慢",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3159",
+"kind": "static",
+"zh": "检查 IMU 模块的接线",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3160",
+"kind": "static",
+"zh": "没电时它不会自己坐下，先停下、坐下再充",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3161",
+"kind": "static",
+"zh": "电量",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3162",
+"kind": "static",
+"zh": "电量、温度、IMU 这些",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3163",
+"kind": "static",
+"zh": "电量只剩",
+"files": [
+"studio/state.py",
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s3164",
+"kind": "static",
+"zh": "脖子",
+"files": [
+"studio/state.py",
+"web/pad.js"
+]
+},
+{
+"id": "s3165",
+"kind": "static",
+"zh": "装歪了走路会往前冲；先去「IMU」页校准（fork 上没确认连站都不让）",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3166",
+"kind": "static",
+"zh": "该充电了；",
+"files": [
+"studio/state.py",
+"studio/battery.py"
+]
+},
+{
+"id": "s3167",
+"kind": "static",
+"zh": "该充电了；robotd 停着，没电它不会自己坐下",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3168",
+"kind": "static",
+"zh": "读不到健康检查",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3169",
+"kind": "static",
+"zh": "读数没更新",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3170",
+"kind": "static",
+"zh": "调试模式下主程序不报温度",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3171",
+"kind": "static",
+"zh": "还没读到健康检查",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3172",
+"kind": "static",
+"zh": "通常 10 秒内完成",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3173",
+"kind": "static",
+"zh": "鸭子主程序还在启动",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3174",
+"kind": "static",
+"zh": "，这时不报温度",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3175",
+"kind": "static",
+"zh": "；看日志里的 robotd 那几行",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "p3176",
+"kind": "pattern",
+"zh": "{0} 读数没更新",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "p3177",
+"kind": "pattern",
+"zh": "主板 {0} °C，有点热",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "p3178",
+"kind": "pattern",
+"zh": "主板被限频到 {0} MHz（不是热的）",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "p3179",
+"kind": "pattern",
+"zh": "主板过热降频了{0}",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "p3180",
+"kind": "pattern",
+"zh": "主程序{0}，这时不报温度",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "p3181",
+"kind": "pattern",
+"zh": "健康检查 {0} 秒没更新",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "p3182",
+"kind": "pattern",
+"zh": "原文：{0}。去日志页看主程序最后说了什么",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "p3183",
+"kind": "pattern",
+"zh": "控制频率只有 {0} Hz",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "p3184",
+"kind": "pattern",
+"zh": "电量 {0}%",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "p3185",
+"kind": "pattern",
+"zh": "电量、温度、IMU 这些{0}；看日志里的 robotd 那几行",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "p3186",
+"kind": "pattern",
+"zh": "电量只剩 {0}%",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "p3187",
+"kind": "pattern",
+"zh": "目标 {0} Hz；看主板温度和负载",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "p3188",
+"kind": "pattern",
+"zh": "该充电了；{0}",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "r3189",
+"kind": "run",
+"zh": "」页校准（",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "r3190",
+"kind": "run",
+"zh": "上没确认连站都不让）",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "r3191",
+"kind": "run",
+"zh": "不会卸力，舵机可能还顶着",
+"files": [
+"studio/state.py",
+"studio/robotd.py",
+"studio/tune.py"
+]
+},
+{
+"id": "r3192",
+"kind": "run",
+"zh": "停掉",
+"files": [
+"studio/state.py",
+"studio/tune.py"
+]
+},
+{
+"id": "r3193",
+"kind": "run",
+"zh": "停着，没电它不会自己坐下",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "r3194",
+"kind": "run",
+"zh": "姿态数据不更新，别走路；检查",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "r3195",
+"kind": "run",
+"zh": "它会自己坐下关机",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "r3196",
+"kind": "run",
+"zh": "快没电了；",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "r3197",
+"kind": "run",
+"zh": "最高频率压低了；控制可能变慢",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "r3198",
+"kind": "run",
+"zh": "有程序（或系统设置）把",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "r3199",
+"kind": "run",
+"zh": "检查",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "r3200",
+"kind": "run",
+"zh": "模块的接线",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "r3201",
+"kind": "run",
+"zh": "电量、温度、",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "r3202",
+"kind": "run",
+"zh": "的安装方向还没确认",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "r3203",
+"kind": "run",
+"zh": "的线",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "r3204",
+"kind": "run",
+"zh": "秒内完成",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "r3205",
+"kind": "run",
+"zh": "装歪了走路会往前冲；先去「",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "r3206",
+"kind": "run",
+"zh": "这些",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "r3207",
+"kind": "run",
+"zh": "退出时可能还有舵机保持着：去舵机页接管后才能卸力",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "r3208",
+"kind": "run",
+"zh": "那几行",
+"files": [
+"studio/state.py",
+"studio/pad.py"
+]
+},
+{
+"id": "r3209",
+"kind": "run",
+"zh": "，有点热",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "r3210",
+"kind": "run",
+"zh": "；看主板温度和负载",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "r3211",
+"kind": "run",
+"zh": "；看日志里的",
+"files": [
+"studio/state.py"
+]
+},
+{
+"id": "s3212",
+"kind": "static",
+"zh": "AI 请求未完成，请稍后重试",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3213",
+"kind": "static",
+"zh": "AI 请求过大",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3214",
+"kind": "static",
+"zh": "Host 不对",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3215",
+"kind": "static",
+"zh": "IMU 操作出错：",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3216",
+"kind": "static",
+"zh": "IMU 标定 / 类型切换会话未结束：先验证完成或取消；卸力仍可使用",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3217",
+"kind": "static",
+"zh": "IMU 标定进行中，请先完成或取消再操作",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3218",
+"kind": "static",
+"zh": "Microduck Studio 诊断包",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3219",
+"kind": "static",
+"zh": "SSH 密码登录",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3220",
+"kind": "static",
+"zh": "SSH 密码登录没",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3221",
+"kind": "static",
+"zh": "SSH 密码要 8–64 位",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3222",
+"kind": "static",
+"zh": "SSH 钥匙",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3223",
+"kind": "static",
+"zh": "SSH 钥匙删掉了：",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3224",
+"kind": "static",
+"zh": "SSH 钥匙没写进去",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3225",
+"kind": "static",
+"zh": "Studio 停止",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3226",
+"kind": "static",
+"zh": "Studio 没写「",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3227",
+"kind": "static",
+"zh": "Studio 自动交还",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3228",
+"kind": "static",
+"zh": "Studio 退出：舵机会话开着（",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3229",
+"kind": "static",
+"zh": "Studio 重启以后就不知道上次还有舵机保持着；看看 state 目录满没满、有没有权限",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3230",
+"kind": "static",
+"zh": "Studio 重启后接着管",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3231",
+"kind": "static",
+"zh": "limit 要是数字",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3232",
+"kind": "static",
+"zh": "。主程序现在被旗挡着起不来：处理好以后再点「连接」接管、用完点交还；或者重启鸭子",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3233",
+"kind": "static",
+"zh": "「已经校过，核对一下」",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3234",
+"kind": "static",
+"zh": "」在 COMMANDS 里但没有处理分支",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3235",
+"kind": "static",
+"zh": "」怎么处理（bug）",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3236",
+"kind": "static",
+"zh": "上手清单判的时候出错",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3237",
+"kind": "static",
+"zh": "上手清单的按钮出错",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3238",
+"kind": "static",
+"zh": "上次 Studio 退出时可能还有舵机保持着：先去舵机页接管总线才能卸力（急的话关电源）",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3239",
+"kind": "static",
+"zh": "上次 Studio 退出时舵机会话开着，这次没接管上：可能还有舵机保持着",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3240",
+"kind": "static",
+"zh": "上次 Studio 退出时舵机会话开着；主程序现在在跑（它起来时会把舵机全部松开）：不接管",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3241",
+"kind": "static",
+"zh": "上次开机留下的舵机会话标记：断过电，舵机早就松了，作废",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3242",
+"kind": "static",
+"zh": "上次退出时开着的舵机会话：主程序起来了（它会把舵机全部松开），不用再接管",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3243",
+"kind": "static",
+"zh": "下次 Studio 起来会以为上次还开着、去接管一次总线；看看 state 目录的权限",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3244",
+"kind": "static",
+"zh": "不影响站和走；摄像头页、ToF 页照原来的设置显示",
+"files": [
+"studio/app.py",
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "s3245",
+"kind": "static",
+"zh": "不认识的写入操作：",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3246",
+"kind": "static",
+"zh": "不认识的导入类型",
+"files": [
+"studio/app.py",
+"studio/models.py"
+]
+},
+{
+"id": "s3247",
+"kind": "static",
+"zh": "不认识的开关",
+"files": [
+"studio/app.py",
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "s3248",
+"kind": "static",
+"zh": "不认识的操作",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3249",
+"kind": "static",
+"zh": "不认识的配网操作：",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3250",
+"kind": "static",
+"zh": "两次输入不一样",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3251",
+"kind": "static",
+"zh": "个页面在舵机页",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3252",
+"kind": "static",
+"zh": "个）",
+"files": [
+"studio/app.py",
+"studio/pad.py",
+"web/tune.js"
+]
+},
+{
+"id": "s3253",
+"kind": "static",
+"zh": "主程序在回话，只是一直报启动阶段：多半是旧版主程序的毛病，去日志页看它最后说了什么",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3254",
+"kind": "static",
+"zh": "主程序更新保护仍在：暂停自动恢复舵机会话，请先在软件更新页恢复主程序更新",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3255",
+"kind": "static",
+"zh": "主程序没起来：",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3256",
+"kind": "static",
+"zh": "了（",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3257",
+"kind": "static",
+"zh": "交还主程序：",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3258",
+"kind": "static",
+"zh": "交还了；没装小助手，主程序要手动起：sudo systemctl start robotd",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3259",
+"kind": "static",
+"zh": "会话恢复：上次 Studio 退出时舵机会话开着，重新接管了总线（只读打开，没改扭矩；",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3260",
+"kind": "static",
+"zh": "会话期间查 robotd 的 socket",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3261",
+"kind": "static",
+"zh": "会话标记没写进去：Studio 重启后不知道这里还开着。别重启 Studio，用完点「交还主程序」",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3262",
+"kind": "static",
+"zh": "传感器",
+"files": [
+"studio/app.py",
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "s3263",
+"kind": "static",
+"zh": "先在上面设网页登录密码，再",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3264",
+"kind": "static",
+"zh": "先登录",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3265",
+"kind": "static",
+"zh": "先登录才能开关传感器",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3266",
+"kind": "static",
+"zh": "先登录才能改密码",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3267",
+"kind": "static",
+"zh": "先登录才能查看传感器",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3268",
+"kind": "static",
+"zh": "先登录才能管理模型",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3269",
+"kind": "static",
+"zh": "先看我.txt",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3270",
+"kind": "static",
+"zh": "关掉",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3271",
+"kind": "static",
+"zh": "关热点",
+"files": [
+"studio/app.py",
+"studio/net.py"
+]
+},
+{
+"id": "s3272",
+"kind": "static",
+"zh": "写不进 authorized_keys：",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3273",
+"kind": "static",
+"zh": "写进主程序的后台任务出错",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3274",
+"kind": "static",
+"zh": "出错：",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3275",
+"kind": "static",
+"zh": "卸力：上次退出时舵机会话开着、这次没接管上，没法在总线上卸",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3276",
+"kind": "static",
+"zh": "去舵机页接管后才能卸力；急的话关电源",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3277",
+"kind": "static",
+"zh": "去舵机页接管总线后再按卸力；急的话关电源",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3278",
+"kind": "static",
+"zh": "取消「已完成」",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3279",
+"kind": "static",
+"zh": "另一项更新或控制指令正在执行，请稍后重试",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3280",
+"kind": "static",
+"zh": "只在电脑上截图测试用，鸭子上不要开",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3281",
+"kind": "static",
+"zh": "启动 · Python",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3282",
+"kind": "static",
+"zh": "处理卸力命令时 Studio 出错",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3283",
+"kind": "static",
+"zh": "多半是写到一半断电了；不影响用",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3284",
+"kind": "static",
+"zh": "密码至少 6 位",
+"files": [
+"studio/app.py",
+"studio/auth.py"
+]
+},
+{
+"id": "s3285",
+"kind": "static",
+"zh": "导出诊断包（",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3286",
+"kind": "static",
+"zh": "导出鸭子档案（",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3287",
+"kind": "static",
+"zh": "开发模式：本机来的请求不用登录",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3288",
+"kind": "static",
+"zh": "开始写进主程序：会重启主程序（约 20 秒），鸭子会先卸力",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3289",
+"kind": "static",
+"zh": "开始切换",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3290",
+"kind": "static",
+"zh": "开机自动设摄像头 / ToF 的时候出错",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3291",
+"kind": "static",
+"zh": "开机自动识别",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3292",
+"kind": "static",
+"zh": "开热点",
+"files": [
+"studio/app.py",
+"studio/net.py"
+]
+},
+{
+"id": "s3293",
+"kind": "static",
+"zh": "当前未开启传感器页面的后端",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3294",
+"kind": "static",
+"zh": "当前模式没有开启模型管理",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3295",
+"kind": "static",
+"zh": "忘掉 WiFi 出错",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3296",
+"kind": "static",
+"zh": "忘记",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3297",
+"kind": "static",
+"zh": "成功（",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3298",
+"kind": "static",
+"zh": "或者重启鸭子（旗在 /run，重启就没了）",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3299",
+"kind": "static",
+"zh": "手动 sudo systemctl start robotd，或者再进一次舵机页再交还",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3300",
+"kind": "static",
+"zh": "手机",
+"files": [
+"studio/app.py",
+"studio/pad.py"
+]
+},
+{
+"id": "s3301",
+"kind": "static",
+"zh": "手柄操作出错：",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3302",
+"kind": "static",
+"zh": "打开",
+"files": [
+"studio/app.py",
+"web/actions.js",
+"web/sensors.js"
+]
+},
+{
+"id": "s3303",
+"kind": "static",
+"zh": "打开 SSH",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3304",
+"kind": "static",
+"zh": "扫 WiFi 出错",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3305",
+"kind": "static",
+"zh": "把主程序的状态交给手柄页时出错",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3306",
+"kind": "static",
+"zh": "拒绝了一个 Host 不对的请求",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3307",
+"kind": "static",
+"zh": "拒绝了一个来源不对的页面连接（",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3308",
+"kind": "static",
+"zh": "拼调参卡的数据时出错",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3309",
+"kind": "static",
+"zh": "指令「",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3310",
+"kind": "static",
+"zh": "搜索",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3311",
+"kind": "static",
+"zh": "摄像头信令转发结束（",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3312",
+"kind": "static",
+"zh": "操作请求格式不正确",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3313",
+"kind": "static",
+"zh": "操作请求过大",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3314",
+"kind": "static",
+"zh": "断开",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3315",
+"kind": "static",
+"zh": "旗还在：手动 start robotd 会被挡住。再进一次舵机页、再点交还；",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3316",
+"kind": "static",
+"zh": "暂时无法读取",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3317",
+"kind": "static",
+"zh": "更新服务未完成请求，请稍后重试",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3318",
+"kind": "static",
+"zh": "最近几次手柄断开 / 连不上时存的现场（pad-diag/）。",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3319",
+"kind": "static",
+"zh": "查「写进主程序」的准备情况时出错",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3320",
+"kind": "static",
+"zh": "模型",
+"files": [
+"studio/app.py",
+"studio/models.py",
+"web/models.js"
+]
+},
+{
+"id": "s3321",
+"kind": "static",
+"zh": "模型名称最多 80 个字符",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3322",
+"kind": "static",
+"zh": "模型管理操作失败",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3323",
+"kind": "static",
+"zh": "模型管理暂时出错，请查看日志后重试",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3324",
+"kind": "static",
+"zh": "模型部署包不能超过 64 MiB",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3325",
+"kind": "static",
+"zh": "模型部署包是空的",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3326",
+"kind": "static",
+"zh": "正在",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3327",
+"kind": "static",
+"zh": "正在处理 WiFi，等一下",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3328",
+"kind": "static",
+"zh": "正在更新软件，请更新完成后再操作",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3329",
+"kind": "static",
+"zh": "正在连，等一下",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3330",
+"kind": "static",
+"zh": "正常打开鸭子的网页不会遇到；如果是别的网站在偷连，这样拒掉是对的",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3331",
+"kind": "static",
+"zh": "正常用不会遇到；如果你用的是新地址，在启动参数 --name 里加上它",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3332",
+"kind": "static",
+"zh": "没交还主程序",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3333",
+"kind": "static",
+"zh": "没成功（",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3334",
+"kind": "static",
+"zh": "没记：",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3335",
+"kind": "static",
+"zh": "注意：含鸭子的序列号和局域网 IP。发到公开的群之前，介意的话先删掉 system.txt 和 robotd-raw.json。",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3336",
+"kind": "static",
+"zh": "点了「交还主程序」（",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3337",
+"kind": "static",
+"zh": "照提示改；还不行就导出诊断包",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3338",
+"kind": "static",
+"zh": "状态失败",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3339",
+"kind": "static",
+"zh": "状态，请稍后重试或查看日志",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3340",
+"kind": "static",
+"zh": "电池",
+"files": [
+"studio/app.py",
+"studio/battery.py",
+"studio/log.py"
+]
+},
+{
+"id": "s3341",
+"kind": "static",
+"zh": "电池设置出错：",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3342",
+"kind": "static",
+"zh": "电脑",
+"files": [
+"studio/app.py",
+"studio/pad.py"
+]
+},
+{
+"id": "s3343",
+"kind": "static",
+"zh": "登录过期了，重新登录再试",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3344",
+"kind": "static",
+"zh": "登记钥匙",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3345",
+"kind": "static",
+"zh": "的后台任务出错",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3346",
+"kind": "static",
+"zh": "看看 /home/radxa/.ssh 的权限；还不行就导出诊断包",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3347",
+"kind": "static",
+"zh": "看看主程序有没有起来；原来的文件有没有换回去，日志里有",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3348",
+"kind": "static",
+"zh": "离开舵机页（",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3349",
+"kind": "static",
+"zh": "离开舵机页：",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3350",
+"kind": "static",
+"zh": "秒没人在看，也没有舵机保持着",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3351",
+"kind": "static",
+"zh": "秒没消息且连接未确认，当作断了（",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3352",
+"kind": "static",
+"zh": "秒）：",
+"files": [
+"studio/app.py",
+"studio/voice_components.py"
+]
+},
+{
+"id": "s3353",
+"kind": "static",
+"zh": "等校准 / 动作做完再点「交还主程序」",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3354",
+"kind": "static",
+"zh": "算「要写什么」时出错",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3355",
+"kind": "static",
+"zh": "管理员密码已",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3356",
+"kind": "static",
+"zh": "管理员密码已清掉（",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3357",
+"kind": "static",
+"zh": "网络",
+"files": [
+"studio/app.py",
+"studio/log.py",
+"studio/net.py"
+]
+},
+{
+"id": "s3358",
+"kind": "static",
+"zh": "舵机会话的标记删不掉",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3359",
+"kind": "static",
+"zh": "舵机会话的标记坏了：照上次开着处理（用默认的串口）",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3360",
+"kind": "static",
+"zh": "舵机会话的标记没写进去",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3361",
+"kind": "static",
+"zh": "舵机总线还没接管：刷新舵机页重试",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3362",
+"kind": "static",
+"zh": "舵机操作出错：",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3363",
+"kind": "static",
+"zh": "舵机页没人在看，但",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3364",
+"kind": "static",
+"zh": "蓝牙录音组件请求格式不正确。",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3365",
+"kind": "static",
+"zh": "要交还点页面顶上的「交还主程序」；交还以后舵机会全部松开，先扶住",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3366",
+"kind": "static",
+"zh": "要给 on（true 或 false）",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3367",
+"kind": "static",
+"zh": "识别没跑起来：",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3368",
+"kind": "static",
+"zh": "语音",
+"files": [
+"studio/app.py",
+"studio/voice_components.py"
+]
+},
+{
+"id": "s3369",
+"kind": "static",
+"zh": "语音蓝牙",
+"files": [
+"studio/app.py",
+"web/microphone.js"
+]
+},
+{
+"id": "s3370",
+"kind": "static",
+"zh": "语音蓝牙操作正在进行，请稍后重试。",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3371",
+"kind": "static",
+"zh": "语音蓝牙请求格式不正确。",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3372",
+"kind": "static",
+"zh": "请先在设置中配置网页密码，再使用 AI 连接",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3373",
+"kind": "static",
+"zh": "请先完成或取消手柄映射并回中，再修改模型",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3374",
+"kind": "static",
+"zh": "请先完成或取消手柄映射并回中；网页卸力仍可使用",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3375",
+"kind": "static",
+"zh": "请先登录",
+"files": [
+"studio/app.py",
+"studio/updates.py"
+]
+},
+{
+"id": "s3376",
+"kind": "static",
+"zh": "请先登录。",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3377",
+"kind": "static",
+"zh": "请先结束舵机、标定和模型更新会话，再重新映射手柄",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3378",
+"kind": "static",
+"zh": "请求不是有效 JSON",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3379",
+"kind": "static",
+"zh": "请求大小不正确",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3380",
+"kind": "static",
+"zh": "请求来源不对",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3381",
+"kind": "static",
+"zh": "请求来源或登录令牌不正确",
+"files": [
+"studio/app.py",
+"studio/updates.py"
+]
+},
+{
+"id": "s3382",
+"kind": "static",
+"zh": "请求校验失败，刷新页面再试",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3383",
+"kind": "static",
+"zh": "请求校验失败，请刷新页面再试。",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3384",
+"kind": "static",
+"zh": "请求格式不正确",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3385",
+"kind": "static",
+"zh": "请求格式不正确。",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3386",
+"kind": "static",
+"zh": "请求过大。",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3387",
+"kind": "static",
+"zh": "请结束舵机、标定、录制、回放和动作会话后重试",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3388",
+"kind": "static",
+"zh": "请选择 .onnx 模型，或 ZIP、tar.gz 动作包",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3389",
+"kind": "static",
+"zh": "请选择 ZIP、tar.gz 或 tgz 模型部署包",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3390",
+"kind": "static",
+"zh": "请选择开始或停止复读自测。",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3391",
+"kind": "static",
+"zh": "请选择有效的麦克风输入源。",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3392",
+"kind": "static",
+"zh": "请选择模型部署包文件",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3393",
+"kind": "static",
+"zh": "读取",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3394",
+"kind": "static",
+"zh": "调参",
+"files": [
+"studio/app.py",
+"studio/log.py",
+"studio/tune.py"
+]
+},
+{
+"id": "s3395",
+"kind": "static",
+"zh": "调参操作出错：",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3396",
+"kind": "static",
+"zh": "调舵机",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3397",
+"kind": "static",
+"zh": "调舵机（接着上次的会话）",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3398",
+"kind": "static",
+"zh": "软件更新正在进行，请等待完成",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3399",
+"kind": "static",
+"zh": "软件更新正在进行，请等待完成。",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3400",
+"kind": "static",
+"zh": "软件更新正在进行，请等待完成；急停仍可使用",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3401",
+"kind": "static",
+"zh": "还没准备好：",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3402",
+"kind": "static",
+"zh": "这一版还不支持「",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3403",
+"kind": "static",
+"zh": "这只鸭子上开关不了传感器",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3404",
+"kind": "static",
+"zh": "这只鸭子没开 IMU 页的后端",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3405",
+"kind": "static",
+"zh": "这只鸭子没开「写进主程序」",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3406",
+"kind": "static",
+"zh": "这只鸭子没开上手清单",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3407",
+"kind": "static",
+"zh": "这只鸭子没开手柄页的后端（台架模式）",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3408",
+"kind": "static",
+"zh": "这只鸭子没开电量估算",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3409",
+"kind": "static",
+"zh": "这只鸭子没开调参卡的后端",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3410",
+"kind": "static",
+"zh": "这只鸭子没开配网",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3411",
+"kind": "static",
+"zh": "这只鸭子没装 root 小助手，网页里开不了 SSH 密码登录",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3412",
+"kind": "static",
+"zh": "这只鸭子没配舵机总线",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3413",
+"kind": "static",
+"zh": "这块板子没有本地 CA",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3414",
+"kind": "static",
+"zh": "这块板子没有装语音识别模块",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3415",
+"kind": "static",
+"zh": "这是 Studio 的 bug，导出诊断包发出来",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3416",
+"kind": "static",
+"zh": "这是 Studio 的问题，导出诊断包发出来",
+"files": [
+"studio/app.py",
+"studio/net.py",
+"studio/pad.py"
+]
+},
+{
+"id": "s3417",
+"kind": "static",
+"zh": "这是 Studio 自己的 bug；先用手柄 − 或关电源，再把诊断包发出来",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3418",
+"kind": "static",
+"zh": "这段太短了，再说一次",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3419",
+"kind": "static",
+"zh": "这段录音太长了",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3420",
+"kind": "static",
+"zh": "连 WiFi 的后台任务出错",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3421",
+"kind": "static",
+"zh": "退出登录（",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3422",
+"kind": "static",
+"zh": "配对",
+"files": [
+"studio/app.py",
+"studio/pad.py"
+]
+},
+{
+"id": "s3423",
+"kind": "static",
+"zh": "里面有：最近两天的 Studio 日志、导出时的状态、robotd 原始回包、版本、robotd/padd 的系统日志、",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3424",
+"kind": "static",
+"zh": "页面断开（",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3425",
+"kind": "static",
+"zh": "页面连上（",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3426",
+"kind": "static",
+"zh": "页面连接出错",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3427",
+"kind": "static",
+"zh": "页面连接没带有效登录，让它重新登录（",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3428",
+"kind": "static",
+"zh": "顺手把 SSH 打开",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3429",
+"kind": "static",
+"zh": "颗保持着）",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3430",
+"kind": "static",
+"zh": "颗保持着），不卸力；下次起来会接着管",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3431",
+"kind": "static",
+"zh": "鸭子在走或者策略在跑：先停下或坐下，再进舵机页（现在只读）",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3432",
+"kind": "static",
+"zh": "麦克风请求格式不正确。",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3433",
+"kind": "static",
+"zh": "麦克风请求过大。",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3434",
+"kind": "static",
+"zh": "（没拿到：",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3435",
+"kind": "static",
+"zh": "，不交还（总线会话留着；点「交还主程序」才交还）",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3436",
+"kind": "static",
+"zh": "，现在",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3437",
+"kind": "static",
+"zh": "，还剩",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3438",
+"kind": "static",
+"zh": "：不然连上热点的人都能打开网页、",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3439",
+"kind": "static",
+"zh": "：不自动交还、不卸力",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3440",
+"kind": "static",
+"zh": "：没交还，会话留着",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3441",
+"kind": "pattern",
+"zh": "IMU 操作出错：{0}",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3442",
+"kind": "pattern",
+"zh": "SSH 密码登录{0}了（{1}）",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3443",
+"kind": "pattern",
+"zh": "SSH 密码登录没{0}：{1}",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3444",
+"kind": "pattern",
+"zh": "SSH 钥匙{0}：{1}（{2}）",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3445",
+"kind": "pattern",
+"zh": "SSH 钥匙删掉了：{0}（{1}）",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3446",
+"kind": "pattern",
+"zh": "Studio {0} 启动 · Python {1} · {2}",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3447",
+"kind": "pattern",
+"zh": "Studio 出错：{0}",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3448",
+"kind": "pattern",
+"zh": "Studio 没写「{0}」怎么处理（bug）",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3449",
+"kind": "pattern",
+"zh": "Studio 退出：舵机会话开着（{0} 颗保持着），不卸力；下次起来会接着管",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3450",
+"kind": "pattern",
+"zh": "{0}。主程序现在被旗挡着起不来：处理好以后再点「连接」接管、用完点交还；或者重启鸭子",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3451",
+"kind": "pattern",
+"zh": "{0}的后台任务出错",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3452",
+"kind": "pattern",
+"zh": "{0}：没交还，会话留着",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3453",
+"kind": "pattern",
+"zh": "上手清单{0}没记：{1}",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3454",
+"kind": "pattern",
+"zh": "不认识的写入操作：{0}",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3455",
+"kind": "pattern",
+"zh": "不认识的配网操作：{0}",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3456",
+"kind": "pattern",
+"zh": "主程序没起来：{0}",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3457",
+"kind": "pattern",
+"zh": "交还主程序：{0}",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3458",
+"kind": "pattern",
+"zh": "会话恢复：上次 Studio 退出时舵机会话开着，重新接管了总线（只读打开，没改扭矩；{0} 颗保持着）",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3459",
+"kind": "pattern",
+"zh": "先在上面设网页登录密码，再{0}：不然连上热点的人都能打开网页、",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3460",
+"kind": "pattern",
+"zh": "写不进 authorized_keys：{0}",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3461",
+"kind": "pattern",
+"zh": "出错：{0}: {1}",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3462",
+"kind": "pattern",
+"zh": "导出诊断包（{0}）",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3463",
+"kind": "pattern",
+"zh": "导出鸭子档案（{0}）",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3464",
+"kind": "pattern",
+"zh": "手柄操作出错：{0}",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3465",
+"kind": "pattern",
+"zh": "拒绝了一个来源不对的页面连接（{0}）",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3466",
+"kind": "pattern",
+"zh": "指令「{0}」在 COMMANDS 里但没有处理分支",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3467",
+"kind": "pattern",
+"zh": "摄像头信令转发结束（{0}）：{1}",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3468",
+"kind": "pattern",
+"zh": "暂时无法读取{0}状态，请稍后重试或查看日志",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3469",
+"kind": "pattern",
+"zh": "正在{0}",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3470",
+"kind": "pattern",
+"zh": "点了「交还主程序」（{0}）",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3471",
+"kind": "pattern",
+"zh": "电池设置出错：{0}",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3472",
+"kind": "pattern",
+"zh": "离开舵机页（{0}）",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3473",
+"kind": "pattern",
+"zh": "离开舵机页：{0}，不交还（总线会话留着；点「交还主程序」才交还）",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3474",
+"kind": "pattern",
+"zh": "管理员密码已{0}（{1}）",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3475",
+"kind": "pattern",
+"zh": "管理员密码已清掉（{0}）",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3476",
+"kind": "pattern",
+"zh": "舵机操作出错：{0}",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3477",
+"kind": "pattern",
+"zh": "舵机页 {0} 秒没人在看，也没有舵机保持着",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3478",
+"kind": "pattern",
+"zh": "舵机页没人在看，但{0}：不自动交还、不卸力",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3479",
+"kind": "pattern",
+"zh": "识别没跑起来：{0}",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3480",
+"kind": "pattern",
+"zh": "语音蓝牙{0}成功（{1}用时 {2} 秒）",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3481",
+"kind": "pattern",
+"zh": "语音蓝牙{0}没成功（{1}用时 {2} 秒）：{3}",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3482",
+"kind": "pattern",
+"zh": "读取{0}状态失败",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3483",
+"kind": "pattern",
+"zh": "调参操作出错：{0}",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3484",
+"kind": "pattern",
+"zh": "还有 {0} 个页面在舵机页",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3485",
+"kind": "pattern",
+"zh": "这一版还不支持「{0}」",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3486",
+"kind": "pattern",
+"zh": "退出登录（{0}）",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3487",
+"kind": "pattern",
+"zh": "页面 {0} 秒没消息且连接未确认，当作断了（{1}）",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3488",
+"kind": "pattern",
+"zh": "页面断开（{0}，还剩 {1} 个）",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3489",
+"kind": "pattern",
+"zh": "页面连上（{0}，现在 {1} 个）",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3490",
+"kind": "pattern",
+"zh": "页面连接没带有效登录，让它重新登录（{0}）",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "p3491",
+"kind": "pattern",
+"zh": "（没拿到：{0}: {1}）",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3492",
+"kind": "run",
+"zh": "。发到公开的群之前，介意的话先删掉",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3493",
+"kind": "run",
+"zh": "」在",
+"files": [
+"studio/app.py",
+"studio/log.py"
+]
+},
+{
+"id": "r3494",
+"kind": "run",
+"zh": "」怎么处理（",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3495",
+"kind": "run",
+"zh": "下次",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3496",
+"kind": "run",
+"zh": "不对",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3497",
+"kind": "run",
+"zh": "不对的请求",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3498",
+"kind": "run",
+"zh": "不影响站和走；摄像头页、",
+"files": [
+"studio/app.py",
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "r3499",
+"kind": "run",
+"zh": "个字符",
+"files": [
+"studio/app.py",
+"studio/models.py",
+"studio/motion_store.py"
+]
+},
+{
+"id": "r3500",
+"kind": "run",
+"zh": "交还了；没装小助手，主程序要手动起：",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3501",
+"kind": "run",
+"zh": "会被挡住。再进一次舵机页、再点交还；",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3502",
+"kind": "run",
+"zh": "会话恢复：上次",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3503",
+"kind": "run",
+"zh": "会话期间查",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3504",
+"kind": "run",
+"zh": "会话标记没写进去：",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3505",
+"kind": "run",
+"zh": "位",
+"files": [
+"studio/app.py",
+"studio/auth.py",
+"web/settings-access.js"
+]
+},
+{
+"id": "r3506",
+"kind": "run",
+"zh": "停止",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3507",
+"kind": "run",
+"zh": "先看我",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3508",
+"kind": "run",
+"zh": "写不进",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3509",
+"kind": "run",
+"zh": "动作做完再点「交还主程序」",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3510",
+"kind": "run",
+"zh": "动作包",
+"files": [
+"studio/app.py",
+"studio/model_package.py"
+]
+},
+{
+"id": "r3511",
+"kind": "run",
+"zh": "原始回包、版本、",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3512",
+"kind": "run",
+"zh": "启动",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3513",
+"kind": "run",
+"zh": "处理卸力命令时",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3514",
+"kind": "run",
+"zh": "密码登录",
+"files": [
+"studio/app.py",
+"web/settings-access.js"
+]
+},
+{
+"id": "r3515",
+"kind": "run",
+"zh": "密码登录没",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3516",
+"kind": "run",
+"zh": "密码至少",
+"files": [
+"studio/app.py",
+"studio/auth.py"
+]
+},
+{
+"id": "r3517",
+"kind": "run",
+"zh": "密码要",
+"files": [
+"studio/app.py",
+"studio/net.py",
+"web/wifi.js"
+]
+},
+{
+"id": "r3518",
+"kind": "run",
+"zh": "小助手，网页里开不了",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3519",
+"kind": "run",
+"zh": "开始写进主程序：会重启主程序（约",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3520",
+"kind": "run",
+"zh": "开机自动设摄像头",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3521",
+"kind": "run",
+"zh": "或关电源，再把诊断包发出来",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3522",
+"kind": "run",
+"zh": "或者重启鸭子（旗在",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3523",
+"kind": "run",
+"zh": "手动",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3524",
+"kind": "run",
+"zh": "扫",
+"files": [
+"studio/app.py",
+"studio/net.py"
+]
+},
+{
+"id": "r3525",
+"kind": "run",
+"zh": "拒绝了一个",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3526",
+"kind": "run",
+"zh": "操作出错：",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3527",
+"kind": "run",
+"zh": "旗还在：手动",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3528",
+"kind": "run",
+"zh": "日志、导出时的状态、",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3529",
+"kind": "run",
+"zh": "最近几次手柄断开",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3530",
+"kind": "run",
+"zh": "标定进行中，请先完成或取消再操作",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3531",
+"kind": "run",
+"zh": "模型名称最多",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3532",
+"kind": "run",
+"zh": "模型部署包",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3533",
+"kind": "run",
+"zh": "模型部署包不能超过",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3534",
+"kind": "run",
+"zh": "模型，或",
+"files": [
+"studio/app.py",
+"web/actions.js"
+]
+},
+{
+"id": "r3535",
+"kind": "run",
+"zh": "正在处理",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3536",
+"kind": "run",
+"zh": "正常用不会遇到；如果你用的是新地址，在启动参数",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3537",
+"kind": "run",
+"zh": "没写「",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3538",
+"kind": "run",
+"zh": "注意：含鸭子的序列号和局域网",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3539",
+"kind": "run",
+"zh": "的时候出错",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3540",
+"kind": "run",
+"zh": "的权限；还不行就导出诊断包",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3541",
+"kind": "run",
+"zh": "的系统日志、",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3542",
+"kind": "run",
+"zh": "的问题，导出诊断包发出来",
+"files": [
+"studio/app.py",
+"studio/net.py",
+"studio/pad.py"
+]
+},
+{
+"id": "r3543",
+"kind": "run",
+"zh": "秒），鸭子会先卸力",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3544",
+"kind": "run",
+"zh": "等校准",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3545",
+"kind": "run",
+"zh": "类型切换会话未结束：先验证完成或取消；卸力仍可使用",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3546",
+"kind": "run",
+"zh": "自动交还",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3547",
+"kind": "run",
+"zh": "自己的",
+"files": [
+"studio/app.py",
+"studio/pad.py",
+"studio/robotd.py"
+]
+},
+{
+"id": "r3548",
+"kind": "run",
+"zh": "要给",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3549",
+"kind": "run",
+"zh": "诊断包",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3550",
+"kind": "run",
+"zh": "请先在设置中配置网页密码，再使用",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3551",
+"kind": "run",
+"zh": "请求不是有效",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3552",
+"kind": "run",
+"zh": "请求未完成，请稍后重试",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3553",
+"kind": "run",
+"zh": "请求过大",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3554",
+"kind": "run",
+"zh": "请选择",
+"files": [
+"studio/app.py",
+"web/actions.js",
+"web/models.js"
+]
+},
+{
+"id": "r3555",
+"kind": "run",
+"zh": "起来会以为上次还开着、去接管一次总线；看看",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3556",
+"kind": "run",
+"zh": "这只鸭子没开",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3557",
+"kind": "run",
+"zh": "这只鸭子没装",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3558",
+"kind": "run",
+"zh": "这块板子没有本地",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3559",
+"kind": "run",
+"zh": "连",
+"files": [
+"studio/app.py",
+"studio/net.py",
+"web/wifi.js"
+]
+},
+{
+"id": "r3560",
+"kind": "run",
+"zh": "连不上时存的现场（",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3561",
+"kind": "run",
+"zh": "退出时可能还有舵机保持着：先去舵机页接管总线才能卸力（急的话关电源）",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3562",
+"kind": "run",
+"zh": "退出时舵机会话开着，这次没接管上：可能还有舵机保持着",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3563",
+"kind": "run",
+"zh": "退出时舵机会话开着，重新接管了总线（只读打开，没改扭矩；",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3564",
+"kind": "run",
+"zh": "退出时舵机会话开着；主程序现在在跑（它起来时会把舵机全部松开）：不接管",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3565",
+"kind": "run",
+"zh": "退出：舵机会话开着（",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3566",
+"kind": "run",
+"zh": "里但没有处理分支",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3567",
+"kind": "run",
+"zh": "里加上它",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3568",
+"kind": "run",
+"zh": "里面有：最近两天的",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3569",
+"kind": "run",
+"zh": "重启以后就不知道上次还有舵机保持着；看看",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3570",
+"kind": "run",
+"zh": "重启后不知道这里还开着。别重启",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3571",
+"kind": "run",
+"zh": "重启后接着管",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3572",
+"kind": "run",
+"zh": "钥匙",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3573",
+"kind": "run",
+"zh": "钥匙删掉了：",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3574",
+"kind": "run",
+"zh": "钥匙没写进去",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3575",
+"kind": "run",
+"zh": "页照原来的设置显示",
+"files": [
+"studio/app.py",
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "r3576",
+"kind": "run",
+"zh": "页的后端",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3577",
+"kind": "run",
+"zh": "顺手把",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3578",
+"kind": "run",
+"zh": "，导出诊断包发出来",
+"files": [
+"studio/app.py",
+"studio/pad.py"
+]
+},
+{
+"id": "r3579",
+"kind": "run",
+"zh": "，或者再进一次舵机页再交还",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3580",
+"kind": "run",
+"zh": "，用完点「交还主程序」",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3581",
+"kind": "run",
+"zh": "，等一下",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3582",
+"kind": "run",
+"zh": "，重启就没了）",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "r3583",
+"kind": "run",
+"zh": "；先用手柄",
+"files": [
+"studio/app.py"
+]
+},
+{
+"id": "s3584",
+"kind": "static",
+"zh": "--dev-autologin 只能在电脑上配假 robotd 用，鸭子上不能开",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3585",
+"kind": "static",
+"zh": "--dev-autologin 只能配 --listen 127.0.0.1:端口 用",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3586",
+"kind": "static",
+"zh": "--dev-duck-root 只能在电脑上配假 robotd（--robotd tcp:…）用",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3587",
+"kind": "static",
+"zh": "--tls-cert 和 --tls-key 要给就两个都给",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3588",
+"kind": "static",
+"zh": "/m 可以用麦克风说话）",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3589",
+"kind": "static",
+"zh": "ToF 只读服务地址；none 表示不连接",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3590",
+"kind": "static",
+"zh": "https 私钥（PEM）；和 --tls-cert 必须成对出现。不给就自动用 /etc/microduck/tls/duck.key",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3591",
+"kind": "static",
+"zh": "https 证书用不了，这次只用 http 起",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3592",
+"kind": "static",
+"zh": "https 证书链（PEM）。配 --tls-key 一起用；手机收语音的前提。不给就自动用 /etc/microduck/tls/duck.crt",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3593",
+"kind": "static",
+"zh": "netcheck 写的配网状态文件（默认 /run/microduck/net.json；不在就整块 WiFi 隐藏）",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3594",
+"kind": "static",
+"zh": "set-password（别用 sudo）",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3595",
+"kind": "static",
+"zh": "· 来自",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3596",
+"kind": "static",
+"zh": "两次不一样，没改",
+"files": [
+"studio/__main__.py",
+"studio/auth.py"
+]
+},
+{
+"id": "s3597",
+"kind": "static",
+"zh": "依赖：starlette",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3598",
+"kind": "static",
+"zh": "再输一次：",
+"files": [
+"studio/__main__.py",
+"studio/auth.py"
+]
+},
+{
+"id": "s3599",
+"kind": "static",
+"zh": "别用 sudo：用 radxa 用户运行，不然 Studio 读不了密码文件",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3600",
+"kind": "static",
+"zh": "只读自检：打印版本，对各个 socket 各问一次，然后退出",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3601",
+"kind": "static",
+"zh": "台架模式：不连主程序，浏览器打开",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3602",
+"kind": "static",
+"zh": "台架模式：主控没烧、只用飞特调试板 / USB 转 TTL 插在电脑上调舵机。不连主程序，自动打开浏览器进舵机页，在页面上选 COM 口",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3603",
+"kind": "static",
+"zh": "同一个端口也接 https（手机在 https://",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3604",
+"kind": "static",
+"zh": "密码、会话存这里（默认 ./state）",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3605",
+"kind": "static",
+"zh": "已设好，旧的登录全部作废。",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3606",
+"kind": "static",
+"zh": "开发用：本机来的请求不用登录（只在 --listen 127.0.0.1 时允许，截图测试用）",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3607",
+"kind": "static",
+"zh": "开发用：舵机页用演示舵机（没接硬件，软件里假装有 15 颗）",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3608",
+"kind": "static",
+"zh": "开发用：调参卡读这个目录下的假文件树（dev/duckfs.py 造的），不读 /etc、/opt。只能配假 robotd（tcp:）用",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3609",
+"kind": "static",
+"zh": "手机 HTTPS 证书准备失败",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3610",
+"kind": "static",
+"zh": "摄像头服务只读探测地址；none 表示不连接",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3611",
+"kind": "static",
+"zh": "新的管理员密码（至少 6 位）：",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3612",
+"kind": "static",
+"zh": "日志目录（默认 ./logs）",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3613",
+"kind": "static",
+"zh": "本机 mediad 的视频信令端口（默认 8443）",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3614",
+"kind": "static",
+"zh": "标识色",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3615",
+"kind": "static",
+"zh": "没有 https 证书：现在用 http 起，手机麦克风用不了（想开：sudo /usr/local/sbin/microduck-helper phone-tls）",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3616",
+"kind": "static",
+"zh": "没设密码：同一个网络里打开网页就能用（想加密码：更多 → 登录密码）",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3617",
+"kind": "static",
+"zh": "界面上显示的名字；不写就用主机名（鸭子上是 duck-xxxx）",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3618",
+"kind": "static",
+"zh": "监听地址:端口（鸭子上默认 0.0.0.0:8000；台架模式默认 127.0.0.1:18080）",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3619",
+"kind": "static",
+"zh": "网页地址：",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3620",
+"kind": "static",
+"zh": "网页里设，或者用 radxa 用户运行：python3 -I",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3621",
+"kind": "static",
+"zh": "舵机总线串口（鸭子上是 /dev/ttyS2；电脑上接 USB 转 TTL 写 COM5 之类）",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3622",
+"kind": "static",
+"zh": "视频信令端口需为 1–65535",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3623",
+"kind": "static",
+"zh": "证书文件不存在：",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3624",
+"kind": "static",
+"zh": "证书用不了：",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3625",
+"kind": "static",
+"zh": "运行 sudo /usr/local/sbin/microduck-helper phone-tls 查看原因",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3626",
+"kind": "static",
+"zh": "重新生成：sudo /usr/local/sbin/microduck-helper phone-tls，然后重启 Studio",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3627",
+"kind": "static",
+"zh": "额外认可的主机名（可以写多个）",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3628",
+"kind": "static",
+"zh": "默认 unix:/run/configd.sock；台架模式不连",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3629",
+"kind": "static",
+"zh": "默认 unix:/run/robotd.sock；台架模式不连",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "s3630",
+"kind": "static",
+"zh": "，在舵机页选 COM 口连接",
+"files": [
+"studio/__main__.py"
+]
+},
+{
+"id": "p3631",
+"kind": "pattern",
+"zh": "依赖：starlette {0} · uvicorn {1} · 来自 {2}",
+"files": [
+"studio/__main__.py"
+]
+}
+]

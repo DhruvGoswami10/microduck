@@ -1,0 +1,11 @@
+held preflight robot_t=1252.475 policy=held pitch=+5.3 roll=+1.4 fallen=False
+enable response: {'accepted': True, 'reason': 'enabled — driving'}
+walk ready at zero input robot_t=1253.776 policy=walk pitch=+0.4 roll=+1.7 fallen=False
+forward_30s_slow command robot_t=1253.776 policy=walk pitch=+0.4 roll=+1.7 fallen=False
+forward_30s_slow cut short robot_t=1259.156 policy=walk pitch=-0.7 roll=-10.3 fallen=False
+forward_30s_slow release robot_t=1259.156 policy=walk pitch=-0.7 roll=-10.3 fallen=False
+forward_30s_slow duration 5.380 seconds
+forward_30s_slow peak applied: [0.14999999999999994, -1e-323, -1e-323]
+forward_30s_slow stable, fall_detected=False robot_t=1261.317 policy=walk pitch=+0.2 roll=+0.5 fallen=False
+zero intent: {'accepted': True}
+return to hold: {'accepted': True, 'reason': 'disabled — returning to the home pose'}

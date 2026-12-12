@@ -1,0 +1,7987 @@
+[
+{
+"id": "s6325",
+"kind": "static",
+"zh": "克之间",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "s6326",
+"kind": "static",
+"zh": "原地保持",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "s6327",
+"kind": "static",
+"zh": "回站姿",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "s6328",
+"kind": "static",
+"zh": "在配置串口",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "s6329",
+"kind": "static",
+"zh": "在配置舵机总线",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "s6330",
+"kind": "static",
+"zh": "幅度谁都不用；平滑只有起坐用（起坐不露，方案 D6d）",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "s6331",
+"kind": "static",
+"zh": "控制中",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "s6332",
+"kind": "static",
+"zh": "推理耗时：主程序不报，看超时拍数",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "s6333",
+"kind": "static",
+"zh": "文件太大（",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "s6334",
+"kind": "static",
+"zh": "格式不对：要正好 kp / kd / torque_limit 三个整数（主程序读到这样的文件会停在等总线）",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "s6335",
+"kind": "static",
+"zh": "没在推理",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "s6336",
+"kind": "static",
+"zh": "没收到数据",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "s6337",
+"kind": "static",
+"zh": "没有参数文件：V167 原版（P 用走路合同的）",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "s6338",
+"kind": "static",
+"zh": "滑轮 · 倒地起身",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "s6339",
+"kind": "static",
+"zh": "滑轮 · 原地转",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "s6340",
+"kind": "static",
+"zh": "滑轮 · 对称滑",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "s6341",
+"kind": "static",
+"zh": "滑轮 · 蹲下",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "s6342",
+"kind": "static",
+"zh": "现在只看不改：等鸭子上装好 root 小助手，才能在这里改",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "s6343",
+"kind": "static",
+"zh": "站立网络",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "s6344",
+"kind": "static",
+"zh": "站起来（上过力）以后才有",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "s6345",
+"kind": "static",
+"zh": "第一次改之前的（.orig）",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "s6346",
+"kind": "static",
+"zh": "缺",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "s6347",
+"kind": "static",
+"zh": "要在 0–",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "s6348",
+"kind": "static",
+"zh": "要填数字（克）",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "s6349",
+"kind": "static",
+"zh": "读不懂鸭子上的配置文件（",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "s6350",
+"kind": "static",
+"zh": "调参卡上那一项会显示「读不懂」；文件被手改坏了的话，主程序也可能起不来",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "s6351",
+"kind": "static",
+"zh": "调参卡读文件时出错",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "s6352",
+"kind": "static",
+"zh": "调试模式 · 读舵机出错",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "s6353",
+"kind": "static",
+"zh": "走路合同（kp_fw）",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "s6354",
+"kind": "static",
+"zh": "走路（联合模型自己的参数）",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "s6355",
+"kind": "static",
+"zh": "还没读到",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "s6356",
+"kind": "static",
+"zh": "这只鸭子的主程序不支持改（不是我们的 fork：没有舵机参数、执行配置这些接口）",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "s6357",
+"kind": "static",
+"zh": "配置错了",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "s6358",
+"kind": "static",
+"zh": "限力小于 500：可能站不住",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "s6359",
+"kind": "static",
+"zh": "随包默认",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "s6360",
+"kind": "static",
+"zh": "鸭子档案的重量记下了（只存在 Studio 里）",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "p6361",
+"kind": "pattern",
+"zh": "{0} 要在 0–{1} 克之间",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "p6362",
+"kind": "pattern",
+"zh": "{0} 要填数字（克）",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "p6363",
+"kind": "pattern",
+"zh": "{0}最多 {1} 个字、不能有换行",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "p6364",
+"kind": "pattern",
+"zh": "文件太大（{0} 字节）",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "p6365",
+"kind": "pattern",
+"zh": "读不了：{0}: {1}",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "p6366",
+"kind": "pattern",
+"zh": "读不懂鸭子上的配置文件（{0}）",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "r6367",
+"kind": "run",
+"zh": "三个整数（主程序读到这样的文件会停在等总线）",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "r6368",
+"kind": "run",
+"zh": "倒地起身",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "r6369",
+"kind": "run",
+"zh": "原地转",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "r6370",
+"kind": "run",
+"zh": "原版（",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "r6371",
+"kind": "run",
+"zh": "大于",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "r6372",
+"kind": "run",
+"zh": "对称滑",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "r6373",
+"kind": "run",
+"zh": "导出的鸭子档案（给训练用）。读不到的写",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "r6374",
+"kind": "run",
+"zh": "小助手，才能在这里改",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "r6375",
+"kind": "run",
+"zh": "幅度谁都不用；平滑只有起坐用（起坐不露，方案",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "r6376",
+"kind": "run",
+"zh": "格式不对：要正好",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "r6377",
+"kind": "run",
+"zh": "没有参数文件：",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "r6378",
+"kind": "run",
+"zh": "滑轮",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "r6379",
+"kind": "run",
+"zh": "现在只看不改：等鸭子上装好",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "r6380",
+"kind": "run",
+"zh": "用走路合同的）",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "r6381",
+"kind": "run",
+"zh": "第一次改之前的（",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "r6382",
+"kind": "run",
+"zh": "走路合同（",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "r6383",
+"kind": "run",
+"zh": "蹲下",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "r6384",
+"kind": "run",
+"zh": "这只鸭子的主程序不支持改（不是我们的",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "r6385",
+"kind": "run",
+"zh": "里）",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "r6386",
+"kind": "run",
+"zh": "限力小于",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "r6387",
+"kind": "run",
+"zh": "鸭子档案的重量记下了（只存在",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "r6388",
+"kind": "run",
+"zh": "：可能站不住",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "r6389",
+"kind": "run",
+"zh": "：在鸭子上还没试过",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "r6390",
+"kind": "run",
+"zh": "：比常用的硬，可能会抖",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "r6391",
+"kind": "run",
+"zh": "：没有舵机参数、执行配置这些接口）",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "r6392",
+"kind": "run",
+"zh": "；重量是人填的。",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "s6393",
+"kind": "static",
+"zh": "上传中断，请重新选择文件",
+"files": [
+"studio/updates.py",
+"web/settings-updates.js"
+]
+},
+{
+"id": "s6394",
+"kind": "static",
+"zh": "不支持的内部请求",
+"files": [
+"studio/updates.py"
+]
+},
+{
+"id": "s6395",
+"kind": "static",
+"zh": "不支持的更新操作",
+"files": [
+"studio/updates.py"
+]
+},
+{
+"id": "s6396",
+"kind": "static",
+"zh": "不支持的更新操作或字段",
+"files": [
+"studio/updates.py"
+]
+},
+{
+"id": "s6397",
+"kind": "static",
+"zh": "主程序更新尚未结束：先完成或恢复主程序更新",
+"files": [
+"studio/updates.py"
+]
+},
+{
+"id": "s6398",
+"kind": "static",
+"zh": "主程序更新需要明确确认，且不接受额外字段",
+"files": [
+"studio/updates.py"
+]
+},
+{
+"id": "s6399",
+"kind": "static",
+"zh": "主程序更新需要明确确认：已扶稳并卸力",
+"files": [
+"studio/updates.py"
+]
+},
+{
+"id": "s6400",
+"kind": "static",
+"zh": "已有更新任务，请等待或重新读取状态",
+"files": [
+"studio/updates.py"
+]
+},
+{
+"id": "s6401",
+"kind": "static",
+"zh": "当前小助手未提供受信任的主程序更新服务，请先安装匹配的网页 / 语音软件包",
+"files": [
+"studio/updates.py"
+]
+},
+{
+"id": "s6402",
+"kind": "static",
+"zh": "更新包必须为 1 至 160 MiB 的完整文件",
+"files": [
+"studio/updates.py"
+]
+},
+{
+"id": "s6403",
+"kind": "static",
+"zh": "更新文件上传不完整",
+"files": [
+"studio/updates.py"
+]
+},
+{
+"id": "s6404",
+"kind": "static",
+"zh": "更新文件大小超限",
+"files": [
+"studio/updates.py"
+]
+},
+{
+"id": "s6405",
+"kind": "static",
+"zh": "更新服务回包中断",
+"files": [
+"studio/updates.py"
+]
+},
+{
+"id": "s6406",
+"kind": "static",
+"zh": "更新服务暂时没有回应，请稍后重试",
+"files": [
+"studio/updates.py"
+]
+},
+{
+"id": "s6407",
+"kind": "static",
+"zh": "更新请求不是有效 JSON",
+"files": [
+"studio/updates.py"
+]
+},
+{
+"id": "s6408",
+"kind": "static",
+"zh": "更新请求失败",
+"files": [
+"studio/updates.py"
+]
+},
+{
+"id": "s6409",
+"kind": "static",
+"zh": "更新请求过大",
+"files": [
+"studio/updates.py"
+]
+},
+{
+"id": "s6410",
+"kind": "static",
+"zh": "网页 / 语音更新任务尚未结束",
+"files": [
+"studio/updates.py"
+]
+},
+{
+"id": "s6411",
+"kind": "static",
+"zh": "请先在设置中配置网页密码，再使用软件更新",
+"files": [
+"studio/updates.py"
+]
+},
+{
+"id": "s6412",
+"kind": "static",
+"zh": "请求未取得最终结果；请重新读取实际状态：",
+"files": [
+"studio/updates.py"
+]
+},
+{
+"id": "s6413",
+"kind": "static",
+"zh": "请求连接中断；独立主程序任务可能仍在运行，请重新读取实际状态",
+"files": [
+"studio/updates.py"
+]
+},
+{
+"id": "s6414",
+"kind": "static",
+"zh": "请选择已发布的正式软件版本",
+"files": [
+"studio/updates.py"
+]
+},
+{
+"id": "s6415",
+"kind": "static",
+"zh": "软件更新服务尚未安装或暂时不可用",
+"files": [
+"studio/updates.py",
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "s6416",
+"kind": "static",
+"zh": "退回旧网页 / 语音前，请先恢复旧配套驱动并核验",
+"files": [
+"studio/updates.py"
+]
+},
+{
+"id": "r6417",
+"kind": "run",
+"zh": "当前小助手未提供受信任的主程序更新服务，请先安装匹配的网页",
+"files": [
+"studio/updates.py"
+]
+},
+{
+"id": "r6418",
+"kind": "run",
+"zh": "更新包必须为",
+"files": [
+"studio/updates.py"
+]
+},
+{
+"id": "r6419",
+"kind": "run",
+"zh": "更新请求不是有效",
+"files": [
+"studio/updates.py"
+]
+},
+{
+"id": "r6420",
+"kind": "run",
+"zh": "的完整文件",
+"files": [
+"studio/updates.py"
+]
+},
+{
+"id": "r6421",
+"kind": "run",
+"zh": "网页",
+"files": [
+"studio/updates.py",
+"web/settings-updates.js",
+"web/updates-ui-state.js"
+]
+},
+{
+"id": "r6422",
+"kind": "run",
+"zh": "至",
+"files": [
+"studio/updates.py"
+]
+},
+{
+"id": "r6423",
+"kind": "run",
+"zh": "语音前，请先恢复旧配套驱动并核验",
+"files": [
+"studio/updates.py"
+]
+},
+{
+"id": "r6424",
+"kind": "run",
+"zh": "语音更新任务尚未结束",
+"files": [
+"studio/updates.py"
+]
+},
+{
+"id": "r6425",
+"kind": "run",
+"zh": "语音软件包",
+"files": [
+"studio/updates.py"
+]
+},
+{
+"id": "r6426",
+"kind": "run",
+"zh": "退回旧网页",
+"files": [
+"studio/updates.py"
+]
+},
+{
+"id": "s6427",
+"kind": "static",
+"zh": "语音蓝牙操作未完成：",
+"files": [
+"studio/voice_bluetooth.py"
+]
+},
+{
+"id": "s6428",
+"kind": "static",
+"zh": "语音蓝牙服务未返回有效状态，请更新控制器软件",
+"files": [
+"studio/voice_bluetooth.py"
+]
+},
+{
+"id": "s6429",
+"kind": "static",
+"zh": "不影响站和走；可以在「麦克风」页点「安装蓝牙录音组件」",
+"files": [
+"studio/voice_components.py"
+]
+},
+{
+"id": "s6430",
+"kind": "static",
+"zh": "小助手没有回有效的组件状态，请更新控制器软件",
+"files": [
+"studio/voice_components.py"
+]
+},
+{
+"id": "s6431",
+"kind": "static",
+"zh": "次自动安装",
+"files": [
+"studio/voice_components.py"
+]
+},
+{
+"id": "s6432",
+"kind": "static",
+"zh": "点的",
+"files": [
+"studio/voice_components.py"
+]
+},
+{
+"id": "s6433",
+"kind": "static",
+"zh": "现在不方便安装，稍后再试",
+"files": [
+"studio/voice_components.py"
+]
+},
+{
+"id": "s6434",
+"kind": "static",
+"zh": "等了 240 秒还没装完",
+"files": [
+"studio/voice_components.py"
+]
+},
+{
+"id": "s6435",
+"kind": "static",
+"zh": "系统里已经有蓝牙录音组件，但不是按耳机麦克风配置的：不自动改动，可以在「麦克风」页手动启用",
+"files": [
+"studio/voice_components.py"
+]
+},
+{
+"id": "s6436",
+"kind": "static",
+"zh": "自动",
+"files": [
+"studio/voice_components.py"
+]
+},
+{
+"id": "s6437",
+"kind": "static",
+"zh": "自动安装蓝牙录音组件的时候出错，不再自动安装",
+"files": [
+"studio/voice_components.py"
+]
+},
+{
+"id": "s6438",
+"kind": "static",
+"zh": "蓝牙录音组件已自动装好（用时",
+"files": [
+"studio/voice_components.py"
+]
+},
+{
+"id": "s6439",
+"kind": "static",
+"zh": "蓝牙录音组件已装好（",
+"files": [
+"studio/voice_components.py"
+]
+},
+{
+"id": "s6440",
+"kind": "static",
+"zh": "蓝牙录音组件操作未完成：",
+"files": [
+"studio/voice_components.py"
+]
+},
+{
+"id": "s6441",
+"kind": "static",
+"zh": "蓝牙录音组件暂时没装（",
+"files": [
+"studio/voice_components.py"
+]
+},
+{
+"id": "s6442",
+"kind": "static",
+"zh": "蓝牙录音组件暂时没装（自动）：鸭子正在走路；停下后会自动安装",
+"files": [
+"studio/voice_components.py"
+]
+},
+{
+"id": "s6443",
+"kind": "static",
+"zh": "蓝牙录音组件本来就装好了（",
+"files": [
+"studio/voice_components.py"
+]
+},
+{
+"id": "s6444",
+"kind": "static",
+"zh": "蓝牙录音组件没装上（",
+"files": [
+"studio/voice_components.py"
+]
+},
+{
+"id": "s6445",
+"kind": "static",
+"zh": "蓝牙录音组件的自动安装次数没存下",
+"files": [
+"studio/voice_components.py"
+]
+},
+{
+"id": "s6446",
+"kind": "static",
+"zh": "读不到蓝牙录音组件状态（小助手没有响应）",
+"files": [
+"studio/voice_components.py"
+]
+},
+{
+"id": "s6447",
+"kind": "static",
+"zh": "鸭子正在走路，停下后再安装",
+"files": [
+"studio/voice_components.py"
+]
+},
+{
+"id": "s6448",
+"kind": "static",
+"zh": "，不再自动试，可以在「麦克风」页点「重新安装」",
+"files": [
+"studio/voice_components.py"
+]
+},
+{
+"id": "s6449",
+"kind": "static",
+"zh": "，用时",
+"files": [
+"studio/voice_components.py"
+]
+},
+{
+"id": "s6450",
+"kind": "static",
+"zh": "；条件满足后会自动安装",
+"files": [
+"studio/voice_components.py"
+]
+},
+{
+"id": "s6451",
+"kind": "static",
+"zh": "；第",
+"files": [
+"studio/voice_components.py"
+]
+},
+{
+"id": "p6452",
+"kind": "pattern",
+"zh": "{0} 点的",
+"files": [
+"studio/voice_components.py"
+]
+},
+{
+"id": "p6453",
+"kind": "pattern",
+"zh": "蓝牙录音组件已自动装好（用时 {0} 秒）",
+"files": [
+"studio/voice_components.py"
+]
+},
+{
+"id": "p6454",
+"kind": "pattern",
+"zh": "蓝牙录音组件已装好（{0}，用时 {1} 秒）",
+"files": [
+"studio/voice_components.py"
+]
+},
+{
+"id": "p6455",
+"kind": "pattern",
+"zh": "蓝牙录音组件暂时没装（{0}）：{1}",
+"files": [
+"studio/voice_components.py"
+]
+},
+{
+"id": "p6456",
+"kind": "pattern",
+"zh": "蓝牙录音组件本来就装好了（{0}）",
+"files": [
+"studio/voice_components.py"
+]
+},
+{
+"id": "p6457",
+"kind": "pattern",
+"zh": "蓝牙录音组件没装上（{0}，用时 {1} 秒）：{2}{3}",
+"files": [
+"studio/voice_components.py"
+]
+},
+{
+"id": "p6458",
+"kind": "pattern",
+"zh": "；第 {0} 次自动安装",
+"files": [
+"studio/voice_components.py"
+]
+},
+{
+"id": "r6459",
+"kind": "run",
+"zh": "秒还没装完",
+"files": [
+"studio/voice_components.py"
+]
+},
+{
+"id": "s6460",
+"kind": "static",
+"zh": "/>做的时候再按一次，接着再做一遍",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6461",
+"kind": "static",
+"zh": ">删除",
+"files": [
+"web/actions.js",
+"web/models.js",
+"web/motion-studio.js"
+]
+},
+{
+"id": "s6462",
+"kind": "static",
+"zh": ">卸下",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6463",
+"kind": "static",
+"zh": ">导入动作包",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6464",
+"kind": "static",
+"zh": ">恢复默认按键",
+"files": [
+"web/actions.js",
+"web/models.js"
+]
+},
+{
+"id": "s6465",
+"kind": "static",
+"zh": ">改参数",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6466",
+"kind": "static",
+"zh": ">＋ 导入动作包",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6467",
+"kind": "static",
+"zh": "X 键按住会连着发，动作会一遍接一遍地做。",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6468",
+"kind": "static",
+"zh": "aria-label=\"选择动作包\" />",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6469",
+"kind": "static",
+"zh": "target=\"_blank\" rel=\"noopener\">动作广场 ↗",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6470",
+"kind": "static",
+"zh": "· 导入",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6471",
+"kind": "static",
+"zh": "」从鸭子上卸下？",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6472",
+"kind": "static",
+"zh": "」卸下了",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6473",
+"kind": "static",
+"zh": "」放上去。",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6474",
+"kind": "static",
+"zh": "」的参数改好了",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6475",
+"kind": "static",
+"zh": "」装上了。第一次做请把鸭子架起来。",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6476",
+"kind": "static",
+"zh": "一直走",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6477",
+"kind": "static",
+"zh": "上传完了，正在检查模型…",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6478",
+"kind": "static",
+"zh": "上传或校验超时，请刷新确认后再试。",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6479",
+"kind": "static",
+"zh": "上传连接中断，请刷新确认后再试。",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6480",
+"kind": "static",
+"zh": "五个动作键。点「设置按键」再点一个键，就把上面选中的动作绑上去。走路还是用摇杆。",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6481",
+"kind": "static",
+"zh": "五个键恢复出厂了",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6482",
+"kind": "static",
+"zh": "五个键恢复出厂的动作？",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6483",
+"kind": "static",
+"zh": "保存参数",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6484",
+"kind": "static",
+"zh": "先把这个动作装到鸭子上，再绑键。",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6485",
+"kind": "static",
+"zh": "内置",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6486",
+"kind": "static",
+"zh": "出厂自带",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6487",
+"kind": "static",
+"zh": "删除",
+"files": [
+"web/actions.js",
+"web/models.js"
+]
+},
+{
+"id": "s6488",
+"kind": "static",
+"zh": "删除「",
+"files": [
+"web/actions.js",
+"web/models.js"
+]
+},
+{
+"id": "s6489",
+"kind": "static",
+"zh": "删除后要再用，得重新导入动作包。",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6490",
+"kind": "static",
+"zh": "别处加的",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6491",
+"kind": "static",
+"zh": "力度比例",
+"files": [
+"web/actions.js",
+"web/models.js"
+]
+},
+{
+"id": "s6492",
+"kind": "static",
+"zh": "动作名",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6493",
+"kind": "static",
+"zh": "动作放进来了，还没装到鸭子上。确认动作名和时长，点「装上」。",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6494",
+"kind": "static",
+"zh": "卸下",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6495",
+"kind": "static",
+"zh": "卸下后文件还在，随时可以再装。",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6496",
+"kind": "static",
+"zh": "导入",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6497",
+"kind": "static",
+"zh": "幅度",
+"files": [
+"web/actions.js",
+"web/models.js",
+"web/tune.js"
+]
+},
+{
+"id": "s6498",
+"kind": "static",
+"zh": "恢复默认按键",
+"files": [
+"web/actions.js",
+"web/models.js"
+]
+},
+{
+"id": "s6499",
+"kind": "static",
+"zh": "我的动作",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6500",
+"kind": "static",
+"zh": "手柄按键",
+"files": [
+"web/actions.js",
+"web/models.js"
+]
+},
+{
+"id": "s6501",
+"kind": "static",
+"zh": "把「",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6502",
+"kind": "static",
+"zh": "指令",
+"files": [
+"web/actions.js",
+"web/models.js"
+]
+},
+{
+"id": "s6503",
+"kind": "static",
+"zh": "指令是动作进行时喂给模型的 3 个数，「蹲 / 站」这类开关式的写 1, 0, 0。收尾是做完以后用收尾指令再跑几秒，让它自己站回来。幅度要跟训练时一样，一般是 1。",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6504",
+"kind": "static",
+"zh": "按一下切换",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6505",
+"kind": "static",
+"zh": "换",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6506",
+"kind": "static",
+"zh": "换成：",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6507",
+"kind": "static",
+"zh": "换走路模型、恢复内置模型在这里，做法和原来的「模型」页一样。",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6508",
+"kind": "static",
+"zh": "摇杆",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6509",
+"kind": "static",
+"zh": "收尾指令",
+"files": [
+"web/actions.js",
+"web/models.js"
+]
+},
+{
+"id": "s6510",
+"kind": "static",
+"zh": "收尾秒数",
+"files": [
+"web/actions.js",
+"web/models.js"
+]
+},
+{
+"id": "s6511",
+"kind": "static",
+"zh": "改参数",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6512",
+"kind": "static",
+"zh": "新",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6513",
+"kind": "static",
+"zh": "新动作，先架起来试",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6514",
+"kind": "static",
+"zh": "时长",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6515",
+"kind": "static",
+"zh": "服务器没有返回有效结果，请刷新确认是否导入。",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6516",
+"kind": "static",
+"zh": "本来就是「",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6517",
+"kind": "static",
+"zh": "正在上传动作包…",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6518",
+"kind": "static",
+"zh": "正在保存，等鸭子确认…",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6519",
+"kind": "static",
+"zh": "正在发给鸭子…",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6520",
+"kind": "static",
+"zh": "正在读动作列表…",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6521",
+"kind": "static",
+"zh": "比如 crouch",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6522",
+"kind": "static",
+"zh": "没加载成功",
+"files": [
+"web/actions.js",
+"web/models.js"
+]
+},
+{
+"id": "s6523",
+"kind": "static",
+"zh": "没导入成功。",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6524",
+"kind": "static",
+"zh": "没有成功，请刷新确认现在的状态。",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6525",
+"kind": "static",
+"zh": "没绑动作",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6526",
+"kind": "static",
+"zh": "没绑键",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6527",
+"kind": "static",
+"zh": "没装",
+"files": [
+"web/actions.js",
+"web/models.js",
+"web/tune.js"
+]
+},
+{
+"id": "s6528",
+"kind": "static",
+"zh": "点一个键，把「",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6529",
+"kind": "static",
+"zh": "点播放，鸭子就做这个动作（要先按 Start 站好）。",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6530",
+"kind": "static",
+"zh": "现在是：",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6531",
+"kind": "static",
+"zh": "现在点下面一个键，就把「",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6532",
+"kind": "static",
+"zh": "用不了",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6533",
+"kind": "static",
+"zh": "的样子",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6534",
+"kind": "static",
+"zh": "等确认超时了，请刷新看现在的状态。",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6535",
+"kind": "static",
+"zh": "舞台",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6536",
+"kind": "static",
+"zh": "装上",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6537",
+"kind": "static",
+"zh": "装上的动作不会被卸下。",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6538",
+"kind": "static",
+"zh": "让鸭子做",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6539",
+"kind": "static",
+"zh": "让鸭子做这个动作",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6540",
+"kind": "static",
+"zh": "设置按键",
+"files": [
+"web/actions.js",
+"web/models.js"
+]
+},
+{
+"id": "s6541",
+"kind": "static",
+"zh": "请选择 .onnx 模型，或 ZIP、tar.gz 动作包。",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6542",
+"kind": "static",
+"zh": "读不到动作列表。",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6543",
+"kind": "static",
+"zh": "走路和站立模型",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6544",
+"kind": "static",
+"zh": "走路用「手柄」页的摇杆，按 Start 站起来、再按 Start 开始走。",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6545",
+"kind": "static",
+"zh": "走路用摇杆，不绑动作键。",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6546",
+"kind": "static",
+"zh": "踢右脚",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6547",
+"kind": "static",
+"zh": "踢左脚",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6548",
+"kind": "static",
+"zh": "还没绑键",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6549",
+"kind": "static",
+"zh": "还没装",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6550",
+"kind": "static",
+"zh": "还没装到鸭子上",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6551",
+"kind": "static",
+"zh": "这个动作现在用不了。",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6552",
+"kind": "static",
+"zh": "连接失败，请刷新重试。",
+"files": [
+"web/actions.js",
+"web/models.js"
+]
+},
+{
+"id": "s6553",
+"kind": "static",
+"zh": "选一个看看，点播放让鸭子做，或者绑到手柄键上。",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6554",
+"kind": "static",
+"zh": "选择动作包",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6555",
+"kind": "static",
+"zh": "键",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6556",
+"kind": "static",
+"zh": "键会恢复出厂的动作。",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6557",
+"kind": "static",
+"zh": "键现在做「",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6558",
+"kind": "static",
+"zh": "键：",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6559",
+"kind": "static",
+"zh": "镜像里没装这个动作的模型",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6560",
+"kind": "static",
+"zh": "高级（一般照动作包里写的就行）",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6561",
+"kind": "static",
+"zh": "鸭子在做「",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6562",
+"kind": "static",
+"zh": "鸭子没接这个动作。",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6563",
+"kind": "static",
+"zh": "（看动作、让鸭子做不受影响；换键、装动作要先卸力）",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "p6564",
+"kind": "pattern",
+"zh": "{0} 本来就是「{1}」。",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "p6565",
+"kind": "pattern",
+"zh": "{0} 现在是：{1}",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "p6566",
+"kind": "pattern",
+"zh": "{0} 键会恢复出厂的动作。",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "p6567",
+"kind": "pattern",
+"zh": "{0} 键现在做「{1}」",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "p6568",
+"kind": "pattern",
+"zh": "{0} 键：{1}",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "p6569",
+"kind": "pattern",
+"zh": "{0}的样子",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "p6570",
+"kind": "pattern",
+"zh": "「{0}」卸下了",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "p6571",
+"kind": "pattern",
+"zh": "「{0}」的参数改好了",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "p6572",
+"kind": "pattern",
+"zh": "「{0}」装上了。第一次做请把鸭子架起来。",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "p6573",
+"kind": "pattern",
+"zh": "删除「{0}」？",
+"files": [
+"web/actions.js",
+"web/models.js"
+]
+},
+{
+"id": "p6574",
+"kind": "pattern",
+"zh": "把「{0}」从鸭子上卸下？",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "p6575",
+"kind": "pattern",
+"zh": "换成：{0}",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "p6576",
+"kind": "pattern",
+"zh": "正在上传动作包… {0}%",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "p6577",
+"kind": "pattern",
+"zh": "点一个键，把「{0}」放上去。",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "p6578",
+"kind": "pattern",
+"zh": "现在点下面一个键，就把「{0}」放上去。",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "p6579",
+"kind": "pattern",
+"zh": "让鸭子做 {0}",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "p6580",
+"kind": "pattern",
+"zh": "鸭子在做「{0}」。",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "r6581",
+"kind": "run",
+"zh": "。收尾是做完以后用收尾指令再跑几秒，让它自己站回来。幅度要跟训练时一样，一般是",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "r6582",
+"kind": "run",
+"zh": "个数）",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "r6583",
+"kind": "run",
+"zh": "个数，「蹲",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "r6584",
+"kind": "run",
+"zh": "做多久（秒）",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "r6585",
+"kind": "run",
+"zh": "做的时候再按一次，接着再做一遍",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "r6586",
+"kind": "run",
+"zh": "动作包。",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "r6587",
+"kind": "run",
+"zh": "动作名（英文）",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "r6588",
+"kind": "run",
+"zh": "动作广场",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "r6589",
+"kind": "run",
+"zh": "导入动作包",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "r6590",
+"kind": "run",
+"zh": "开始走。",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "r6591",
+"kind": "run",
+"zh": "指令是动作进行时喂给模型的",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "r6592",
+"kind": "run",
+"zh": "指令（",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "r6593",
+"kind": "run",
+"zh": "收尾多久（秒）",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "r6594",
+"kind": "run",
+"zh": "比如",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "r6595",
+"kind": "run",
+"zh": "点播放，鸭子就做这个动作（要先按",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "r6596",
+"kind": "run",
+"zh": "站」这类开关式的写",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "r6597",
+"kind": "run",
+"zh": "站好）。",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "r6598",
+"kind": "run",
+"zh": "站起来、再按",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "r6599",
+"kind": "run",
+"zh": "走路用「手柄」页的摇杆，按",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "r6600",
+"kind": "run",
+"zh": "键按住会连着发，动作会一遍接一遍地做。",
+"files": [
+"web/actions.js"
+]
+},
+{
+"id": "s6601",
+"kind": "static",
+"zh": "R3 按一下开启并短叫一声，再按一下关闭；提示声后稍停再说话。 日常口令是“坐下”“站起来”“停”“点头”“摇头”“歪头”“前滚翻”“低头捡东西”“叫一声”“打招呼”， 执行后用叫声确认。",
+"files": [
+"web/audio-interaction.js"
+]
+},
+{
+"id": "s6602",
+"kind": "static",
+"zh": "」没成功",
+"files": [
+"web/audio-interaction.js"
+]
+},
+{
+"id": "s6603",
+"kind": "static",
+"zh": "中",
+"files": [
+"web/audio-interaction.js"
+]
+},
+{
+"id": "s6604",
+"kind": "static",
+"zh": "低",
+"files": [
+"web/audio-interaction.js"
+]
+},
+{
+"id": "s6605",
+"kind": "static",
+"zh": "关",
+"files": [
+"web/audio-interaction.js"
+]
+},
+{
+"id": "s6606",
+"kind": "static",
+"zh": "关闭监听",
+"files": [
+"web/audio-interaction.js"
+]
+},
+{
+"id": "s6607",
+"kind": "static",
+"zh": "听音乐",
+"files": [
+"web/audio-interaction.js"
+]
+},
+{
+"id": "s6608",
+"kind": "static",
+"zh": "复读开着：不是口令的话，鸭子用变调的鸭子声复读一遍。",
+"files": [
+"web/audio-interaction.js"
+]
+},
+{
+"id": "s6609",
+"kind": "static",
+"zh": "复读：关",
+"files": [
+"web/audio-interaction.js"
+]
+},
+{
+"id": "s6610",
+"kind": "static",
+"zh": "复读：开",
+"files": [
+"web/audio-interaction.js"
+]
+},
+{
+"id": "s6611",
+"kind": "static",
+"zh": "开启监听",
+"files": [
+"web/audio-interaction.js"
+]
+},
+{
+"id": "s6612",
+"kind": "static",
+"zh": "开着：没认出口令的话，鸭子用变调的鸭子声复读一遍；口令照常执行",
+"files": [
+"web/audio-interaction.js"
+]
+},
+{
+"id": "s6613",
+"kind": "static",
+"zh": "手机或音箱在旁边放歌，可以问“感觉怎么样”“喜欢这种歌吗”。 叫声按近期节奏感觉变化；低置信度时会用询问声回应。音乐模式暂不执行坐站口令或复读整首歌。",
+"files": [
+"web/audio-interaction.js"
+]
+},
+{
+"id": "s6614",
+"kind": "static",
+"zh": "普通话语不会原样播放；想让鸭子学你说话，点「复读」打开。",
+"files": [
+"web/audio-interaction.js"
+]
+},
+{
+"id": "s6615",
+"kind": "static",
+"zh": "最近一次「",
+"files": [
+"web/audio-interaction.js"
+]
+},
+{
+"id": "s6616",
+"kind": "static",
+"zh": "最高",
+"files": [
+"web/audio-interaction.js"
+]
+},
+{
+"id": "s6617",
+"kind": "static",
+"zh": "监听会持续到关闭。听音乐后，先关闭实体手柄、站稳并点“开始走”， 再保持网页在前台并停留在遥控区，点下面的“随乐律动”。头部会小幅跟拍；身体跟随效果取决于运动模型。 独立随乐律动开启后，失焦、切后台、滚出遥控区或切换站内页面仍会继续；关闭网页或连接断开会停止。 返回页面可停止律动。录制和录制中的随乐律动仍需保持前台和遥控区可见，离开后停止。",
+"files": [
+"web/audio-interaction.js"
+]
+},
+{
+"id": "s6618",
+"kind": "static",
+"zh": "等待语音服务连接",
+"files": [
+"web/audio-interaction.js"
+]
+},
+{
+"id": "s6619",
+"kind": "static",
+"zh": "语音与音乐互动",
+"files": [
+"web/audio-interaction.js"
+]
+},
+{
+"id": "s6620",
+"kind": "static",
+"zh": "语音开关没有完成",
+"files": [
+"web/audio-interaction.js"
+]
+},
+{
+"id": "s6621",
+"kind": "static",
+"zh": "语音识别还没准备好（模型加载中或没装好；稍等十几秒，一直这样就看一眼 duck-echo 日志）。",
+"files": [
+"web/audio-interaction.js"
+]
+},
+{
+"id": "s6622",
+"kind": "static",
+"zh": "语音连接中断",
+"files": [
+"web/audio-interaction.js"
+]
+},
+{
+"id": "s6623",
+"kind": "static",
+"zh": "退出音乐模式",
+"files": [
+"web/audio-interaction.js"
+]
+},
+{
+"id": "s6624",
+"kind": "static",
+"zh": "配置 AI 对话（文字试聊）",
+"files": [
+"web/audio-interaction.js"
+]
+},
+{
+"id": "s6625",
+"kind": "static",
+"zh": "高",
+"files": [
+"web/audio-interaction.js"
+]
+},
+{
+"id": "s6626",
+"kind": "static",
+"zh": "麦克风降噪：越高底噪越小，人声也越容易发闷；口令认不准就往低调",
+"files": [
+"web/audio-interaction.js"
+]
+},
+{
+"id": "r6627",
+"kind": "run",
+"zh": "再保持网页在前台并停留在遥控区，点下面的“随乐律动”。头部会小幅跟拍；身体跟随效果取决于运动模型。",
+"files": [
+"web/audio-interaction.js"
+]
+},
+{
+"id": "r6628",
+"kind": "run",
+"zh": "叫声按近期节奏感觉变化；低置信度时会用询问声回应。音乐模式暂不执行坐站口令或复读整首歌。",
+"files": [
+"web/audio-interaction.js"
+]
+},
+{
+"id": "r6629",
+"kind": "run",
+"zh": "对话（文字试聊）",
+"files": [
+"web/audio-interaction.js"
+]
+},
+{
+"id": "r6630",
+"kind": "run",
+"zh": "手机或音箱在旁边放歌，可以问“感觉怎么样”“喜欢这种歌吗”。",
+"files": [
+"web/audio-interaction.js"
+]
+},
+{
+"id": "r6631",
+"kind": "run",
+"zh": "执行后用叫声确认。",
+"files": [
+"web/audio-interaction.js"
+]
+},
+{
+"id": "r6632",
+"kind": "run",
+"zh": "按一下开启并短叫一声，再按一下关闭；提示声后稍停再说话。",
+"files": [
+"web/audio-interaction.js"
+]
+},
+{
+"id": "r6633",
+"kind": "run",
+"zh": "日常口令是“坐下”“站起来”“停”“点头”“摇头”“歪头”“前滚翻”“低头捡东西”“叫一声”“打招呼”，",
+"files": [
+"web/audio-interaction.js"
+]
+},
+{
+"id": "r6634",
+"kind": "run",
+"zh": "日志）。",
+"files": [
+"web/audio-interaction.js"
+]
+},
+{
+"id": "r6635",
+"kind": "run",
+"zh": "独立随乐律动开启后，失焦、切后台、滚出遥控区或切换站内页面仍会继续；关闭网页或连接断开会停止。",
+"files": [
+"web/audio-interaction.js"
+]
+},
+{
+"id": "r6636",
+"kind": "run",
+"zh": "监听会持续到关闭。听音乐后，先关闭实体手柄、站稳并点“开始走”，",
+"files": [
+"web/audio-interaction.js"
+]
+},
+{
+"id": "r6637",
+"kind": "run",
+"zh": "语音识别还没准备好（模型加载中或没装好；稍等十几秒，一直这样就看一眼",
+"files": [
+"web/audio-interaction.js"
+]
+},
+{
+"id": "r6638",
+"kind": "run",
+"zh": "返回页面可停止律动。录制和录制中的随乐律动仍需保持前台和遥控区可见，离开后停止。",
+"files": [
+"web/audio-interaction.js"
+]
+},
+{
+"id": "r6639",
+"kind": "run",
+"zh": "降噪",
+"files": [
+"web/audio-interaction.js"
+]
+},
+{
+"id": "s6640",
+"kind": "static",
+"zh": "低沉",
+"files": [
+"web/audio-ui-state.js"
+]
+},
+{
+"id": "s6641",
+"kind": "static",
+"zh": "摇摆",
+"files": [
+"web/audio-ui-state.js"
+]
+},
+{
+"id": "s6642",
+"kind": "static",
+"zh": "正在听你说话",
+"files": [
+"web/audio-ui-state.js"
+]
+},
+{
+"id": "s6643",
+"kind": "static",
+"zh": "正在听音乐和提问",
+"files": [
+"web/audio-ui-state.js"
+]
+},
+{
+"id": "s6644",
+"kind": "static",
+"zh": "监听已关闭",
+"files": [
+"web/audio-ui-state.js",
+"web/settings-microphone.js"
+]
+},
+{
+"id": "s6645",
+"kind": "static",
+"zh": "等待清晰节拍",
+"files": [
+"web/audio-ui-state.js"
+]
+},
+{
+"id": "s6646",
+"kind": "static",
+"zh": "等待稳定节拍",
+"files": [
+"web/audio-ui-state.js"
+]
+},
+{
+"id": "s6647",
+"kind": "static",
+"zh": "语音服务未连接",
+"files": [
+"web/audio-ui-state.js"
+]
+},
+{
+"id": "s6648",
+"kind": "static",
+"zh": "轻快",
+"files": [
+"web/audio-ui-state.js"
+]
+},
+{
+"id": "s6649",
+"kind": "static",
+"zh": "随乐律动中",
+"files": [
+"web/audio-ui-state.js"
+]
+},
+{
+"id": "s6650",
+"kind": "static",
+"zh": ">电池设置 ›",
+"files": [
+"web/battery.js"
+]
+},
+{
+"id": "s6651",
+"kind": "static",
+"zh": ">看日志",
+"files": [
+"web/battery.js"
+]
+},
+{
+"id": "s6652",
+"kind": "static",
+"zh": "V · 主程序读数",
+"files": [
+"web/battery.js"
+]
+},
+{
+"id": "s6653",
+"kind": "static",
+"zh": "title=\"提醒线\">",
+"files": [
+"web/battery.js"
+]
+},
+{
+"id": "s6654",
+"kind": "static",
+"zh": "title=\"红线\">",
+"files": [
+"web/battery.js"
+]
+},
+{
+"id": "s6655",
+"kind": "static",
+"zh": "估算中",
+"files": [
+"web/battery.js"
+]
+},
+{
+"id": "s6656",
+"kind": "static",
+"zh": "台架电源",
+"files": [
+"web/battery.js"
+]
+},
+{
+"id": "s6657",
+"kind": "static",
+"zh": "电池：",
+"files": [
+"web/battery.js"
+]
+},
+{
+"id": "s6658",
+"kind": "static",
+"zh": "电源电压",
+"files": [
+"web/battery.js"
+]
+},
+{
+"id": "s6659",
+"kind": "static",
+"zh": "电量怎么算的",
+"files": [
+"web/battery.js"
+]
+},
+{
+"id": "s6660",
+"kind": "static",
+"zh": "，点开看怎么算的",
+"files": [
+"web/battery.js"
+]
+},
+{
+"id": "p6661",
+"kind": "pattern",
+"zh": "{0} V · 主程序读数",
+"files": [
+"web/battery.js"
+]
+},
+{
+"id": "p6662",
+"kind": "pattern",
+"zh": "{0}估算中{1}",
+"files": [
+"web/battery.js"
+]
+},
+{
+"id": "p6663",
+"kind": "pattern",
+"zh": "电池：{0}{1}，点开看怎么算的",
+"files": [
+"web/battery.js"
+]
+},
+{
+"id": "p6664",
+"kind": "pattern",
+"zh": "，{0} 秒",
+"files": [
+"web/battery.js"
+]
+},
+{
+"id": "r6665",
+"kind": "run",
+"zh": "主程序读数",
+"files": [
+"web/battery.js"
+]
+},
+{
+"id": "r6666",
+"kind": "run",
+"zh": "电池设置",
+"files": [
+"web/battery.js"
+]
+},
+{
+"id": "r6667",
+"kind": "run",
+"zh": "看日志",
+"files": [
+"web/battery.js"
+]
+},
+{
+"id": "s6668",
+"kind": "static",
+"zh": "ICE 无效",
+"files": [
+"web/camera-link.js"
+]
+},
+{
+"id": "s6669",
+"kind": "static",
+"zh": "SDP 无效",
+"files": [
+"web/camera-link.js"
+]
+},
+{
+"id": "s6670",
+"kind": "static",
+"zh": "会话编号无效",
+"files": [
+"web/camera-link.js"
+]
+},
+{
+"id": "s6671",
+"kind": "static",
+"zh": "信令数据无效",
+"files": [
+"web/camera-link.js"
+]
+},
+{
+"id": "s6672",
+"kind": "static",
+"zh": "发现多个视频来源，无法确认这只鸭子的画面。",
+"files": [
+"web/camera-link.js"
+]
+},
+{
+"id": "s6673",
+"kind": "static",
+"zh": "接收画面超时，视频已停止更新。",
+"files": [
+"web/camera-link.js"
+]
+},
+{
+"id": "s6674",
+"kind": "static",
+"zh": "摄像头信令数据超出限制。",
+"files": [
+"web/camera-link.js"
+]
+},
+{
+"id": "s6675",
+"kind": "static",
+"zh": "摄像头信令服务报告错误，请重新连接。",
+"files": [
+"web/camera-link.js"
+]
+},
+{
+"id": "s6676",
+"kind": "static",
+"zh": "摄像头信令端口无效。",
+"files": [
+"web/camera-link.js"
+]
+},
+{
+"id": "s6677",
+"kind": "static",
+"zh": "摄像头信令路径无效。",
+"files": [
+"web/camera-link.js"
+]
+},
+{
+"id": "s6678",
+"kind": "static",
+"zh": "摄像头信令连接断开，请重新连接。",
+"files": [
+"web/camera-link.js"
+]
+},
+{
+"id": "s6679",
+"kind": "static",
+"zh": "摄像头协商失败：",
+"files": [
+"web/camera-link.js"
+]
+},
+{
+"id": "s6680",
+"kind": "static",
+"zh": "摄像头拒绝了视频会话，请稍后重新连接。",
+"files": [
+"web/camera-link.js"
+]
+},
+{
+"id": "s6681",
+"kind": "static",
+"zh": "摄像头结束了视频会话，请重新连接。",
+"files": [
+"web/camera-link.js"
+]
+},
+{
+"id": "s6682",
+"kind": "static",
+"zh": "摄像头视频轨道已结束。",
+"files": [
+"web/camera-link.js"
+]
+},
+{
+"id": "s6683",
+"kind": "static",
+"zh": "摄像头连接失败：",
+"files": [
+"web/camera-link.js"
+]
+},
+{
+"id": "s6684",
+"kind": "static",
+"zh": "数据无效",
+"files": [
+"web/camera-link.js"
+]
+},
+{
+"id": "s6685",
+"kind": "static",
+"zh": "没有可识别的本机视频来源，请检查 mediad。",
+"files": [
+"web/camera-link.js"
+]
+},
+{
+"id": "s6686",
+"kind": "static",
+"zh": "浏览器没有开始播放，请点击重新连接。",
+"files": [
+"web/camera-link.js"
+]
+},
+{
+"id": "s6687",
+"kind": "static",
+"zh": "端口",
+"files": [
+"web/camera-link.js"
+]
+},
+{
+"id": "s6688",
+"kind": "static",
+"zh": "等待摄像头画面超时，请检查视频来源。",
+"files": [
+"web/camera-link.js"
+]
+},
+{
+"id": "s6689",
+"kind": "static",
+"zh": "视频来源列表无效",
+"files": [
+"web/camera-link.js"
+]
+},
+{
+"id": "s6690",
+"kind": "static",
+"zh": "视频连接已断开，请重新连接。",
+"files": [
+"web/camera-link.js"
+]
+},
+{
+"id": "s6691",
+"kind": "static",
+"zh": "这个浏览器不支持 WebRTC 预览。",
+"files": [
+"web/camera-link.js"
+]
+},
+{
+"id": "s6692",
+"kind": "static",
+"zh": "连不上摄像头信令",
+"files": [
+"web/camera-link.js"
+]
+},
+{
+"id": "s6693",
+"kind": "static",
+"zh": "，请检查 mediad 和局域网连接。",
+"files": [
+"web/camera-link.js"
+]
+},
+{
+"id": "p6694",
+"kind": "pattern",
+"zh": "摄像头协商失败：{0}",
+"files": [
+"web/camera-link.js"
+]
+},
+{
+"id": "p6695",
+"kind": "pattern",
+"zh": "摄像头连接失败：{0}",
+"files": [
+"web/camera-link.js"
+]
+},
+{
+"id": "p6696",
+"kind": "pattern",
+"zh": "端口 {0}",
+"files": [
+"web/camera-link.js"
+]
+},
+{
+"id": "p6697",
+"kind": "pattern",
+"zh": "连不上摄像头信令{0}，请检查 mediad 和局域网连接。",
+"files": [
+"web/camera-link.js"
+]
+},
+{
+"id": "r6698",
+"kind": "run",
+"zh": "和局域网连接。",
+"files": [
+"web/camera-link.js"
+]
+},
+{
+"id": "r6699",
+"kind": "run",
+"zh": "没有可识别的本机视频来源，请检查",
+"files": [
+"web/camera-link.js"
+]
+},
+{
+"id": "r6700",
+"kind": "run",
+"zh": "这个浏览器不支持",
+"files": [
+"web/camera-link.js"
+]
+},
+{
+"id": "r6701",
+"kind": "run",
+"zh": "预览。",
+"files": [
+"web/camera-link.js"
+]
+},
+{
+"id": "r6702",
+"kind": "run",
+"zh": "，请检查",
+"files": [
+"web/camera-link.js"
+]
+},
+{
+"id": "s6703",
+"kind": "static",
+"zh": "下载 HTTPS 证书",
+"files": [
+"web/certificate-download.js"
+]
+},
+{
+"id": "s6704",
+"kind": "static",
+"zh": "下载未完成，请使用右侧单独打开入口。",
+"files": [
+"web/certificate-download.js"
+]
+},
+{
+"id": "s6705",
+"kind": "static",
+"zh": "单独打开证书",
+"files": [
+"web/certificate-download.js"
+]
+},
+{
+"id": "s6706",
+"kind": "static",
+"zh": "设备没有生成CA证书",
+"files": [
+"web/certificate-download.js"
+]
+},
+{
+"id": "s6707",
+"kind": "static",
+"zh": "证书已读取，请在浏览器下载列表中查看 Microduck-Local-CA.crt。",
+"files": [
+"web/certificate-download.js"
+]
+},
+{
+"id": "s6708",
+"kind": "static",
+"zh": "证书文件大小异常，请勿安装",
+"files": [
+"web/certificate-download.js"
+]
+},
+{
+"id": "s6709",
+"kind": "static",
+"zh": "证书读取失败（HTTP",
+"files": [
+"web/certificate-download.js"
+]
+},
+{
+"id": "s6710",
+"kind": "static",
+"zh": "读取证书中…",
+"files": [
+"web/certificate-download.js"
+]
+},
+{
+"id": "r6711",
+"kind": "run",
+"zh": "设备没有生成",
+"files": [
+"web/certificate-download.js"
+]
+},
+{
+"id": "r6712",
+"kind": "run",
+"zh": "证书",
+"files": [
+"web/certificate-download.js",
+"web/settings-ai.js"
+]
+},
+{
+"id": "r6713",
+"kind": "run",
+"zh": "证书已读取，请在浏览器下载列表中查看",
+"files": [
+"web/certificate-download.js"
+]
+},
+{
+"id": "r6714",
+"kind": "run",
+"zh": "证书读取失败（",
+"files": [
+"web/certificate-download.js"
+]
+},
+{
+"id": "s6715",
+"kind": "static",
+"zh": "IMU 实时状态",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6716",
+"kind": "static",
+"zh": "aria-label=\"IMU 实时状态\">",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6717",
+"kind": "static",
+"zh": "ms 前",
+"files": [
+"web/communication-health.js",
+"web/tune.js"
+]
+},
+{
+"id": "s6718",
+"kind": "static",
+"zh": "role=\"region\" aria-label=\"舵机卡片，左右滑动查看\" tabindex=\"0\">",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6719",
+"kind": "static",
+"zh": "suffix=\" / 60 秒\" /> <",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6720",
+"kind": "static",
+"zh": "· 只读查看",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6721",
+"kind": "static",
+"zh": "。 固定参数是已读取的快照，不随网页刷新重读；未提供的值不会补成默认值。",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6722",
+"kind": "static",
+"zh": "上力前 RAM P / D / I（缓存）",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6723",
+"kind": "static",
+"zh": "上力前加速度参数",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6724",
+"kind": "static",
+"zh": "丢弃样本",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6725",
+"kind": "static",
+"zh": "主程序上力前快照",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6726",
+"kind": "static",
+"zh": "主程序回读",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6727",
+"kind": "static",
+"zh": "传感器数据年龄上界",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6728",
+"kind": "static",
+"zh": "传感器温度",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6729",
+"kind": "static",
+"zh": "全总线坏校验",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6730",
+"kind": "static",
+"zh": "全部显示",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6731",
+"kind": "static",
+"zh": "关节角速度",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6732",
+"kind": "static",
+"zh": "加速度 X / Y / Z",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6733",
+"kind": "static",
+"zh": "协议",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6734",
+"kind": "static",
+"zh": "历史记录；当前状态以上方实时状态为准。",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6735",
+"kind": "static",
+"zh": "参数与标定",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6736",
+"kind": "static",
+"zh": "参数来源：",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6737",
+"kind": "static",
+"zh": "参数读取时间未提供",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6738",
+"kind": "static",
+"zh": "向右查看舵机",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6739",
+"kind": "static",
+"zh": "向左查看舵机",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6740",
+"kind": "static",
+"zh": "四元数 W / X / Y / Z",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6741",
+"kind": "static",
+"zh": "固件身份",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6742",
+"kind": "static",
+"zh": "在线反馈",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6743",
+"kind": "static",
+"zh": "坏校验",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6744",
+"kind": "static",
+"zh": "姿态数值",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6745",
+"kind": "static",
+"zh": "姿态数值 ·",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6746",
+"kind": "static",
+"zh": "存储 P / D",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6747",
+"kind": "static",
+"zh": "存储 P / D / I（缓存）",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6748",
+"kind": "static",
+"zh": "实时状态",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6749",
+"kind": "static",
+"zh": "左右滑动查看",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6750",
+"kind": "static",
+"zh": "已提供的回读",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6751",
+"kind": "static",
+"zh": "已过期",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6752",
+"kind": "static",
+"zh": "总线 ID200",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6753",
+"kind": "static",
+"zh": "拒收样本",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6754",
+"kind": "static",
+"zh": "收起 ▴",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6755",
+"kind": "static",
+"zh": "数据年龄",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6756",
+"kind": "static",
+"zh": "数据年龄包含传感器报告值和主机接收后的等待时间。",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6757",
+"kind": "static",
+"zh": "数据年龄按主程序接收时间计算。",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6758",
+"kind": "static",
+"zh": "数据正常",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6759",
+"kind": "static",
+"zh": "数据过期",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6760",
+"kind": "static",
+"zh": "无效样本",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6761",
+"kind": "static",
+"zh": "暂无有效统计",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6762",
+"kind": "static",
+"zh": "更新时间未知",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6763",
+"kind": "static",
+"zh": "更新率按实际新数据统计，和网页刷新次数不同。",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6764",
+"kind": "static",
+"zh": "更新率是主程序接收的有效数据频率，传感器内部采样率未提供。",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6765",
+"kind": "static",
+"zh": "最低电压",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6766",
+"kind": "static",
+"zh": "最新反馈",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6767",
+"kind": "static",
+"zh": "最近错误",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6768",
+"kind": "static",
+"zh": "最长连续缺回包",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6769",
+"kind": "static",
+"zh": "最高温度",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6770",
+"kind": "static",
+"zh": "有应答 · 统计未知",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6771",
+"kind": "static",
+"zh": "有效快照更新",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6772",
+"kind": "static",
+"zh": "有效接收更新",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6773",
+"kind": "static",
+"zh": "有效数据更新",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6774",
+"kind": "static",
+"zh": "有效读取更新",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6775",
+"kind": "static",
+"zh": "未提供",
+"files": [
+"web/communication-health.js",
+"web/models.js"
+]
+},
+{
+"id": "s6776",
+"kind": "static",
+"zh": "未提供的加速度、温度等信息不作推算。这里不直接把大幅姿态变化判断为漂移。",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6777",
+"kind": "static",
+"zh": "来源待确认",
+"files": [
+"web/communication-health.js",
+"web/sensors.js"
+]
+},
+{
+"id": "s6778",
+"kind": "static",
+"zh": "板卡",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6779",
+"kind": "static",
+"zh": "模型方向",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6780",
+"kind": "static",
+"zh": "模拟数据",
+"files": [
+"web/communication-health.js",
+"web/sensors.js"
+]
+},
+{
+"id": "s6781",
+"kind": "static",
+"zh": "窗口覆盖",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6782",
+"kind": "static",
+"zh": "等待新数据",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6783",
+"kind": "static",
+"zh": "等待新数据 / 数据过期",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6784",
+"kind": "static",
+"zh": "等待舵机回读。主程序、调试会话和每颗舵机的状态分别显示。",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6785",
+"kind": "static",
+"zh": "累计应答",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6786",
+"kind": "static",
+"zh": "累计样本",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6787",
+"kind": "static",
+"zh": "累计缺回包",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6788",
+"kind": "static",
+"zh": "累计请求",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6789",
+"kind": "static",
+"zh": "缺回包",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6790",
+"kind": "static",
+"zh": "缺回包率 = 窗口内未获可用应答 / 实际发出的读取请求；不足60秒时按已覆盖时段统计。全总线校验错误不归到某一颗舵机。",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6791",
+"kind": "static",
+"zh": "舵机卡片，左右滑动查看",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6792",
+"kind": "static",
+"zh": "舵机实时状态",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6793",
+"kind": "static",
+"zh": "角度上限",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6794",
+"kind": "static",
+"zh": "角度下限",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6795",
+"kind": "static",
+"zh": "角速度 X / Y / Z",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6796",
+"kind": "static",
+"zh": "详情 ▾",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6797",
+"kind": "static",
+"zh": "读取失败",
+"files": [
+"web/communication-health.js",
+"web/sensors.js"
+]
+},
+{
+"id": "s6798",
+"kind": "static",
+"zh": "读取错误",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6799",
+"kind": "static",
+"zh": "调试会话回读",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6800",
+"kind": "static",
+"zh": "调试会话寄存器回读",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6801",
+"kind": "static",
+"zh": "负载原始值",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6802",
+"kind": "static",
+"zh": "超时",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6803",
+"kind": "static",
+"zh": "过期样本",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6804",
+"kind": "static",
+"zh": "运行 P / D",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6805",
+"kind": "static",
+"zh": "运行 P / D / I",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6806",
+"kind": "static",
+"zh": "运行限力",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6807",
+"kind": "static",
+"zh": "近60秒缺回包率",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6808",
+"kind": "static",
+"zh": "近期有缺回包",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6809",
+"kind": "static",
+"zh": "连接已断开",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6810",
+"kind": "static",
+"zh": "连续缺",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6811",
+"kind": "static",
+"zh": "连续缺回包",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6812",
+"kind": "static",
+"zh": "配置 P / D",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6813",
+"kind": "static",
+"zh": "配置、回读与缓存",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6814",
+"kind": "static",
+"zh": "配置限力",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6815",
+"kind": "static",
+"zh": "零位偏移",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6816",
+"kind": "static",
+"zh": "颗舵机 ·",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6817",
+"kind": "static",
+"zh": "颗需关注",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "p6818",
+"kind": "pattern",
+"zh": "{0} ms 前",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "p6819",
+"kind": "pattern",
+"zh": "姿态数值 · {0}",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "p6820",
+"kind": "pattern",
+"zh": "姿态数值{0} · {1}",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "p6821",
+"kind": "pattern",
+"zh": "连续缺 {0} 次",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "r6822",
+"kind": "run",
+"zh": "只读查看",
+"files": [
+"web/communication-health.js",
+"web/runtime-diagnostics.js"
+]
+},
+{
+"id": "r6823",
+"kind": "run",
+"zh": "固定参数是已读取的快照，不随网页刷新重读；未提供的值不会补成默认值。",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "r6824",
+"kind": "run",
+"zh": "存储",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "r6825",
+"kind": "run",
+"zh": "实际发出的读取请求；不足",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "r6826",
+"kind": "run",
+"zh": "秒时按已覆盖时段统计。全总线校验错误不归到某一颗舵机。",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "r6827",
+"kind": "run",
+"zh": "秒缺回包率",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "r6828",
+"kind": "run",
+"zh": "窗口内未获可用应答",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "r6829",
+"kind": "run",
+"zh": "统计未知",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "r6830",
+"kind": "run",
+"zh": "缺回包率",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "r6831",
+"kind": "run",
+"zh": "角速度",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "r6832",
+"kind": "run",
+"zh": "详情",
+"files": [
+"web/communication-health.js",
+"web/tune.js"
+]
+},
+{
+"id": "r6833",
+"kind": "run",
+"zh": "近",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "r6834",
+"kind": "run",
+"zh": "（缓存）",
+"files": [
+"web/communication-health.js"
+]
+},
+{
+"id": "s6835",
+"kind": "static",
+"zh": "先不",
+"files": [
+"web/confirm.js"
+]
+},
+{
+"id": "s6836",
+"kind": "static",
+"zh": "确定",
+"files": [
+"web/confirm.js"
+]
+},
+{
+"id": "s6837",
+"kind": "static",
+"zh": "worker 出错",
+"files": [
+"web/duck3d.js"
+]
+},
+{
+"id": "s6838",
+"kind": "static",
+"zh": "模型舵机绑定无效或重复：",
+"files": [
+"web/duck3d.js"
+]
+},
+{
+"id": "p6839",
+"kind": "pattern",
+"zh": "模型舵机绑定无效或重复：{0}",
+"files": [
+"web/duck3d.js"
+]
+},
+{
+"id": "s6840",
+"kind": "static",
+"zh": "Studio 需要打开 JavaScript。",
+"files": [
+"web/index.html"
+]
+},
+{
+"id": "r6841",
+"kind": "run",
+"zh": "需要打开",
+"files": [
+"web/index.html"
+]
+},
+{
+"id": "s6842",
+"kind": "static",
+"zh": "手机中控需要打开 JavaScript。",
+"files": [
+"web/m.html"
+]
+},
+{
+"id": "s6843",
+"kind": "static",
+"zh": "正在打开…",
+"files": [
+"web/m.html"
+]
+},
+{
+"id": "s6844",
+"kind": "static",
+"zh": "鸭鸭 · 手机中控",
+"files": [
+"web/m.html"
+]
+},
+{
+"id": "r6845",
+"kind": "run",
+"zh": "手机中控",
+"files": [
+"web/m.html"
+]
+},
+{
+"id": "r6846",
+"kind": "run",
+"zh": "手机中控需要打开",
+"files": [
+"web/m.html"
+]
+},
+{
+"id": "s6847",
+"kind": "static",
+"zh": ">导出备份",
+"files": [
+"web/maintenance.js"
+]
+},
+{
+"id": "s6848",
+"kind": "static",
+"zh": ">确认恢复配置",
+"files": [
+"web/maintenance.js"
+]
+},
+{
+"id": "s6849",
+"kind": "static",
+"zh": ">鸭子安全关机",
+"files": [
+"web/maintenance.js"
+]
+},
+{
+"id": "s6850",
+"kind": "static",
+"zh": "份配置",
+"files": [
+"web/maintenance.js"
+]
+},
+{
+"id": "s6851",
+"kind": "static",
+"zh": "份配置。恢复前备份：",
+"files": [
+"web/maintenance.js"
+]
+},
+{
+"id": "s6852",
+"kind": "static",
+"zh": "关机与备份",
+"files": [
+"web/maintenance.js"
+]
+},
+{
+"id": "s6853",
+"kind": "static",
+"zh": "关机已安排，页面断开属于正常现象。请等待至少20秒、确认设备已停止运行后再切断电源。",
+"files": [
+"web/maintenance.js"
+]
+},
+{
+"id": "s6854",
+"kind": "static",
+"zh": "关闭网页不会关闭鸭子。断电前请使用安全关机，并等待系统完成关机。",
+"files": [
+"web/maintenance.js"
+]
+},
+{
+"id": "s6855",
+"kind": "static",
+"zh": "备份包含舵机/IMU标定、手柄映射、已保存的连接设置、相机设备树及 ToF 启动配置，并附当前程序源码供离线救援。包含 API Key，请妥善保管，勿公开分享。登录密码和浏览器会话不在备份内。",
+"files": [
+"web/maintenance.js"
+]
+},
+{
+"id": "s6856",
+"kind": "static",
+"zh": "备份已生成，请确认浏览器已保存文件",
+"files": [
+"web/maintenance.js"
+]
+},
+{
+"id": "s6857",
+"kind": "static",
+"zh": "备份文件不能超过16MB",
+"files": [
+"web/maintenance.js"
+]
+},
+{
+"id": "s6858",
+"kind": "static",
+"zh": "导入只恢复配置；附带源码不由网页执行或覆盖。",
+"files": [
+"web/maintenance.js"
+]
+},
+{
+"id": "s6859",
+"kind": "static",
+"zh": "导入备份文件",
+"files": [
+"web/maintenance.js"
+]
+},
+{
+"id": "s6860",
+"kind": "static",
+"zh": "导出失败",
+"files": [
+"web/maintenance.js"
+]
+},
+{
+"id": "s6861",
+"kind": "static",
+"zh": "将恢复",
+"files": [
+"web/maintenance.js"
+]
+},
+{
+"id": "s6862",
+"kind": "static",
+"zh": "已恢复",
+"files": [
+"web/maintenance.js",
+"web/models.js"
+]
+},
+{
+"id": "s6863",
+"kind": "static",
+"zh": "恢复失败，请查看维护日志",
+"files": [
+"web/maintenance.js"
+]
+},
+{
+"id": "s6864",
+"kind": "static",
+"zh": "恢复所列配置？请先扶稳鸭子并卸力。系统会备份当前配置，再恢复并重启相关服务。",
+"files": [
+"web/maintenance.js"
+]
+},
+{
+"id": "s6865",
+"kind": "static",
+"zh": "恢复请求被拒绝",
+"files": [
+"web/maintenance.js"
+]
+},
+{
+"id": "s6866",
+"kind": "static",
+"zh": "操作失败",
+"files": [
+"web/maintenance.js",
+"web/pad.js"
+]
+},
+{
+"id": "s6867",
+"kind": "static",
+"zh": "来源：",
+"files": [
+"web/maintenance.js"
+]
+},
+{
+"id": "s6868",
+"kind": "static",
+"zh": "校验通过，请核对后恢复",
+"files": [
+"web/maintenance.js"
+]
+},
+{
+"id": "s6869",
+"kind": "static",
+"zh": "正在处理，请勿断电…",
+"files": [
+"web/maintenance.js"
+]
+},
+{
+"id": "s6870",
+"kind": "static",
+"zh": "正在核对恢复结果…",
+"files": [
+"web/maintenance.js"
+]
+},
+{
+"id": "s6871",
+"kind": "static",
+"zh": "相机设备树只导出，不通过网页恢复，如需恢复请手动处理。",
+"files": [
+"web/maintenance.js"
+]
+},
+{
+"id": "s6872",
+"kind": "static",
+"zh": "确定安全关机？请先将鸭子放稳或扶住，关机会卸力。收到确认后请等待至少20秒再断电。",
+"files": [
+"web/maintenance.js"
+]
+},
+{
+"id": "s6873",
+"kind": "static",
+"zh": "设备尚未确认恢复结果。重新连接后打开本页可继续核对。",
+"files": [
+"web/maintenance.js"
+]
+},
+{
+"id": "s6874",
+"kind": "static",
+"zh": "请重新登录后查看恢复结果",
+"files": [
+"web/maintenance.js"
+]
+},
+{
+"id": "s6875",
+"kind": "static",
+"zh": "连接中断，未收到关机回执。请确认系统已停止后再断电。",
+"files": [
+"web/maintenance.js"
+]
+},
+{
+"id": "r6876",
+"kind": "run",
+"zh": "关机已安排，页面断开属于正常现象。请等待至少",
+"files": [
+"web/maintenance.js"
+]
+},
+{
+"id": "r6877",
+"kind": "run",
+"zh": "启动配置，并附当前程序源码供离线救援。包含",
+"files": [
+"web/maintenance.js"
+]
+},
+{
+"id": "r6878",
+"kind": "run",
+"zh": "备份包含舵机",
+"files": [
+"web/maintenance.js"
+]
+},
+{
+"id": "r6879",
+"kind": "run",
+"zh": "备份文件不能超过",
+"files": [
+"web/maintenance.js"
+]
+},
+{
+"id": "r6880",
+"kind": "run",
+"zh": "导出备份",
+"files": [
+"web/maintenance.js"
+]
+},
+{
+"id": "r6881",
+"kind": "run",
+"zh": "恢复前请再输入网页登录密码",
+"files": [
+"web/maintenance.js"
+]
+},
+{
+"id": "r6882",
+"kind": "run",
+"zh": "标定、手柄映射、已保存的连接设置、相机设备树及",
+"files": [
+"web/maintenance.js"
+]
+},
+{
+"id": "r6883",
+"kind": "run",
+"zh": "确定安全关机？请先将鸭子放稳或扶住，关机会卸力。收到确认后请等待至少",
+"files": [
+"web/maintenance.js"
+]
+},
+{
+"id": "r6884",
+"kind": "run",
+"zh": "确认恢复配置",
+"files": [
+"web/maintenance.js"
+]
+},
+{
+"id": "r6885",
+"kind": "run",
+"zh": "秒、确认设备已停止运行后再切断电源。",
+"files": [
+"web/maintenance.js"
+]
+},
+{
+"id": "r6886",
+"kind": "run",
+"zh": "秒再断电。",
+"files": [
+"web/maintenance.js",
+"web/shutdown-button.js"
+]
+},
+{
+"id": "r6887",
+"kind": "run",
+"zh": "鸭子安全关机",
+"files": [
+"web/maintenance.js"
+]
+},
+{
+"id": "r6888",
+"kind": "run",
+"zh": "，请妥善保管，勿公开分享。登录密码和浏览器会话不在备份内。",
+"files": [
+"web/maintenance.js"
+]
+},
+{
+"id": "s6889",
+"kind": "static",
+"zh": ">停止自测",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6890",
+"kind": "static",
+"zh": ">断开连接",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6891",
+"kind": "static",
+"zh": ">连接并使用",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6892",
+"kind": "static",
+"zh": "aria-label=\"麦克风输入电平\">",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6893",
+"kind": "static",
+"zh": "· 已配对",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6894",
+"kind": "static",
+"zh": "。条件满足后会自动安装。",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6895",
+"kind": "static",
+"zh": "上次安装没成功：",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6896",
+"kind": "static",
+"zh": "停止复读自测后，可以搜索或连接其他耳机。",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6897",
+"kind": "static",
+"zh": "复读自测",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6898",
+"kind": "static",
+"zh": "复读自测已停止，已恢复原来的语音设置。",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6899",
+"kind": "static",
+"zh": "复读自测已结束",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6900",
+"kind": "static",
+"zh": "复读自测未完成",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6901",
+"kind": "static",
+"zh": "外接 · J2＋J9",
+"files": [
+"web/microphone.js",
+"web/settings-microphone.js"
+]
+},
+{
+"id": "s6902",
+"kind": "static",
+"zh": "外接 · 仅 J2",
+"files": [
+"web/microphone.js",
+"web/settings-microphone.js"
+]
+},
+{
+"id": "s6903",
+"kind": "static",
+"zh": "外接 · 仅 J9",
+"files": [
+"web/microphone.js",
+"web/settings-microphone.js"
+]
+},
+{
+"id": "s6904",
+"kind": "static",
+"zh": "安装蓝牙录音组件",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6905",
+"kind": "static",
+"zh": "对着选中的麦克风说话，由鸭子喇叭原声回放。自测期间暂停动作口令执行。",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6906",
+"kind": "static",
+"zh": "尚未连接蓝牙麦克风",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6907",
+"kind": "static",
+"zh": "已保存的耳机",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6908",
+"kind": "static",
+"zh": "已忘记耳机，需要重新搜索配对。",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6909",
+"kind": "static",
+"zh": "已配对 · 已连接 · 通话服务就绪",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6910",
+"kind": "static",
+"zh": "已配对 · 等待连接",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6911",
+"kind": "static",
+"zh": "开始复读自测",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6912",
+"kind": "static",
+"zh": "开始自测后可查看收音电平",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6913",
+"kind": "static",
+"zh": "当前收音：",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6914",
+"kind": "static",
+"zh": "录音失败，请重试",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6915",
+"kind": "static",
+"zh": "忘记耳机",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6916",
+"kind": "static",
+"zh": "搜索到的语音蓝牙设备",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6917",
+"kind": "static",
+"zh": "搜索蓝牙耳机",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6918",
+"kind": "static",
+"zh": "收音中断，正在恢复…",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6919",
+"kind": "static",
+"zh": "断开会保留配对；忘记后需要重新配对。当前使用蓝牙收音时，会先停止自测并切回板载输入。",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6920",
+"kind": "static",
+"zh": "无法读取语音蓝牙状态",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6921",
+"kind": "static",
+"zh": "无法读取麦克风状态",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6922",
+"kind": "static",
+"zh": "未搜到支持通话麦克风的耳机。请重新进入配对模式，再搜索一次。",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6923",
+"kind": "static",
+"zh": "板载麦克风",
+"files": [
+"web/microphone.js",
+"web/settings-microphone.js"
+]
+},
+{
+"id": "s6924",
+"kind": "static",
+"zh": "板载＋外接（J2＋J9）",
+"files": [
+"web/microphone.js",
+"web/settings-microphone.js"
+]
+},
+{
+"id": "s6925",
+"kind": "static",
+"zh": "正在切换自测状态…",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6926",
+"kind": "static",
+"zh": "正在安装蓝牙录音组件，大约半分钟…",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6927",
+"kind": "static",
+"zh": "正在开始安装…",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6928",
+"kind": "static",
+"zh": "正在恢复蓝牙收音…",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6929",
+"kind": "static",
+"zh": "正在接收蓝牙音频",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6930",
+"kind": "static",
+"zh": "正在搜索耳机…",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6931",
+"kind": "static",
+"zh": "正在收音与回放",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6932",
+"kind": "static",
+"zh": "正在断开耳机…",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6933",
+"kind": "static",
+"zh": "正在移除耳机配对…",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6934",
+"kind": "static",
+"zh": "正在等待音频数据…",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6935",
+"kind": "static",
+"zh": "正在连接通话麦克风…",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6936",
+"kind": "static",
+"zh": "状态读取失败，请重试",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6937",
+"kind": "static",
+"zh": "等待确认",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6938",
+"kind": "static",
+"zh": "系统里已经有蓝牙录音组件，但耳机通话麦克风的服务没开。点一下就按耳机麦克风配好并启动，大约半分钟；安装时别让鸭子走路。",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6939",
+"kind": "static",
+"zh": "耳机已断开，配对已保留，可直接重新连接。",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6940",
+"kind": "static",
+"zh": "耳机已连接，录音失败",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6941",
+"kind": "static",
+"zh": "耳机已配对，通话麦克风未连接",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6942",
+"kind": "static",
+"zh": "自测已开启，等待音频状态",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6943",
+"kind": "static",
+"zh": "自测未开启",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6944",
+"kind": "static",
+"zh": "蓝牙录音组件已装好，可以搜索耳机了。",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6945",
+"kind": "static",
+"zh": "蓝牙录音组件没有开始安装",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6946",
+"kind": "static",
+"zh": "蓝牙录音组件还没装上。不用联网，点一下就装，大约半分钟；安装时别让鸭子走路。",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6947",
+"kind": "static",
+"zh": "蓝牙耳机",
+"files": [
+"web/microphone.js",
+"web/settings-microphone.js"
+]
+},
+{
+"id": "s6948",
+"kind": "static",
+"zh": "让耳机进入配对模式并靠近鸭子。连接并使用后，声音从耳机麦克风输入，继续由鸭子的喇叭播放。",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6949",
+"kind": "static",
+"zh": "语音蓝牙操作失败",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6950",
+"kind": "static",
+"zh": "语音蓝牙状态读取失败，请重试",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6951",
+"kind": "static",
+"zh": "说完一句，等待鸭子回放结束后再说下一句。停止自测或离开本页后恢复原来的语音设置。",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6952",
+"kind": "static",
+"zh": "输入电平",
+"files": [
+"web/microphone.js",
+"web/settings-microphone.js"
+]
+},
+{
+"id": "s6953",
+"kind": "static",
+"zh": "连接并使用",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6954",
+"kind": "static",
+"zh": "连接状态待确认",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6955",
+"kind": "static",
+"zh": "选择收音来源，连接蓝牙耳机，听一遍鸭子喇叭的实际回放。",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6956",
+"kind": "static",
+"zh": "通话服务已连接，已选择蓝牙输入。开启监听或复读自测后开始收音。",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6957",
+"kind": "static",
+"zh": "通话服务已连接，等待开启收音",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6958",
+"kind": "static",
+"zh": "配对并使用",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6959",
+"kind": "static",
+"zh": "重新安装",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6960",
+"kind": "static",
+"zh": "重试复读自测",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6961",
+"kind": "static",
+"zh": "麦克风输入电平",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "p6962",
+"kind": "pattern",
+"zh": "当前收音：{0}。",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "p6963",
+"kind": "pattern",
+"zh": "输入电平 {0} dBFS",
+"files": [
+"web/microphone.js",
+"web/settings-microphone.js"
+]
+},
+{
+"id": "r6964",
+"kind": "run",
+"zh": "仅",
+"files": [
+"web/microphone.js",
+"web/settings-microphone.js"
+]
+},
+{
+"id": "r6965",
+"kind": "run",
+"zh": "停止自测",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "r6966",
+"kind": "run",
+"zh": "外接",
+"files": [
+"web/microphone.js",
+"web/settings-microphone.js"
+]
+},
+{
+"id": "r6967",
+"kind": "run",
+"zh": "已连接",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "r6968",
+"kind": "run",
+"zh": "已配对",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "r6969",
+"kind": "run",
+"zh": "断开连接",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "r6970",
+"kind": "run",
+"zh": "板载＋外接（",
+"files": [
+"web/microphone.js",
+"web/settings-microphone.js"
+]
+},
+{
+"id": "r6971",
+"kind": "run",
+"zh": "确认忘记",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "r6972",
+"kind": "run",
+"zh": "通话服务就绪",
+"files": [
+"web/microphone.js"
+]
+},
+{
+"id": "s6973",
+"kind": "static",
+"zh": ">保存名称",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s6974",
+"kind": "static",
+"zh": ">取消按键捕获",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s6975",
+"kind": "static",
+"zh": ">取消改名",
+"files": [
+"web/models.js",
+"web/motion-studio.js"
+]
+},
+{
+"id": "s6976",
+"kind": "static",
+"zh": ">取消绑定",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s6977",
+"kind": "static",
+"zh": ">导入模型",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s6978",
+"kind": "static",
+"zh": ">改名",
+"files": [
+"web/models.js",
+"web/motion-studio.js"
+]
+},
+{
+"id": "s6979",
+"kind": "static",
+"zh": ">更多动作 ·",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s6980",
+"kind": "static",
+"zh": ">设置按键",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s6981",
+"kind": "static",
+"zh": "A、X、LB、RB、十字下将恢复主程序的默认动作。当前选用的模型不变。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s6982",
+"kind": "static",
+"zh": "aria-label=\"模型上传进度\">",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s6983",
+"kind": "static",
+"zh": "class=\"board models-panel models-bindings\" aria-label=\"手柄按键\" id=\"models-bindings\">",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s6984",
+"kind": "static",
+"zh": "· 手柄键：",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s6985",
+"kind": "static",
+"zh": "「动作」页",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s6986",
+"kind": "static",
+"zh": "「当前选用」是为这个用途准备好的模型；只有执行动作时才显示「正在执行」。切换模型不会自动上力。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s6987",
+"kind": "static",
+"zh": "」的内置模型？",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s6988",
+"kind": "static",
+"zh": "」的默认停用状态？",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s6989",
+"kind": "static",
+"zh": "」设置按键 ·",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s6990",
+"kind": "static",
+"zh": "」，在下面选一个按键，点「绑定」。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s6991",
+"kind": "static",
+"zh": "」；不会自动开始动作",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s6992",
+"kind": "static",
+"zh": "上传完成，正在校验并安装…",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s6993",
+"kind": "static",
+"zh": "上传已取消。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s6994",
+"kind": "static",
+"zh": "上传或校验超时，请刷新确认是否安装后再重试。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s6995",
+"kind": "static",
+"zh": "上传连接中断，请刷新确认是否安装后再重试。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s6996",
+"kind": "static",
+"zh": "不能删除：",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s6997",
+"kind": "static",
+"zh": "为「",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s6998",
+"kind": "static",
+"zh": "使用",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s6999",
+"kind": "static",
+"zh": "使用此模型",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7000",
+"kind": "static",
+"zh": "先为动作选用模型，再选择按键。绑定跟随这个动作当前选用的模型。走路使用原来的站、走控制。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7001",
+"kind": "static",
+"zh": "内置模型",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7002",
+"kind": "static",
+"zh": "内置默认",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7003",
+"kind": "static",
+"zh": "删除后如需再次使用，需要重新导入模型包。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7004",
+"kind": "static",
+"zh": "刷新模型列表",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7005",
+"kind": "static",
+"zh": "取消按键捕获",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7006",
+"kind": "static",
+"zh": "取消绑定",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7007",
+"kind": "static",
+"zh": "只支持 A、X、LB、RB 和十字下。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7008",
+"kind": "static",
+"zh": "名称已保存",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7009",
+"kind": "static",
+"zh": "导入模型",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7010",
+"kind": "static",
+"zh": "导入模型包",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7011",
+"kind": "static",
+"zh": "已取消按键捕获：和鸭子的连接断了。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7012",
+"kind": "static",
+"zh": "已取消按键捕获：请保持连接，并确认鸭子已卸力。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7013",
+"kind": "static",
+"zh": "已取消按键捕获：请先确认鸭子已卸力。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7014",
+"kind": "static",
+"zh": "已取消按键捕获：页面转到后台。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7015",
+"kind": "static",
+"zh": "已取消绑定",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7016",
+"kind": "static",
+"zh": "已安装",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7017",
+"kind": "static",
+"zh": "已经使用默认配置",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7018",
+"kind": "static",
+"zh": "已经绑定动作",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7019",
+"kind": "static",
+"zh": "已绑定",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7020",
+"kind": "static",
+"zh": "已绑定「",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7021",
+"kind": "static",
+"zh": "已装上",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7022",
+"kind": "static",
+"zh": "已选择「",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7023",
+"kind": "static",
+"zh": "已选用",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7024",
+"kind": "static",
+"zh": "已选用「",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7025",
+"kind": "static",
+"zh": "当前仍在使用，请先切换模型或恢复内置，再删除。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7026",
+"kind": "static",
+"zh": "当前有特殊动作绑定或按键配置不完整，请使用下面的下拉框分配按键。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7027",
+"kind": "static",
+"zh": "当前模型未收录在库中",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7028",
+"kind": "static",
+"zh": "当前用于：",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7029",
+"kind": "static",
+"zh": "当前用途",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7030",
+"kind": "static",
+"zh": "当前选用",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7031",
+"kind": "static",
+"zh": "恢复「",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7032",
+"kind": "static",
+"zh": "恢复内置",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7033",
+"kind": "static",
+"zh": "恢复内置模型",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7034",
+"kind": "static",
+"zh": "恢复这五个按键的默认分配？",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7035",
+"kind": "static",
+"zh": "恢复默认停用",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7036",
+"kind": "static",
+"zh": "把同一次部署导出的 policy.onnx、manifest.json、deployment-contract.json 一起打包；如果有 deployment-execution.json，也一起放入。导入时会检查用途和兼容性。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7037",
+"kind": "static",
+"zh": "把训练好的模型装进鸭子，再选择用途和手柄按键。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7038",
+"kind": "static",
+"zh": "按键已恢复默认分配",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7039",
+"kind": "static",
+"zh": "操作没有成功，请刷新确认当前状态。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7040",
+"kind": "static",
+"zh": "改成：",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7041",
+"kind": "static",
+"zh": "文件不可用",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7042",
+"kind": "static",
+"zh": "文件位置",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7043",
+"kind": "static",
+"zh": "文件指纹",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7044",
+"kind": "static",
+"zh": "时长（秒）",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7045",
+"kind": "static",
+"zh": "暂时不能导入：",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7046",
+"kind": "static",
+"zh": "更多动作",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7047",
+"kind": "static",
+"zh": "替换后，原动作将不再由这个键触发。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7048",
+"kind": "static",
+"zh": "替换绑定",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7049",
+"kind": "static",
+"zh": "服务器没有返回有效结果，请刷新确认是否安装。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7050",
+"kind": "static",
+"zh": "未保存这个用途的默认配置",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7051",
+"kind": "static",
+"zh": "未安装",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7052",
+"kind": "static",
+"zh": "未绑定",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7053",
+"kind": "static",
+"zh": "标识",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7054",
+"kind": "static",
+"zh": "模型上传进度",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7055",
+"kind": "static",
+"zh": "模型包需要哪些文件？",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7056",
+"kind": "static",
+"zh": "模型名称",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7057",
+"kind": "static",
+"zh": "模型已删除",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7058",
+"kind": "static",
+"zh": "模型已安装。选择「使用此模型」后才会改变当前选用，导入不会自动开始动作。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7059",
+"kind": "static",
+"zh": "模型未安装。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7060",
+"kind": "static",
+"zh": "模型未安装，请重试。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7061",
+"kind": "static",
+"zh": "模型管理",
+"files": [
+"web/models.js",
+"web/tune.js"
+]
+},
+{
+"id": "s7062",
+"kind": "static",
+"zh": "模型详情",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7063",
+"kind": "static",
+"zh": "正在上传模型包…",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7064",
+"kind": "static",
+"zh": "正在保存并确认…",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7065",
+"kind": "static",
+"zh": "正在执行",
+"files": [
+"web/models.js",
+"web/tune.js"
+]
+},
+{
+"id": "s7066",
+"kind": "static",
+"zh": "正在确认手柄配置。可稍后重新点「设置按键」，或直接用下面的下拉框。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7067",
+"kind": "static",
+"zh": "正在读取…",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7068",
+"kind": "static",
+"zh": "正在读取模型库…",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7069",
+"kind": "static",
+"zh": "没有可用的兼容用途",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7070",
+"kind": "static",
+"zh": "独立站立",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7071",
+"kind": "static",
+"zh": "现在不能删除。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7072",
+"kind": "static",
+"zh": "现在按 A、X、LB、RB 或十字下，稍停一下再松开。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7073",
+"kind": "static",
+"zh": "用作",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7074",
+"kind": "static",
+"zh": "用途",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7075",
+"kind": "static",
+"zh": "用途待确认",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7076",
+"kind": "static",
+"zh": "用途：",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7077",
+"kind": "static",
+"zh": "留空使用包内名称",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7078",
+"kind": "static",
+"zh": "登录已过期，请重新登录。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7079",
+"kind": "static",
+"zh": "的绑定已更新",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7080",
+"kind": "static",
+"zh": "确认删除",
+"files": [
+"web/models.js",
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7081",
+"kind": "static",
+"zh": "确认操作结果超时，请刷新查看当前状态。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7082",
+"kind": "static",
+"zh": "等待手柄按键",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7083",
+"kind": "static",
+"zh": "等待手柄输入…先松开所有按键，再按一个动作键。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7084",
+"kind": "static",
+"zh": "等待按键已超时。可以重新点「设置按键」，或使用下面的下拉框。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7085",
+"kind": "static",
+"zh": "绑定",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7086",
+"kind": "static",
+"zh": "绑定动作",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7087",
+"kind": "static",
+"zh": "自行导入",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7088",
+"kind": "static",
+"zh": "自行导入的模型会留在库里，手柄按键分配保持当前设置。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7089",
+"kind": "static",
+"zh": "要写 3 个 −2 到 2 之间的数，比如 1, 0, 0",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7090",
+"kind": "static",
+"zh": "训练版本",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7091",
+"kind": "static",
+"zh": "训练轮数",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7092",
+"kind": "static",
+"zh": "该用途原来未加载模型。恢复后停用这个用途，自行导入的模型仍留在库里。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7093",
+"kind": "static",
+"zh": "请先为这个动作选择可用模型。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7094",
+"kind": "static",
+"zh": "请先松开手柄上所有按键。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7095",
+"kind": "static",
+"zh": "请先连接鸭子并确认已卸力。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7096",
+"kind": "static",
+"zh": "请选择 ZIP 或 tar.gz 模型包。单独的 ONNX 文件还缺少部署说明，请先打包。要装镜像之外的新动作，请到「动作」页。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7097",
+"kind": "static",
+"zh": "读不到模型管理状态。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7098",
+"kind": "static",
+"zh": "读取模型列表超时，请刷新重试。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7099",
+"kind": "static",
+"zh": "还没有自行导入的模型。可以从上方选择模型包。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7100",
+"kind": "static",
+"zh": "还没有读到内置模型。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7101",
+"kind": "static",
+"zh": "还没有读到模型管理状态，请刷新重试。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7102",
+"kind": "static",
+"zh": "还没读到实体手柄。连接手柄后按键，或取消后用下面的下拉框。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7103",
+"kind": "static",
+"zh": "这个动作还没装上，先在「更多动作」里装好。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7104",
+"kind": "static",
+"zh": "这个用途不能分配给动作键；走路请使用原来的站、走控制。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7105",
+"kind": "static",
+"zh": "这个用途当前已经选用了此模型",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7106",
+"kind": "static",
+"zh": "连接失败，请刷新查看当前状态。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7107",
+"kind": "static",
+"zh": "选择动作…",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7108",
+"kind": "static",
+"zh": "选择电脑上的 ZIP 或 tar.gz 模型包。安装后保留内置模型，随时可以恢复。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7109",
+"kind": "static",
+"zh": "重命名",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7110",
+"kind": "static",
+"zh": "镜像自带之外的新动作（导入、装上、放到手柄键）在",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7111",
+"kind": "static",
+"zh": "默认停用状态",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "p7112",
+"kind": "pattern",
+"zh": "{0} 已取消绑定",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "p7113",
+"kind": "pattern",
+"zh": "{0} 已恢复{1}",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "p7114",
+"kind": "pattern",
+"zh": "{0} 已经绑定动作",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "p7115",
+"kind": "pattern",
+"zh": "{0} 已绑定「{1}」",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "p7116",
+"kind": "pattern",
+"zh": "{0} 的绑定已更新",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "p7117",
+"kind": "pattern",
+"zh": "{0}要写 3 个 −2 到 2 之间的数，比如 1, 0, 0",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "p7118",
+"kind": "pattern",
+"zh": "{0}要在 {1}–{2} 之间",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "p7119",
+"kind": "pattern",
+"zh": "· 手柄键：{0}",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "p7120",
+"kind": "pattern",
+"zh": "使用 {0}",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "p7121",
+"kind": "pattern",
+"zh": "删除 {0}",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "p7122",
+"kind": "pattern",
+"zh": "取消绑定 {0}",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "p7123",
+"kind": "pattern",
+"zh": "已选用「{0}」；不会自动开始动作",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "p7124",
+"kind": "pattern",
+"zh": "恢复「{0}」的内置模型？",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "p7125",
+"kind": "pattern",
+"zh": "恢复「{0}」的默认停用状态？",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "p7126",
+"kind": "pattern",
+"zh": "恢复内置 {0}",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "p7127",
+"kind": "pattern",
+"zh": "改成：{0}",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "p7128",
+"kind": "pattern",
+"zh": "模型 {0}",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "p7129",
+"kind": "pattern",
+"zh": "模型名称 {0}",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "p7130",
+"kind": "pattern",
+"zh": "用作{0}",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "p7131",
+"kind": "pattern",
+"zh": "用途 {0}",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "p7132",
+"kind": "pattern",
+"zh": "绑定动作 {0}",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "p7133",
+"kind": "pattern",
+"zh": "设置按键 {0}",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "p7134",
+"kind": "pattern",
+"zh": "重命名 {0}",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "r7135",
+"kind": "run",
+"zh": "、十字下将恢复主程序的默认动作。当前选用的模型不变。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "r7136",
+"kind": "run",
+"zh": "」设置按键",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "r7137",
+"kind": "run",
+"zh": "一起打包；如果有",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "r7138",
+"kind": "run",
+"zh": "之间的数，比如",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "r7139",
+"kind": "run",
+"zh": "取消改名",
+"files": [
+"web/models.js",
+"web/motion-studio.js"
+]
+},
+{
+"id": "r7140",
+"kind": "run",
+"zh": "和十字下。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "r7141",
+"kind": "run",
+"zh": "或十字下，稍停一下再松开。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "r7142",
+"kind": "run",
+"zh": "把同一次部署导出的",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "r7143",
+"kind": "run",
+"zh": "改名",
+"files": [
+"web/models.js",
+"web/motion-studio.js"
+]
+},
+{
+"id": "r7144",
+"kind": "run",
+"zh": "文件还缺少部署说明，请先打包。要装镜像之外的新动作，请到「动作」页。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "r7145",
+"kind": "run",
+"zh": "显示名称",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "r7146",
+"kind": "run",
+"zh": "显示名称（可选）",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "r7147",
+"kind": "run",
+"zh": "模型包",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "r7148",
+"kind": "run",
+"zh": "模型包。单独的",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "r7149",
+"kind": "run",
+"zh": "模型包。安装后保留内置模型，随时可以恢复。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "r7150",
+"kind": "run",
+"zh": "现在按",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "r7151",
+"kind": "run",
+"zh": "用在",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "r7152",
+"kind": "run",
+"zh": "要写",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "r7153",
+"kind": "run",
+"zh": "选择电脑上的",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "r7154",
+"kind": "run",
+"zh": "，也一起放入。导入时会检查用途和兼容性。",
+"files": [
+"web/models.js"
+]
+},
+{
+"id": "s7155",
+"kind": "static",
+"zh": "动作会话已停止，请重新开始",
+"files": [
+"web/motion-heartbeat.js"
+]
+},
+{
+"id": "s7156",
+"kind": "static",
+"zh": "动作会话连接中断",
+"files": [
+"web/motion-heartbeat.js"
+]
+},
+{
+"id": "s7157",
+"kind": "static",
+"zh": "/ 20 段",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7158",
+"kind": "static",
+"zh": ">保留动作",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7159",
+"kind": "static",
+"zh": ">停止当前动作",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7160",
+"kind": "static",
+"zh": "aria-label=\"动作录制与回放\">",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7161",
+"kind": "static",
+"zh": "aria-label=\"动作进度\">",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7162",
+"kind": "static",
+"zh": "· 第",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7163",
+"kind": "static",
+"zh": "例如：打招呼",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7164",
+"kind": "static",
+"zh": "保存动作",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7165",
+"kind": "static",
+"zh": "保存名称",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7166",
+"kind": "static",
+"zh": "停止律动",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7167",
+"kind": "static",
+"zh": "停止灵动",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7168",
+"kind": "static",
+"zh": "删除“",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7169",
+"kind": "static",
+"zh": "动作功能尚未就绪，连接后重新查看。",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7170",
+"kind": "static",
+"zh": "动作录制与回放",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7171",
+"kind": "static",
+"zh": "动作进度",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7172",
+"kind": "static",
+"zh": "另一个页面",
+"files": [
+"web/motion-studio.js",
+"web/pad.js"
+]
+},
+{
+"id": "s7173",
+"kind": "static",
+"zh": "回放已暂停",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7174",
+"kind": "static",
+"zh": "回放次数",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7175",
+"kind": "static",
+"zh": "处理中…",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7176",
+"kind": "static",
+"zh": "已保存的动作",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7177",
+"kind": "static",
+"zh": "开始回放",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7178",
+"kind": "static",
+"zh": "开始录制",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7179",
+"kind": "static",
+"zh": "录制已暂停",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7180",
+"kind": "static",
+"zh": "录好了：",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7181",
+"kind": "static",
+"zh": "待保存",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7182",
+"kind": "static",
+"zh": "待开始",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7183",
+"kind": "static",
+"zh": "操作没有完成",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7184",
+"kind": "static",
+"zh": "操作连接中断",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7185",
+"kind": "static",
+"zh": "放弃这段",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7186",
+"kind": "static",
+"zh": "暂停回放",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7187",
+"kind": "static",
+"zh": "暂停录制",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7188",
+"kind": "static",
+"zh": "正在使用动作功能，请先停止或接管。",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7189",
+"kind": "static",
+"zh": "正在回放",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7190",
+"kind": "static",
+"zh": "正在录制",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7191",
+"kind": "static",
+"zh": "每段最多 60 秒。录下控制指令与节奏，回放时实际路线可能变化。 支持摇杆、头部、身体、嘴部、叫声，以及坐下和站起；踢腿、翻滚、捡取暂不录制。 坐站按目标姿态回放，等待状态确认后继续。普通停止会取消后续步骤，已经开始的坐站仍由主程序完成。 普通灵动只做头部和嘴部的小动作。离开遥控区、切后台、失焦或断线会停止后续输出，回来后需重新开始。",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7192",
+"kind": "static",
+"zh": "灵动",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7193",
+"kind": "static",
+"zh": "灵动中",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7194",
+"kind": "static",
+"zh": "灵动：",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7195",
+"kind": "static",
+"zh": "状态待确认",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7196",
+"kind": "static",
+"zh": "确认删除动作",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7197",
+"kind": "static",
+"zh": "结束录制",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7198",
+"kind": "static",
+"zh": "继续回放",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7199",
+"kind": "static",
+"zh": "继续录制",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7200",
+"kind": "static",
+"zh": "请回到遥控区并恢复连接后操作",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7201",
+"kind": "static",
+"zh": "还没有保存的动作。录一段操作，再起个名字。",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7202",
+"kind": "static",
+"zh": "选择已保存动作",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7203",
+"kind": "static",
+"zh": "随乐律动",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7204",
+"kind": "static",
+"zh": "随乐律动让头部小幅跟拍；身体跟随效果取决于运动模型。没有清晰节拍时等待，音乐或收音停止后回正。 独立随乐律动开启后，失焦、切到后台、滚出遥控区或切换站内页面仍会继续；关闭网页或连接断开会停止。 录制中的随乐律动仍需保持前台和遥控区可见，离开后停止。返回页面可查看状态并停止律动。 推网页摇杆、执行动作或实体手柄接管时，按现有控制规则停止律动。",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "p7205",
+"kind": "pattern",
+"zh": "/ {0} · 第 {1}/{2} 次",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "r7206",
+"kind": "run",
+"zh": "保留动作",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "r7207",
+"kind": "run",
+"zh": "停止当前动作",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "r7208",
+"kind": "run",
+"zh": "动作名称",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "r7209",
+"kind": "run",
+"zh": "坐站按目标姿态回放，等待状态确认后继续。普通停止会取消后续步骤，已经开始的坐站仍由主程序完成。",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "r7210",
+"kind": "run",
+"zh": "录制中的随乐律动仍需保持前台和遥控区可见，离开后停止。返回页面可查看状态并停止律动。",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "r7211",
+"kind": "run",
+"zh": "推网页摇杆、执行动作或实体手柄接管时，按现有控制规则停止律动。",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "r7212",
+"kind": "run",
+"zh": "播放次数",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "r7213",
+"kind": "run",
+"zh": "支持摇杆、头部、身体、嘴部、叫声，以及坐下和站起；踢腿、翻滚、捡取暂不录制。",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "r7214",
+"kind": "run",
+"zh": "新名称",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "r7215",
+"kind": "run",
+"zh": "普通灵动只做头部和嘴部的小动作。离开遥控区、切后台、失焦或断线会停止后续输出，回来后需重新开始。",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "r7216",
+"kind": "run",
+"zh": "段",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "r7217",
+"kind": "run",
+"zh": "每段最多",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "r7218",
+"kind": "run",
+"zh": "独立随乐律动开启后，失焦、切到后台、滚出遥控区或切换站内页面仍会继续；关闭网页或连接断开会停止。",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "r7219",
+"kind": "run",
+"zh": "秒。录下控制指令与节奏，回放时实际路线可能变化。",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "r7220",
+"kind": "run",
+"zh": "选择动作",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "r7221",
+"kind": "run",
+"zh": "随乐律动让头部小幅跟拍；身体跟随效果取决于运动模型。没有清晰节拍时等待，音乐或收音停止后回正。",
+"files": [
+"web/motion-studio.js"
+]
+},
+{
+"id": "s7222",
+"kind": "static",
+"zh": ">保存并应用到这个手柄",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7223",
+"kind": "static",
+"zh": ">保留配置",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7224",
+"kind": "static",
+"zh": ">取消，保留原映射",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7225",
+"kind": "static",
+"zh": ">恢复默认",
+"files": [
+"web/pad-mapping.js",
+"web/pad.js",
+"web/settings-battery.js"
+]
+},
+{
+"id": "s7226",
+"kind": "static",
+"zh": ">清除",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7227",
+"kind": "static",
+"zh": ">确认恢复默认",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7228",
+"kind": "static",
+"zh": ">确认本轴",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7229",
+"kind": "static",
+"zh": ">跳过此项",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7230",
+"kind": "static",
+"zh": ">重录此项",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7231",
+"kind": "static",
+"zh": ">重试读取手柄服务",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7232",
+"kind": "static",
+"zh": "L3（左摇杆按下）",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7233",
+"kind": "static",
+"zh": "R3（右摇杆按下）",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7234",
+"kind": "static",
+"zh": "Select、Start 和四个摇杆轴必须设置。其他键可以跳过；未设置的键不会触发对应动作。保存后先松开全部按键、摇杆回中，再恢复控制。建议随后重新测一次手柄急停。",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7235",
+"kind": "static",
+"zh": "”的实体键，然后松开。",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7236",
+"kind": "static",
+"zh": "✓ 已设置",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7237",
+"kind": "static",
+"zh": "与鸭子的连接断开，请恢复连接后重试",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7238",
+"kind": "static",
+"zh": "例如：我的盖世小鸡",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7239",
+"kind": "static",
+"zh": "先向下推到底，再向上推到底，最后松手回中，点击“确认本轴”。只操作这一根轴。",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7240",
+"kind": "static",
+"zh": "先向右推到底，再向左推到底，最后松手回中，点击“确认本轴”。只操作这一根轴。",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7241",
+"kind": "static",
+"zh": "先让鸭子“停下（站好）”，再开始学习。已有配置可单独重录，重连后自动加载。",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7242",
+"kind": "static",
+"zh": "删除这个手柄的自定义映射，恢复默认识别？",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7243",
+"kind": "static",
+"zh": "反向",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7244",
+"kind": "static",
+"zh": "反向 ✓",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7245",
+"kind": "static",
+"zh": "取消并关闭",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7246",
+"kind": "static",
+"zh": "另一个页面正在映射，请在原页面完成或取消。",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7247",
+"kind": "static",
+"zh": "实体手柄 · 按键学习",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7248",
+"kind": "static",
+"zh": "已保存：",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7249",
+"kind": "static",
+"zh": "已识别到轴，请完成两端行程并回中。",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7250",
+"kind": "static",
+"zh": "已识别的键会在图上高亮。继续点击目标重录，或推摇杆、按键检查对应关系。",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7251",
+"kind": "static",
+"zh": "开始按键学习",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7252",
+"kind": "static",
+"zh": "当前只学习和测试输入，鸭子不会执行测试动作。",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7253",
+"kind": "static",
+"zh": "必需",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7254",
+"kind": "static",
+"zh": "我的手柄",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7255",
+"kind": "static",
+"zh": "手柄动作输出已暂停。",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7256",
+"kind": "static",
+"zh": "把目标扳机按到底，再完全松开，点击“确认本轴”。数字扳机按一下即可识别。",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7257",
+"kind": "static",
+"zh": "按一下你想作为“",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7258",
+"kind": "static",
+"zh": "按键对应",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7259",
+"kind": "static",
+"zh": "摇杆与扳机",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7260",
+"kind": "static",
+"zh": "操作没有完成，请重试",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7261",
+"kind": "static",
+"zh": "本图使用标准 Xbox 名称：A 在下、B 在右、X 在左、Y 在上。点击摇杆图先学习左右轴；上下轴、L3／R3 在右侧列表选择。",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7262",
+"kind": "static",
+"zh": "正在学习",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7263",
+"kind": "static",
+"zh": "死区",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7264",
+"kind": "static",
+"zh": "死区用于抑制松手回中后的微小漂移，可分别调整每根轴。反向用于修正推杆方向。",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7265",
+"kind": "static",
+"zh": "清除",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7266",
+"kind": "static",
+"zh": "点击图上的标准键，再按实体手柄上想作为这个键的按钮。即使 A／B 印字和位置不同，也按你设置的对应关系使用。",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7267",
+"kind": "static",
+"zh": "等待实体手柄输入…",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7268",
+"kind": "static",
+"zh": "等待读到手柄",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7269",
+"kind": "static",
+"zh": "编辑已保存的映射",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7270",
+"kind": "static",
+"zh": "网页卸力仍可使用。",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7271",
+"kind": "static",
+"zh": "请松开所有键、让摇杆回中，等待恢复。",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7272",
+"kind": "static",
+"zh": "请点击同一目标重新学习。",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7273",
+"kind": "static",
+"zh": "还需设置：",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7274",
+"kind": "static",
+"zh": "重新映射／校准",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7275",
+"kind": "static",
+"zh": "默认识别 · 尚未保存自定义映射",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "p7276",
+"kind": "pattern",
+"zh": "按一下你想作为“{0}”的实体键，然后松开。",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "r7277",
+"kind": "run",
+"zh": "保存并应用到这个手柄",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "r7278",
+"kind": "run",
+"zh": "保留配置",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "r7279",
+"kind": "run",
+"zh": "印字和位置不同，也按你设置的对应关系使用。",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "r7280",
+"kind": "run",
+"zh": "取消，保留原映射",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "r7281",
+"kind": "run",
+"zh": "名称：",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "r7282",
+"kind": "run",
+"zh": "和四个摇杆轴必须设置。其他键可以跳过；未设置的键不会触发对应动作。保存后先松开全部按键、摇杆回中，再恢复控制。建议随后重新测一次手柄急停。",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "r7283",
+"kind": "run",
+"zh": "在上。点击摇杆图先学习左右轴；上下轴、",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "r7284",
+"kind": "run",
+"zh": "在下、",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "r7285",
+"kind": "run",
+"zh": "在右、",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "r7286",
+"kind": "run",
+"zh": "在右侧列表选择。",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "r7287",
+"kind": "run",
+"zh": "在左、",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "r7288",
+"kind": "run",
+"zh": "实体手柄",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "r7289",
+"kind": "run",
+"zh": "尚未保存自定义映射",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "r7290",
+"kind": "run",
+"zh": "按键学习",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "r7291",
+"kind": "run",
+"zh": "本图使用标准",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "r7292",
+"kind": "run",
+"zh": "点击图上的标准键，再按实体手柄上想作为这个键的按钮。即使",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "r7293",
+"kind": "run",
+"zh": "确认恢复默认",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "r7294",
+"kind": "run",
+"zh": "确认本轴",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "r7295",
+"kind": "run",
+"zh": "跳过此项",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "r7296",
+"kind": "run",
+"zh": "这份映射的名称",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "r7297",
+"kind": "run",
+"zh": "重录此项",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "r7298",
+"kind": "run",
+"zh": "重试读取手柄服务",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "r7299",
+"kind": "run",
+"zh": "默认识别",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "r7300",
+"kind": "run",
+"zh": "（右摇杆按下）",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "r7301",
+"kind": "run",
+"zh": "（左摇杆按下）",
+"files": [
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s7302",
+"kind": "static",
+"zh": ">不测了",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7303",
+"kind": "static",
+"zh": ">修复",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7304",
+"kind": "static",
+"zh": ">停下",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7305",
+"kind": "static",
+"zh": ">关掉",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7306",
+"kind": "static",
+"zh": ">再搜一次",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7307",
+"kind": "static",
+"zh": ">卸力",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7308",
+"kind": "static",
+"zh": ">忘掉",
+"files": [
+"web/pad.js",
+"web/wifi.js"
+]
+},
+{
+"id": "s7309",
+"kind": "static",
+"zh": ">按键都对，完成",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7310",
+"kind": "static",
+"zh": ">接管",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7311",
+"kind": "static",
+"zh": ">灯在快闪了，开始搜索",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7312",
+"kind": "static",
+"zh": ">直接配（自动挑）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7313",
+"kind": "static",
+"zh": ">配这个",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7314",
+"kind": "static",
+"zh": ">重新映射／校准",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7315",
+"kind": "static",
+"zh": ">重试",
+"files": [
+"web/pad.js"
+]
+}
+]

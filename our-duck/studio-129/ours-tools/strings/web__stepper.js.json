@@ -1,0 +1,14 @@
+{
+"file": "web/stepper.js",
+"static": [
+"减",
+"加",
+"数值"
+],
+"patterns": [],
+"runs": [
+"减",
+"加",
+"数值"
+]
+}

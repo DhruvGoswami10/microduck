@@ -1,0 +1,78 @@
+Dec 11 20:22:48 duck-7c42 robotd[968]: 2026-12-11T12:22:48.919492Z  WARN robotd: bus read failed error=bus transaction failed: IMU not ready or stale (invalid reading / Feetech counter / DXL2 repeated core bytes) consecutive=1 also=8
+Dec 11 20:23:14 duck-7c42 robotd[968]: 2026-12-11T12:23:14.909981Z  WARN robotd: control request received (not execution confirmation) method=robot.enable peer_uid=1000 peer_pid=Some(4693)
+Dec 11 20:23:20 duck-7c42 robotd[968]: 2026-12-11T12:23:20.644613Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=512 deadman_ms=500 tripped=1
+Dec 11 20:23:21 duck-7c42 robotd[968]: 2026-12-11T12:23:21.624939Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=1492 deadman_ms=500 tripped=50
+Dec 11 20:23:22 duck-7c42 robotd[968]: 2026-12-11T12:23:22.624273Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=2491 deadman_ms=500 tripped=100
+Dec 11 20:23:23 duck-7c42 robotd[968]: 2026-12-11T12:23:23.624987Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=3492 deadman_ms=500 tripped=150
+Dec 11 20:23:28 duck-7c42 robotd[968]: 2026-12-11T12:23:28.184166Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=514 deadman_ms=500 tripped=1
+Dec 11 20:23:29 duck-7c42 robotd[968]: 2026-12-11T12:23:29.164663Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=1494 deadman_ms=500 tripped=50
+Dec 11 20:23:30 duck-7c42 robotd[968]: 2026-12-11T12:23:30.165087Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=2495 deadman_ms=500 tripped=100
+Dec 11 20:23:31 duck-7c42 robotd[968]: 2026-12-11T12:23:31.164430Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=3494 deadman_ms=500 tripped=150
+Dec 11 20:23:32 duck-7c42 robotd[968]: 2026-12-11T12:23:32.164697Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=4494 deadman_ms=500 tripped=200
+Dec 11 20:23:33 duck-7c42 robotd[968]: 2026-12-11T12:23:33.164244Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=5494 deadman_ms=500 tripped=250
+Dec 11 20:23:34 duck-7c42 robotd[968]: 2026-12-11T12:23:34.164856Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=6494 deadman_ms=500 tripped=300
+Dec 11 20:23:35 duck-7c42 robotd[968]: 2026-12-11T12:23:35.164798Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=7494 deadman_ms=500 tripped=350
+Dec 11 20:23:36 duck-7c42 robotd[968]: 2026-12-11T12:23:36.164554Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=8494 deadman_ms=500 tripped=400
+Dec 11 20:23:37 duck-7c42 robotd[968]: 2026-12-11T12:23:37.164964Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=9495 deadman_ms=500 tripped=450
+Dec 11 20:23:38 duck-7c42 robotd[968]: 2026-12-11T12:23:38.165025Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=10495 deadman_ms=500 tripped=500
+Dec 11 20:23:40 duck-7c42 robotd[968]: 2026-12-11T12:23:40.245002Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=515 deadman_ms=500 tripped=1
+Dec 11 20:23:41 duck-7c42 robotd[968]: 2026-12-11T12:23:41.224689Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=1494 deadman_ms=500 tripped=50
+Dec 11 20:23:42 duck-7c42 robotd[968]: 2026-12-11T12:23:42.225115Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=2495 deadman_ms=500 tripped=100
+Dec 11 20:23:43 duck-7c42 robotd[968]: 2026-12-11T12:23:43.224563Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=3494 deadman_ms=500 tripped=150
+Dec 11 20:23:44 duck-7c42 robotd[968]: 2026-12-11T12:23:44.224477Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=4494 deadman_ms=500 tripped=200
+Dec 11 20:23:45 duck-7c42 robotd[968]: 2026-12-11T12:23:45.223932Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=5494 deadman_ms=500 tripped=250
+Dec 11 20:23:46 duck-7c42 robotd[968]: 2026-12-11T12:23:46.664419Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=512 deadman_ms=500 tripped=1
+Dec 11 20:23:46 duck-7c42 robotd[968]: 2026-12-11T12:23:46.668432Z  WARN robotd: control request received (not execution confirmation) method=robot.enable peer_uid=1000 peer_pid=Some(4693)
+Dec 11 20:23:47 duck-7c42 robotd[968]: 2026-12-11T12:23:47.644256Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=1492 deadman_ms=500 tripped=50
+Dec 11 20:23:48 duck-7c42 robotd[968]: 2026-12-11T12:23:48.645027Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=2493 deadman_ms=500 tripped=100
+Dec 11 20:23:49 duck-7c42 robotd[968]: 2026-12-11T12:23:49.644454Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=3492 deadman_ms=500 tripped=150
+Dec 11 20:23:50 duck-7c42 robotd[968]: 2026-12-11T12:23:50.644202Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=4492 deadman_ms=500 tripped=200
+Dec 11 20:23:51 duck-7c42 robotd[968]: 2026-12-11T12:23:51.644226Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=5492 deadman_ms=500 tripped=250
+Dec 11 20:23:52 duck-7c42 robotd[968]: 2026-12-11T12:23:52.644580Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=6492 deadman_ms=500 tripped=300
+Dec 11 20:23:53 duck-7c42 robotd[968]: 2026-12-11T12:23:53.645053Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=7493 deadman_ms=500 tripped=350
+Dec 11 20:23:54 duck-7c42 robotd[968]: 2026-12-11T12:23:54.644351Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=8492 deadman_ms=500 tripped=400
+Dec 11 20:23:55 duck-7c42 robotd[968]: 2026-12-11T12:23:55.644398Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=9492 deadman_ms=500 tripped=450
+Dec 11 20:23:56 duck-7c42 robotd[968]: 2026-12-11T12:23:56.644462Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=10492 deadman_ms=500 tripped=500
+Dec 11 20:23:57 duck-7c42 robotd[968]: 2026-12-11T12:23:57.644935Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=11493 deadman_ms=500 tripped=550
+Dec 11 20:23:58 duck-7c42 robotd[968]: 2026-12-11T12:23:58.644736Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=12492 deadman_ms=500 tripped=600
+Dec 11 20:23:59 duck-7c42 robotd[968]: 2026-12-11T12:23:59.644217Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=13492 deadman_ms=500 tripped=650
+Dec 11 20:24:00 duck-7c42 robotd[968]: 2026-12-11T12:24:00.644291Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=14492 deadman_ms=500 tripped=700
+Dec 11 20:24:01 duck-7c42 robotd[968]: 2026-12-11T12:24:01.644816Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=15492 deadman_ms=500 tripped=750
+Dec 11 20:24:02 duck-7c42 robotd[968]: 2026-12-11T12:24:02.644317Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=16492 deadman_ms=500 tripped=800
+Dec 11 20:24:03 duck-7c42 robotd[968]: 2026-12-11T12:24:03.643976Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=17492 deadman_ms=500 tripped=850
+Dec 11 20:24:04 duck-7c42 robotd[968]: 2026-12-11T12:24:04.644531Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=18492 deadman_ms=500 tripped=900
+Dec 11 20:24:05 duck-7c42 robotd[968]: 2026-12-11T12:24:05.644204Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=19492 deadman_ms=500 tripped=950
+Dec 11 20:24:06 duck-7c42 robotd[968]: 2026-12-11T12:24:06.645036Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=20493 deadman_ms=500 tripped=1000
+Dec 11 20:24:07 duck-7c42 robotd[968]: 2026-12-11T12:24:07.644762Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=21492 deadman_ms=500 tripped=1050
+Dec 11 20:24:08 duck-7c42 robotd[968]: 2026-12-11T12:24:08.645101Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=22493 deadman_ms=500 tripped=1100
+Dec 11 20:24:09 duck-7c42 robotd[968]: 2026-12-11T12:24:09.400257Z  WARN robotd: bus read failed error=bus transaction failed: IMU not ready or stale (invalid reading / Feetech counter / DXL2 repeated core bytes) consecutive=1 also=4
+Dec 11 20:24:09 duck-7c42 robotd[968]: 2026-12-11T12:24:09.644670Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=23492 deadman_ms=500 tripped=1150
+Dec 11 20:24:10 duck-7c42 robotd[968]: 2026-12-11T12:24:10.644129Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=24492 deadman_ms=500 tripped=1200
+Dec 11 20:24:11 duck-7c42 robotd[968]: 2026-12-11T12:24:11.645082Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=25493 deadman_ms=500 tripped=1250
+Dec 11 20:24:12 duck-7c42 robotd[968]: 2026-12-11T12:24:12.148808Z  WARN robotd: control request received (not execution confirmation) method=robot.enable peer_uid=1000 peer_pid=Some(5272)
+Dec 11 20:24:12 duck-7c42 robotd[968]: 2026-12-11T12:24:12.644785Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=26492 deadman_ms=500 tripped=1300
+Dec 11 20:24:17 duck-7c42 robotd[968]: 2026-12-11T12:24:17.844403Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=514 deadman_ms=500 tripped=1
+Dec 11 20:24:18 duck-7c42 robotd[968]: 2026-12-11T12:24:18.825090Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=1495 deadman_ms=500 tripped=50
+Dec 11 20:24:19 duck-7c42 robotd[968]: 2026-12-11T12:24:19.824425Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=2494 deadman_ms=500 tripped=100
+Dec 11 20:24:20 duck-7c42 robotd[968]: 2026-12-11T12:24:20.824570Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=3494 deadman_ms=500 tripped=150
+Dec 11 20:24:21 duck-7c42 robotd[968]: 2026-12-11T12:24:21.824689Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=4494 deadman_ms=500 tripped=200
+Dec 11 20:24:22 duck-7c42 robotd[968]: 2026-12-11T12:24:22.825126Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=5495 deadman_ms=500 tripped=250
+Dec 11 20:24:23 duck-7c42 robotd[968]: 2026-12-11T12:24:23.824944Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=6495 deadman_ms=500 tripped=300
+Dec 11 20:24:24 duck-7c42 robotd[968]: 2026-12-11T12:24:24.852663Z  WARN robotd: control request received (not execution confirmation) method=robot.enable peer_uid=1000 peer_pid=Some(5272)
+Dec 11 20:24:24 duck-7c42 robotd[968]: 2026-12-11T12:24:24.865454Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=514 deadman_ms=500 tripped=1
+Dec 11 20:24:25 duck-7c42 robotd[968]: 2026-12-11T12:24:25.844370Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=1493 deadman_ms=500 tripped=50
+Dec 11 20:24:26 duck-7c42 robotd[968]: 2026-12-11T12:24:26.344914Z  WARN duck_control::safety: the fall verdict changed fallen=true gravity_z=-0.11975096784281915
+Dec 11 20:24:26 duck-7c42 robotd[968]: 2026-12-11T12:24:26.844756Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=2493 deadman_ms=500 tripped=100
+Dec 11 20:24:27 duck-7c42 robotd[968]: 2026-12-11T12:24:27.845536Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=3494 deadman_ms=500 tripped=150
+Dec 11 20:24:28 duck-7c42 robotd[968]: 2026-12-11T12:24:28.846098Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=4494 deadman_ms=500 tripped=200
+Dec 11 20:24:29 duck-7c42 robotd[968]: 2026-12-11T12:24:29.844958Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=5493 deadman_ms=500 tripped=250
+Dec 11 20:24:30 duck-7c42 robotd[968]: 2026-12-11T12:24:30.844863Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=6493 deadman_ms=500 tripped=300
+Dec 11 20:24:31 duck-7c42 robotd[968]: 2026-12-11T12:24:31.844877Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=7493 deadman_ms=500 tripped=350
+Dec 11 20:24:32 duck-7c42 robotd[968]: 2026-12-11T12:24:32.844878Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=8493 deadman_ms=500 tripped=400
+Dec 11 20:24:33 duck-7c42 robotd[968]: 2026-12-11T12:24:33.844154Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=9492 deadman_ms=500 tripped=450
+Dec 11 20:24:34 duck-7c42 robotd[968]: 2026-12-11T12:24:34.845114Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=10493 deadman_ms=500 tripped=500
+Dec 11 20:24:35 duck-7c42 robotd[968]: 2026-12-11T12:24:35.849748Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=11498 deadman_ms=500 tripped=550
+Dec 11 20:24:36 duck-7c42 robotd[968]: 2026-12-11T12:24:36.844860Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=12493 deadman_ms=500 tripped=600
+Dec 11 20:24:37 duck-7c42 robotd[968]: 2026-12-11T12:24:37.844879Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=13493 deadman_ms=500 tripped=650
+Dec 11 20:24:38 duck-7c42 robotd[968]: 2026-12-11T12:24:38.844457Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=14493 deadman_ms=500 tripped=700
+Dec 11 20:24:39 duck-7c42 robotd[968]: 2026-12-11T12:24:39.845055Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=15493 deadman_ms=500 tripped=750

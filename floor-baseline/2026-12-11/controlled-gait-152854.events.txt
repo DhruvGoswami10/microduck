@@ -1,0 +1,29 @@
+standing baseline robot_t=144.779 pitch=+9.0 roll=-2.0 policy=held
+enable reply: {'accepted': True, 'reason': 'enabled — driving'}
+walk idle robot_t=146.823 pitch=+9.0 roll=-2.2 policy=walk
+Abort: Tilt limit at robot_t=147.040, pitch=-0.1, roll=-1.1
+robot.stop: {'accepted': True}
+robot.enable: {'accepted': True, 'reason': 'disabled — returning to the home pose'}
+retry standing baseline robot_t=193.659 pitch=+6.1 roll=-1.4 policy=held
+enable reply: {'accepted': True, 'reason': 'enabled — driving'}
+walk idle robot_t=195.202 pitch=+6.1 roll=-1.4 policy=walk
+forward 0.10 m/s robot_t=198.220 pitch=+1.5 roll=-0.6 policy=walk
+release forward robot_t=200.042 pitch=-3.5 roll=+2.7 policy=walk
+left 0.40 rad/s robot_t=203.161 pitch=+0.2 roll=-1.6 policy=walk
+release left robot_t=204.283 pitch=-0.5 roll=-0.1 policy=walk
+right 0.40 rad/s robot_t=207.400 pitch=+0.2 roll=-0.1 policy=walk
+release right robot_t=208.501 pitch=-3.4 roll=-7.6 policy=walk
+motion sequence complete robot_t=212.001 pitch=+1.2 roll=-1.5 policy=walk
+robot.stop: {'accepted': True}
+robot.enable: {'accepted': True, 'reason': 'disabled — returning to the home pose'}
+order reversal standing robot_t=243.559 pitch=+4.0 roll=-1.8 policy=held
+enable reply: {'accepted': True, 'reason': 'enabled — driving'}
+reversed walk idle robot_t=243.580 pitch=+4.0 roll=-1.8 policy=walk
+reversed right 0.40 rad/s robot_t=246.602 pitch=+1.2 roll=-1.5 policy=walk
+reversed release right robot_t=247.721 pitch=-3.4 roll=-9.4 policy=walk
+reversed left 0.40 rad/s robot_t=250.821 pitch=-6.2 roll=+1.4 policy=walk
+reversed release left robot_t=251.921 pitch=-1.1 roll=-5.4 policy=walk
+Abort: Pose or mode limit at robot_t=253.001, pitch=-15.9, roll=+10.4, policy=walk
+robot.stop: {'accepted': True}
+robot.enable: {'accepted': True, 'reason': 'disabled — returning to the home pose'}
+post-run robot_t=283.560 policy=held fallen=False torque=True still_fallen=False

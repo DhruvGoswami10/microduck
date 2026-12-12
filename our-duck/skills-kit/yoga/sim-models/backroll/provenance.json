@@ -1,0 +1,11 @@
+{
+  "task": "Mjlab-HeadstandBackrollLegsTogether-Flat-MicroDuck",
+  "wandb_run": "zachgarner-ai/mjlab_microduck/ax1vgv8z",
+  "checkpoint": "model_1999.pt",
+  "checkpoint_sha256": "e94cd3256060f09004a3b6210545fdfbe29b5e64084df697d37677e8ae19e8fd",
+  "onnx_sha256": "8ff4753958f6d42c9b62254b0926f917e513a7a20edd224dab3396410ef3f10d",
+  "evaluated_training_commit": "d0680f3d94774d612e7e90bea2eb1635e4eed869",
+  "evaluation_repository": "https://github.com/zachgarner/microduck-headstand/tree/71ad395",
+  "exporter": "mjlab_microduck.export.run_export (observation normalizer included)",
+  "scope": "Simulation artifacts; not a robot-daemon installation package."
+}

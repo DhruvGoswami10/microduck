@@ -1,0 +1,156 @@
+{
+  "seed": 0,
+  "episodes": 4,
+  "seconds": 18.0,
+  "successes": 0,
+  "completed_stages": 0,
+  "final_standing": 0,
+  "reset_count": 0,
+  "arguments": {
+    "fold": "<lab>/20 Our Duck/skills-kit/yoga/sim-models/fold/policy.onnx",
+    "roll": "<lab>/20 Our Duck/skills-kit/yoga/sim-models/backroll/policy.onnx",
+    "split": "<lab>/20 Our Duck/skills-kit/yoga/sim-models/split/policy.onnx",
+    "legs_together": "<lab>/20 Our Duck/skills-kit/yoga/sim-models/legs-together/policy.onnx",
+    "splitexit": null,
+    "stand": "<lab>/20 Our Duck/skills-kit/yoga/sim-models/microduck-policies/policy.onnx",
+    "switch": "<lab>/20 Our Duck/skills-kit/yoga/sim-models/switch/policy.onnx",
+    "switch_hold_s": 1.0,
+    "orbit_deg_s": 0.0,
+    "single_switch": true,
+    "splitover": "<lab>/20 Our Duck/skills-kit/yoga/sim-models/splitover/policy.onnx",
+    "splitroll": null,
+    "hold_s": 2.0,
+    "episodes": 4,
+    "seconds": 18.0,
+    "video": null,
+    "settle_s": 1.0,
+    "pike_settle_s": 0.0,
+    "seed": 0,
+    "json": "/private/tmp/microduck-headstand-check.Rs8GBb/hd1910-30ms.json"
+  },
+  "training_revision": "29ed59c08d1253b6e898330acbb105b8eab0cabc",
+  "tools_revision": "ffc7148033e18a381395d8398bdfc96b702d7ba7",
+  "tool_sha256": {
+    "routine_full.py": "6fc2ef34ea23d6ffca963ebb088b51362a60c432e86b2dbc2395d595f81a7074",
+    "eval_checkpoint.py": "bb12b02d3a1562b350a008bf6436a3adc4be1f187f8dbaae44efc9b24a60a893"
+  },
+  "checkpoint_sha256": {
+    "Mjlab-HeadstandFold-Flat-MicroDuck": {
+      "artifact": "fold/policy.onnx",
+      "onnx_sha256": "1a94aaab05326085ca9af8c5b54f7e5d82bfe6111989d2c1902bb4b0e8967b78"
+    },
+    "Mjlab-HeadstandKickupLegsTogether-Flat-MicroDuck": {
+      "artifact": "legs-together/policy.onnx",
+      "onnx_sha256": "172c021e5b9fdb80df824f111e28a193f4579f41ff8ca5c754619064895d506c"
+    },
+    "Mjlab-HeadstandBackrollLegsTogether-Flat-MicroDuck": {
+      "artifact": "backroll/policy.onnx",
+      "onnx_sha256": "8ff4753958f6d42c9b62254b0926f917e513a7a20edd224dab3396410ef3f10d"
+    },
+    "Mjlab-HeadstandKickup-Flat-MicroDuck": {
+      "artifact": "split/policy.onnx",
+      "onnx_sha256": "54fd27c8c39c705b797451975725da6f6b148ae51068deefeef0c6ee85ceec0f"
+    },
+    "Mjlab-HeadstandSplitSwitch-Flat-MicroDuck": {
+      "artifact": "switch/policy.onnx",
+      "onnx_sha256": "e57bd1c32be6d4f463f4650c23fd1abc9056ef10656ab6d691682a1f2159d792"
+    },
+    "Mjlab-HeadstandSplitOver-Flat-MicroDuck": {
+      "artifact": "splitover/policy.onnx",
+      "onnx_sha256": "c6108c71a1b1a4c12ba72e44519d99d2ce7cdf30b9901a33d91fe69bdfbab70d"
+    }
+  },
+  "standing_onnx_sha256": "1569268713e40deea795dd2922dba50d3621e15a872855408b6b1b125b1c094b",
+  "versions": {
+    "mjlab": "1.3.0",
+    "mujoco": "3.17.0",
+    "torch": "2.9.1",
+    "warp-lang": "1.12.0"
+  },
+  "leg_thresholds_rad": {
+    "max_knee": 0.3,
+    "together_max_separation": 0.2,
+    "split_min_separation": 1.0
+  },
+  "stages": [
+    "fold",
+    "legs_together",
+    "roll",
+    "settle",
+    "fold2",
+    "split",
+    "switch",
+    "splitover",
+    "settle2"
+  ],
+  "per_episode": [
+    {
+      "episode": 0,
+      "success": false,
+      "completed_stages": 1,
+      "final_standing": false,
+      "stage_times_s": [
+        1.02,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "episode": 1,
+      "success": false,
+      "completed_stages": 2,
+      "final_standing": false,
+      "stage_times_s": [
+        1.1400000000000001,
+        3.58,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "episode": 2,
+      "success": false,
+      "completed_stages": 1,
+      "final_standing": false,
+      "stage_times_s": [
+        0.96,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "episode": 3,
+      "success": false,
+      "completed_stages": 1,
+      "final_standing": false,
+      "stage_times_s": [
+        0.92,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ]
+    }
+  ]
+}

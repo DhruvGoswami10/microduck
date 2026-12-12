@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>IMU (light)</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background: #F1F3F6}
+a{color:#5B626C}a:hover{color:#15171A}
+button{font:inherit;cursor:pointer}
+button:disabled{cursor:not-allowed}
+button:focus-visible,a:focus-visible{outline:2px solid #8A5A00;outline-offset:2px}
+.i{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+kbd{font:600 11px Inter,system-ui,sans-serif;padding:2px 6px;border-radius:5px;border:1px solid #BFC5CE;background:#FFFFFF;color:#5B626C}
+</style>
+</helmet>
+<div style="display: flex; flex-wrap: wrap; min-height: 100vh; background: #F1F3F6; color: #15171A; font-family: Inter, system-ui, sans-serif; font-size: 14px; line-height: 1.45">
+
+<nav aria-label="Main" style="flex: 1 1 200px; box-sizing: border-box; padding: 18px 12px; display: flex; flex-direction: column; gap: 18px; background: #F6F7F9; border-right: 1px solid #E1E5EA">
+<div style="display: flex; align-items: center; gap: 10px; padding: 0 8px">
+<img src="/_blob/efb6a4442e269b2b96830bf7b26c3be5" alt="" style="width: 32px; height: 32px; border-radius: 8px; object-fit: cover">
+<span style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 600; font-size: 16px">Our Duck</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<a href="OverviewLight.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg>Overview</a>
+<a href="MainLight.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="6"></rect><path d="M6 12h4M8 10v4M15 13h.01M18 11h.01"></path></svg>Controller</a>
+<a href="MicrophoneLight.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"></rect><path d="M5 11a7 7 0 0 0 14 0M12 18v4"></path></svg>Microphone</a>
+<a href="CameraLight.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8a2 2 0 0 1 2-2h2.5l1.5-2h6l1.5 2H19a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><circle cx="12" cy="13" r="3.5"></circle></svg>Camera</a>
+<a href="ToFLight.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="2"></circle><path d="M11 8a6 6 0 0 1 0 8M15 5a10 10 0 0 1 0 14"></path></svg>ToF</a>
+<a href="ServosLight.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="14" height="10" rx="2"></rect><circle cx="10" cy="12" r="2.5"></circle><path d="M17 10h4v4h-4"></path></svg>Servos</a>
+<a href="#" aria-current="page" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 600; background: #E1E6EC; color: #15171A"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="color: #8A5A00"><path d="M12 3v18M3 12h18"></path><circle cx="12" cy="12" r="4"></circle></svg>IMU</a>
+<a href="MotionLight.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="m10 8.5 5 3.5-5 3.5z"></path></svg>Motion</a>
+<a href="LogsLight.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"></path></svg>Logs</a>
+</div>
+<div style="margin-top: auto; display: flex; flex-direction: column; gap: 2px; padding-top: 12px; border-top: 1px solid #E1E5EA">
+<a href="OpenOnPhoneLight.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"></rect><path d="M11 18h2"></path></svg>Open on phone</a>
+<a href="IMU.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"></path></svg>Dark mode</a>
+<a href="SettingsLight.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; font-weight: 500"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"></path><circle cx="16" cy="7" r="2"></circle><circle cx="10" cy="17" r="2"></circle></svg>Settings</a>
+</div>
+</nav>
+
+<main style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; padding: 0 24px 40px; display: flex; flex-direction: column; gap: 16px">
+
+<header style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 12px 0; border-bottom: 1px solid #E1E5EA">
+<div style="flex: 1 1 260px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+<span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #17804D"></span>
+<span style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 600; font-size: 16px">duck-7c42</span>
+<span style="color: #5B626C">Connected · motion mode</span>
+<span style="font-size: 12px; font-weight: 500; padding: 3px 10px; border-radius: 999px; border: 1px solid #E2C283; color: #9A5B00">Demo · nothing here moves your real duck</span>
+</div>
+<button type="button" disabled="{{ true }}" style="min-height: 44px; padding: 0 14px; border-radius: 10px; border: 1px solid #E1E5EA; background: #FFFFFF; color: #757C86; font-weight: 500">Auto · robotd doesn't support it yet</button>
+<button type="button" style="min-height: 44px; padding: 0 16px; border-radius: 10px; border: 1px solid #D3D8DF; background: #ECEFF3; color: #15171A; font-weight: 500">Safe shutdown</button>
+<button type="button" style="min-height: 44px; padding: 0 16px; border-radius: 10px; border: 1px solid #D93030; background: #D93030; color: #FFFFFF; font-weight: 600; display: flex; align-items: center; gap: 10px">Go limp <kbd style="background: #B02222; border-color: #F08A8A; color: #FFFFFF">Space</kbd></button>
+</header>
+
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px; margin-top: 8px">
+<div style="flex: 1 1 320px">
+<h1 style="margin: 0; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 30px; font-weight: 600; letter-spacing: -0.01em; line-height: 1.15">IMU</h1>
+<p style="margin: 6px 0 0; max-width: 820px; color: #5B626C">The IMU tells the policy which way the body leans. A mount that is a few degrees crooked can't be seen while standing, but the duck lurches forward as soon as it walks, so calibrate it.</p>
+</div>
+<span aria-live="polite" style="font-size: 12px; font-weight: 500; padding: 3px 10px; border-radius: 999px; border: 1px solid {{ chipLine }}; color: {{ chipColor }}">Readings: {{ chipWord }}</span>
+</div>
+
+<sc-if value="{{ stale }}" hint-placeholder-val="{{ true }}">
+<section aria-label="Stale readings" style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 14px 16px; border-radius: 12px; border: 1px solid #E2C283; background: #FFF6E3">
+<svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="color: #9A5B00"><path d="M12 4 2.5 20h19z"></path><path d="M12 10v5M12 17.5h.01"></path></svg>
+<div style="flex: 1 1 320px"><div style="font-weight: 600">Readings are stale: no update for 929 s</div><div style="font-size: 13px; color: #5B626C">This is not how the duck is now. Readings only update while robotd is in motion mode, and calibration needs live ones.</div></div>
+<button type="button" onClick="{{ reload }}" style="min-height: 44px; padding: 0 16px; border-radius: 10px; border: 1px solid #D3D8DF; background: #ECEFF3; color: #15171A; font-weight: 500">Reload</button>
+</section>
+</sc-if>
+
+<div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start">
+
+<div style="flex: 2 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<section aria-label="Body tilt" style="background: #FFFFFF; border: 1px solid #E1E5EA; border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px"><h2 style="margin: 0; flex: 1 1 auto; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 18px; font-weight: 600">Body tilt</h2><span style="font-size: 12px; color: #5B626C">{{ stageNote }}</span></div>
+<div style="position: relative; height: 340px">
+<div style="position: absolute; left: 0; top: 0; display: flex; flex-direction: column"><span style="font-family: 'Space Grotesk', Inter, sans-serif; font-size: 40px; font-weight: 600; line-height: 1.1; font-variant-numeric: tabular-nums">{{ tiltText }}</span><span style="font-size: 12px; color: #5B626C">vs vertical</span></div>
+<span aria-hidden="true" style="position: absolute; left: 50%; top: 8px; bottom: 14px; width: 0; border-left: 1px dashed #858C96"></span>
+<span aria-hidden="true" style="position: absolute; left: 50%; top: 8px; bottom: 14px; width: 2px; margin-left: -1px; background: #338ced; transform: rotate({{ tiltDeg }}deg); transform-origin: 50% 100%"></span>
+<span aria-hidden="true" style="position: absolute; left: 50%; bottom: 13px; width: 280px; height: 1px; margin-left: -140px; background: #BFC5CE"></span>
+<img src="/_blob/e3f0634491cee72c2ffbb75671bed196" alt="Live 3D view of the duck leaning with the IMU reading" style="position: absolute; left: 50%; bottom: 14px; height: 300px; width: auto; margin-left: -97px; opacity: {{ duckOpacity }}; filter: {{ duckFilter }}; transform: rotate({{ tiltDeg }}deg); transform-origin: 50% 100%">
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px"><span style="flex: 1 1 auto; font-weight: 600">Tilt</span><span style="font-variant-numeric: tabular-nums"><span style="font-weight: 600">{{ tiltText }}</span> <span style="font-size: 12px; color: #5B626C">of 10° limit</span></span></div>
+<div role="img" aria-label="Tilt against the 10 degree limit" style="position: relative; height: 10px; border-radius: 5px; background: #E1E5EA"><div style="width: {{ tiltPct }}; height: 100%; border-radius: 5px; background: #338ced"></div><span style="position: absolute; left: 66.7%; top: -4px; width: 2px; height: 18px; background: #15171A"></span></div>
+<span style="font-size: 12px; color: #5B626C">robotd needs 10° or less, only then can it walk.</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px"><span style="flex: 1 1 auto; font-weight: 600">Standing pose</span><span style="font-variant-numeric: tabular-nums"><span style="font-weight: 600">{{ poseErr }}</span> <span style="font-size: 12px; color: #5B626C">of 5° limit</span></span></div>
+<div role="img" aria-label="Standing pose error against the 5 degree limit" style="position: relative; height: 10px; border-radius: 5px; background: #E1E5EA"><div style="width: {{ posePct }}; height: 100%; border-radius: 5px; background: #338ced"></div><span style="position: absolute; left: 66.7%; top: -4px; width: 2px; height: 18px; background: #15171A"></span></div>
+<span style="font-size: 12px; color: #5B626C">Max error vs HOME. Walking needs 5° or less.</span>
+</div>
+</section>
+
+<section aria-label="IMU status" style="background: #FFFFFF; border: 1px solid #E1E5EA; border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; flex: 1 1 auto; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 18px; font-weight: 600">Control and mount orientation</h2>
+<div style="display: flex; flex-direction: column">
+<sc-for list="{{ rows }}" as="r" hint-placeholder-count="4">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; padding: 10px 0; border-bottom: 1px solid #E1E5EA"><span style="flex: 1 1 110px; color: #5B626C">{{ r.label }}</span><span style="display: flex; align-items: center; gap: 8px; font-weight: 600"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; box-sizing: border-box; background: {{ r.dot }}; border: 2px solid {{ r.ring }}"></span>{{ r.value }}</span></div>
+</sc-for>
+</div>
+<p style="margin: 0; font-size: 12px; color: #5B626C">robotd checked which side is up and which side is forward. The standing pose is not yet calibrated while standing. <a href="#">Show the mount quaternion</a></p>
+</section>
+</div>
+
+<div style="flex: 3 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<section aria-label="Standing calibration" style="background: #FFFFFF; border: 1px solid #E1E5EA; border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px"><h2 style="margin: 0; flex: 1 1 auto; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 18px; font-weight: 600">Standing calibration</h2><span style="font-size: 12px; color: #5B626C">About 1 min · two hands</span><button type="button" role="switch" aria-checked="{{ muteOn }}" onClick="{{ toggleMute }}" style="min-height: 44px; display: flex; align-items: center; gap: 8px; padding: 0 4px; border: 0; background: transparent; color: #15171A; font-weight: 500"><span aria-hidden="true" style="width: 36px; height: 20px; box-sizing: border-box; border-radius: 10px; padding: 2px; display: flex; justify-content: {{ muteKnob }}; background: {{ muteTrack }}"><span style="width: 16px; height: 16px; border-radius: 50%; background: #FFFFFF"></span></span>Mute {{ muteWord }}</button></div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 10px 12px; border-radius: 10px; background: #F6F7F9; border: 1px solid #E1E5EA">
+<span style="flex: 1 1 160px">Now: <span style="font-weight: 600">{{ poseWord }}</span></span>
+<button type="button" onClick="{{ standUp }}" disabled="{{ standBtn.off }}" style="min-height: 44px; padding: 0 16px; border-radius: 10px; font-weight: 600; background: {{ standBtn.bg }}; color: {{ standBtn.fg }}; border: 1px solid {{ standBtn.line }}">Enable standing pose</button>
+<button type="button" onClick="{{ goLimp }}" disabled="{{ limpBtn.off }}" style="min-height: 44px; padding: 0 16px; border-radius: 10px; font-weight: 600; background: {{ limpBtn.bg }}; color: {{ limpFg }}; border: 1px solid {{ limpLine }}">Disable (go limp)</button>
+</div>
+<ol style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px">
+<li>Have the duck stand with Enable standing pose. Don't start walking.</li>
+<li>Put it on a flat table and <span style="font-weight: 600">don't touch it for 3 s</span>.</li>
+<li>Stand behind the duck, facing the same way, so its left is your left. Grip both sides of the body, lift it, and <span style="font-weight: 600">tilt forward, back, left and right once each</span>: hold it level for half a second, then tilt about 15° and hold 1 s. Any order.</li>
+<li>When a direction is done, its dot lights up and it beeps. When all four are lit, it stops and computes.</li>
+</ol>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px">
+<sc-for list="{{ dirs }}" as="d" hint-placeholder-count="4">
+<button type="button" onClick="{{ d.mark }}" disabled="{{ d.off }}" aria-pressed="{{ d.done }}" style="min-height: 56px; display: flex; align-items: center; justify-content: center; gap: 8px; padding: 0 8px; border-radius: 10px; border: 1px solid {{ d.line }}; background: #F6F7F9; color: {{ d.fg }}; font-weight: 600"><span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; box-sizing: border-box; background: {{ d.dot }}; border: 2px solid {{ d.ring }}"></span>{{ d.label }}</button>
+</sc-for>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
+<button type="button" onClick="{{ startCapture }}" disabled="{{ capBtn.off }}" style="min-height: 44px; padding: 0 16px; border-radius: 10px; font-weight: 600; background: {{ capBtn.bg }}; color: {{ capBtn.fg }}; border: 1px solid {{ capBtn.line }}">Start capture</button>
+<span aria-live="polite" style="flex: 1 1 200px; font-weight: 500; color: {{ capColor }}">{{ capStatus }}</span>
+</div>
+</section>
+
+<section aria-label="IMU mount orientation" style="background: #FFFFFF; border: 1px solid #E1E5EA; border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px"><h2 style="margin: 0; flex: 1 1 auto; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 18px; font-weight: 600">IMU mount orientation</h2><span style="font-size: 12px; font-weight: 500; padding: 3px 10px; border-radius: 999px; border: 1px solid #9AD3B6; color: #17804D">Saved, can re-verify</span></div>
+<p style="margin: 0; color: #5B626C">Capture still and tilt forward to compute the mount orientation, then robotd verifies it. Redo it if the mounting changed or last time wasn't right.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<button type="button" style="min-height: 44px; padding: 0 16px; border-radius: 10px; border: 1px solid #D3D8DF; background: #ECEFF3; color: #15171A; font-weight: 600">Recalibrate orientation</button>
+<button type="button" style="min-height: 44px; padding: 0 16px; border-radius: 10px; border: 1px solid #D3D8DF; background: #ECEFF3; color: #15171A; font-weight: 500">Import IMU orientation…</button>
+</div>
+<p style="margin: 0; font-size: 12px; color: #5B626C">You can keep the HOME standing pose while capturing: no need to go limp first, and robotd doesn't restart. Before the final verify and write, hold it steady and go limp. Servo zero positions, directions and joint limits are kept.</p>
+<p style="margin: 0; font-size: 12px; color: #9A5B00">Watch out: an imported file must be for this duck and this mounting. With a different mounting, it will fall to one side when it stands up.</p>
+</section>
+</div>
+
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start">
+
+<section aria-label="Level check" style="flex: 1 1 320px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E1E5EA; border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px"><h2 style="margin: 0; flex: 1 1 auto; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 18px; font-weight: 600">Level check</h2><span style="font-size: 12px; font-weight: 500; padding: 3px 10px; border-radius: 999px; border: 1px solid #D3D8DF; color: #5B626C">{{ standCount }} of 3 stands</span></div>
+<p style="margin: 0; color: #5B626C">Is the IMU tilted, or is it the legs? This takes the legs out first, so only a real IMU error gets fixed.</p>
+<ol style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px">
+<li>Duck on a flat, hard floor, standing (HOME, or walking with no command). Hands off.</li>
+<li>Press Check this stand and wait 6 s.</li>
+<li>Lift the duck, put it down again, check again. Three stands must agree within 0.7°.</li>
+</ol>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px">
+<sc-for list="{{ stands }}" as="t" hint-placeholder-count="3">
+<div style="padding: 10px 12px; border-radius: 10px; background: #F6F7F9; border: 1px solid {{ t.line }}; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 12px; color: #5B626C">{{ t.label }}</span><span style="display: flex; align-items: center; gap: 8px; font-weight: 600"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; box-sizing: border-box; background: {{ t.dot }}; border: 2px solid {{ t.ring }}"></span>{{ t.value }}</span></div>
+</sc-for>
+</div>
+<p aria-live="polite" style="margin: 0; font-size: 13px; color: #5B626C">{{ standNote }}</p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+<button type="button" onClick="{{ checkStand }}" disabled="{{ standCheckBtn.off }}" style="min-height: 44px; padding: 0 16px; border-radius: 10px; font-weight: 600; background: {{ standCheckBtn.bg }}; color: {{ standCheckBtn.fg }}; border: 1px solid {{ standCheckBtn.line }}">Check this stand</button>
+<button type="button" onClick="{{ clearStands }}" disabled="{{ clearBtn.off }}" style="min-height: 44px; padding: 0 16px; border-radius: 10px; font-weight: 500; background: {{ clearBtn.bg }}; color: {{ clearBtn.fg }}; border: 1px solid {{ clearBtn.line }}">Clear</button>
+<a href="#" style="margin-left: auto">Why not just Studio's standing calibration?</a>
+</div>
+</section>
+
+<section aria-label="IMU chip" style="flex: 1 1 320px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E1E5EA; border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px"><h2 style="margin: 0; flex: 1 1 auto; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 18px; font-weight: 600">Chip</h2><span style="font-size: 12px; font-weight: 500; padding: 3px 10px; border-radius: 999px; border: 1px solid #D3D8DF; color: #15171A">In use: LSM6DSV16X (I²C)</span></div>
+<p style="margin: 0; color: #5B626C">Auto-detect supports FT6 and IMU-to-DXL (Feetech), and SFLP 124/12 (Dynamixel 2.0). FT6 and our own small board are detected by known ID. Generic DXL2 is only confirmed as a compatible layout.</p>
+<p style="margin: 0; color: #5B626C">Qinmo has no verifiable unique ID, so its type is picked by hand once and kept after saving. <a href="#">Set the IMU type by hand</a></p>
+<p style="margin: 0; color: #5B626C">I²C modules must be connected before the first boot. If you connected one later, run this on the duck over SSH, then restart robotd once:</p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 6px 6px 6px 14px; border-radius: 10px; background: #E9EBEF; border: 1px solid #E1E5EA">
+<code style="flex: 1 1 260px; min-width: 0; overflow-wrap: anywhere; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px">sudo microduck-firstboot --detect-imu-only --force</code>
+<button type="button" onClick="{{ copy }}" style="min-height: 44px; padding: 0 14px; border-radius: 8px; border: 1px solid #D3D8DF; background: #ECEFF3; color: #15171A; font-weight: 500">{{ copyLabel }}</button>
+</div>
+<p style="margin: 0; font-size: 12px; color: #9A5B00">Watch out: after changing the board or the mounting, verify the mount orientation again.</p>
+</section>
+
+</div>
+
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#F2B33D","options":["#F2B33D","#F3A55B","#5CC8BE","#8AB4FF"]},"$preview":{"width":1440,"height":1660}}'>
+class Component extends DCLogic {
+  constructor(...args) {
+    super(...args);
+    this.state = { stale: true, pose: 'standing', capturing: false, done: {}, mute: false, stands: 0, copied: false };
+  }
+  renderVals() {
+    const st = this.state || {};
+    const accent = this.props.accent ?? '#F2B33D';
+    const stale = st.stale !== false;
+    const standing = st.pose !== 'limp';
+    const done = st.done || {};
+    const capturing = !!st.capturing;
+    const primary = { off: false, bg: accent, fg: '#1B1206', line: accent };
+    const plain = { off: false, bg: '#ECEFF3', fg: '#15171A', line: '#D3D8DF' };
+    const disabled = { off: true, bg: '#FFFFFF', fg: '#757C86', line: '#E1E5EA' };
+    const good = { dot: '#17804D', ring: '#17804D' };
+    const warn = { dot: '#C77700', ring: '#9A5B00' };
+    const idle = { dot: 'transparent', ring: '#757C86' };
+    // values read from the app: 1.2° while stale, 3.8° while live; limits are 10° (tilt) and 5° (standing pose)
+    const tilt = stale ? 1.2 : 3.8;
+    const poseErr = 2.5;
+    const dirDefs = [['f', 'Forward'], ['b', 'Back'], ['l', 'Left'], ['r', 'Right']];
+    const count = dirDefs.filter((d) => done[d[0]]).length;
+    const allDone = count === 4;
+    const stands = st.stands || 0;
+    return {
+      accent,
+      stale,
+      reload: () => this.setState({ stale: false }),
+      chipWord: stale ? 'stale' : 'live',
+      chipColor: stale ? '#9A5B00' : '#17804D',
+      chipLine: stale ? '#E2C283' : '#9AD3B6',
+      stageNote: stale ? 'Last reading, not how it is now' : 'Live · body tilts with the IMU',
+      tiltText: tilt.toFixed(1) + '°',
+      tiltDeg: tilt,
+      tiltPct: Math.min(100, (tilt / 15) * 100).toFixed(1) + '%',
+      poseErr: poseErr.toFixed(1) + '°',
+      posePct: Math.min(100, (poseErr / 7.5) * 100).toFixed(1) + '%',
+      duckOpacity: stale ? 0.5 : 1,
+      duckFilter: stale ? 'grayscale(1)' : 'none',
+      rows: [
+        { label: 'Direction', value: 'Orientation confirmed', ...good },
+        { label: 'Chip', value: 'LSM6DSV16X (I²C)', ...idle },
+        { label: 'Reading', value: stale ? 'No update for 929 s' : 'Live · 0.1 s ago', ...(stale ? warn : good) },
+        { label: 'Mount orientation', value: 'Saved', ...good }
+      ],
+      muteOn: !!st.mute,
+      muteWord: st.mute ? 'on' : 'off',
+      muteKnob: st.mute ? 'flex-end' : 'flex-start',
+      muteTrack: st.mute ? '#8A5A00' : '#8D949E',
+      toggleMute: () => this.setState({ mute: !st.mute }),
+      poseWord: standing ? 'Standing' : 'Limp',
+      standBtn: standing ? disabled : plain,
+      standUp: () => this.setState({ pose: 'standing' }),
+      limpBtn: standing ? plain : disabled,
+      limpFg: standing ? '#C0302F' : '#757C86',
+      limpLine: standing ? '#E5A9A9' : '#E1E5EA',
+      goLimp: () => this.setState({ pose: 'limp', capturing: false }),
+      dirs: dirDefs.map((d) => {
+        const isDone = !!done[d[0]];
+        return {
+          label: d[1], done: isDone, off: !capturing || isDone,
+          fg: isDone || capturing ? '#15171A' : '#5B626C',
+          line: isDone ? '#9AD3B6' : '#E1E5EA',
+          dot: isDone ? '#17804D' : 'transparent',
+          ring: isDone ? '#17804D' : '#757C86',
+          mark: () => { const next = { ...done, [d[0]]: true }; this.setState({ done: next, capturing: dirDefs.some((x) => !next[x[0]]) }); }
+        };
+      }),
+      capBtn: !stale && standing && !capturing ? primary : disabled,
+      startCapture: () => this.setState({ capturing: true, done: {} }),
+      capStatus: stale ? 'No live attitude data' : !standing ? 'Standing calibration needs it standing first' : capturing ? 'Capturing: ' + count + ' of 4 directions' : allDone ? 'All four captured. Orientation computed.' : 'Ready to capture',
+      capColor: stale || !standing ? '#9A5B00' : allDone && !capturing ? '#17804D' : '#15171A',
+      standCount: stands,
+      stands: [1, 2, 3].map((n) => ({ label: 'Stand ' + n, value: n <= stands ? 'Checked' : 'Not yet', line: n <= stands ? '#9AD3B6' : '#E1E5EA', ...(n <= stands ? good : idle) })),
+      standNote: stands >= 3 ? '3 of 3 stands. [Result: whether the three agree within 0.7°]' : stands + ' of 3 stands. Lift the duck, put it down again, hands off, check again.',
+      standCheckBtn: stale || stands >= 3 ? disabled : primary,
+      checkStand: () => this.setState({ stands: Math.min(3, stands + 1) }),
+      clearBtn: stands > 0 ? plain : disabled,
+      clearStands: () => this.setState({ stands: 0 }),
+      copy: () => this.setState({ copied: true }),
+      copyLabel: st.copied ? 'Copied' : 'Copy'
+    };
+  }
+}
+</script>
+</body>
+</html>

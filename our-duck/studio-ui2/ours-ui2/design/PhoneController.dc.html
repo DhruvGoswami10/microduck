@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Controller on phone</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0E0F11}
+a{color:#A0A5AD}a:hover{color:#ECEDEF}
+button{font:inherit;cursor:pointer;touch-action:manipulation}
+button:disabled{cursor:not-allowed}
+button:focus-visible,a:focus-visible{outline:2px solid #F2B33D;outline-offset:2px}
+.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; display: flex; flex-direction: column; background: #0E0F11; color: #ECEDEF; font-family: Inter, system-ui, sans-serif; font-size: 14px; line-height: 1.4">
+<header style="flex: none; display: flex; align-items: center; gap: 8px; padding: 8px 16px; border-bottom: 1px solid #22252A">
+<img src="/_blob/efb6a4442e269b2b96830bf7b26c3be5" alt="" style="width: 28px; height: 28px; border-radius: 7px; object-fit: cover">
+<span style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 600; font-size: 15px">duck-7c42</span>
+<span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #3DD68C"></span>
+<span style="flex: 1 1 auto; font-size: 12px; color: #A0A5AD">41%</span>
+<button type="button" onClick="{{ goLimp }}" style="min-height: 44px; padding: 0 18px; border-radius: 10px; border: 1px solid #D93030; background: #D93030; color: #FFFFFF; font-weight: 600">Go limp</button>
+</header>
+<main style="flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; gap: 12px; padding: 12px 16px">
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px">
+<sc-for list="{{ steps }}" as="s" hint-placeholder-count="3">
+<span style="text-align: center; font-size: 12px; font-weight: 600; padding: 7px 4px; border-radius: 8px; background: {{ s.bg }}; color: {{ s.fg }}; border: 1px solid {{ s.line }}">{{ s.label }}</span>
+</sc-for>
+</div>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px">
+<button type="button" onClick="{{ standUp }}" disabled="{{ stand.off }}" style="min-height: 44px; padding: 0 4px; border-radius: 10px; font-weight: 600; font-size: 13px; background: {{ stand.bg }}; color: {{ stand.fg }}; border: 1px solid {{ stand.line }}">Stand up</button>
+<button type="button" onClick="{{ startWalk }}" disabled="{{ walk.off }}" style="min-height: 44px; padding: 0 4px; border-radius: 10px; font-weight: 600; font-size: 13px; background: {{ walk.bg }}; color: {{ walk.fg }}; border: 1px solid {{ walk.line }}">Walk</button>
+<button type="button" onClick="{{ stopWalk }}" disabled="{{ stop.off }}" style="min-height: 44px; padding: 0 4px; border-radius: 10px; font-weight: 600; font-size: 13px; background: {{ stop.bg }}; color: {{ stop.fg }}; border: 1px solid {{ stop.line }}">Stop</button>
+<button type="button" onClick="{{ sitDown }}" disabled="{{ sit.off }}" style="min-height: 44px; padding: 0 4px; border-radius: 10px; font-weight: 600; font-size: 13px; background: {{ sit.bg }}; color: {{ sit.fg }}; border: 1px solid {{ sit.line }}">Sit down</button>
+</div>
+<div role="group" aria-label="Action group" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; padding: 4px; border-radius: 12px; background: #111316; border: 1px solid #22252A">
+<sc-for list="{{ tabs }}" as="t" hint-placeholder-count="4">
+<button type="button" onClick="{{ t.pick }}" aria-pressed="{{ t.on }}" style="min-height: 44px; padding: 0; border: 0; border-radius: 8px; font-weight: 600; font-size: 13px; background: {{ t.bg }}; color: {{ t.fg }}">{{ t.label }}</button>
+</sc-for>
+</div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: 52px; gap: 6px">
+<sc-for list="{{ items }}" as="a" hint-placeholder-count="5">
+<button type="button" disabled="{{ a.off }}" style="padding: 4px 6px; border-radius: 10px; border: 1px solid #2A2D32; background: {{ a.bg }}; color: {{ a.fg }}; font-weight: 600; font-size: 13px; line-height: 1.2">{{ a.label }}</button>
+</sc-for>
+</div>
+<p aria-live="polite" style="margin: 0; font-size: 12px; color: #A0A5AD; text-align: center">{{ hint }}</p>
+<div style="flex: 1 1 auto; min-height: 0; display: flex; align-items: flex-end; gap: 14px">
+<div style="flex: none; display: flex; flex-direction: column; align-items: center; gap: 6px"><div style="font-weight: 600">Move</div><div aria-hidden="true" style="width: 146px; height: 146px; border-radius: 50%; border: 1px solid #2A2D32; background: #111316; display: grid; place-items: center; opacity: {{ stickOpacity }}"><div style="width: 58px; height: 58px; border-radius: 50%; background: #2A2D32; border: 1px solid #3A3E45"></div></div></div>
+<div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 8px">
+<div style="display: flex; flex-direction: column; align-items: center; gap: 6px"><div style="font-weight: 600">Head</div><div aria-hidden="true" style="width: 88px; height: 88px; border-radius: 50%; border: 1px solid #2A2D32; background: #111316; display: grid; place-items: center; opacity: {{ stickOpacity }}"><div style="width: 38px; height: 38px; border-radius: 50%; background: #2A2D32; border: 1px solid #3A3E45"></div></div></div>
+<div style="align-self: stretch; display: flex; flex-direction: column; align-items: center; gap: 6px"><div style="font-weight: 600">Turn</div><div aria-hidden="true" style="align-self: stretch; height: 50px; box-sizing: border-box; border-radius: 25px; border: 1px solid #2A2D32; background: #111316; display: grid; place-items: center; opacity: {{ stickOpacity }}"><div style="width: 42px; height: 42px; border-radius: 50%; background: #2A2D32; border: 1px solid #3A3E45"></div></div></div>
+</div>
+</div>
+</main>
+<nav aria-label="Main" style="flex: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; padding: 6px 8px 14px; border-top: 1px solid #22252A; background: #111316">
+<a href="PhoneOverview.dc.html" style="min-height: 52px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; border-radius: 10px; text-decoration: none; font-size: 12px; font-weight: 500; color: #A0A5AD"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg>Overview</a>
+<a href="#" aria-current="page" style="min-height: 52px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; border-radius: 10px; text-decoration: none; font-size: 12px; font-weight: 600; color: #ECEDEF"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="color: {{accent}}"><rect x="2" y="6" width="20" height="12" rx="6"></rect><path d="M6 12h4M8 10v4M15 13h.01M18 11h.01"></path></svg>Controller</a>
+<a href="PhoneCamera.dc.html" style="min-height: 52px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; border-radius: 10px; text-decoration: none; font-size: 12px; font-weight: 500; color: #A0A5AD"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8a2 2 0 0 1 2-2h2.5l1.5-2h6l1.5 2H19a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><circle cx="12" cy="13" r="3.5"></circle></svg>Camera</a>
+<a href="PhoneMore.dc.html" style="min-height: 52px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; border-radius: 10px; text-decoration: none; font-size: 12px; font-weight: 500; color: #A0A5AD"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.4"></circle><circle cx="12" cy="12" r="1.4"></circle><circle cx="19" cy="12" r="1.4"></circle></svg>More</a>
+</nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#F2B33D","options":["#F2B33D","#F3A55B","#5CC8BE","#8AB4FF"]},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(...args) {
+    super(...args);
+    this.state = { mode: 'standing', tab: 'skills' };
+  }
+  renderVals() {
+    const st = this.state || {};
+    const mode = st.mode || 'standing';
+    const tab = st.tab || 'skills';
+    const accent = this.props.accent ?? '#F2B33D';
+    const ready = mode === 'ready', limp = mode === 'limp', standing = mode === 'standing';
+    const primary = { off: false, bg: accent, fg: '#1B1206', line: accent };
+    const plain = { off: false, bg: '#1E2125', fg: '#ECEDEF', line: '#2A2D32' };
+    const disabled = { off: true, bg: '#16181B', fg: '#8A9099', line: '#22252A' };
+    const act = (label, needsReady) => { const off = !!needsReady && !ready; return { label, off, bg: off ? '#16181B' : '#1E2125', fg: off ? '#8A9099' : '#ECEDEF' }; };
+    const lists = {
+      skills: [act('Ground pick', true), act('Forward roll', true), act('Left kick', true), act('Right kick', true), act('Roller get-up', true)],
+      sounds: [act('Quack'), act('Greet'), act('Question'), act('Coo (cute)'), act('Shout'), act('Goodbye')],
+      head: [act('Nod', true), act('Shake head', true), act('Tilt head', true), act('Open mouth')],
+      routines: [act('Greet', true), act('Happy', true), act('Question', true), act('No', true), act('Kick left and right', true)]
+    };
+    const step = (id, label) => { const on = mode === id; return { label, bg: on ? '#1E2125' : 'transparent', fg: on ? '#ECEDEF' : '#A0A5AD', line: on ? accent : '#22252A' }; };
+    const hints = { limp: 'Servos are slack. Hold the duck, then tap Stand up.', standing: 'Standing. Tap Walk to unlock the pads and skills.', ready: 'Walking. Pads and skills are live.' };
+    return {
+      accent,
+      steps: [step('limp', 'Limp'), step('standing', 'Standing'), step('ready', 'Ready to walk')],
+      stand: limp ? primary : disabled,
+      walk: standing ? primary : disabled,
+      stop: ready ? plain : disabled,
+      sit: ready ? plain : disabled,
+      standUp: () => this.setState({ mode: 'standing' }),
+      startWalk: () => this.setState({ mode: 'ready' }),
+      stopWalk: () => this.setState({ mode: 'standing' }),
+      sitDown: () => this.setState({ mode: 'limp' }),
+      goLimp: () => this.setState({ mode: 'limp' }),
+      tabs: [['skills', 'Skills'], ['sounds', 'Sounds'], ['head', 'Head'], ['routines', 'Routines']].map((d) => ({ label: d[1], on: tab === d[0], bg: tab === d[0] ? '#2A2D32' : 'transparent', fg: tab === d[0] ? '#ECEDEF' : '#A0A5AD', pick: () => this.setState({ tab: d[0] }) })),
+      items: lists[tab],
+      hint: hints[mode],
+      stickOpacity: ready ? 1 : 0.45
+    };
+  }
+}
+</script>
+</body>
+</html>

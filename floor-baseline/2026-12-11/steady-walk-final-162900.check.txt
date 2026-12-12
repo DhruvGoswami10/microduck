@@ -1,0 +1,18 @@
+steady-walk-final-162900.jsonl: GOOD
+  seconds                48.9
+  frames                 1620
+  rate_hz                33.1
+  gaps                   0
+  max_gap_s              0.056
+  missed_ticks           1
+  missed_pct             0.04
+  policy_s               {'walk': 48.9}
+  falls                  0
+  lean_first10s_deg      0.5
+  lean_by_policy_deg     {'walk': 1.0}
+  odom_path_m            2.36
+  odom_yaw_change_deg    -34.1
+  cpu_max_c              85.0
+  cpu_min_mhz            816
+  cpu_throttled_pct      51
+  note: CPU below full clock 51 % of the time

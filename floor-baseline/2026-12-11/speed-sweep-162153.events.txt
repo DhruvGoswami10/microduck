@@ -1,0 +1,26 @@
+{"event": "hold baseline", "t": 173.106, "pitch": 6.22, "roll": 0.32, "policy": "held", "fallen": false}
+{"event": "enable", "reply": {"accepted": true, "reason": "enabled \u2014 driving"}}
+{"event": "30-second window start", "t": 174.327, "pitch": 1.61, "roll": 0.87, "policy": "walk", "fallen": false}
+{"event": "forward phase", "t": 174.327, "pitch": 1.61, "roll": 0.87, "policy": "walk", "fallen": false, "speed": 0.1, "index": 1}
+{"event": "release", "t": 178.328, "pitch": 1.91, "roll": -2.03, "policy": "walk", "fallen": false, "speed": 0.1, "duration": 4.001, "reason": "scheduled release", "max_applied": 0.1}
+{"event": "stop window complete", "t": 181.827, "pitch": 0.66, "roll": 0.26, "policy": "walk", "fallen": false, "speed": 0.1, "settled": true}
+{"event": "forward phase", "t": 181.827, "pitch": 0.66, "roll": 0.26, "policy": "walk", "fallen": false, "speed": 0.15, "index": 2}
+{"event": "release", "t": 185.867, "pitch": -2.13, "roll": 3.75, "policy": "walk", "fallen": false, "speed": 0.15, "duration": 4.04, "reason": "scheduled release", "max_applied": 0.15}
+{"event": "stop window complete", "t": 189.347, "pitch": -3.79, "roll": -0.55, "policy": "walk", "fallen": false, "speed": 0.15, "settled": false}
+{"event": "phase skipped; previous stop unsettled", "t": 189.347, "pitch": -3.79, "roll": -0.55, "policy": "walk", "fallen": false, "speed": 0.2}
+{"event": "stop window complete", "t": 196.846, "pitch": 0.65, "roll": -0.26, "policy": "walk", "fallen": false, "speed": 0.2, "settled": true}
+{"event": "forward phase", "t": 196.846, "pitch": 0.65, "roll": -0.26, "policy": "walk", "fallen": false, "speed": 0.3, "index": 4}
+{"event": "release", "t": 197.927, "pitch": -0.79, "roll": -9.95, "policy": "walk", "fallen": false, "speed": 0.3, "duration": 1.081, "reason": "tilt limit", "max_applied": 0.3}
+{"event": "stop window complete", "t": 204.347, "pitch": 0.51, "roll": 0.34, "policy": "walk", "fallen": false, "speed": 0.3, "settled": true}
+{"event": "30-second window end", "t": 204.347, "pitch": 0.51, "roll": 0.34, "policy": "walk", "fallen": false, "elapsed": 30.02}
+{"event": "zero intent", "reply": {"accepted": true}}
+{"event": "post-test state", "t": 204.866, "pitch": 1.38, "roll": 0.38, "policy": "walk", "fallen": false}
+{"event": "return to hold", "reply": {"accepted": true, "reason": "disabled \u2014 returning to the home pose"}}
+{"event": "hold baseline", "t": 230.346, "pitch": 3.31, "roll": 0.45, "policy": "held", "fallen": false}
+{"event": "enable", "reply": {"accepted": true, "reason": "enabled \u2014 driving"}}
+{"event": "continuous forward", "t": 231.525, "pitch": 1.54, "roll": 0.41, "policy": "walk", "fallen": false, "speed": 0.2, "target_seconds": 4.0}
+{"event": "release", "t": 235.527, "pitch": -0.96, "roll": -6.73, "policy": "walk", "fallen": false, "speed": 0.2, "duration": 4.002, "reason": "scheduled release", "max_applied": 0.2}
+{"event": "continuous stop observed", "t": 242.547, "pitch": 0.37, "roll": 0.46, "policy": "walk", "fallen": false}
+{"event": "zero intent", "reply": {"accepted": true}}
+{"event": "post-test state", "t": 243.047, "pitch": 0.37, "roll": 0.45, "policy": "walk", "fallen": false}
+{"event": "return to hold", "reply": {"accepted": true, "reason": "disabled \u2014 returning to the home pose"}}

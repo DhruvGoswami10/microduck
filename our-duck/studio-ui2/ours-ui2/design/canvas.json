@@ -1,0 +1,352 @@
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "Camera.dc.html": {
+      "expand": "fill",
+      "h": 880,
+      "is_interactive": true,
+      "title": "Camera",
+      "w": 1440,
+      "x": 3040,
+      "y": 0
+    },
+    "IMU.dc.html": {
+      "expand": "fill",
+      "h": 1660,
+      "is_interactive": true,
+      "title": "IMU",
+      "w": 1440,
+      "x": 7600,
+      "y": 0
+    },
+    "Logs.dc.html": {
+      "expand": "fill",
+      "h": 1460,
+      "is_interactive": true,
+      "title": "Logs",
+      "w": 1440,
+      "x": 10640,
+      "y": 0
+    },
+    "Main.dc.html": {
+      "expand": "fill",
+      "h": 1780,
+      "is_interactive": true,
+      "title": "Controller",
+      "w": 1440,
+      "x": 0,
+      "y": 0
+    },
+    "Microphone.dc.html": {
+      "expand": "fill",
+      "h": 1160,
+      "is_interactive": true,
+      "title": "Microphone",
+      "w": 1440,
+      "x": 1520,
+      "y": 0
+    },
+    "Motion.dc.html": {
+      "expand": "fill",
+      "h": 1300,
+      "is_interactive": true,
+      "title": "Motion",
+      "w": 1440,
+      "x": 9120,
+      "y": 0
+    },
+    "Overview.dc.html": {
+      "expand": "fill",
+      "h": 1100,
+      "is_interactive": true,
+      "title": "Overview",
+      "w": 1440,
+      "x": -1520,
+      "y": 0
+    },
+    "Phone.dc.html": {
+      "h": 390,
+      "is_interactive": true,
+      "title": "Phone controller",
+      "w": 844,
+      "x": -1520,
+      "y": 1956
+    },
+    "Servos.dc.html": {
+      "expand": "fill",
+      "h": 1550,
+      "is_interactive": true,
+      "title": "Servos",
+      "w": 1440,
+      "x": 6080,
+      "y": 0
+    },
+    "ToF.dc.html": {
+      "expand": "fill",
+      "h": 1020,
+      "is_interactive": true,
+      "title": "ToF distance",
+      "w": 1440,
+      "x": 4560,
+      "y": 0
+    },
+    "Settings.dc.html": {
+      "expand": "fill",
+      "h": 1130,
+      "is_interactive": true,
+      "title": "Settings",
+      "w": 1440,
+      "x": 12160,
+      "y": 0
+    },
+    "OpenOnPhone.dc.html": {
+      "expand": "fill",
+      "h": 900,
+      "title": "Open on phone",
+      "w": 1440,
+      "x": 13680,
+      "y": 0
+    },
+    "PhoneOverview.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "Phone · Overview",
+      "w": 390,
+      "x": -596,
+      "y": 1956
+    },
+    "PhoneController.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "Phone · Controller",
+      "w": 390,
+      "x": -126,
+      "y": 1956
+    },
+    "PhoneCamera.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "Phone · Camera",
+      "w": 390,
+      "x": 344,
+      "y": 1956
+    },
+    "PhoneMore.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "Phone · More",
+      "w": 390,
+      "x": 814,
+      "y": 1956
+    },
+    "MainLight.dc.html": {
+      "expand": "fill",
+      "h": 1780,
+      "is_interactive": true,
+      "title": "Controller (light)",
+      "w": 1440,
+      "x": 0,
+      "y": 0,
+      "page": "light"
+    },
+    "PhoneLight.dc.html": {
+      "h": 390,
+      "is_interactive": true,
+      "title": "Phone controller (light)",
+      "w": 844,
+      "x": -1520,
+      "y": 1956,
+      "page": "light"
+    },
+    "OverviewLight.dc.html": {
+      "expand": "fill",
+      "h": 1100,
+      "is_interactive": true,
+      "title": "Overview (light)",
+      "w": 1440,
+      "x": -1520,
+      "y": 0,
+      "page": "light"
+    },
+    "MicrophoneLight.dc.html": {
+      "expand": "fill",
+      "h": 1160,
+      "is_interactive": true,
+      "title": "Microphone (light)",
+      "w": 1440,
+      "x": 1520,
+      "y": 0,
+      "page": "light"
+    },
+    "CameraLight.dc.html": {
+      "expand": "fill",
+      "h": 880,
+      "is_interactive": true,
+      "title": "Camera (light)",
+      "w": 1440,
+      "x": 3040,
+      "y": 0,
+      "page": "light"
+    },
+    "ToFLight.dc.html": {
+      "expand": "fill",
+      "h": 1020,
+      "is_interactive": true,
+      "title": "ToF distance (light)",
+      "w": 1440,
+      "x": 4560,
+      "y": 0,
+      "page": "light"
+    },
+    "ServosLight.dc.html": {
+      "expand": "fill",
+      "h": 1550,
+      "is_interactive": true,
+      "title": "Servos (light)",
+      "w": 1440,
+      "x": 6080,
+      "y": 0,
+      "page": "light"
+    },
+    "IMULight.dc.html": {
+      "expand": "fill",
+      "h": 1660,
+      "is_interactive": true,
+      "title": "IMU (light)",
+      "w": 1440,
+      "x": 7600,
+      "y": 0,
+      "page": "light"
+    },
+    "MotionLight.dc.html": {
+      "expand": "fill",
+      "h": 1300,
+      "is_interactive": true,
+      "title": "Motion (light)",
+      "w": 1440,
+      "x": 9120,
+      "y": 0,
+      "page": "light"
+    },
+    "LogsLight.dc.html": {
+      "expand": "fill",
+      "h": 1460,
+      "is_interactive": true,
+      "title": "Logs (light)",
+      "w": 1440,
+      "x": 10640,
+      "y": 0,
+      "page": "light"
+    },
+    "SettingsLight.dc.html": {
+      "expand": "fill",
+      "h": 1130,
+      "is_interactive": true,
+      "title": "Settings (light)",
+      "w": 1440,
+      "x": 12160,
+      "y": 0,
+      "page": "light"
+    },
+    "OpenOnPhoneLight.dc.html": {
+      "expand": "fill",
+      "h": 900,
+      "title": "Open on phone (light)",
+      "w": 1440,
+      "x": 13680,
+      "y": 0,
+      "page": "light"
+    },
+    "PhoneOverviewLight.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "Phone · Overview (light)",
+      "w": 390,
+      "x": -596,
+      "y": 1956,
+      "page": "light"
+    },
+    "PhoneControllerLight.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "Phone · Controller (light)",
+      "w": 390,
+      "x": -126,
+      "y": 1956,
+      "page": "light"
+    },
+    "PhoneCameraLight.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "Phone · Camera (light)",
+      "w": 390,
+      "x": 344,
+      "y": 1956,
+      "page": "light"
+    },
+    "PhoneMoreLight.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "Phone · More (light)",
+      "w": 390,
+      "x": 814,
+      "y": 1956,
+      "page": "light"
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-12-08T08:06:00Z",
+    "v": 1
+  },
+  "designSystems": [],
+  "launch": {
+    "view": "canvas"
+  },
+  "notes": {},
+  "order": [
+    "Main.dc.html",
+    "Phone.dc.html",
+    "Overview.dc.html",
+    "Microphone.dc.html",
+    "Camera.dc.html",
+    "ToF.dc.html",
+    "Servos.dc.html",
+    "IMU.dc.html",
+    "Motion.dc.html",
+    "Logs.dc.html",
+    "Settings.dc.html",
+    "OpenOnPhone.dc.html",
+    "PhoneOverview.dc.html",
+    "PhoneController.dc.html",
+    "PhoneCamera.dc.html",
+    "PhoneMore.dc.html",
+    "MainLight.dc.html",
+    "PhoneLight.dc.html",
+    "OverviewLight.dc.html",
+    "MicrophoneLight.dc.html",
+    "CameraLight.dc.html",
+    "ToFLight.dc.html",
+    "ServosLight.dc.html",
+    "IMULight.dc.html",
+    "MotionLight.dc.html",
+    "LogsLight.dc.html",
+    "SettingsLight.dc.html",
+    "OpenOnPhoneLight.dc.html",
+    "PhoneOverviewLight.dc.html",
+    "PhoneControllerLight.dc.html",
+    "PhoneCameraLight.dc.html",
+    "PhoneMoreLight.dc.html"
+  ],
+  "pages": [
+    {
+      "id": "dark",
+      "name": "Dark"
+    },
+    {
+      "id": "light",
+      "name": "Light"
+    }
+  ],
+  "title": "Pad redesign"
+}

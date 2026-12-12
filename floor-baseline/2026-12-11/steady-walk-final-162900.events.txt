@@ -1,0 +1,7 @@
+{"event": "continuous forward", "t": 535.666, "pitch": 0.36, "roll": 0.84, "policy": "walk", "fallen": false, "speed": 0.15, "target_seconds": 30.0}
+{"event": "release", "t": 542.206, "pitch": -0.76, "roll": -9.4, "policy": "walk", "fallen": false, "speed": 0.15, "duration": 6.539, "reason": "tilt limit", "max_applied": 0.15, "taper": 0.0}
+{"event": "zero requested", "t": 542.206, "pitch": -0.76, "roll": -9.4, "policy": "walk", "fallen": false, "speed": 0.15}
+{"event": "continuous stop observed", "t": 547.706, "pitch": -3.6, "roll": -0.88, "policy": "walk", "fallen": false}
+{"event": "zero intent", "reply": {"accepted": true}}
+{"event": "post-test state", "t": 548.207, "pitch": -5.34, "roll": -1.59, "policy": "walk", "fallen": false}
+{"event": "zero input; verify physical pose"}

@@ -1,0 +1,17 @@
+controlled-gait-152854.jsonl: GOOD
+  seconds                217.9
+  frames                 6813
+  rate_hz                31.3
+  gaps                   0
+  max_gap_s              0.056
+  missed_ticks           26
+  missed_pct             0.24
+  policy_s               {'held': 188.8, 'walk': 28.8}
+  falls                  1
+  lean_first10s_deg      9.0
+  lean_by_policy_deg     {'held': 5.0, 'walk': 0.1}
+  odom_path_m            3.25
+  odom_yaw_change_deg    122.1
+  cpu_max_c              65.0
+  cpu_min_mhz            816
+  cpu_throttled_pct      6

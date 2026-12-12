@@ -1,0 +1,14 @@
+hold baseline robot_t=1041.054 mode=held pitch=+4.5 roll=+1.3 fallen=False
+enable: {'accepted': True, 'reason': 'enabled — driving'}
+continuous forward 0.20 m/s start robot_t=1043.215 mode=walk pitch=+1.0 roll=+1.2 fallen=False
+pose cutoff robot_t=1044.976 mode=walk pitch=-0.9 roll=-10.4 fallen=False
+forward duration=1.760 seconds; end reason=Pose limit
+forward release robot_t=1044.976 mode=walk pitch=-0.9 roll=-10.4 fallen=False
+pose cutoff robot_t=1044.976 mode=walk pitch=-0.9 roll=-10.4 fallen=False
+test ended: Pose limit
+zero intent: {'accepted': True}
+post-test live state robot_t=1044.996 mode=walk pitch=-0.9 roll=-10.6 fallen=False
+return to hold: {'accepted': True, 'reason': 'disabled — returning to the home pose'}
+verified state robot_t=1073.595 mode=held fallen=True torque=True still_fallen=True
+relax on floor: {'accepted': True}
+final robot_t=1073.994 mode=held fallen=True torque=False confirmed=False

@@ -1,0 +1,7081 @@
+[
+{
+"id": "s7316",
+"kind": "static",
+"zh": "G50 Pro：先把背后的模式拨到 S 档（Switch 模式）。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7317",
+"kind": "static",
+"zh": "PS 手柄官方没在鸭子上实测过，配上以后先在下面把每个键按一遍看对不对。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7318",
+"kind": "static",
+"zh": "PS5 / PS4 手柄",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7319",
+"kind": "static",
+"zh": "Select 按住太久了，快松开",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7320",
+"kind": "static",
+"zh": "Start 现在会：",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7321",
+"kind": "static",
+"zh": "Switch Pro 类（含 G50 Pro）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7322",
+"kind": "static",
+"zh": "Switch 类手柄 A 和 B 的位置跟 Xbox 是反的。表里按位置算：右边四个键「最下面那颗」干「A」的活，手柄上印的是",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7323",
+"kind": "static",
+"zh": "Xbox 手柄",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7324",
+"kind": "static",
+"zh": "Xbox 手柄 X、Y 两颗键的位置是推测的，还没在鸭子上核对：按 X 时图上亮的如果是 Y，告诉我们。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7325",
+"kind": "static",
+"zh": "Xbox 手柄只记一个主机：配过电脑或手机的，配不上时先去那边删掉它。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7326",
+"kind": "static",
+"zh": "aria-label=\"手柄\">",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7327",
+"kind": "static",
+"zh": "aria-label=\"网页手柄（点一下再用键盘 W/S/A/D/Q/E）\"> <",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7328",
+"kind": "static",
+"zh": "padd 没在跑（",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7329",
+"kind": "static",
+"zh": "· 已连",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7330",
+"kind": "static",
+"zh": "· 手柄急停",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7331",
+"kind": "static",
+"zh": "· 数据旧了",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7332",
+"kind": "static",
+"zh": "· 用了",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7333",
+"kind": "static",
+"zh": "· 电量",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7334",
+"kind": "static",
+"zh": "· 配过",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7335",
+"kind": "static",
+"zh": "× 没通过：",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7336",
+"kind": "static",
+"zh": "✓ 切到",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7337",
+"kind": "static",
+"zh": "✓ 卸力发出去了：鸭子会软下来，扶住",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7338",
+"kind": "static",
+"zh": "✓ 急停测过了：松开 Select 到回读卸力",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7339",
+"kind": "static",
+"zh": "✓ 配好了：",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7340",
+"kind": "static",
+"zh": "✓ 重启舵机发出去了：鸭子会先软下来，扶住；好了按 Start 站回来",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7341",
+"kind": "static",
+"zh": "。上鸭子还要再核对一次。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7342",
+"kind": "static",
+"zh": "。如果手柄其实连着，图上的摇杆会被它盖掉。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7343",
+"kind": "static",
+"zh": "。重启鸭子以后它会自己回连（开手柄就行）。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7344",
+"kind": "static",
+"zh": "「没连」的：打开手柄就会自己连上（不用再配）。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7345",
+"kind": "static",
+"zh": "」：第",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7346",
+"kind": "static",
+"zh": "上面几条都 ✓ 只说明「路是通的」。真按一次 Select、看到舵机真卸力了，才算测过。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7347",
+"kind": "static",
+"zh": "上面几条都 ✓ 才能测",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7348",
+"kind": "static",
+"zh": "不能按",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7349",
+"kind": "static",
+"zh": "两",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7350",
+"kind": "static",
+"zh": "个不像手柄的蓝牙设备",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7351",
+"kind": "static",
+"zh": "个，都没连着",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7352",
+"kind": "static",
+"zh": "主程序停着，手柄、遥控、站走都不能用；离开舵机页舵机照样保持，点顶上的「交还主程序」才交还。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7353",
+"kind": "static",
+"zh": "主程序收到了",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7354",
+"kind": "static",
+"zh": "从头来",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7355",
+"kind": "static",
+"zh": "低头捡（ground pick）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7356",
+"kind": "static",
+"zh": "低抬头",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7357",
+"kind": "static",
+"zh": "信号",
+"files": [
+"web/pad.js",
+"web/wifi.js"
+]
+},
+{
+"id": "s7358",
+"kind": "static",
+"zh": "停下来站好（不坐）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7359",
+"kind": "static",
+"zh": "其他手柄",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7360",
+"kind": "static",
+"zh": "其他按键",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7361",
+"kind": "static",
+"zh": "再按 Start 让它站回来。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7362",
+"kind": "static",
+"zh": "再按顶上 USB-C 口旁边的小配对键，直到 Xbox 灯「快闪」。慢闪是开着、但没在配对。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7363",
+"kind": "static",
+"zh": "再测一次",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7364",
+"kind": "static",
+"zh": "再配一个手柄",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7365",
+"kind": "static",
+"zh": "几个动作连着做；按住才做，松手、卸力、点「停」都会马上停",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7366",
+"kind": "static",
+"zh": "切到了别的页（#",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7367",
+"kind": "static",
+"zh": "切换摇杆管什么",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7368",
+"kind": "static",
+"zh": "别的页面在遥控",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7369",
+"kind": "static",
+"zh": "前后倾",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7370",
+"kind": "static",
+"zh": "前后左右倾",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7371",
+"kind": "static",
+"zh": "前有输入",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7372",
+"kind": "static",
+"zh": "前滚翻；按住连着滚",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7373",
+"kind": "static",
+"zh": "功能",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7374",
+"kind": "static",
+"zh": "卸力（急停）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7375",
+"kind": "static",
+"zh": "卸力（急停）：按下就卸，鸭子会软下来，扶住",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7376",
+"kind": "static",
+"zh": "原因不明",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7377",
+"kind": "static",
+"zh": "原文",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7378",
+"kind": "static",
+"zh": "发给主程序：",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7379",
+"kind": "static",
+"zh": "另一个模式",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7380",
+"kind": "static",
+"zh": "只删鸭子这边。手柄自己还记着鸭子，以后要再配，得先让手柄重新进配对状态。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7381",
+"kind": "static",
+"zh": "右摇杆",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7382",
+"kind": "static",
+"zh": "右摇杆按下",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7383",
+"kind": "static",
+"zh": "右脚踢（可自定义）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7384",
+"kind": "static",
+"zh": "同一时间只让一个页面开，免得两边抢。它松手 6 秒后这里就能用；急着用就点「接管」。「停下（站好）」、图上的 Select（卸力）随时能点。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7385",
+"kind": "static",
+"zh": "同时按住 Create 和 PS 键，直到灯条快闪。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7386",
+"kind": "static",
+"zh": "后端把按着的键停了（卸力、被接管或者断了一下）：松开再按",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7387",
+"kind": "static",
+"zh": "回到走路",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7388",
+"kind": "static",
+"zh": "回到走路（",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7389",
+"kind": "static",
+"zh": "在遥控。接管以后，那边的摇杆和动作马上就不管用了。接管吗？",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7390",
+"kind": "static",
+"zh": "声、回站姿再换",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7391",
+"kind": "static",
+"zh": "头 / 身体模式下键盘不管用，用摇杆（按一下 W 头就会打到底）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7392",
+"kind": "static",
+"zh": "头模式：摇杆改成管头，身体不动；再按回到走路",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7393",
+"kind": "static",
+"zh": "头模式：摇杆管头（网页上没有手柄的姿态）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7394",
+"kind": "static",
+"zh": "好的",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7395",
+"kind": "static",
+"zh": "学习",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7396",
+"kind": "static",
+"zh": "学习这个输入",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7397",
+"kind": "static",
+"zh": "它停不了，大约还要",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7398",
+"kind": "static",
+"zh": "它现在正连着：忘掉以后它马上断开，鸭子会立刻停下（我们改过的 padd 还会让它坐下）。先扶好鸭子。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7399",
+"kind": "static",
+"zh": "安全：按住才动。松手、滚出手柄这一块、切到别的页、窗口失焦、页面转到后台都会马上停（头、身体也回正）；网页断了，鸭子 0.5 秒收不到指令也会自己停。同一时间只有一个页面能遥控。手机上从手柄图的空白处、按钮上起手往下刷是在滚页面，不会让鸭子动。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7400",
+"kind": "static",
+"zh": "实体手柄可绑定技能和表情。自主、追激光使用下方网页开关。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7401",
+"kind": "static",
+"zh": "实体手柄连着：上面的手柄图跟着它动，只显示、不发指令",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7402",
+"kind": "static",
+"zh": "实体手柄连着：图只跟着它显示，网页上按的不收（Select 照样能卸力）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7403",
+"kind": "static",
+"zh": "实体手柄：头跟着手柄的姿态走（手柄要有陀螺仪），摇杆照常走路；再按一下头停在那里",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7404",
+"kind": "static",
+"zh": "左右倾",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7405",
+"kind": "static",
+"zh": "左摇杆",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7406",
+"kind": "static",
+"zh": "左摇杆按下",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7407",
+"kind": "static",
+"zh": "左脚踢（可自定义）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7408",
+"kind": "static",
+"zh": "已恢复默认",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7409",
+"kind": "static",
+"zh": "常用",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7410",
+"kind": "static",
+"zh": "平移",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7411",
+"kind": "static",
+"zh": "开着 UDP 手柄（netpad）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7412",
+"kind": "static",
+"zh": "张嘴·嘎",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7413",
+"kind": "static",
+"zh": "张嘴，同时嘎一声（站好了就能动嘴，不用在走）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7414",
+"kind": "static",
+"zh": "张嘴；按住时一直「wheee」",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7415",
+"kind": "static",
+"zh": "弧度/秒（",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7416",
+"kind": "static",
+"zh": "忘掉",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7417",
+"kind": "static",
+"zh": "怎么办：",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7418",
+"kind": "static",
+"zh": "手柄区的订阅出错",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7419",
+"kind": "static",
+"zh": "手柄急停有效吗",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7420",
+"kind": "static",
+"zh": "手柄类型",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7421",
+"kind": "static",
+"zh": "手柄这一块卸载了",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7422",
+"kind": "static",
+"zh": "手柄连着也不管用。padd 只在主程序 robotd 跑着时才起。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7423",
+"kind": "static",
+"zh": "托着鸭子（或者放在架子上），按手柄 Start 让它站起来",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7424",
+"kind": "static",
+"zh": "把每个键按一遍、两个摇杆各推一圈。上面手柄图上按过的键会变成浅色描边。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7425",
+"kind": "static",
+"zh": "拖动：",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7426",
+"kind": "static",
+"zh": "指令已发送",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7427",
+"kind": "static",
+"zh": "按了 Esc",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7428",
+"kind": "static",
+"zh": "按了十字右（重启舵机：主程序会先卸力）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7429",
+"kind": "static",
+"zh": "按了图上的 Select（卸力）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7430",
+"kind": "static",
+"zh": "按了空格（卸力）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7431",
+"kind": "static",
+"zh": "按了遥控卡上的「卸力」",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7432",
+"kind": "static",
+"zh": "按住 2 秒：坐下、卸力、关机",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7433",
+"kind": "static",
+"zh": "按住 3 秒切到",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7434",
+"kind": "static",
+"zh": "按住 3 秒：切换走路 / 轮滑（装了轮子才用）。叫一声是走路、两声是轮滑；先回站姿再换",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7435",
+"kind": "static",
+"zh": "按住才做，松手就停",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7436",
+"kind": "static",
+"zh": "按住才做，松手就停：",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7437",
+"kind": "static",
+"zh": "按住顶上 USB-C 口旁边的小 Sync 键，直到几个小灯来回跑。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7438",
+"kind": "static",
+"zh": "按住：张嘴、一直 wheee",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7439",
+"kind": "static",
+"zh": "按住：张嘴；按下嘎一声",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7440",
+"kind": "static",
+"zh": "按满 2 秒鸭子会坐下并关机，这次也不算。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7441",
+"kind": "static",
+"zh": "按着",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7442",
+"kind": "static",
+"zh": "按键绑定与功能开关",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7443",
+"kind": "static",
+"zh": "按键表：每个键做什么",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7444",
+"kind": "static",
+"zh": "搜索大约 12 秒。搜索时鸭子的 WiFi 可能会卡一下（蓝牙和 WiFi 是同一颗芯片）。鸭子在走的时候不能搜。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7445",
+"kind": "static",
+"zh": "摇杆管：",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7446",
+"kind": "static",
+"zh": "改成了：",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7447",
+"kind": "static",
+"zh": "新版小助手会用官方",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7448",
+"kind": "static",
+"zh": "无效 ×",
+"files": [
+"web/pad.js",
+"web/sensors.js"
+]
+},
+{
+"id": "s7449",
+"kind": "static",
+"zh": "有效 ✓",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7450",
+"kind": "static",
+"zh": "有模式开关的（安卓 / iOS / Switch / X-input），先选 Switch 或 X-input：安卓模式常常认不准键。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7451",
+"kind": "static",
+"zh": "模式切换",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7452",
+"kind": "static",
+"zh": "正在推摇杆 / 做动作",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7453",
+"kind": "static",
+"zh": "正在读手柄状态…",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7454",
+"kind": "static",
+"zh": "正在遥控",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7455",
+"kind": "static",
+"zh": "正在遥控：等它松手，或者点下面的「接管」",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7456",
+"kind": "static",
+"zh": "没信任",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7457",
+"kind": "static",
+"zh": "没做成",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7458",
+"kind": "static",
+"zh": "没切过去",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7459",
+"kind": "static",
+"zh": "没按上",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7460",
+"kind": "static",
+"zh": "没按够 3 秒：没切（官方要按住 3 秒，防止误按）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7461",
+"kind": "static",
+"zh": "没有作用",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7462",
+"kind": "static",
+"zh": "没有新版小助手",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7463",
+"kind": "static",
+"zh": "没权限读按键",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7464",
+"kind": "static",
+"zh": "没核对完 ?",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7465",
+"kind": "static",
+"zh": "没连手柄",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7466",
+"kind": "static",
+"zh": "测一次急停",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7467",
+"kind": "static",
+"zh": "滚出了手柄这一块",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7468",
+"kind": "static",
+"zh": "滚出这一块、切到别的页，按着的摇杆和动作都会马上松开。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7469",
+"kind": "static",
+"zh": "点一下做一次（官方的动作）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7470",
+"kind": "static",
+"zh": "点一下图才接键盘",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7471",
+"kind": "static",
+"zh": "点击标准键学习实体手柄输入，只测试，不执行动作",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7472",
+"kind": "static",
+"zh": "照官方 robotctl pad pair：不列清单，自动挑正在配对状态的那个",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7473",
+"kind": "static",
+"zh": "照说明书进配对状态（灯一般会快闪）。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7474",
+"kind": "static",
+"zh": "现在不能按",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7475",
+"kind": "static",
+"zh": "现在按：",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7476",
+"kind": "static",
+"zh": "现在是",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7477",
+"kind": "static",
+"zh": "现在能用，但重启鸭子以后不会自己回连",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7478",
+"kind": "static",
+"zh": "的样子。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7479",
+"kind": "static",
+"zh": "看不到按键",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7480",
+"kind": "static",
+"zh": "短按 Xbox 键开机（别按住：按住是关机）。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7481",
+"kind": "static",
+"zh": "短按一下 Select（别按住：按住 2 秒会坐下并关机）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7482",
+"kind": "static",
+"zh": "短按（松手时）：卸力 = 急停，鸭子会软下来，扶住；再按 Start 站回来",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7483",
+"kind": "static",
+"zh": "示意图，按下的键会变黑",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7484",
+"kind": "static",
+"zh": "秒…松开",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7485",
+"kind": "static",
+"zh": "秒，做完之前不能再配。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7486",
+"kind": "static",
+"zh": "窗口失焦",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7487",
+"kind": "static",
+"zh": "站、走、坐",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7488",
+"kind": "static",
+"zh": "站立 / 模型接管",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7489",
+"kind": "static",
+"zh": "等主程序回读：扭矩关了",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7490",
+"kind": "static",
+"zh": "等待主程序提供可绑定按键。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7491",
+"kind": "static",
+"zh": "等手柄",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7492",
+"kind": "static",
+"zh": "米/秒、",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7493",
+"kind": "static",
+"zh": "组合动作",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7494",
+"kind": "static",
+"zh": "绑定没成功",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7495",
+"kind": "static",
+"zh": "网页上：一样，按一下就重启、不用确认（照官方）。鸭子会先软下来，扶住",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7496",
+"kind": "static",
+"zh": "网页上：也要按住 3 秒，没到 3 秒松手不切；没装轮滑模型主程序会拒",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7497",
+"kind": "static",
+"zh": "网页上：以按下的那一点为中心拖（不是按哪儿就到哪儿），松手回中",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7498",
+"kind": "static",
+"zh": "网页上：按下就卸力（跟顶上「卸力」同一条路，什么时候都能按）；网页上不做关机",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7499",
+"kind": "static",
+"zh": "网页上：按坐没坐着走「坐下」或「站起来」",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7500",
+"kind": "static",
+"zh": "网页上：按现在的姿势挑一样做（图下面写着现在按会做什么）；坐着时走「站起来」（sitstand 起身，更柔和——实体手柄是直线回站姿）；在走时是先停再回站姿（不渐变）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7501",
+"kind": "static",
+"zh": "网页上：摇杆管头（实体手柄开没开「陀螺仪管头」没读到）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7502",
+"kind": "static",
+"zh": "网页上：摇杆管头（浏览器拿不到手柄的姿态）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7503",
+"kind": "static",
+"zh": "网页上：灰着（",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7504",
+"kind": "static",
+"zh": "网页手柄（点一下再用键盘 W/S/A/D/Q/E）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7505",
+"kind": "static",
+"zh": "脖子俯仰、歪头",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7506",
+"kind": "static",
+"zh": "自己编组合动作：下一版加编辑界面（编好的存在鸭子的 state 目录里）。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7507",
+"kind": "static",
+"zh": "菜单",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7508",
+"kind": "static",
+"zh": "视图",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7509",
+"kind": "static",
+"zh": "认不出有没有实体手柄",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7510",
+"kind": "static",
+"zh": "让 15 颗舵机全部卸力（跟顶上的「卸力」同一条路）。鸭子会软下来，扶住。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7511",
+"kind": "static",
+"zh": "读不到按键",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7512",
+"kind": "static",
+"zh": "读不到状态",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7513",
+"kind": "static",
+"zh": "调舵机中：主程序停着，站走都不能用（点顶上的「交还主程序」才回来）。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7514",
+"kind": "static",
+"zh": "走路模式没作用",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7515",
+"kind": "static",
+"zh": "走路模式没作用（轮滑模式：倒地时轮滑起身测试）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7516",
+"kind": "static",
+"zh": "走路模式没作用（轮滑模式：按住 2 秒切换 A 键是蹲还是转）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7517",
+"kind": "static",
+"zh": "走路：前后、左右平移 · 头模式：头转向、抬低头 · 身体模式：起伏下蹲",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7518",
+"kind": "static",
+"zh": "走路：前后、平移",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7519",
+"kind": "static",
+"zh": "走路：转弯 · 头模式：脖子俯仰、头歪 · 身体模式：前后左右倾",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7520",
+"kind": "static",
+"zh": "起伏、下蹲",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7521",
+"kind": "static",
+"zh": "身体模式：摇杆让站着的身体倾斜、下蹲；再按回到走路",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7522",
+"kind": "static",
+"zh": "身体模式：摇杆让身体倾斜、下蹲",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7523",
+"kind": "static",
+"zh": "转头",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7524",
+"kind": "static",
+"zh": "转头、低抬头",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7525",
+"kind": "static",
+"zh": "转弯",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7526",
+"kind": "static",
+"zh": "软着 / 坐着：上力、直线回站姿；站着保持：开始走（策略开）；在走：停下回站姿（策略关）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7527",
+"kind": "static",
+"zh": "还在搜索：等它搜完再点",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7528",
+"kind": "static",
+"zh": "还按着表里没有的键：",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7529",
+"kind": "static",
+"zh": "还没搜到手柄。手柄的灯在快闪吗？",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7530",
+"kind": "static",
+"zh": "还没收到现在是走路还是轮滑",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7531",
+"kind": "static",
+"zh": "还没收到这个键绑了什么",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7532",
+"kind": "static",
+"zh": "还没收到鸭子的状态",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7533",
+"kind": "static",
+"zh": "还没连实体手柄：上面的图就是网页手柄，图上的键能按，跟实体手柄一样（按键作用照鸭子上的 padd）。图是",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7534",
+"kind": "static",
+"zh": "这个键被关掉了",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7535",
+"kind": "static",
+"zh": "这个页面在遥控",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7536",
+"kind": "static",
+"zh": "这时 padd 只读电脑发来的 UDP 手柄，蓝牙手柄不管用、急停也不走蓝牙手柄。要用蓝牙手柄，先在配置里关掉 [netpad]。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7537",
+"kind": "static",
+"zh": "这样不会跟手柄抢。站起来、开始走、坐下、技能、叫一声照常能点；图上的 Select 照样能卸力。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7538",
+"kind": "static",
+"zh": "这次搜索没看到它的信号（以前配过、记在鸭子上）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7539",
+"kind": "static",
+"zh": "退出了",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7540",
+"kind": "static",
+"zh": "遥控",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7541",
+"kind": "static",
+"zh": "配对新手柄",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7542",
+"kind": "static",
+"zh": "配对走新版小助手：官方",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7543",
+"kind": "static",
+"zh": "配对走的是：",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7544",
+"kind": "static",
+"zh": "重启全部舵机（过载保护跳了用）：先全身卸力再重启，之后按 Start 站回来",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7545",
+"kind": "static",
+"zh": "重启舵机",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7546",
+"kind": "static",
+"zh": "键盘已接上",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7547",
+"kind": "static",
+"zh": "键盘：点一下手柄图，W / S 前后、A / D 平移、Q / E 转弯（头 / 身体模式下键盘不管用）；空格 = 卸力（急停，整页都管用）· Esc = 全部松开（停下但不卸力）。满杆",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7548",
+"kind": "static",
+"zh": "页面转到后台",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7549",
+"kind": "static",
+"zh": "高低",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7550",
+"kind": "static",
+"zh": "鸭子上没有作用（手柄自己的开关机键）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7551",
+"kind": "static",
+"zh": "鸭子现在的姿态",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7552",
+"kind": "static",
+"zh": "鸭子记着的手柄",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7553",
+"kind": "static",
+"zh": "（padd 不一定认；多半是这款手柄的额外键）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7554",
+"kind": "static",
+"zh": "（先停 btd、重开蓝牙）。这块板没有它时可能配不上：重装小助手，或者在鸭子上运行",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7555",
+"kind": "static",
+"zh": "（已交给主程序）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7556",
+"kind": "static",
+"zh": "（按住连着滚）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7557",
+"kind": "static",
+"zh": "（没名字）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7558",
+"kind": "static",
+"zh": "（策略没在跑，摇杆不会让它动）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7559",
+"kind": "static",
+"zh": "（网页手柄）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7560",
+"kind": "static",
+"zh": "（轮滑模式另有作用）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7561",
+"kind": "static",
+"zh": "（还没拿到名字）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7562",
+"kind": "static",
+"zh": "）。鸭子还没「准备好走」时摇杆不动：先点「站起来」、再点「开始走」（或者按图上的 Start）。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7563",
+"kind": "static",
+"zh": "），头满杆",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7564",
+"kind": "static",
+"zh": "，会先停 btd、重开蓝牙。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7565",
+"kind": "static",
+"zh": "：图上的键能按，跟实体手柄一样",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7566",
+"kind": "static",
+"zh": "：它会叫",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7567",
+"kind": "static",
+"zh": "：这块板配新手柄要先停 btd，Studio 做不了，可能配不上。重装小助手，或者在鸭子上运行",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "p7568",
+"kind": "pattern",
+"zh": "{0} → {1}（已交给主程序）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "p7569",
+"kind": "pattern",
+"zh": "{0} 功能",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "p7570",
+"kind": "pattern",
+"zh": "{0}正在遥控",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "p7571",
+"kind": "pattern",
+"zh": "{0}正在遥控：等它松手，或者点下面的「接管」",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "p7572",
+"kind": "pattern",
+"zh": "{0}示意图，按下的键会变黑",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "p7573",
+"kind": "pattern",
+"zh": "{0}：图上的键能按，跟实体手柄一样",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "p7574",
+"kind": "pattern",
+"zh": "· {0}前有输入",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "p7575",
+"kind": "pattern",
+"zh": "· 用了 {0} 秒",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "p7576",
+"kind": "pattern",
+"zh": "· 配过 {0} 个，都没连着",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "p7577",
+"kind": "pattern",
+"zh": "✓ 切到{0}：它会叫{1}声、回站姿再换",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "p7578",
+"kind": "pattern",
+"zh": "信号 {0} dBm",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "p7579",
+"kind": "pattern",
+"zh": "切到了别的页（#{0}）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "p7580",
+"kind": "pattern",
+"zh": "发给主程序：{0}",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "p7581",
+"kind": "pattern",
+"zh": "回到走路（{0}）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "p7582",
+"kind": "pattern",
+"zh": "学习 {0}",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "p7583",
+"kind": "pattern",
+"zh": "忘掉 {0}？",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "p7584",
+"kind": "pattern",
+"zh": "拖动：{0}",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "p7585",
+"kind": "pattern",
+"zh": "按住 3 秒切到{0}…",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "p7586",
+"kind": "pattern",
+"zh": "按住才做，松手就停：{0}",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "p7587",
+"kind": "pattern",
+"zh": "改成了：{0}{1}",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "p7588",
+"kind": "pattern",
+"zh": "现在按：{0}",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "p7589",
+"kind": "pattern",
+"zh": "现在是 {0} 在遥控。接管以后，那边的摇杆和动作马上就不管用了。接管吗？",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "p7590",
+"kind": "pattern",
+"zh": "网页上：灰着（{0}）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "p7591",
+"kind": "pattern",
+"zh": "走路模式没作用{0}",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "p7592",
+"kind": "pattern",
+"zh": "还有 {0} 个不像手柄的蓝牙设备",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "p7593",
+"kind": "pattern",
+"zh": "退出了{0}：{1}",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7594",
+"kind": "run",
+"zh": "、看到舵机真卸力了，才算测过。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7595",
+"kind": "run",
+"zh": "、重开蓝牙。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7596",
+"kind": "run",
+"zh": "、重开蓝牙）。这块板没有它时可能配不上：重装小助手，或者在鸭子上运行",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7597",
+"kind": "run",
+"zh": "」的活，手柄上印的是",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7598",
+"kind": "run",
+"zh": "上面几条都",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7599",
+"kind": "run",
+"zh": "不一定认；多半是这款手柄的额外键）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7600",
+"kind": "run",
+"zh": "不测了",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7601",
+"kind": "run",
+"zh": "两颗键的位置是推测的，还没在鸭子上核对：按",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7602",
+"kind": "run",
+"zh": "低头捡（",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7603",
+"kind": "run",
+"zh": "修复",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7604",
+"kind": "run",
+"zh": "做不了，可能配不上。重装小助手，或者在鸭子上运行",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7605",
+"kind": "run",
+"zh": "全部松开（停下但不卸力）。满杆",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7606",
+"kind": "run",
+"zh": "再按",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7607",
+"kind": "run",
+"zh": "再按顶上",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7608",
+"kind": "run",
+"zh": "再搜一次",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7609",
+"kind": "run",
+"zh": "切到了别的页（",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7610",
+"kind": "run",
+"zh": "前后、",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7611",
+"kind": "run",
+"zh": "卸力（急停，整页都管用）·",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7612",
+"kind": "run",
+"zh": "口旁边的小",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7613",
+"kind": "run",
+"zh": "口旁边的小配对键，直到",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7614",
+"kind": "run",
+"zh": "只说明「路是通的」。真按一次",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7615",
+"kind": "run",
+"zh": "只读电脑发来的",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7616",
+"kind": "run",
+"zh": "可能会卡一下（蓝牙和",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7617",
+"kind": "run",
+"zh": "同一时间只让一个页面开，免得两边抢。它松手",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7618",
+"kind": "run",
+"zh": "同时按住",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7619",
+"kind": "run",
+"zh": "坐着：上力、直线回站姿；站着保持：开始走（策略开）；在走：停下回站姿（策略关）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7620",
+"kind": "run",
+"zh": "头就会打到底）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7621",
+"kind": "run",
+"zh": "头模式：头转向、抬低头",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7622",
+"kind": "run",
+"zh": "头模式：脖子俯仰、头歪",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7623",
+"kind": "run",
+"zh": "它现在正连着：忘掉以后它马上断开，鸭子会立刻停下（我们改过的",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7624",
+"kind": "run",
+"zh": "安全：按住才动。松手、滚出手柄这一块、切到别的页、窗口失焦、页面转到后台都会马上停（头、身体也回正）；网页断了，鸭子",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7625",
+"kind": "run",
+"zh": "实体手柄连着：图只跟着它显示，网页上按的不收（",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7626",
+"kind": "run",
+"zh": "平移、",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7627",
+"kind": "run",
+"zh": "张嘴；按住时一直「",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7628",
+"kind": "run",
+"zh": "弧度",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7629",
+"kind": "run",
+"zh": "急停，鸭子会软下来，扶住；再按",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7630",
+"kind": "run",
+"zh": "手柄只记一个主机：配过电脑或手机的，配不上时先去那边删掉它。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7631",
+"kind": "run",
+"zh": "手柄官方没在鸭子上实测过，配上以后先在下面把每个键按一遍看对不对。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7632",
+"kind": "run",
+"zh": "手柄急停",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7633",
+"kind": "run",
+"zh": "手柄连着也不管用。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7634",
+"kind": "run",
+"zh": "手柄，蓝牙手柄不管用、急停也不走蓝牙手柄。要用蓝牙手柄，先在配置里关掉",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7635",
+"kind": "run",
+"zh": "才能测",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7636",
+"kind": "run",
+"zh": "托着鸭子（或者放在架子上），按手柄",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7637",
+"kind": "run",
+"zh": "按了图上的",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7638",
+"kind": "run",
+"zh": "按住太久了，快松开",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7639",
+"kind": "run",
+"zh": "按住顶上",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7640",
+"kind": "run",
+"zh": "按住：张嘴、一直",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7641",
+"kind": "run",
+"zh": "按满",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7642",
+"kind": "run",
+"zh": "按键都对，完成",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7643",
+"kind": "run",
+"zh": "接管",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7644",
+"kind": "run",
+"zh": "搜索大约",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7645",
+"kind": "run",
+"zh": "数据旧了",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7646",
+"kind": "run",
+"zh": "时图上亮的如果是",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7647",
+"kind": "run",
+"zh": "是反的。表里按位置算：右边四个键「最下面那颗」干「",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7648",
+"kind": "run",
+"zh": "是同一颗芯片）。鸭子在走的时候不能搜。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7649",
+"kind": "run",
+"zh": "有效",
+"files": [
+"web/pad.js",
+"web/sensors.js"
+]
+},
+{
+"id": "r7650",
+"kind": "run",
+"zh": "有模式开关的（安卓",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7651",
+"kind": "run",
+"zh": "档（",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7652",
+"kind": "run",
+"zh": "模型接管",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7653",
+"kind": "run",
+"zh": "模式）。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7654",
+"kind": "run",
+"zh": "正在推摇杆",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7655",
+"kind": "run",
+"zh": "没在跑（",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7656",
+"kind": "run",
+"zh": "没按够",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7657",
+"kind": "run",
+"zh": "没核对完",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7658",
+"kind": "run",
+"zh": "没通过：",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7659",
+"kind": "run",
+"zh": "灯「快闪」。慢闪是开着、但没在配对。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7660",
+"kind": "run",
+"zh": "灯在快闪了，开始搜索",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7661",
+"kind": "run",
+"zh": "照官方",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7662",
+"kind": "run",
+"zh": "照样能卸力。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7663",
+"kind": "run",
+"zh": "照样能卸力）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7664",
+"kind": "run",
+"zh": "现在会：",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7665",
+"kind": "run",
+"zh": "用了",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7666",
+"kind": "run",
+"zh": "的位置跟",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7667",
+"kind": "run",
+"zh": "目录里）。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7668",
+"kind": "run",
+"zh": "直接配（自动挑）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7669",
+"kind": "run",
+"zh": "短按",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7670",
+"kind": "run",
+"zh": "短按一下",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7671",
+"kind": "run",
+"zh": "短按（松手时）：卸力",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7672",
+"kind": "run",
+"zh": "秒、",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7673",
+"kind": "run",
+"zh": "秒。搜索时鸭子的",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7674",
+"kind": "run",
+"zh": "秒会坐下并关机）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7675",
+"kind": "run",
+"zh": "秒切到",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7676",
+"kind": "run",
+"zh": "秒切换",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7677",
+"kind": "run",
+"zh": "秒后这里就能用；急着用就点「接管」。「停下（站好）」、图上的",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7678",
+"kind": "run",
+"zh": "秒收不到指令也会自己停。同一时间只有一个页面能遥控。手机上从手柄图的空白处、按钮上起手往下刷是在滚页面，不会让鸭子动。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7679",
+"kind": "run",
+"zh": "秒松手不切；没装轮滑模型主程序会拒",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7680",
+"kind": "run",
+"zh": "秒鸭子会坐下并关机，这次也不算。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7681",
+"kind": "run",
+"zh": "秒（",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7682",
+"kind": "run",
+"zh": "秒，没到",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7683",
+"kind": "run",
+"zh": "秒，防止误按）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7684",
+"kind": "run",
+"zh": "秒：切换走路",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7685",
+"kind": "run",
+"zh": "秒：坐下、卸力、关机",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7686",
+"kind": "run",
+"zh": "秒：没切（官方要按住",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7687",
+"kind": "run",
+"zh": "站立",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7688",
+"kind": "run",
+"zh": "米",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7689",
+"kind": "run",
+"zh": "类手柄",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7690",
+"kind": "run",
+"zh": "类（含",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7691",
+"kind": "run",
+"zh": "网页上：也要按住",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7692",
+"kind": "run",
+"zh": "网页上：按现在的姿势挑一样做（图下面写着现在按会做什么）；坐着时走「站起来」（",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7693",
+"kind": "run",
+"zh": "网页手柄（点一下再用键盘",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7694",
+"kind": "run",
+"zh": "自己编组合动作：下一版加编辑界面（编好的存在鸭子的",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7695",
+"kind": "run",
+"zh": "让它站回来。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7696",
+"kind": "run",
+"zh": "让它站起来",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7697",
+"kind": "run",
+"zh": "走路模式没作用（轮滑模式：按住",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7698",
+"kind": "run",
+"zh": "走路：前后、左右平移",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7699",
+"kind": "run",
+"zh": "走路：转弯",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7700",
+"kind": "run",
+"zh": "起身，更柔和——实体手柄是直线回站姿）；在走时是先停再回站姿（不渐变）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7701",
+"kind": "run",
+"zh": "跑着时才起。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7702",
+"kind": "run",
+"zh": "身体模式下键盘不管用）；空格",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7703",
+"kind": "run",
+"zh": "身体模式下键盘不管用，用摇杆（按一下",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7704",
+"kind": "run",
+"zh": "身体模式：前后左右倾",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7705",
+"kind": "run",
+"zh": "身体模式：起伏下蹲",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7706",
+"kind": "run",
+"zh": "转弯（头",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7707",
+"kind": "run",
+"zh": "轮滑（装了轮子才用）。叫一声是走路、两声是轮滑；先回站姿再换",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7708",
+"kind": "run",
+"zh": "还会让它坐下）。先扶好鸭子。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7709",
+"kind": "run",
+"zh": "还没连实体手柄：上面的图就是网页手柄，图上的键能按，跟实体手柄一样（按键作用照鸭子上的",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7710",
+"kind": "run",
+"zh": "这时",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7711",
+"kind": "run",
+"zh": "这样不会跟手柄抢。站起来、开始走、坐下、技能、叫一声照常能点；图上的",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7712",
+"kind": "run",
+"zh": "配这个",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7713",
+"kind": "run",
+"zh": "重启全部舵机（过载保护跳了用）：先全身卸力再重启，之后按",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7714",
+"kind": "run",
+"zh": "重启舵机发出去了：鸭子会先软下来，扶住；好了按",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7715",
+"kind": "run",
+"zh": "重试",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7716",
+"kind": "run",
+"zh": "键开机（别按住：按住是关机）。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7717",
+"kind": "run",
+"zh": "键是蹲还是转）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7718",
+"kind": "run",
+"zh": "键盘：点一下手柄图，",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7719",
+"kind": "run",
+"zh": "键，直到几个小灯来回跑。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7720",
+"kind": "run",
+"zh": "键，直到灯条快闪。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7721",
+"kind": "run",
+"zh": "颗舵机全部卸力（跟顶上的「卸力」同一条路）。鸭子会软下来，扶住。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7722",
+"kind": "run",
+"zh": "（先停",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7723",
+"kind": "run",
+"zh": "（别按住：按住",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7724",
+"kind": "run",
+"zh": "（卸力）",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7725",
+"kind": "run",
+"zh": "（卸力）随时能点。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7726",
+"kind": "run",
+"zh": "）。图是",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7727",
+"kind": "run",
+"zh": "）。鸭子还没「准备好走」时摇杆不动：先点「站起来」、再点「开始走」（或者按图上的",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7728",
+"kind": "run",
+"zh": "），先选",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7729",
+"kind": "run",
+"zh": "，会先停",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7730",
+"kind": "run",
+"zh": "，告诉我们。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7731",
+"kind": "run",
+"zh": "：不列清单，自动挑正在配对状态的那个",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7732",
+"kind": "run",
+"zh": "：先把背后的模式拨到",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7733",
+"kind": "run",
+"zh": "：安卓模式常常认不准键。",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "r7734",
+"kind": "run",
+"zh": "：这块板配新手柄要先停",
+"files": [
+"web/pad.js"
+]
+},
+{
+"id": "s7735",
+"kind": "static",
+"zh": ">IMU 诊断",
+"files": [
+"web/runtime-diagnostics.js"
+]
+},
+{
+"id": "s7736",
+"kind": "static",
+"zh": ">舵机诊断",
+"files": [
+"web/runtime-diagnostics.js"
+]
+},
+{
+"id": "s7737",
+"kind": "static",
+"zh": "前往 IMU 标定",
+"files": [
+"web/runtime-diagnostics.js"
+]
+},
+{
+"id": "s7738",
+"kind": "static",
+"zh": "前往舵机校准",
+"files": [
+"web/runtime-diagnostics.js"
+]
+},
+{
+"id": "s7739",
+"kind": "static",
+"zh": "展开详情",
+"files": [
+"web/runtime-diagnostics.js"
+]
+},
+{
+"id": "s7740",
+"kind": "static",
+"zh": "待确认",
+"files": [
+"web/runtime-diagnostics.js"
+]
+},
+{
+"id": "s7741",
+"kind": "static",
+"zh": "数据未更新",
+"files": [
+"web/runtime-diagnostics.js"
+]
+},
+{
+"id": "s7742",
+"kind": "static",
+"zh": "方向待确认",
+"files": [
+"web/runtime-diagnostics.js"
+]
+},
+{
+"id": "s7743",
+"kind": "static",
+"zh": "未读到",
+"files": [
+"web/runtime-diagnostics.js"
+]
+},
+{
+"id": "s7744",
+"kind": "static",
+"zh": "等待连接",
+"files": [
+"web/runtime-diagnostics.js"
+]
+},
+{
+"id": "s7745",
+"kind": "static",
+"zh": "舵机与 IMU · 只读查看",
+"files": [
+"web/runtime-diagnostics.js"
+]
+},
+{
+"id": "s7746",
+"kind": "static",
+"zh": "诊断信息",
+"files": [
+"web/runtime-diagnostics.js",
+"web/settings-updates.js"
+]
+},
+{
+"id": "s7747",
+"kind": "static",
+"zh": "诊断类型",
+"files": [
+"web/runtime-diagnostics.js"
+]
+},
+{
+"id": "s7748",
+"kind": "static",
+"zh": "读数冻住",
+"files": [
+"web/runtime-diagnostics.js"
+]
+},
+{
+"id": "r7749",
+"kind": "run",
+"zh": "前往",
+"files": [
+"web/runtime-diagnostics.js"
+]
+},
+{
+"id": "r7750",
+"kind": "run",
+"zh": "舵机与",
+"files": [
+"web/runtime-diagnostics.js"
+]
+},
+{
+"id": "r7751",
+"kind": "run",
+"zh": "舵机诊断",
+"files": [
+"web/runtime-diagnostics.js"
+]
+},
+{
+"id": "r7752",
+"kind": "run",
+"zh": "诊断",
+"files": [
+"web/runtime-diagnostics.js"
+]
+},
+{
+"id": "s7753",
+"kind": "static",
+"zh": "/64 有效",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7754",
+"kind": "static",
+"zh": "8 × 8 分区距离，单位为毫米。按传感器原始行列显示，未与摄像头画面对齐。",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7755",
+"kind": "static",
+"zh": ">停止预览",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7756",
+"kind": "static",
+"zh": ">开始预览",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7757",
+"kind": "static",
+"zh": ">重新检测",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7758",
+"kind": "static",
+"zh": ">重新读取",
+"files": [
+"web/sensors.js",
+"web/settings-updates.js"
+]
+},
+{
+"id": "s7759",
+"kind": "static",
+"zh": "ToF 8 × 8 距离分区",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7760",
+"kind": "static",
+"zh": "ToF 已关闭，开机也不会自动打开。要用的时候点「打开 ToF」。",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7761",
+"kind": "static",
+"zh": "ToF 帧格式无效，等待下一份完整的 8 × 8 读数。",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7762",
+"kind": "static",
+"zh": "ToF 服务已连接。",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7763",
+"kind": "static",
+"zh": "ToF 服务未连接",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7764",
+"kind": "static",
+"zh": "ToF 读取失败。",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7765",
+"kind": "static",
+"zh": "ToF 距离",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7766",
+"kind": "static",
+"zh": "ToF 返回的数据无效。",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7767",
+"kind": "static",
+"zh": "ToF 连接断开。",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7768",
+"kind": "static",
+"zh": "· 运行端为模拟设备",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7769",
+"kind": "static",
+"zh": "上次读数已过期",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7770",
+"kind": "static",
+"zh": "传感器不可用",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7771",
+"kind": "static",
+"zh": "传感器型号待确认",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7772",
+"kind": "static",
+"zh": "传感器暂无读数",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7773",
+"kind": "static",
+"zh": "传感器频率",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7774",
+"kind": "static",
+"zh": "信令已连接，等待视频来源…",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7775",
+"kind": "static",
+"zh": "列：",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7776",
+"kind": "static",
+"zh": "列：暂无读数",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7777",
+"kind": "static",
+"zh": "只读取状态",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7778",
+"kind": "static",
+"zh": "实际画面",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7779",
+"kind": "static",
+"zh": "已收到帧 · 0/64 有效",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7780",
+"kind": "static",
+"zh": "已收到帧，无有效距离",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7781",
+"kind": "static",
+"zh": "帧",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7782",
+"kind": "static",
+"zh": "开机时内核已识别 IMX219，预览中可以确认实际画面。",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7783",
+"kind": "static",
+"zh": "当前设置为测试画面。接入真实摄像头画面后，将在这里显示。",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7784",
+"kind": "static",
+"zh": "当前配置使用测试图案；视频播放成功也不代表真实摄像头已连接。",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7785",
+"kind": "static",
+"zh": "接收情况",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7786",
+"kind": "static",
+"zh": "摄像头已关闭，开机也不会自动打开。要用的时候点「打开摄像头」。",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7787",
+"kind": "static",
+"zh": "摄像头画面暂不可用，连接后将在这里预览。",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7788",
+"kind": "static",
+"zh": "放大",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7789",
+"kind": "static",
+"zh": "无效",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7790",
+"kind": "static",
+"zh": "无有效距离",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7791",
+"kind": "static",
+"zh": "无目标",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7792",
+"kind": "static",
+"zh": "无目标 —",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7793",
+"kind": "static",
+"zh": "更新时间",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7794",
+"kind": "static",
+"zh": "最近有效距离",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7795",
+"kind": "static",
+"zh": "最近距离 ·",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7796",
+"kind": "static",
+"zh": "最远有效距离",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7797",
+"kind": "static",
+"zh": "有效分区",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7798",
+"kind": "static",
+"zh": "有效距离",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7799",
+"kind": "static",
+"zh": "服务会停掉，开机也不再自动打开，要用的时候再点打开。",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7800",
+"kind": "static",
+"zh": "服务在线",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7801",
+"kind": "static",
+"zh": "服务已响应",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7802",
+"kind": "static",
+"zh": "未检查",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7803",
+"kind": "static",
+"zh": "未连接",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7804",
+"kind": "static",
+"zh": "来源依据只读配置；真实摄像头是否正常，需要查看实际画面确认。",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7805",
+"kind": "static",
+"zh": "查看鸭子当前的视频画面。",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7806",
+"kind": "static",
+"zh": "检查结果已过期",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7807",
+"kind": "static",
+"zh": "检测中",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7808",
+"kind": "static",
+"zh": "正在协商视频连接…",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7809",
+"kind": "static",
+"zh": "正在播放",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7810",
+"kind": "static",
+"zh": "正在读取 ToF…",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7811",
+"kind": "static",
+"zh": "正在连接摄像头…",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7812",
+"kind": "static",
+"zh": "毫米",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7813",
+"kind": "static",
+"zh": "毫米，状态",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7814",
+"kind": "static",
+"zh": "没开关成功",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7815",
+"kind": "static",
+"zh": "没扫到 ToF，ToF 服务没开。接好后重启，或点「打开 ToF」再扫一次。",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7816",
+"kind": "static",
+"zh": "没扫到摄像头，视频服务没开。接好后重启，或点「打开摄像头」再扫一次。",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7817",
+"kind": "static",
+"zh": "测试源未播放",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7818",
+"kind": "static",
+"zh": "测试画面",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7819",
+"kind": "static",
+"zh": "点开可以再扫一次",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7820",
+"kind": "static",
+"zh": "点开可以重新打开",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7821",
+"kind": "static",
+"zh": "点开查看详情",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7822",
+"kind": "static",
+"zh": "点开查看距离图",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7823",
+"kind": "static",
+"zh": "点开确认画面",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7824",
+"kind": "static",
+"zh": "点选任意分区，查看毫米值和原始状态。",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7825",
+"kind": "static",
+"zh": "状态已过期，等待检查",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7826",
+"kind": "static",
+"zh": "画面来源待确认",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7827",
+"kind": "static",
+"zh": "画面正在更新",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7828",
+"kind": "static",
+"zh": "等待传感器读数。",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7829",
+"kind": "static",
+"zh": "等待数据",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7830",
+"kind": "static",
+"zh": "等待有效画面",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7831",
+"kind": "static",
+"zh": "等待画面",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7832",
+"kind": "static",
+"zh": "等待首帧",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7833",
+"kind": "static",
+"zh": "行，第",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7834",
+"kind": "static",
+"zh": "视频服务在线",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7835",
+"kind": "static",
+"zh": "视频服务未响应",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7836",
+"kind": "static",
+"zh": "视频轨道已接收，等待第一帧…",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7837",
+"kind": "static",
+"zh": "请求超时，稍后刷新看看",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7838",
+"kind": "static",
+"zh": "请稍等…",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7839",
+"kind": "static",
+"zh": "读取 ToF 超时，请检查服务连接。",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7840",
+"kind": "static",
+"zh": "读取连接信息…",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7841",
+"kind": "static",
+"zh": "读数已更新",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7842",
+"kind": "static",
+"zh": "读数已过期",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7843",
+"kind": "static",
+"zh": "读数已过期，正在等待新的 ToF 帧。",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7844",
+"kind": "static",
+"zh": "读数已过期，等待新的 ToF 帧。",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7845",
+"kind": "static",
+"zh": "运行端明确标记为模拟设备。",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7846",
+"kind": "static",
+"zh": "返回这一页后自动重新读取。",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7847",
+"kind": "static",
+"zh": "还原",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7848",
+"kind": "static",
+"zh": "还未确认摄像头画面来源，可前往摄像头页检查。",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7849",
+"kind": "static",
+"zh": "还没有有效读数",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7850",
+"kind": "static",
+"zh": "这一帧的 64 个分区均未给出有效距离。",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7851",
+"kind": "static",
+"zh": "连接信息读取失败",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7852",
+"kind": "static",
+"zh": "连接信息读取超时",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7853",
+"kind": "static",
+"zh": "配置来源未知",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7854",
+"kind": "static",
+"zh": "配置：摄像头",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7855",
+"kind": "static",
+"zh": "配置：测试画面",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7856",
+"kind": "static",
+"zh": "页面隐藏，读取已暂停",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7857",
+"kind": "static",
+"zh": "预览失败",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7858",
+"kind": "static",
+"zh": "预览已停止",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7859",
+"kind": "static",
+"zh": "预览已暂停",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7860",
+"kind": "static",
+"zh": "颜色按这一帧的有效距离分布显示，近处更深，远处更浅。",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7861",
+"kind": "static",
+"zh": "鸭子前方的画面",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7862",
+"kind": "static",
+"zh": "鸭子摄像头画面",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7863",
+"kind": "static",
+"zh": "；仍会尝试连接视频服务。",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7864",
+"kind": "static",
+"zh": "；原始距离",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7865",
+"kind": "static",
+"zh": "？鸭子上的",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "p7866",
+"kind": "pattern",
+"zh": "{0} · 运行端为模拟设备",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "p7867",
+"kind": "pattern",
+"zh": "{0} 毫米",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "p7868",
+"kind": "pattern",
+"zh": "· {0} 帧",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "p7869",
+"kind": "pattern",
+"zh": "关闭{0}",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "p7870",
+"kind": "pattern",
+"zh": "关闭{0}？鸭子上的{1}服务会停掉，开机也不再自动打开，要用的时候再点打开。",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "p7871",
+"kind": "pattern",
+"zh": "打开{0}",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "p7872",
+"kind": "pattern",
+"zh": "最近距离 · {0}/64 有效",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "p7873",
+"kind": "pattern",
+"zh": "画面正在更新{0}",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "p7874",
+"kind": "pattern",
+"zh": "第 {0} 行，第 {1} 列：{2}；原始距离 {3} 毫米，状态 {4}",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "p7875",
+"kind": "pattern",
+"zh": "第 {0} 行，第 {1} 列：暂无读数",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "r7876",
+"kind": "run",
+"zh": "」再扫一次。",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "r7877",
+"kind": "run",
+"zh": "个分区均未给出有效距离。",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "r7878",
+"kind": "run",
+"zh": "停止预览",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "r7879",
+"kind": "run",
+"zh": "分区距离，单位为毫米。按传感器原始行列显示，未与摄像头画面对齐。",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "r7880",
+"kind": "run",
+"zh": "已关闭，开机也不会自动打开。要用的时候点「打开",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "r7881",
+"kind": "run",
+"zh": "已收到帧",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "r7882",
+"kind": "run",
+"zh": "帧。",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "r7883",
+"kind": "run",
+"zh": "帧格式无效，等待下一份完整的",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "r7884",
+"kind": "run",
+"zh": "开始预览",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "r7885",
+"kind": "run",
+"zh": "开机时内核已识别",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "r7886",
+"kind": "run",
+"zh": "最近距离",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "r7887",
+"kind": "run",
+"zh": "服务已连接。",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "r7888",
+"kind": "run",
+"zh": "服务未连接",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "r7889",
+"kind": "run",
+"zh": "服务没开。接好后重启，或点「打开",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "r7890",
+"kind": "run",
+"zh": "正在读取",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "r7891",
+"kind": "run",
+"zh": "读取失败。",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "r7892",
+"kind": "run",
+"zh": "读数。",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "r7893",
+"kind": "run",
+"zh": "读数已过期，正在等待新的",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "r7894",
+"kind": "run",
+"zh": "读数已过期，等待新的",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "r7895",
+"kind": "run",
+"zh": "超时，请检查服务连接。",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "r7896",
+"kind": "run",
+"zh": "距离",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "r7897",
+"kind": "run",
+"zh": "距离分区",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "r7898",
+"kind": "run",
+"zh": "运行端为模拟设备",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "r7899",
+"kind": "run",
+"zh": "返回的数据无效。",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "r7900",
+"kind": "run",
+"zh": "这一帧的",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "r7901",
+"kind": "run",
+"zh": "连接断开。",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "r7902",
+"kind": "run",
+"zh": "重新检测",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "r7903",
+"kind": "run",
+"zh": "重新读取",
+"files": [
+"web/sensors.js",
+"web/settings-updates.js"
+]
+},
+{
+"id": "r7904",
+"kind": "run",
+"zh": "，预览中可以确认实际画面。",
+"files": [
+"web/sensors.js"
+]
+},
+{
+"id": "s7905",
+"kind": "static",
+"zh": "8–64 位，不能是 microduck。用于主板的",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7906",
+"kind": "static",
+"zh": ">刷新 SSH 状态",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7907",
+"kind": "static",
+"zh": ">只复制 SSH 命令",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7908",
+"kind": "static",
+"zh": ">复制给 AI 的连接说明",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7909",
+"kind": "static",
+"zh": ">登记这把钥匙",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7910",
+"kind": "static",
+"zh": ">让 AI 连接鸭子（SSH）",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7911",
+"kind": "static",
+"zh": "AI 助手连接指引",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7912",
+"kind": "static",
+"zh": "SSH 密码登录关掉了，只认钥匙。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7913",
+"kind": "static",
+"zh": "SSH 密码登录已开启，连接说明见第 3 步。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7914",
+"kind": "static",
+"zh": "SSH 服务没在运行，请确认主板服务状态后刷新。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7915",
+"kind": "static",
+"zh": "SSH 端口",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7916",
+"kind": "static",
+"zh": "SSH 端口：22 登录命令：",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7917",
+"kind": "static",
+"zh": "SSH 系统登录密码",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7918",
+"kind": "static",
+"zh": "SSH 系统登录密码改好了。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7919",
+"kind": "static",
+"zh": "SSH 系统登录密码要 8–64 位",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7920",
+"kind": "static",
+"zh": "SSH 系统登录密码（由我在终端提示时输入）",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7921",
+"kind": "static",
+"zh": "SSH 远程登录供电脑终端或 AI 编程助手进入主板系统，查看日志、修改程序。日常使用网页控制鸭子，可以跳过这一步。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7922",
+"kind": "static",
+"zh": "Windows PowerShell 查看公钥：",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7923",
+"kind": "static",
+"zh": "Windows 打开 PowerShell，Mac / Linux 打开终端，运行上面的命令。首次连接会询问主机指纹，核对后确认；输入系统密码时终端不会显示字符，输完按回车。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7924",
+"kind": "static",
+"zh": "ssh-ed25519 AAAA… 你的电脑名",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7925",
+"kind": "static",
+"zh": "。只贴公钥，不要贴私钥。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7926",
+"kind": "static",
+"zh": "一把钥匙都没登记",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7927",
+"kind": "static",
+"zh": "不用接显示器。按下面 3 步配置，让电脑上的 AI 编程助手通过 SSH 连接主板。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7928",
+"kind": "static",
+"zh": "不用接显示器，在网页设好 SSH，就能让电脑上的 AI 编程助手连接主板。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7929",
+"kind": "static",
+"zh": "两次输入不一样，请确认 SSH 系统登录密码",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7930",
+"kind": "static",
+"zh": "两次输入不一样，请确认网页登录密码",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7931",
+"kind": "static",
+"zh": "两种密码独立管理。输入框里的“确认密码”只是把同一个密码再输一遍，防止输错；正常登录只输入一次。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7932",
+"kind": "static",
+"zh": "主板地址",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7933",
+"kind": "static",
+"zh": "从电脑进入主板系统",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7934",
+"kind": "static",
+"zh": "保存中…",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7935",
+"kind": "static",
+"zh": "保存密码并开启 SSH",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7936",
+"kind": "static",
+"zh": "保存网页登录密码",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7937",
+"kind": "static",
+"zh": "保护控制网页：打开网页、控制鸭子和修改设置时使用。先保护网页，再允许从网页开启 SSH。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7938",
+"kind": "static",
+"zh": "修改 SSH 系统登录密码",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7939",
+"kind": "static",
+"zh": "修改后，其他浏览器需要重新登录，这台保持登录。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7940",
+"kind": "static",
+"zh": "修改网页登录密码",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7941",
+"kind": "static",
+"zh": "关掉 SSH 密码登录",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7942",
+"kind": "static",
+"zh": "再输入同一个 SSH 密码，防止输错；正常登录只输入一次。它与网页密码独立保存，修改其中一个不会同步修改另一个。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7943",
+"kind": "static",
+"zh": "再输入同一个密码，防止输错；不是再设一个密码。正常登录只输入一次。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7944",
+"kind": "static",
+"zh": "出厂只认钥匙、不认密码，也没有默认密码；你可以自己设置系统密码，或使用下面的公钥登录。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7945",
+"kind": "static",
+"zh": "删掉",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7946",
+"kind": "static",
+"zh": "只认钥匙（密码登录关着）",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7947",
+"kind": "static",
+"zh": "可连接",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7948",
+"kind": "static",
+"zh": "在电脑终端运行",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7949",
+"kind": "static",
+"zh": "在能访问鸭子的电脑上使用 AI 编程助手（如 Codex），把下面的连接说明粘贴给它。SSH 密码在终端询问时由你输入。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7950",
+"kind": "static",
+"zh": "完成第 2 步：开启密码登录，或登记这台电脑的 SSH 公钥。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7951",
+"kind": "static",
+"zh": "密码登录已开启，需要时修改密码",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7952",
+"kind": "static",
+"zh": "密码登录开没开读不到",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7953",
+"kind": "static",
+"zh": "密码登录开着",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7954",
+"kind": "static",
+"zh": "已复制，可以粘贴给电脑上的 AI 助手。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7955",
+"kind": "static",
+"zh": "已有 SSH 公钥？使用公钥登录（可选）",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7956",
+"kind": "static",
+"zh": "已有公钥登录，按需设置密码登录",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7957",
+"kind": "static",
+"zh": "已设好，需要时再修改",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7958",
+"kind": "static",
+"zh": "已设置",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7959",
+"kind": "static",
+"zh": "待设置",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7960",
+"kind": "static",
+"zh": "待配置",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7961",
+"kind": "static",
+"zh": "把这台电脑的 SSH 公钥（.pub 文件）贴到下面。使用公钥时不必开启密码登录。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7962",
+"kind": "static",
+"zh": "把连接说明交给 AI 助手",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7963",
+"kind": "static",
+"zh": "把钥匙",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7964",
+"kind": "static",
+"zh": "新的 SSH 系统登录密码",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7965",
+"kind": "static",
+"zh": "新的网页登录密码",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7966",
+"kind": "static",
+"zh": "正在保存…",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7967",
+"kind": "static",
+"zh": "正在检查 SSH 状态…",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7968",
+"kind": "static",
+"zh": "正在读…",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7969",
+"kind": "static",
+"zh": "正在读取登录状态…",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7970",
+"kind": "static",
+"zh": "没有完成，请重试",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7971",
+"kind": "static",
+"zh": "浏览器未允许自动复制，请复制下面已选中的文字。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7972",
+"kind": "static",
+"zh": "清掉网页登录密码",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7973",
+"kind": "static",
+"zh": "用户名",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7974",
+"kind": "static",
+"zh": "用户名：",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7975",
+"kind": "static",
+"zh": "电脑 AI 助手 · 远程调试",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7976",
+"kind": "static",
+"zh": "电脑需能访问这个主板地址；网页登录密码用于控制网页，SSH 登录使用系统密码或已登记的钥匙。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7977",
+"kind": "static",
+"zh": "登录过期了，刷新页面重新登录",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7978",
+"kind": "static",
+"zh": "登记了",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7979",
+"kind": "static",
+"zh": "等待第 2 步",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7980",
+"kind": "static",
+"zh": "系统账号，部分 sudo 管理操作也会使用它。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7981",
+"kind": "static",
+"zh": "网页密码没有保存，请重试",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7982",
+"kind": "static",
+"zh": "网页登录密码",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7983",
+"kind": "static",
+"zh": "网页登录密码已保存。请刷新页面后继续设置 SSH。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7984",
+"kind": "static",
+"zh": "网页登录密码已保存，这台浏览器仍保持登录。可以继续第 2 步。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7985",
+"kind": "static",
+"zh": "网页登录密码没有清掉",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7986",
+"kind": "static",
+"zh": "网页登录密码至少 6 位",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7987",
+"kind": "static",
+"zh": "自己用终端连接",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7988",
+"kind": "static",
+"zh": "至少 6 位。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7989",
+"kind": "static",
+"zh": "认证方式：",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7990",
+"kind": "static",
+"zh": "让 AI 连接鸭子（SSH）",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7991",
+"kind": "static",
+"zh": "设置 SSH 系统登录密码",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7992",
+"kind": "static",
+"zh": "设置网页登录密码",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7993",
+"kind": "static",
+"zh": "请先完成第 1 步，设置网页登录密码，再开启 SSH 或登记钥匙。这样只有登录网页的人能修改远程登录设置。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7994",
+"kind": "static",
+"zh": "请通过 SSH 连接我的 Microduck 主板，先只读检查连接和服务状态。 主板地址：",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7995",
+"kind": "static",
+"zh": "读不到 SSH 状态",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7996",
+"kind": "static",
+"zh": "读不到 SSH 状态，稍后重试",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7997",
+"kind": "static",
+"zh": "读取中",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7998",
+"kind": "static",
+"zh": "还没有公钥，怎么生成？",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s7999",
+"kind": "static",
+"zh": "还读不到 SSH 服务状态，请在第 2 步刷新重试。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s8000",
+"kind": "static",
+"zh": "这台电脑上已登记公钥对应的 SSH 私钥",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s8001",
+"kind": "static",
+"zh": "这把钥匙删掉了。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s8002",
+"kind": "static",
+"zh": "这把钥匙本来就登记过了。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s8003",
+"kind": "static",
+"zh": "进入浏览器控制页面",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s8004",
+"kind": "static",
+"zh": "连不上鸭子，检查网络后点击“刷新 SSH 状态”",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s8005",
+"kind": "static",
+"zh": "连不上鸭子，检查网络后重试",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s8006",
+"kind": "static",
+"zh": "连接说明只包含地址、账号和连接方式。SSH 已开启不代表电脑已经连上，请让 AI 先检查连接。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s8007",
+"kind": "static",
+"zh": "钥匙登记好了，用这台电脑连接。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s8008",
+"kind": "static",
+"zh": "需要 AI 帮你调试？",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s8009",
+"kind": "static",
+"zh": "（没注释）",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s8010",
+"kind": "static",
+"zh": "，按提示生成一把新钥匙；已有钥匙时可直接使用，无需覆盖。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s8011",
+"kind": "static",
+"zh": "；SSH 服务状态读不到",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s8012",
+"kind": "static",
+"zh": "；ssh 服务没在跑",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "p8013",
+"kind": "pattern",
+"zh": "登记了 {0} 把钥匙",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "p8014",
+"kind": "pattern",
+"zh": "请通过 SSH 连接我的 Microduck 主板，先只读检查连接和服务状态。 主板地址：{0} 用户名：{1} SSH 端口：22 登录命令：{2} 认证方式：{3} 电脑需能访问这个主板地址；网页登录密码用于控制网页，SSH 登录使用系统密码或已登记的钥匙。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8015",
+"kind": "run",
+"zh": "。用于主板的",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8016",
+"kind": "run",
+"zh": "不用接显示器。按下面",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8017",
+"kind": "run",
+"zh": "不用接显示器，在网页设好",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8018",
+"kind": "run",
+"zh": "两次输入不一样，请确认",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8019",
+"kind": "run",
+"zh": "主板地址：",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8020",
+"kind": "run",
+"zh": "主板，先只读检查连接和服务状态。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8021",
+"kind": "run",
+"zh": "位。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8022",
+"kind": "run",
+"zh": "位，不能是",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8023",
+"kind": "run",
+"zh": "你的电脑名",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8024",
+"kind": "run",
+"zh": "保存密码并开启",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8025",
+"kind": "run",
+"zh": "保护控制网页：打开网页、控制鸭子和修改设置时使用。先保护网页，再允许从网页开启",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8026",
+"kind": "run",
+"zh": "修改",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8027",
+"kind": "run",
+"zh": "先检查连接。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8028",
+"kind": "run",
+"zh": "公钥",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8029",
+"kind": "run",
+"zh": "公钥。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8030",
+"kind": "run",
+"zh": "公钥（",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8031",
+"kind": "run",
+"zh": "公钥？使用公钥登录（可选）",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8032",
+"kind": "run",
+"zh": "再输入同一个",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8033",
+"kind": "run",
+"zh": "助手",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8034",
+"kind": "run",
+"zh": "助手。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8035",
+"kind": "run",
+"zh": "助手连接指引",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8036",
+"kind": "run",
+"zh": "只复制",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8037",
+"kind": "run",
+"zh": "在能访问鸭子的电脑上使用",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8038",
+"kind": "run",
+"zh": "复制给",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8039",
+"kind": "run",
+"zh": "完成第",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8040",
+"kind": "run",
+"zh": "密码在终端询问时由你输入。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8041",
+"kind": "run",
+"zh": "密码登录关掉了，只认钥匙。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8042",
+"kind": "run",
+"zh": "密码登录已开启，连接说明见第",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8043",
+"kind": "run",
+"zh": "密码，防止输错；正常登录只输入一次。它与网页密码独立保存，修改其中一个不会同步修改另一个。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8044",
+"kind": "run",
+"zh": "已复制，可以粘贴给电脑上的",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8045",
+"kind": "run",
+"zh": "已开启不代表电脑已经连上，请让",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8046",
+"kind": "run",
+"zh": "已有",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8047",
+"kind": "run",
+"zh": "帮你调试？",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8048",
+"kind": "run",
+"zh": "或登记钥匙。这样只有登录网页的人能修改远程登录设置。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8049",
+"kind": "run",
+"zh": "手动复制连接文字",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8050",
+"kind": "run",
+"zh": "打开终端，运行上面的命令。首次连接会询问主机指纹，核对后确认；输入系统密码时终端不会显示字符，输完按回车。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8051",
+"kind": "run",
+"zh": "把这台电脑的",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8052",
+"kind": "run",
+"zh": "把连接说明交给",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8053",
+"kind": "run",
+"zh": "文件）贴到下面。使用公钥时不必开启密码登录。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8054",
+"kind": "run",
+"zh": "服务没在跑",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8055",
+"kind": "run",
+"zh": "服务没在运行，请确认主板服务状态后刷新。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8056",
+"kind": "run",
+"zh": "服务状态读不到",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8057",
+"kind": "run",
+"zh": "服务状态，请在第",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8058",
+"kind": "run",
+"zh": "查看公钥：",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8059",
+"kind": "run",
+"zh": "正在检查",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8060",
+"kind": "run",
+"zh": "步刷新重试。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8061",
+"kind": "run",
+"zh": "步配置，让电脑上的",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8062",
+"kind": "run",
+"zh": "步，设置网页登录密码，再开启",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8063",
+"kind": "run",
+"zh": "步：开启密码登录，或登记这台电脑的",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8064",
+"kind": "run",
+"zh": "状态”",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8065",
+"kind": "run",
+"zh": "状态…",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8066",
+"kind": "run",
+"zh": "状态，稍后重试",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8067",
+"kind": "run",
+"zh": "电脑的",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8068",
+"kind": "run",
+"zh": "电脑需能访问这个主板地址；网页登录密码用于控制网页，",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8069",
+"kind": "run",
+"zh": "登录使用系统密码或已登记的钥匙。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8070",
+"kind": "run",
+"zh": "登录命令：",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8071",
+"kind": "run",
+"zh": "登记这把钥匙",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8072",
+"kind": "run",
+"zh": "的连接说明",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8073",
+"kind": "run",
+"zh": "真的关掉？",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8074",
+"kind": "run",
+"zh": "真的删掉这把？",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8075",
+"kind": "run",
+"zh": "真的清掉？",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8076",
+"kind": "run",
+"zh": "确认",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8077",
+"kind": "run",
+"zh": "确认网页登录密码",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8078",
+"kind": "run",
+"zh": "私钥",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8079",
+"kind": "run",
+"zh": "端口：",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8080",
+"kind": "run",
+"zh": "等待第",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8081",
+"kind": "run",
+"zh": "管理操作也会使用它。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8082",
+"kind": "run",
+"zh": "系统登录密码",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8083",
+"kind": "run",
+"zh": "系统登录密码改好了。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8084",
+"kind": "run",
+"zh": "系统登录密码要",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8085",
+"kind": "run",
+"zh": "系统登录密码（由我在终端提示时输入）",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8086",
+"kind": "run",
+"zh": "系统账号，部分",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8087",
+"kind": "run",
+"zh": "编程助手进入主板系统，查看日志、修改程序。日常使用网页控制鸭子，可以跳过这一步。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8088",
+"kind": "run",
+"zh": "编程助手连接主板。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8089",
+"kind": "run",
+"zh": "编程助手通过",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8090",
+"kind": "run",
+"zh": "编程助手（如",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8091",
+"kind": "run",
+"zh": "网页登录密码已保存。请刷新页面后继续设置",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8092",
+"kind": "run",
+"zh": "网页登录密码已保存，这台浏览器仍保持登录。可以继续第",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8093",
+"kind": "run",
+"zh": "网页登录密码至少",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8094",
+"kind": "run",
+"zh": "至少",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8095",
+"kind": "run",
+"zh": "请先完成第",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8096",
+"kind": "run",
+"zh": "请通过",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8097",
+"kind": "run",
+"zh": "还读不到",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8098",
+"kind": "run",
+"zh": "这台电脑上已登记公钥对应的",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8099",
+"kind": "run",
+"zh": "远程登录供电脑终端或",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8100",
+"kind": "run",
+"zh": "远程调试",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8101",
+"kind": "run",
+"zh": "连不上鸭子，检查网络后点击“刷新",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8102",
+"kind": "run",
+"zh": "连接主板。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8103",
+"kind": "run",
+"zh": "连接我的",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8104",
+"kind": "run",
+"zh": "连接说明只包含地址、账号和连接方式。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8105",
+"kind": "run",
+"zh": "连接鸭子（",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8106",
+"kind": "run",
+"zh": "），把下面的连接说明粘贴给它。",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "r8107",
+"kind": "run",
+"zh": "，就能让电脑上的",
+"files": [
+"web/settings-access.js"
+]
+},
+{
+"id": "s8108",
+"kind": "static",
+"zh": "/>无需 API Key（仅本地服务）",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8109",
+"kind": "static",
+"zh": "/>清除已保存的 API Key",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8110",
+"kind": "static",
+"zh": ">保存连接",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8111",
+"kind": "static",
+"zh": ">删除连接",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8112",
+"kind": "static",
+"zh": ">发送",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8113",
+"kind": "static",
+"zh": ">新建连接",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8114",
+"kind": "static",
+"zh": ">测试连接",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8115",
+"kind": "static",
+"zh": ">清空对话",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8116",
+"kind": "static",
+"zh": ">设为当前",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8117",
+"kind": "static",
+"zh": "AI 对话",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8118",
+"kind": "static",
+"zh": "AI 设置暂不可用。请先设置网页密码后刷新页面。",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8119",
+"kind": "static",
+"zh": "AI 请求未完成",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8120",
+"kind": "static",
+"zh": "AI 请求超时或已取消，请重试",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8121",
+"kind": "static",
+"zh": "Key 只保存在鸭子本机，网页不会回显，不进入浏览器存储、日志或诊断包。更换提供商或地址后须重新填写 Key，或明确选择本地无 Key 服务。",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8122",
+"kind": "static",
+"zh": "https://服务地址/v1",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8123",
+"kind": "static",
+"zh": "placeholder=\"https://服务地址/v1\" spellcheck=\"false\" />",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8124",
+"kind": "static",
+"zh": "placeholder=\"例如：豆包文字模型\" />",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8125",
+"kind": "static",
+"zh": "placeholder=\"填写控制台提供的模型 ID 或接入点 ID\" spellcheck=\"false\" />",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8126",
+"kind": "static",
+"zh": "placeholder=\"开通服务并测试后，可以在这里试聊\" />",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8127",
+"kind": "static",
+"zh": "· 已保存",
+"files": [
+"web/settings-ai.js",
+"web/wifi.js"
+]
+},
+{
+"id": "s8128",
+"kind": "static",
+"zh": "。草稿可以保存，补齐并保存后才能测试与试聊。",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8129",
+"kind": "static",
+"zh": "仅保留本页内存中的近期对话上下文（最多 5 轮、12000 字）；每条输入最多 2000 字。切换、修改连接或离开设置页会清空，不保存聊天记录。",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8130",
+"kind": "static",
+"zh": "你",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8131",
+"kind": "static",
+"zh": "例如：豆包文字模型",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8132",
+"kind": "static",
+"zh": "保存和选择不会请求云端；测试连接会发送一次简短文字请求，可能产生提供商费用。",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8133",
+"kind": "static",
+"zh": "先保存提供商与模型配置，开通账号后再填写 Key。当前仅支持网页文字试聊；麦克风、扬声器和实时语音尚未接入，对话不会驱动机器人。",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8134",
+"kind": "static",
+"zh": "其他 OpenAI 兼容接口",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8135",
+"kind": "static",
+"zh": "填写控制台提供的模型 ID 或接入点 ID",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8136",
+"kind": "static",
+"zh": "尚未配置，可先保存草稿",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8137",
+"kind": "static",
+"zh": "已保存连接",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8138",
+"kind": "static",
+"zh": "已保存；留空保留同一提供商和地址的 Key",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8139",
+"kind": "static",
+"zh": "已设为当前连接",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8140",
+"kind": "static",
+"zh": "开通服务并测试后，可以在这里试聊",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8141",
+"kind": "static",
+"zh": "当前：",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8142",
+"kind": "static",
+"zh": "待补齐：",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8143",
+"kind": "static",
+"zh": "手机 HTTPS 证书",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8144",
+"kind": "static",
+"zh": "提供商",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8145",
+"kind": "static",
+"zh": "文字试聊",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8146",
+"kind": "static",
+"zh": "新建连接",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8147",
+"kind": "static",
+"zh": "无需 API Key（仅本地服务）",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8148",
+"kind": "static",
+"zh": "有未保存的修改，请先保存。",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8149",
+"kind": "static",
+"zh": "未命名草稿",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8150",
+"kind": "static",
+"zh": "未选择",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8151",
+"kind": "static",
+"zh": "正在处理…",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8152",
+"kind": "static",
+"zh": "测试成功：",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8153",
+"kind": "static",
+"zh": "网页连接中断，请重试",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8154",
+"kind": "static",
+"zh": "试聊内容",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8155",
+"kind": "static",
+"zh": "读取 AI 设置中…",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8156",
+"kind": "static",
+"zh": "豆包·方舟文字模型",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8157",
+"kind": "static",
+"zh": "豆包实时语音使用独立的 WebSocket 地址与协议，不能把语音地址填进这里作为文字接口。实时语音接入将在后续单独配置。",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8158",
+"kind": "static",
+"zh": "连接已保存；保存不会联系提供商",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8159",
+"kind": "static",
+"zh": "连接已删除",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8160",
+"kind": "static",
+"zh": "（当前）",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "r8161",
+"kind": "run",
+"zh": "。当前仅支持网页文字试聊；麦克风、扬声器和实时语音尚未接入，对话不会驱动机器人。",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "r8162",
+"kind": "run",
+"zh": "仅保留本页内存中的近期对话上下文（最多",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "r8163",
+"kind": "run",
+"zh": "保存连接",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "r8164",
+"kind": "run",
+"zh": "先保存提供商与模型配置，开通账号后再填写",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "r8165",
+"kind": "run",
+"zh": "兼容接口",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "r8166",
+"kind": "run",
+"zh": "删除连接",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "r8167",
+"kind": "run",
+"zh": "发送",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "r8168",
+"kind": "run",
+"zh": "只保存在鸭子本机，网页不会回显，不进入浏览器存储、日志或诊断包。更换提供商或地址后须重新填写",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "r8169",
+"kind": "run",
+"zh": "地址与协议，不能把语音地址填进这里作为文字接口。实时语音接入将在后续单独配置。",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "r8170",
+"kind": "run",
+"zh": "填写控制台提供的模型",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "r8171",
+"kind": "run",
+"zh": "字。切换、修改连接或离开设置页会清空，不保存聊天记录。",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "r8172",
+"kind": "run",
+"zh": "字）；每条输入最多",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "r8173",
+"kind": "run",
+"zh": "对话",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "r8174",
+"kind": "run",
+"zh": "已保存；留空保留同一提供商和地址的",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "r8175",
+"kind": "run",
+"zh": "或接入点",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "r8176",
+"kind": "run",
+"zh": "服务。",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "r8177",
+"kind": "run",
+"zh": "服务地址",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "r8178",
+"kind": "run",
+"zh": "测试连接",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "r8179",
+"kind": "run",
+"zh": "清空对话",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "r8180",
+"kind": "run",
+"zh": "清除已保存的",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "r8181",
+"kind": "run",
+"zh": "设为当前",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "r8182",
+"kind": "run",
+"zh": "设置中…",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "r8183",
+"kind": "run",
+"zh": "设置暂不可用。请先设置网页密码后刷新页面。",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "r8184",
+"kind": "run",
+"zh": "请求未完成",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "r8185",
+"kind": "run",
+"zh": "请求超时或已取消，请重试",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "r8186",
+"kind": "run",
+"zh": "豆包实时语音使用独立的",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "r8187",
+"kind": "run",
+"zh": "轮、",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "r8188",
+"kind": "run",
+"zh": "（仅本地服务）",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "r8189",
+"kind": "run",
+"zh": "，或明确选择本地无",
+"files": [
+"web/settings-ai.js"
+]
+},
+{
+"id": "s8190",
+"kind": "static",
+"zh": "%。查表的 30% 比以前主程序直线的 30% 电压高（7.42 V 对 7.08 V），黄条会比以前早亮",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "s8191",
+"kind": "static",
+"zh": "%，至少比提醒线低 5%。到红线也照样能站能走，只是提醒",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "s8192",
+"kind": "static",
+"zh": "/> 过红线、电压很低时响一声",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "s8193",
+"kind": "static",
+"zh": ">保存",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "s8194",
+"kind": "static",
+"zh": ">算一下",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "s8195",
+"kind": "static",
+"zh": "HD-1910 最高 8.4 V，只能用 2S。电量是舵机电压查表估的（没有电量计），误差约 ±15%，没校准时偏保守（报得比实际低）",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "s8196",
+"kind": "static",
+"zh": "V（每芯 3.45 V）。电压连续 30 秒低于这个就出最醒目的提醒",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "s8197",
+"kind": "static",
+"zh": "· 校准",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "s8198",
+"kind": "static",
+"zh": "万用表读数",
+"files": [
+"web/settings-battery.js"
+]
+},
+{
+"id": "s8199",
+"kind": "static",
+"zh": "先让鸭子卸力静置 30 秒以上，用万用表量 HAT 的电池输入端，填进来，自动算出读数校准。 接可调电源时，看电源屏上的电压跟这里对一下也行（鸭子不动时）",
+"files": [
+"web/settings-battery.js"
+]
+}
+]

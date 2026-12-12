@@ -1,0 +1,17 @@
+walk-30s-161307.jsonl: GOOD
+  seconds                76.6
+  frames                 2396
+  rate_hz                31.2
+  gaps                   0
+  max_gap_s              0.055
+  missed_ticks           3
+  missed_pct             0.08
+  policy_s               {'held': 73.8, 'walk': 3.0}
+  falls                  1
+  lean_first10s_deg      4.5
+  lean_by_policy_deg     {'held': 81.5, 'walk': 1.0}
+  odom_path_m            0.66
+  odom_yaw_change_deg    -6.5
+  cpu_max_c              85.0
+  cpu_min_mhz            816
+  cpu_throttled_pct      8

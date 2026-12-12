@@ -1,0 +1,6187 @@
+[
+{
+"id": "s4569",
+"kind": "static",
+"zh": "姿态在坐站步骤后被改变：已取消后续动作",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4570",
+"kind": "static",
+"zh": "实体手柄状态不明确：请恢复状态后重新开始",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4571",
+"kind": "static",
+"zh": "实体手柄状态读不出：随乐律动已停止，请恢复状态后重新开始",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4572",
+"kind": "static",
+"zh": "实体手柄连着或状态读不出：先关闭实体手柄",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4573",
+"kind": "static",
+"zh": "实体手柄连着：先关闭实体手柄",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4574",
+"kind": "static",
+"zh": "已暂停后续动作；当前坐站仍会完成，完成后才能继续",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4575",
+"kind": "static",
+"zh": "已有录制、回放或灵动会话",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4576",
+"kind": "static",
+"zh": "已有录制或回放会话",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4577",
+"kind": "static",
+"zh": "已有录制或回放会话：先停止",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4578",
+"kind": "static",
+"zh": "已确认策略停下：点击上方「开始走」，等新鲜回读确认「准备好走」后再开始",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4579",
+"kind": "static",
+"zh": "已达到 60 秒上限，尚未保存",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4580",
+"kind": "static",
+"zh": "已达到事件数量或文件大小上限",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4581",
+"kind": "static",
+"zh": "当前会话不能暂停",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4582",
+"kind": "static",
+"zh": "当前坐站仍会完成：完成并确认关节稳定后才能继续",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4583",
+"kind": "static",
+"zh": "当前坐站仍会完成：等新鲜回读确认，或手动停下策略再开始走",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4584",
+"kind": "static",
+"zh": "当前坐站仍会完成：请等待关节稳定",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4585",
+"kind": "static",
+"zh": "录制中的站起只接受坐姿起身；请先坐下",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4586",
+"kind": "static",
+"zh": "录制已暂停：先点「继续录制」再操作",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4587",
+"kind": "static",
+"zh": "录制或回放进行中：先停止再整理记录",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4588",
+"kind": "static",
+"zh": "录制结束，尚未保存",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4589",
+"kind": "static",
+"zh": "律动类型只能选择灵动或音乐",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4590",
+"kind": "static",
+"zh": "手动坐站前必须先取消自动会话",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4591",
+"kind": "static",
+"zh": "手动坐站恢复接管，录制已结束",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4592",
+"kind": "static",
+"zh": "手动操作接管，自动动作已停止",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4593",
+"kind": "static",
+"zh": "拥有这次会话：先接管遥控",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4594",
+"kind": "static",
+"zh": "旧的动作会话",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4595",
+"kind": "static",
+"zh": "旧的或已关闭的动作会话",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4596",
+"kind": "static",
+"zh": "模型或控制配置在校验期间改变",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4597",
+"kind": "static",
+"zh": "模型或控制配置在校验期间改变：请重新操作",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4598",
+"kind": "static",
+"zh": "模型或控制配置已改变",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4599",
+"kind": "static",
+"zh": "模型或控制配置已改变：请重新录制",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4600",
+"kind": "static",
+"zh": "模型或配置改变",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4601",
+"kind": "static",
+"zh": "模型或配置改变：请重新录制",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4602",
+"kind": "static",
+"zh": "模型技能已发出，但没有可验证的完成状态",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4603",
+"kind": "static",
+"zh": "模型技能还没有可验证的完成状态：首版录制不支持技能、连滚或含技能的组合动作",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4604",
+"kind": "static",
+"zh": "正在保存或整理动作文件",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4605",
+"kind": "static",
+"zh": "正在保存或整理动作文件，等它完成",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4606",
+"kind": "static",
+"zh": "正在遥控：先接管",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4607",
+"kind": "static",
+"zh": "段动作记录损坏或格式不合法，已略过；其他记录可用",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4608",
+"kind": "static",
+"zh": "没有有效动作，没有生成草稿",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4609",
+"kind": "static",
+"zh": "灵动已停止",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4610",
+"kind": "static",
+"zh": "现在没有待丢弃的草稿",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4611",
+"kind": "static",
+"zh": "现在没有待保存的草稿",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4612",
+"kind": "static",
+"zh": "现在没有正在录制的动作",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4613",
+"kind": "static",
+"zh": "监听、音乐模式或语音服务已关闭；重新开启后请再点「随乐律动」",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4614",
+"kind": "static",
+"zh": "软件 / 主程序更新保护仍在",
+"files": [
+"studio/motion_studio.py",
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s4615",
+"kind": "static",
+"zh": "还有尚未保存的草稿：先保存或丢弃",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4616",
+"kind": "static",
+"zh": "还有指令或配对任务没结束，等它完成",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4617",
+"kind": "static",
+"zh": "这只鸭子没装坐站模型",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4618",
+"kind": "static",
+"zh": "这段动作在坐站步骤前有连续动作：请先站稳再回放",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4619",
+"kind": "static",
+"zh": "随乐律动需要新鲜的策略阶段和坐姿回读",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4620",
+"kind": "static",
+"zh": "随乐律动需要站稳并准备好走",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4621",
+"kind": "static",
+"zh": "页面不在手柄控制区：滚到遥控区再开始",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4622",
+"kind": "static",
+"zh": "页面停止了动作会话",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4623",
+"kind": "static",
+"zh": "页面已离开、心跳过期或实体手柄接管，坐站请求已取消",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4624",
+"kind": "static",
+"zh": "页面超过 500 毫秒没有动作心跳",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4625",
+"kind": "static",
+"zh": "页面超过 500 毫秒没有动作心跳，会话已经结束",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4626",
+"kind": "static",
+"zh": "；已取消后续动作",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4627",
+"kind": "static",
+"zh": "；当前坐站仍会完成，后续动作已取消",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "p4628",
+"kind": "pattern",
+"zh": "{0}拥有这次会话：先接管遥控",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "p4629",
+"kind": "pattern",
+"zh": "{0}正在遥控：先接管",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "p4630",
+"kind": "pattern",
+"zh": "不认识的动作录制操作：{0}",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "p4631",
+"kind": "pattern",
+"zh": "动作指令没发出去：{0}",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "p4632",
+"kind": "pattern",
+"zh": "坐站完成回读中断：{0}；已取消后续动作",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "p4633",
+"kind": "pattern",
+"zh": "有 {0} 段动作记录损坏或格式不合法，已略过；其他记录可用",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "r4634",
+"kind": "run",
+"zh": "主程序更新保护仍在",
+"files": [
+"studio/motion_studio.py",
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r4635",
+"kind": "run",
+"zh": "关闭了",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "r4636",
+"kind": "run",
+"zh": "准备状态被改变，录制",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "r4637",
+"kind": "run",
+"zh": "动作录制",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "r4638",
+"kind": "run",
+"zh": "回放到达停止边界",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "r4639",
+"kind": "run",
+"zh": "回放已结束",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "r4640",
+"kind": "run",
+"zh": "回放次数只能是",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "r4641",
+"kind": "run",
+"zh": "已达到",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "r4642",
+"kind": "run",
+"zh": "未配置",
+"files": [
+"studio/motion_studio.py",
+"studio/sensors.py"
+]
+},
+{
+"id": "r4643",
+"kind": "run",
+"zh": "正在关闭",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "r4644",
+"kind": "run",
+"zh": "毫秒没有动作心跳",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "r4645",
+"kind": "run",
+"zh": "毫秒没有动作心跳，会话已经结束",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "r4646",
+"kind": "run",
+"zh": "秒上限，尚未保存",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "r4647",
+"kind": "run",
+"zh": "软件",
+"files": [
+"studio/motion_studio.py",
+"studio/pad.py",
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r4648",
+"kind": "run",
+"zh": "页面超过",
+"files": [
+"studio/motion_studio.py"
+]
+},
+{
+"id": "s4649",
+"kind": "static",
+"zh": "IP：哪台设备都能打开（换了路由器、重新分了地址会变）",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4650",
+"kind": "static",
+"zh": "Studio 没权限改 WiFi（configd 没放行 radxa）",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4651",
+"kind": "static",
+"zh": "WiFi 名字最长 32 个字节（中文一个字算 3 个）",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4652",
+"kind": "static",
+"zh": "WiFi 名字要是 1–32 个字节",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4653",
+"kind": "static",
+"zh": "WiFi 名字里不能有 NUL",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4654",
+"kind": "static",
+"zh": "WiFi 名字里有不能用的字符：",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4655",
+"kind": "static",
+"zh": "WiFi 密码要 8–63 个字符，或者 64 位十六进制",
+"files": [
+"studio/net.py",
+"web/wifi.js"
+]
+},
+{
+"id": "s4656",
+"kind": "static",
+"zh": "WiFi 密码要是文字",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4657",
+"kind": "static",
+"zh": "WiFi 状态恢复了",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4658",
+"kind": "static",
+"zh": "Windows 电脑用这个：开着代理也能打开",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4659",
+"kind": "static",
+"zh": "configd 回的 WiFi 列表看不懂",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4660",
+"kind": "static",
+"zh": "configd 回的不是对象",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4661",
+"kind": "static",
+"zh": "configd 回的列表是空的",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4662",
+"kind": "static",
+"zh": "configd 没在跑？不影响站和走，只是 WiFi 那一块显示不知道",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4663",
+"kind": "static",
+"zh": "上次连 WiFi 的结果没写进去",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4664",
+"kind": "static",
+"zh": "不是 JSON：",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4665",
+"kind": "static",
+"zh": "不是对象，或者 mode 不是 wifi / hotspot / none",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4666",
+"kind": "static",
+"zh": "不知道鸭子的配网状态：WiFi 功能现在用不了",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4667",
+"kind": "static",
+"zh": "先在鸭子上运行 deploy/install.sh",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4668",
+"kind": "static",
+"zh": "关热点没成：",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4669",
+"kind": "static",
+"zh": "回的不是对象（",
+"files": [
+"studio/net.py",
+"studio/pad.py",
+"studio/robotd.py"
+]
+},
+{
+"id": "s4670",
+"kind": "static",
+"zh": "密码",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4671",
+"kind": "static",
+"zh": "小助手 wifi-hotspot-down",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4672",
+"kind": "static",
+"zh": "小助手 wifi-hotspot-up",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4673",
+"kind": "static",
+"zh": "小助手太旧，不认 wifi-hotspot-down",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4674",
+"kind": "static",
+"zh": "小助手太旧，不认 wifi-hotspot-down，重装 deploy/install.sh",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4675",
+"kind": "static",
+"zh": "小助手太旧，不认 wifi-hotspot-up，重装 deploy/install.sh",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4676",
+"kind": "static",
+"zh": "小助手没跑成：",
+"files": [
+"studio/net.py",
+"studio/pad.py"
+]
+},
+{
+"id": "s4677",
+"kind": "static",
+"zh": "带密码",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4678",
+"kind": "static",
+"zh": "忘掉 WiFi",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4679",
+"kind": "static",
+"zh": "忘掉 WiFi「",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4680",
+"kind": "static",
+"zh": "忘掉密码不对的 WiFi「",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4681",
+"kind": "static",
+"zh": "扫 WiFi",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4682",
+"kind": "static",
+"zh": "没密码",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4683",
+"kind": "static",
+"zh": "没连上",
+"files": [
+"studio/net.py",
+"web/wifi.js"
+]
+},
+{
+"id": "s4684",
+"kind": "static",
+"zh": "热点模式下用开热点前的扫描结果",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4685",
+"kind": "static",
+"zh": "热点模式下用开热点前的那次扫描",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4686",
+"kind": "static",
+"zh": "热点照样马上开回来；这个配置可能还留着",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4687",
+"kind": "static",
+"zh": "热点马上就回来，手机重新连鸭子热点就能看到原因",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4688",
+"kind": "static",
+"zh": "电脑上开发（--dev-autologin）：不关热点，直接连 WiFi",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4689",
+"kind": "static",
+"zh": "看 nmcli 是不是能看到 Microduck-Hotspot",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4690",
+"kind": "static",
+"zh": "看不懂的回包：",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4691",
+"kind": "static",
+"zh": "看小助手装没装、版本对不对",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4692",
+"kind": "static",
+"zh": "秒没回话",
+"files": [
+"studio/net.py",
+"studio/pad.py",
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s4693",
+"kind": "static",
+"zh": "苹果手机、Mac 用这个",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4694",
+"kind": "static",
+"zh": "读不了",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4695",
+"kind": "static",
+"zh": "读不到 WiFi 列表",
+"files": [
+"studio/net.py",
+"web/wifi.js"
+]
+},
+{
+"id": "s4696",
+"kind": "static",
+"zh": "读不到 WiFi 状态",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4697",
+"kind": "static",
+"zh": "读配网状态文件时出错",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4698",
+"kind": "static",
+"zh": "超时了（",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4699",
+"kind": "static",
+"zh": "还没装小助手：先在鸭子上运行 deploy/install.sh，Studio 才能关热点",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4700",
+"kind": "static",
+"zh": "还没装小助手：先在鸭子上运行 deploy/install.sh，Studio 才能关热点去连 WiFi",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4701",
+"kind": "static",
+"zh": "还没装小助手：先在鸭子上运行 deploy/install.sh，Studio 才能开热点",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4702",
+"kind": "static",
+"zh": "这个 WiFi 鸭子连不了（企业认证或没填密码）",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4703",
+"kind": "static",
+"zh": "这是 netcheck 写的；它下次会重写。别的功能照常，不用管",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4704",
+"kind": "static",
+"zh": "连 WiFi",
+"files": [
+"studio/net.py",
+"web/wifi.js"
+]
+},
+{
+"id": "s4705",
+"kind": "static",
+"zh": "连 WiFi 前发现小助手不在",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4706",
+"kind": "static",
+"zh": "连 WiFi 时 Studio 出错",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4707",
+"kind": "static",
+"zh": "连 WiFi 没开始",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4708",
+"kind": "static",
+"zh": "连 WiFi「",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4709",
+"kind": "static",
+"zh": "连上了但拿不到地址，可以再试一次",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4710",
+"kind": "static",
+"zh": "连不上 configd：",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4711",
+"kind": "static",
+"zh": "连接窗口结束后 netcheck 也会自己开",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4712",
+"kind": "static",
+"zh": "配网状态文件不在了：WiFi 那一块先隐藏，别的照常",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4713",
+"kind": "static",
+"zh": "配网状态文件又读到了",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4714",
+"kind": "static",
+"zh": "配网状态文件读不懂：WiFi 那一块先隐藏",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4715",
+"kind": "static",
+"zh": "重装 deploy/install.sh",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4716",
+"kind": "static",
+"zh": "页面重新连上时看不到上次失败的原因；看看 state 目录满没满、有没有权限",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4717",
+"kind": "static",
+"zh": "鸭子找不到这个 WiFi（名字对吗？离路由器近一点；隐藏的 WiFi 现在不支持）",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4718",
+"kind": "static",
+"zh": "鸭子的配网程序",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4719",
+"kind": "static",
+"zh": "鸭子的配网程序 60 秒没回话",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "p4720",
+"kind": "pattern",
+"zh": "WiFi 名字里有不能用的字符：{0}",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "p4721",
+"kind": "pattern",
+"zh": "{0}超时了（{1}）",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "p4722",
+"kind": "pattern",
+"zh": "不是 JSON：{0}",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "p4723",
+"kind": "pattern",
+"zh": "关热点没成：{0}",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "p4724",
+"kind": "pattern",
+"zh": "回的不是对象（{0}）",
+"files": [
+"studio/net.py",
+"studio/pad.py",
+"studio/robotd.py"
+]
+},
+{
+"id": "p4725",
+"kind": "pattern",
+"zh": "小助手没跑成：{0}: {1}",
+"files": [
+"studio/net.py",
+"studio/pad.py"
+]
+},
+{
+"id": "p4726",
+"kind": "pattern",
+"zh": "忘掉 WiFi「{0}」",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "p4727",
+"kind": "pattern",
+"zh": "忘掉密码不对的 WiFi「{0}」",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "p4728",
+"kind": "pattern",
+"zh": "看不懂的回包：{0}",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "p4729",
+"kind": "pattern",
+"zh": "读不了 {0}：{1}: {2}",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "p4730",
+"kind": "pattern",
+"zh": "连 WiFi「{0}」",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "p4731",
+"kind": "pattern",
+"zh": "连不上 configd：{0}",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "p4732",
+"kind": "pattern",
+"zh": "鸭子的配网程序 {0} 秒没回话",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4733",
+"kind": "run",
+"zh": "上次连",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4734",
+"kind": "run",
+"zh": "不是对象，或者",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4735",
+"kind": "run",
+"zh": "不知道鸭子的配网状态：",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4736",
+"kind": "run",
+"zh": "个字符，或者",
+"files": [
+"studio/net.py",
+"web/wifi.js"
+]
+},
+{
+"id": "r4737",
+"kind": "run",
+"zh": "个字节",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4738",
+"kind": "run",
+"zh": "个字节（中文一个字算",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4739",
+"kind": "run",
+"zh": "也会自己开",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4740",
+"kind": "run",
+"zh": "位十六进制",
+"files": [
+"studio/net.py",
+"web/wifi.js"
+]
+},
+{
+"id": "r4741",
+"kind": "run",
+"zh": "先在鸭子上运行",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4742",
+"kind": "run",
+"zh": "写的；它下次会重写。别的功能照常，不用管",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4743",
+"kind": "run",
+"zh": "列表",
+"files": [
+"studio/net.py",
+"web/wifi.js"
+]
+},
+{
+"id": "r4744",
+"kind": "run",
+"zh": "列表看不懂",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4745",
+"kind": "run",
+"zh": "前发现小助手不在",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4746",
+"kind": "run",
+"zh": "功能现在用不了",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4747",
+"kind": "run",
+"zh": "名字最长",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4748",
+"kind": "run",
+"zh": "名字要是",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4749",
+"kind": "run",
+"zh": "名字里不能有",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4750",
+"kind": "run",
+"zh": "名字里有不能用的字符：",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4751",
+"kind": "run",
+"zh": "回的",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4752",
+"kind": "run",
+"zh": "回的列表是空的",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4753",
+"kind": "run",
+"zh": "密码要是文字",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4754",
+"kind": "run",
+"zh": "小助手",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4755",
+"kind": "run",
+"zh": "小助手太旧，不认",
+"files": [
+"studio/net.py",
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "r4756",
+"kind": "run",
+"zh": "忘掉密码不对的",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4757",
+"kind": "run",
+"zh": "才能关热点",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4758",
+"kind": "run",
+"zh": "才能关热点去连",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4759",
+"kind": "run",
+"zh": "才能开热点",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4760",
+"kind": "run",
+"zh": "是不是能看到",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4761",
+"kind": "run",
+"zh": "没在跑？不影响站和走，只是",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4762",
+"kind": "run",
+"zh": "没开始",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4763",
+"kind": "run",
+"zh": "没放行",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4764",
+"kind": "run",
+"zh": "没权限改",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4765",
+"kind": "run",
+"zh": "状态恢复了",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4766",
+"kind": "run",
+"zh": "现在不支持）",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4767",
+"kind": "run",
+"zh": "用这个",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4768",
+"kind": "run",
+"zh": "电脑上开发（",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4769",
+"kind": "run",
+"zh": "电脑用这个：开着代理也能打开",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4770",
+"kind": "run",
+"zh": "的结果没写进去",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4771",
+"kind": "run",
+"zh": "苹果手机、",
+"files": [
+"studio/net.py",
+"web/wifi.js"
+]
+},
+{
+"id": "r4772",
+"kind": "run",
+"zh": "还没装小助手：先在鸭子上运行",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4773",
+"kind": "run",
+"zh": "这个",
+"files": [
+"studio/net.py",
+"web/wifi.js"
+]
+},
+{
+"id": "r4774",
+"kind": "run",
+"zh": "连接窗口结束后",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4775",
+"kind": "run",
+"zh": "那一块先隐藏",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4776",
+"kind": "run",
+"zh": "那一块先隐藏，别的照常",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4777",
+"kind": "run",
+"zh": "那一块显示不知道",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4778",
+"kind": "run",
+"zh": "配网状态文件不在了：",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4779",
+"kind": "run",
+"zh": "配网状态文件读不懂：",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4780",
+"kind": "run",
+"zh": "重装",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4781",
+"kind": "run",
+"zh": "页面重新连上时看不到上次失败的原因；看看",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4782",
+"kind": "run",
+"zh": "鸭子找不到这个",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4783",
+"kind": "run",
+"zh": "鸭子连不了（企业认证或没填密码）",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4784",
+"kind": "run",
+"zh": "（名字对吗？离路由器近一点；隐藏的",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4785",
+"kind": "run",
+"zh": "）：不关热点，直接连",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4786",
+"kind": "run",
+"zh": "，重装",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "r4787",
+"kind": "run",
+"zh": "：哪台设备都能打开（换了路由器、重新分了地址会变）",
+"files": [
+"studio/net.py"
+]
+},
+{
+"id": "s4788",
+"kind": "static",
+"zh": "MAC 地址格式不对：要像 AA:BB:CC:DD:EE:FF",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4789",
+"kind": "static",
+"zh": "Select 按了",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4790",
+"kind": "static",
+"zh": "Select 按住满",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4791",
+"kind": "static",
+"zh": "Studio 关了",
+"files": [
+"studio/pad.py",
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s4792",
+"kind": "static",
+"zh": "Studio 在关",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4793",
+"kind": "static",
+"zh": "Studio 没收到主程序的回读",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4794",
+"kind": "static",
+"zh": "Studio 没有权限用蓝牙",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4795",
+"kind": "static",
+"zh": "Studio 没有配对的权限",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4796",
+"kind": "static",
+"zh": "Studio 没权限读",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4797",
+"kind": "static",
+"zh": "Studio 没权限读 configd 的手柄状态",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4798",
+"kind": "static",
+"zh": "Studio 没权限连 configd（/run/configd.sock）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4799",
+"kind": "static",
+"zh": "Studio 没权限连 configd，改用 bluetoothctl",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4800",
+"kind": "static",
+"zh": "Studio 连不上 configd（没权限）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4801",
+"kind": "static",
+"zh": "Switch Pro 类",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4802",
+"kind": "static",
+"zh": "Xbox 这类先连接，连上会自己配对",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4803",
+"kind": "static",
+"zh": "bluetoothctl 已经退出：",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4804",
+"kind": "static",
+"zh": "bluetoothctl 注册代理失败：关掉会话，换一个新的再试一次",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4805",
+"kind": "static",
+"zh": "bluetoothctl 退出了",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4806",
+"kind": "static",
+"zh": "bluetoothctl（Studio 自己配：",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4807",
+"kind": "static",
+"zh": "configd 上一次配对还没做完",
+"files": [
+"studio/pad.py",
+"web/pad.js"
+]
+},
+{
+"id": "s4808",
+"kind": "static",
+"zh": "configd 不在",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4809",
+"kind": "static",
+"zh": "configd 不让 Studio 配",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4810",
+"kind": "static",
+"zh": "configd 不让 Studio 配对（只认 root），改用 bluetoothctl",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4811",
+"kind": "static",
+"zh": "configd 只让 root 配手柄。现在先用 SSH 在鸭子上运行 sudo robotctl pad pair；以后装了「小助手」就能在网页上点",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4812",
+"kind": "static",
+"zh": "configd 回的不是对象：",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4813",
+"kind": "static",
+"zh": "configd 没删掉：",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4814",
+"kind": "static",
+"zh": "configd 的手柄状态恢复了",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4815",
+"kind": "static",
+"zh": "configd 还在配对",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4816",
+"kind": "static",
+"zh": "configd 那边上一次配对还没做完（它停不了），大约还要",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4817",
+"kind": "static",
+"zh": "configd 配好了：",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4818",
+"kind": "static",
+"zh": "configd（官方 pad.pair）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4819",
+"kind": "static",
+"zh": "padd 关了旁路",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4820",
+"kind": "static",
+"zh": "padd 只在主程序 robotd 跑着时才起。先让主程序跑起来；还不行看日志里 padd 那几行",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4821",
+"kind": "static",
+"zh": "padd 只在主程序跑着时才在",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4822",
+"kind": "static",
+"zh": "padd 可能没把卸力转给主程序（看日志里 padd 那几行）。先用顶上的「卸力」或者关电源",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4823",
+"kind": "static",
+"zh": "padd 在跑（它把手柄的键转给主程序）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4824",
+"kind": "static",
+"zh": "padd 在跑；按键读不到（旁路没开），没法再核对",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4825",
+"kind": "static",
+"zh": "padd 打开了手柄：",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4826",
+"kind": "static",
+"zh": "padd 打开了这个手柄（读得到按键）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4827",
+"kind": "static",
+"zh": "padd 打开的是另一只手柄",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4828",
+"kind": "static",
+"zh": "padd 拒绝了订阅：",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4829",
+"kind": "static",
+"zh": "padd 旁路开着、在发按键（configd 读不到）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4830",
+"kind": "static",
+"zh": "padd 是",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4831",
+"kind": "static",
+"zh": "padd 正在重启，等它起来…",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4832",
+"kind": "static",
+"zh": "padd 没在跑，等它起来…",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4833",
+"kind": "static",
+"zh": "padd 现在是",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4834",
+"kind": "static",
+"zh": "padd 认到手柄",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4835",
+"kind": "static",
+"zh": "snapshot 出错，见日志",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4836",
+"kind": "static",
+"zh": "不像手柄",
+"files": [
+"studio/pad.py",
+"web/pad.js"
+]
+},
+{
+"id": "s4837",
+"kind": "static",
+"zh": "不在",
+"files": [
+"studio/pad.py",
+"studio/robotd.py"
+]
+},
+{
+"id": "s4838",
+"kind": "static",
+"zh": "不是急停。这次不算",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4839",
+"kind": "static",
+"zh": "不测急停了（页面点了「不测了」）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4840",
+"kind": "static",
+"zh": "不要 restart bluetooth：这块板会把蓝牙弄丢，要重启才回来（官方 pair-a-gamepad.md:142）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4841",
+"kind": "static",
+"zh": "不要紧：只是别的设备也能来配对。重启鸭子会回到原样",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4842",
+"kind": "static",
+"zh": "两边存的钥匙对不上（PIN or Key Missing）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4843",
+"kind": "static",
+"zh": "个",
+"files": [
+"studio/pad.py",
+"web/models.js",
+"web/tune.js"
+]
+},
+{
+"id": "s4844",
+"kind": "static",
+"zh": "个像手柄",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4845",
+"kind": "static",
+"zh": "个蓝牙设备，",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4846",
+"kind": "static",
+"zh": "个设备，",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4847",
+"kind": "static",
+"zh": "临时打开了「可绑定」",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4848",
+"kind": "static",
+"zh": "临时打开蓝牙的「可绑定」（配完改回去）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4849",
+"kind": "static",
+"zh": "主程序 robotd 没在跑",
+"files": [
+"studio/pad.py",
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s4850",
+"kind": "static",
+"zh": "主程序不在",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4851",
+"kind": "static",
+"zh": "主程序在跑（运动模式）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4852",
+"kind": "static",
+"zh": "交给 configd 自己找正在配对状态的手柄",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4853",
+"kind": "static",
+"zh": "交给小助手（官方 robotctl）自己找正在配对状态的手柄",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4854",
+"kind": "static",
+"zh": "交给小助手：官方 robotctl 会先停 btd、重开蓝牙",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4855",
+"kind": "static",
+"zh": "信任：以后开机自己回连",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4856",
+"kind": "static",
+"zh": "停下了",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4857",
+"kind": "static",
+"zh": "停止蓝牙搜索时出错（不影响）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4858",
+"kind": "static",
+"zh": "像是",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4859",
+"kind": "static",
+"zh": "先按 Home / Xbox 键唤醒手柄，网页会尝试恢复连接。仍读不到按键时检查手柄模式和日志；提示钥匙不匹配时再忘掉重配",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4860",
+"kind": "static",
+"zh": "先断开另一只手柄，再唤醒这次选择的手柄；不会替你切断另一只正在用的手柄",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4861",
+"kind": "static",
+"zh": "再测一次：按下停半秒左右再松（别超过 1.5 秒）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4862",
+"kind": "static",
+"zh": "再测一次：短按一下就松开",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4863",
+"kind": "static",
+"zh": "刚开机 70 多秒内是正常的（这块板 hci0 大约开机 73 秒才出来），等一分钟再点「重试」。一直这样就重启鸭子。",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4864",
+"kind": "static",
+"zh": "刚把蓝牙打开",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4865",
+"kind": "static",
+"zh": "卸力了",
+"files": [
+"studio/pad.py",
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s4866",
+"kind": "static",
+"zh": "卸力了（回读看到的）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4867",
+"kind": "static",
+"zh": "另一个配对正在进行",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4868",
+"kind": "static",
+"zh": "只留一个在快闪；或者点「开始搜索」，在列表里点你要的那个",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4869",
+"kind": "static",
+"zh": "可能别的程序正在搜索或配对；等几秒再点「重试」",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4870",
+"kind": "static",
+"zh": "同时有好几个手柄在配对状态",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4871",
+"kind": "static",
+"zh": "后台读配置文件出错",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4872",
+"kind": "static",
+"zh": "回的不是对象",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4873",
+"kind": "static",
+"zh": "在 pad.status 里也还没连上",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4874",
+"kind": "static",
+"zh": "在「鸭子记着的手柄」里点「忘掉」，手柄重新进配对状态再配。还不行：官方说 Privacy = device 在有的板上会这样，先改回去、只暂停 btd 试",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4875",
+"kind": "static",
+"zh": "在调舵机：主程序按计划停着",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4876",
+"kind": "static",
+"zh": "在鸭子上运行 sudo rfkill unblock bluetooth，再点「重试」",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4877",
+"kind": "static",
+"zh": "处理手柄按键时 Studio 出错",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4878",
+"kind": "static",
+"zh": "多半是别的程序（配置服务、另一个 bluetoothctl）正占着。等一会儿再试；一直这样就重启鸭子",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4879",
+"kind": "static",
+"zh": "多半是手柄已经退出配对状态：再按配对键、灯快闪时重试。每次都这样：看 /etc/bluetooth/main.conf 的 Privacy，",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4880",
+"kind": "static",
+"zh": "好几个在配对状态：点你要的那个",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4881",
+"kind": "static",
+"zh": "字节）",
+"files": [
+"studio/pad.py",
+"studio/rpc.py",
+"studio/tune.py"
+]
+},
+{
+"id": "s4882",
+"kind": "static",
+"zh": "它停不了，最多一两分钟会自己结束：等页面上这句话消失再点",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4883",
+"kind": "static",
+"zh": "官方建议 Privacy = device（改完要重启鸭子）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4884",
+"kind": "static",
+"zh": "官方说这是 Privacy 的另一种情况：试 Privacy = off，改完重启鸭子",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4885",
+"kind": "static",
+"zh": "官方说这通常是 /etc/bluetooth/main.conf 的 Privacy 不对，应为 Privacy = device，改完重启鸭子",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4886",
+"kind": "static",
+"zh": "官方默认（读 padd 配置出错：",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4887",
+"kind": "static",
+"zh": "实体手柄连上了",
+"files": [
+"studio/pad.py",
+"studio/pad_drive.py",
+"web/pad.js"
+]
+},
+{
+"id": "s4888",
+"kind": "static",
+"zh": "对方关了连接",
+"files": [
+"studio/pad.py",
+"studio/rpc.py"
+]
+},
+{
+"id": "s4889",
+"kind": "static",
+"zh": "对方发来的一行太长（超过",
+"files": [
+"studio/pad.py",
+"studio/rpc.py"
+]
+},
+{
+"id": "s4890",
+"kind": "static",
+"zh": "小助手回的不是 (ok, result, detail)：",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4891",
+"kind": "static",
+"zh": "小助手是旧版，不认 pad-forget：改走 configd / bluetoothctl",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4892",
+"kind": "static",
+"zh": "小助手是旧版，不认 pad-pair：改走后备配对",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4893",
+"kind": "static",
+"zh": "小助手配好了：",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4894",
+"kind": "static",
+"zh": "小助手（官方 robotctl pad forget）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4895",
+"kind": "static",
+"zh": "小助手（官方 robotctl pad pair：会先停 btd、重开蓝牙）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4896",
+"kind": "static",
+"zh": "就是它吗？点「配这个」",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4897",
+"kind": "static",
+"zh": "已经在测了",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4898",
+"kind": "static",
+"zh": "常见原因是手柄已经配给了别的设备：Xbox 手柄只记一个主机，先在电脑或手机上配一次再删掉；G50 这类只记最后配的那台。",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4899",
+"kind": "static",
+"zh": "开始搜索手柄（",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4900",
+"kind": "static",
+"zh": "开始测急停：先确认它上着力，再等你短按 Select",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4901",
+"kind": "static",
+"zh": "开始配对手柄",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4902",
+"kind": "static",
+"zh": "开着 [netpad]：padd 只读 UDP，不读蓝牙手柄",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4903",
+"kind": "static",
+"zh": "忘掉手柄",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4904",
+"kind": "static",
+"zh": "急停测试没通过：",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4905",
+"kind": "static",
+"zh": "急停测过了：松开 Select 到回读卸力",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4906",
+"kind": "static",
+"zh": "手写板",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4907",
+"kind": "static",
+"zh": "手柄从 padd 那边断开了：",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4908",
+"kind": "static",
+"zh": "手柄可能退出了配对状态：再按一下配对键，灯快闪时马上点「重试」",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4909",
+"kind": "static",
+"zh": "手柄地址不对",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4910",
+"kind": "static",
+"zh": "手柄拒绝了配对（认证失败）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4911",
+"kind": "static",
+"zh": "手柄按键测试完成（按过",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4912",
+"kind": "static",
+"zh": "手柄按键绑定：",
+"files": [
+"studio/pad.py",
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s4913",
+"kind": "static",
+"zh": "手柄映射／回中确认中，动作输出已暂停；请先保存或取消并松开手柄，网页卸力仍可使用",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4914",
+"kind": "static",
+"zh": "手柄的灯在快闪吗？如果列表里某一个就是你的手柄，点它旁边的「配这个」",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4915",
+"kind": "static",
+"zh": "手柄的灯要「快闪」（慢闪、常亮都不是配对状态）。照上面的方法进配对状态，进了以后马上点开始",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4916",
+"kind": "static",
+"zh": "手柄的灯要一直快闪；可能要等十几秒",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4917",
+"kind": "static",
+"zh": "手柄自己也在连，等它一下",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4918",
+"kind": "static",
+"zh": "手柄自己还记着鸭子：要再配，先让手柄重新进配对状态",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4919",
+"kind": "static",
+"zh": "手柄补连还未完成，继续等实际按键设备",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4920",
+"kind": "static",
+"zh": "手柄连上了，但 padd 没在跑",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4921",
+"kind": "static",
+"zh": "手柄连着",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4922",
+"kind": "static",
+"zh": "手柄配好、进入按键测试：",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4923",
+"kind": "static",
+"zh": "手柄配对没成功：",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4924",
+"kind": "static",
+"zh": "手柄页的状态算出错，跳过这一帧",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4925",
+"kind": "static",
+"zh": "手柄页的看守线程出错",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4926",
+"kind": "static",
+"zh": "找到了手柄，但配对没做完",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4927",
+"kind": "static",
+"zh": "把 Studio 的用户加进 bluetooth 组，或者先用 SSH 在鸭子上运行 sudo robotctl pad pair",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4928",
+"kind": "static",
+"zh": "把 Studio 的用户加进 robot 组：sudo usermod -aG robot <用户>，然后重启 Studio",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4929",
+"kind": "static",
+"zh": "把手柄切到 Switch 或 X-input 模式再试，或者换一个手柄",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4930",
+"kind": "static",
+"zh": "把蓝牙的「可绑定」改回原样（关）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4931",
+"kind": "static",
+"zh": "按 Start 让它站起来，再点「再测一次」",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4932",
+"kind": "static",
+"zh": "按一下手柄的 Home / Xbox 键把它打开，它会自己连上",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4933",
+"kind": "static",
+"zh": "按手柄 Start 让它站起来，再点「再测一次」",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4934",
+"kind": "static",
+"zh": "按的是 Select 吗？Xbox 是「视图」键，Switch 是 −，PS 是 Create。按下时图上那颗键会变红",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4935",
+"kind": "static",
+"zh": "按着 Select 的时候扭矩已经关了：卸力不是松开 Select 触发的，这次不算",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4936",
+"kind": "static",
+"zh": "按着 Select 的时候没读到扭矩（",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4937",
+"kind": "static",
+"zh": "按过",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4938",
+"kind": "static",
+"zh": "按键测试：每个键按一下、摇杆推一圈",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4939",
+"kind": "static",
+"zh": "搜了",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4940",
+"kind": "static",
+"zh": "搜索、配对会占蓝牙，正在用的手柄可能卡住不松、鸭子照旧走。先停下（点「停下（站好）」或手柄 Start），再搜索",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4941",
+"kind": "static",
+"zh": "搜索完：看到",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4942",
+"kind": "static",
+"zh": "搜索时间要是数字（秒）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4943",
+"kind": "static",
+"zh": "搜索附近的手柄（灯要快闪）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4944",
+"kind": "static",
+"zh": "新版小助手会调官方 robotctl pad pair 做这件事。没有新版小助手就重装它，或者在鸭子上运行 sudo robotctl pad pair",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4945",
+"kind": "static",
+"zh": "旁路断了：",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4946",
+"kind": "static",
+"zh": "最多",
+"files": [
+"studio/pad.py",
+"studio/pad_combo.py",
+"studio/tune.py"
+]
+},
+{
+"id": "s4947",
+"kind": "static",
+"zh": "有的鸭子关着 configd（sudo systemctl start configd）；不影响站和走",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4948",
+"kind": "static",
+"zh": "松开 Select",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4949",
+"kind": "static",
+"zh": "模式",
+"files": [
+"studio/pad.py",
+"studio/pad_drive.py",
+"studio/robotd.py"
+]
+},
+{
+"id": "s4950",
+"kind": "static",
+"zh": "正在搜索 / 配对手柄",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4951",
+"kind": "static",
+"zh": "正在搜索 / 配对：先点「停下」",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4952",
+"kind": "static",
+"zh": "正在搜索 / 配对：等它做完，或者先点「停下」",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4953",
+"kind": "static",
+"zh": "正在测急停：先测完或者点「不测了」",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4954",
+"kind": "static",
+"zh": "正在配对：配完再测",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4955",
+"kind": "static",
+"zh": "没回包",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4956",
+"kind": "static",
+"zh": "没开 UDP 手柄（netpad）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4957",
+"kind": "static",
+"zh": "没找到在配对状态的手柄",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4958",
+"kind": "static",
+"zh": "没有 bluetoothctl，跳过检查",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4959",
+"kind": "static",
+"zh": "没有剩余的重连时间",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4960",
+"kind": "static",
+"zh": "没有这个命令：",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4961",
+"kind": "static",
+"zh": "没权限连",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4962",
+"kind": "static",
+"zh": "没能打开「可绑定」（要 root），配上了也可能存不下钥匙",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4963",
+"kind": "static",
+"zh": "没能打开蓝牙的「可绑定」",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4964",
+"kind": "static",
+"zh": "没能把「可绑定」改回去",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4965",
+"kind": "static",
+"zh": "测急停时 Studio 出错",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4966",
+"kind": "static",
+"zh": "测急停的指令只有 start / cancel",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4967",
+"kind": "static",
+"zh": "测的时候顶上的「卸力」（或别的页面的卸力）也按了：这次不算数",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4968",
+"kind": "static",
+"zh": "点「直接配（自动挑）」，交给 configd 自己找",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4969",
+"kind": "static",
+"zh": "点「重试」会再开一次；还不行就重启鸭子",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4970",
+"kind": "static",
+"zh": "然后让手柄重新进配对状态",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4971",
+"kind": "static",
+"zh": "现在「不可绑定」：配对时会临时打开，配完改回去",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4972",
+"kind": "static",
+"zh": "现在不在按键测试这一步",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4973",
+"kind": "static",
+"zh": "现在测不了：",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4974",
+"kind": "static",
+"zh": "现在能用，重启鸭子以后不会自己回连：在「鸭子记着的手柄」里点「修复」",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4975",
+"kind": "static",
+"zh": "电视",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4976",
+"kind": "static",
+"zh": "监听或音乐模式已关闭",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4977",
+"kind": "static",
+"zh": "看下面的原文；可以导出诊断包发群里",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4978",
+"kind": "static",
+"zh": "看到",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4979",
+"kind": "static",
+"zh": "看到 Select 松开（按了",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4980",
+"kind": "static",
+"zh": "秒 · 看到",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4981",
+"kind": "static",
+"zh": "秒了，回读扭矩还没关",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4982",
+"kind": "static",
+"zh": "秒了：padd 发的是「坐下、卸力、关机」（robot.shutdown），",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4983",
+"kind": "static",
+"zh": "秒是「坐下关机」，不是急停）：这次不算",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4984",
+"kind": "static",
+"zh": "秒没看到",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4985",
+"kind": "static",
+"zh": "秒没看到 Select 按下",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4986",
+"kind": "static",
+"zh": "秒没看到它上力",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4987",
+"kind": "static",
+"zh": "秒没等到：",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4988",
+"kind": "static",
+"zh": "秒没结束：",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4989",
+"kind": "static",
+"zh": "秒没连上",
+"files": [
+"studio/pad.py",
+"studio/rpc.py"
+]
+},
+{
+"id": "s4990",
+"kind": "static",
+"zh": "秒都没连上",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4991",
+"kind": "static",
+"zh": "秒里 padd 旁路没出现 attached（",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4992",
+"kind": "static",
+"zh": "秒（满",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4993",
+"kind": "static",
+"zh": "秒），等回读卸力",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4994",
+"kind": "static",
+"zh": "秒：等一下再点",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4995",
+"kind": "static",
+"zh": "第一台鸭子平时关着它：在鸭子上运行 sudo systemctl start configd，再点「重试」",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4996",
+"kind": "static",
+"zh": "等 padd 打开它…",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4997",
+"kind": "static",
+"zh": "等它做完（最多一两分钟）再试",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4998",
+"kind": "static",
+"zh": "等它确认卸力后，按 Start 站起来，再点「再测一次」",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s4999",
+"kind": "static",
+"zh": "等它连上…",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5000",
+"kind": "static",
+"zh": "等待按键设备，尝试恢复连接（",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5001",
+"kind": "static",
+"zh": "网页遥控会话还在，请先松开按键并退出遥控，等头和身体回中后再重新映射",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5002",
+"kind": "static",
+"zh": "耳机",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5003",
+"kind": "static",
+"zh": "蓝牙",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5004",
+"kind": "static",
+"zh": "蓝牙拒绝了配对",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5005",
+"kind": "static",
+"zh": "蓝牙搜索没启动",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5006",
+"kind": "static",
+"zh": "蓝牙被系统关掉了（rfkill）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5007",
+"kind": "static",
+"zh": "蓝牙配对代理没注册上",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5008",
+"kind": "static",
+"zh": "要 root：在鸭子上运行 sudo btmgmt bondable on，再点「重试」",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5009",
+"kind": "static",
+"zh": "要配的话点「从头来」",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5010",
+"kind": "static",
+"zh": "记「测急停过了」时出错",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5011",
+"kind": "static",
+"zh": "语音只支持监听、音乐、复读三个开关和降噪档位",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5012",
+"kind": "static",
+"zh": "语音服务尚未配置",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5013",
+"kind": "static",
+"zh": "语音服务尚未配置，请检查 duck-echo",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5014",
+"kind": "static",
+"zh": "请先回到手柄遥控区操作语音",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5015",
+"kind": "static",
+"zh": "请先点“停下（站好）”，等策略停止并站稳，再开始映射",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5016",
+"kind": "static",
+"zh": "请先结束配对、动作、录制回放和急停测试，再重新映射",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5017",
+"kind": "static",
+"zh": "读不出来（",
+"files": [
+"studio/pad.py",
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5018",
+"kind": "static",
+"zh": "读不到 configd 的手柄状态",
+"files": [
+"studio/pad.py",
+"web/pad.js"
+]
+},
+{
+"id": "s5019",
+"kind": "static",
+"zh": "读不到主程序的状态",
+"files": [
+"studio/pad.py",
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5020",
+"kind": "static",
+"zh": "读不到手柄按键（padd 旁路）：",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5021",
+"kind": "static",
+"zh": "读不到手柄按键（padd 旁路）：要先在这页看到手柄图跟着你按的键动",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5022",
+"kind": "static",
+"zh": "读不到手柄的按键绑定（用官方默认）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5023",
+"kind": "static",
+"zh": "读手柄按键的线程出错，2 秒后重连",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5024",
+"kind": "static",
+"zh": "调试模式：Select 不经过主程序",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5025",
+"kind": "static",
+"zh": "软件 / 主程序更新保护仍在，急停和关闭语音仍可使用",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5026",
+"kind": "static",
+"zh": "还剩",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5027",
+"kind": "static",
+"zh": "还在确认它上着力：等第 2 步亮了再按 Select",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5028",
+"kind": "static",
+"zh": "还没按 Select 扭矩就关了：可能是顶上的卸力、摔倒保护或别的程序",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5029",
+"kind": "static",
+"zh": "还没配手柄",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5030",
+"kind": "static",
+"zh": "这一条没通过（",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5031",
+"kind": "static",
+"zh": "这个手柄正连着、鸭子在走：忘掉它，鸭子会马上停下（我们改过的 padd 还会坐下）。先点「停下（站好）」再忘掉",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5032",
+"kind": "static",
+"zh": "这个手柄要输 PIN 码，鸭子没法输",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5033",
+"kind": "static",
+"zh": "这个页面已经断开了",
+"files": [
+"studio/pad.py",
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5034",
+"kind": "static",
+"zh": "这只鸭子没配 configd",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5035",
+"kind": "static",
+"zh": "这只鸭子没配主程序的地址",
+"files": [
+"studio/pad.py",
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5036",
+"kind": "static",
+"zh": "这台电脑的 Python 不支持 unix socket，地址改用 tcp:",
+"files": [
+"studio/pad.py",
+"studio/rpc.py"
+]
+},
+{
+"id": "s5037",
+"kind": "static",
+"zh": "这块板配新手柄前要先暂停 btd、重启一下蓝牙",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5038",
+"kind": "static",
+"zh": "这块板配新手柄要先停 btd，Studio 没有新版小助手做不了，可能配不上。",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5039",
+"kind": "static",
+"zh": "这块板配新手柄要先停 btd：新版小助手会做；没有新版小助手时可能配不上，",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5040",
+"kind": "static",
+"zh": "这块板配新手柄要先停 btd：新版小助手会停 btd、重开蓝牙，配完再起回来",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5041",
+"kind": "static",
+"zh": "这是 Studio 的问题，导出诊断包发出来；先用顶上的卸力或手柄 Select",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5042",
+"kind": "static",
+"zh": "这是 Studio 的问题，导出诊断包发出来；刷新手柄页会重新起一个",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5043",
+"kind": "static",
+"zh": "这是 Studio 的问题，导出诊断包发出来；同一种错只记这一次",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5044",
+"kind": "static",
+"zh": "这是 Studio 的问题；急停本身测过了，只是总览清单上没记下",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5045",
+"kind": "static",
+"zh": "这是 Studio 自己的 bug，导出诊断包发出来",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5046",
+"kind": "static",
+"zh": "连上了，但 padd 没认到这个手柄（读不到按键）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5047",
+"kind": "static",
+"zh": "连不上 padd 的按键旁路（/run/padd/pad.sock）：padd 可能没在跑，或者这版 padd 没开旁路；网页上看不到实时按键，手柄本身照常能用",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5048",
+"kind": "static",
+"zh": "连接断了：",
+"files": [
+"studio/pad.py",
+"studio/rpc.py"
+]
+},
+{
+"id": "s5049",
+"kind": "static",
+"zh": "连接被鸭子自己放弃了（le-connection-abort-by-local）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5050",
+"kind": "static",
+"zh": "连着，但 padd 没打开它：多半是没有输入设备。忘掉它、重新进配对状态再配",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5051",
+"kind": "static",
+"zh": "选一个手柄",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5052",
+"kind": "static",
+"zh": "配上了，但没设成「信任」",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5053",
+"kind": "static",
+"zh": "配上了，但没连上",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5054",
+"kind": "static",
+"zh": "配对向导出错",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5055",
+"kind": "static",
+"zh": "配对校验失败（DHKey check failed）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5056",
+"kind": "static",
+"zh": "配对没成功",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5057",
+"kind": "static",
+"zh": "配过的手柄都没开",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5058",
+"kind": "static",
+"zh": "重启鸭子。",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5059",
+"kind": "static",
+"zh": "重装官方固件 / robotctl，确认它装着；或者在鸭子上运行 sudo robotctl pad pair。新版小助手靠它停 btd、重开蓝牙",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5060",
+"kind": "static",
+"zh": "重装小助手，或者在鸭子上运行 sudo robotctl pad pair",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5061",
+"kind": "static",
+"zh": "重装新版小助手以后就能走官方 robotctl pad forget",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5062",
+"kind": "static",
+"zh": "重装新版小助手以后就能走官方 robotctl pad pair",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5063",
+"kind": "static",
+"zh": "键 0x",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5064",
+"kind": "static",
+"zh": "键盘",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5065",
+"kind": "static",
+"zh": "附近有蓝牙设备，但没有一个像手柄",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5066",
+"kind": "static",
+"zh": "音箱",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5067",
+"kind": "static",
+"zh": "页面点了停 / 松开了",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5068",
+"kind": "static",
+"zh": "页面点了停下",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5069",
+"kind": "static",
+"zh": "页面点了停下；configd 那边的配对会自己做完（最多一两分钟），做完之前不能再配",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5070",
+"kind": "static",
+"zh": "页面点了停下；小助手那边的 robotctl 配对会自己做完（最多一两分钟），做完之前不能再配",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5071",
+"kind": "static",
+"zh": "鸭子上没有 bluetoothctl，列不出附近的设备",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5072",
+"kind": "static",
+"zh": "鸭子上的蓝牙服务 bluetoothd 没在跑",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5073",
+"kind": "static",
+"zh": "鸭子上的配置服务 configd 没在跑",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5074",
+"kind": "static",
+"zh": "鸭子可能正在坐下关机：等它停稳（关机了就重新开机），再测一次，这回短按一下就松开",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5075",
+"kind": "static",
+"zh": "鸭子在走 / 策略在跑",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5076",
+"kind": "static",
+"zh": "鸭子的蓝牙「不可绑定」，钥匙存不下",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5077",
+"kind": "static",
+"zh": "鸭子的蓝牙关着",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5078",
+"kind": "static",
+"zh": "鸭子的蓝牙准备好",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5079",
+"kind": "static",
+"zh": "鸭子的蓝牙还没准备好（找不到 hci0）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5080",
+"kind": "static",
+"zh": "鼠标",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5081",
+"kind": "static",
+"zh": "（padd 旁路看到的；configd 读不到）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5082",
+"kind": "static",
+"zh": "（你点了完成）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5083",
+"kind": "static",
+"zh": "（忘掉：sudo robotctl pad forget",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5084",
+"kind": "static",
+"zh": "（等了",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5085",
+"kind": "static",
+"zh": "（经",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5086",
+"kind": "static",
+"zh": "）：这次不算",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5087",
+"kind": "static",
+"zh": "，按默认（关）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5088",
+"kind": "static",
+"zh": "：netpad 没核对。开着的话蓝牙手柄和它的急停都不管用",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5089",
+"kind": "static",
+"zh": "：pad.status 里",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5090",
+"kind": "static",
+"zh": "：手柄退出配对状态了？",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5091",
+"kind": "static",
+"zh": "：拒绝连接",
+"files": [
+"studio/pad.py",
+"studio/rpc.py"
+]
+},
+{
+"id": "p5092",
+"kind": "pattern",
+"zh": "Select 按了 {0} 秒（满 {1} 秒是「坐下关机」，不是急停）：这次不算",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5093",
+"kind": "pattern",
+"zh": "Select 按住满 {0} 秒了：padd 发的是「坐下、卸力、关机」（robot.shutdown），",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5094",
+"kind": "pattern",
+"zh": "Studio 没权限读 {0}（{1}）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5095",
+"kind": "pattern",
+"zh": "bluetoothctl 已经退出：{0}",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5096",
+"kind": "pattern",
+"zh": "configd 回的不是对象：{0}",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5097",
+"kind": "pattern",
+"zh": "configd 没删掉：{0}",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5098",
+"kind": "pattern",
+"zh": "configd 那边上一次配对还没做完（它停不了），大约还要 {0} 秒：等一下再点",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5099",
+"kind": "pattern",
+"zh": "configd 配好了：{0} {1}",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5100",
+"kind": "pattern",
+"zh": "padd 打开了手柄：{0}（{1}）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5101",
+"kind": "pattern",
+"zh": "padd 拒绝了订阅：{0}",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5102",
+"kind": "pattern",
+"zh": "padd 是 {0}（等了 {1} 秒）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5103",
+"kind": "pattern",
+"zh": "padd 现在是 {0}",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5104",
+"kind": "pattern",
+"zh": "{0} {1} 秒没回话",
+"files": [
+"studio/pad.py",
+"studio/rpc.py"
+]
+},
+{
+"id": "p5105",
+"kind": "pattern",
+"zh": "{0} {1} 秒没结束：{2}",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5106",
+"kind": "pattern",
+"zh": "{0} {1} 秒没连上",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5107",
+"kind": "pattern",
+"zh": "{0} {1}：pad.status 里 {2} 秒都没连上",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5108",
+"kind": "pattern",
+"zh": "{0} 不在",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5109",
+"kind": "pattern",
+"zh": "{0} 秒没看到 Select 按下",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5110",
+"kind": "pattern",
+"zh": "{0} 秒没看到它上力",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5111",
+"kind": "pattern",
+"zh": "{0} 秒没等到：{1}",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5112",
+"kind": "pattern",
+"zh": "{0} 秒里 padd 旁路没出现 attached（{1}：{2}）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5113",
+"kind": "pattern",
+"zh": "{0} 读不出来（{1}: {2}）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5114",
+"kind": "pattern",
+"zh": "{0}（padd 旁路看到的；configd 读不到）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5115",
+"kind": "pattern",
+"zh": "{0}：netpad 没核对。开着的话蓝牙手柄和它的急停都不管用",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5116",
+"kind": "pattern",
+"zh": "{0}：{1}（忘掉：sudo robotctl pad forget {2}）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5117",
+"kind": "pattern",
+"zh": "{0}；{1} {2} 在 pad.status 里也还没连上",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5118",
+"kind": "pattern",
+"zh": "主程序在 {0} 模式",
+"files": [
+"studio/pad.py",
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5119",
+"kind": "pattern",
+"zh": "像是{0}",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5120",
+"kind": "pattern",
+"zh": "刚开机 70 多秒内是正常的（这块板 hci0 大约开机 73 秒才出来），等一分钟再点「重试」。一直这样就重启鸭子。{0}",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5121",
+"kind": "pattern",
+"zh": "官方默认（读 padd 配置出错：{0}）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5122",
+"kind": "pattern",
+"zh": "对方发来的一行太长（超过 {0} 字节）",
+"files": [
+"studio/pad.py",
+"studio/rpc.py"
+]
+},
+{
+"id": "p5123",
+"kind": "pattern",
+"zh": "小助手回的不是 (ok, result, detail)：{0}",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5124",
+"kind": "pattern",
+"zh": "小助手配好了：{0} {1}",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5125",
+"kind": "pattern",
+"zh": "开始搜索手柄（{0} 秒）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5126",
+"kind": "pattern",
+"zh": "开始配对手柄 {0}",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5127",
+"kind": "pattern",
+"zh": "忘掉手柄 {0}：{1}（经 {2}）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5128",
+"kind": "pattern",
+"zh": "急停测试没通过：{0}",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5129",
+"kind": "pattern",
+"zh": "急停测过了：松开 Select 到回读卸力 {0} ms",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5130",
+"kind": "pattern",
+"zh": "手柄从 padd 那边断开了：{0}",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5131",
+"kind": "pattern",
+"zh": "手柄按键测试完成（按过 {0} 个）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5132",
+"kind": "pattern",
+"zh": "手柄按键绑定：{0}",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5133",
+"kind": "pattern",
+"zh": "手柄配好、进入按键测试：{0}",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5134",
+"kind": "pattern",
+"zh": "手柄配对没成功：{0}",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5135",
+"kind": "pattern",
+"zh": "按着 Select 的时候没读到扭矩（{0}）：这次不算",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5136",
+"kind": "pattern",
+"zh": "按过 {0} 个",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5137",
+"kind": "pattern",
+"zh": "搜了 {0} 秒没看到 {1}：手柄退出配对状态了？",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5138",
+"kind": "pattern",
+"zh": "搜索完：看到 {0} 个蓝牙设备，{1} 个像手柄",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5139",
+"kind": "pattern",
+"zh": "旁路断了：{0}",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5140",
+"kind": "pattern",
+"zh": "最多 {0} 秒",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5141",
+"kind": "pattern",
+"zh": "松开 Select {0} 秒了，回读扭矩还没关",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5142",
+"kind": "pattern",
+"zh": "没有 {0}，按默认（关）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5143",
+"kind": "pattern",
+"zh": "没有这个命令：{0}",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5144",
+"kind": "pattern",
+"zh": "没权限连 {0}（{1}）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5145",
+"kind": "pattern",
+"zh": "现在测不了：{0} 这一条没通过（{1}）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5146",
+"kind": "pattern",
+"zh": "看到 Select 松开（按了 {0} 秒），等回读卸力",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5147",
+"kind": "pattern",
+"zh": "看到 {0} 个蓝牙设备，{1} 个像手柄",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5148",
+"kind": "pattern",
+"zh": "等待按键设备，尝试恢复连接（{0}/2）…",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5149",
+"kind": "pattern",
+"zh": "读不到手柄按键（padd 旁路）：{0}",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5150",
+"kind": "pattern",
+"zh": "还剩 {0} 秒 · 看到 {1} 个设备，{2} 个像手柄",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5151",
+"kind": "pattern",
+"zh": "连不上 {0}：{1}: {2}",
+"files": [
+"studio/pad.py",
+"studio/rpc.py"
+]
+},
+{
+"id": "p5152",
+"kind": "pattern",
+"zh": "连不上 {0}：拒绝连接",
+"files": [
+"studio/pad.py",
+"studio/rpc.py"
+]
+},
+{
+"id": "p5153",
+"kind": "pattern",
+"zh": "连接断了：{0}: {1}",
+"files": [
+"studio/pad.py",
+"studio/rpc.py"
+]
+},
+{
+"id": "p5154",
+"kind": "pattern",
+"zh": "重启鸭子。{0}",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "p5155",
+"kind": "pattern",
+"zh": "键 0x{0}",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5156",
+"kind": "run",
+"zh": "、重启一下蓝牙",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5157",
+"kind": "run",
+"zh": "、重开蓝牙",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5158",
+"kind": "run",
+"zh": "、重开蓝牙）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5159",
+"kind": "run",
+"zh": "、重开蓝牙，配完再起回来",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5160",
+"kind": "run",
+"zh": "。按下时图上那颗键会变红",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5161",
+"kind": "run",
+"zh": "。新版小助手靠它停",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5162",
+"kind": "run",
+"zh": "上一次配对还没做完",
+"files": [
+"studio/pad.py",
+"web/pad.js"
+]
+},
+{
+"id": "r5163",
+"kind": "run",
+"zh": "不对，应为",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5164",
+"kind": "run",
+"zh": "不支持",
+"files": [
+"studio/pad.py",
+"studio/rpc.py"
+]
+},
+{
+"id": "r5165",
+"kind": "run",
+"zh": "不经过主程序",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5166",
+"kind": "run",
+"zh": "不让",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5167",
+"kind": "run",
+"zh": "两边存的钥匙对不上（",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5168",
+"kind": "run",
+"zh": "主程序更新保护仍在，急停和关闭语音仍可使用",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5169",
+"kind": "run",
+"zh": "交给",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5170",
+"kind": "run",
+"zh": "交给小助手（官方",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5171",
+"kind": "run",
+"zh": "交给小助手：官方",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5172",
+"kind": "run",
+"zh": "会先停",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5173",
+"kind": "run",
+"zh": "做这件事。没有新版小助手就重装它，或者在鸭子上运行",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5174",
+"kind": "run",
+"zh": "先按",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5175",
+"kind": "run",
+"zh": "关了",
+"files": [
+"studio/pad.py",
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5176",
+"kind": "run",
+"zh": "关了旁路",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5177",
+"kind": "run",
+"zh": "再测一次：按下停半秒左右再松（别超过",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5178",
+"kind": "run",
+"zh": "出错，见日志",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5179",
+"kind": "run",
+"zh": "刚开机",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5180",
+"kind": "run",
+"zh": "到回读卸力",
+"files": [
+"studio/pad.py",
+"web/pad.js"
+]
+},
+{
+"id": "r5181",
+"kind": "run",
+"zh": "发的是「坐下、卸力、关机」（",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5182",
+"kind": "run",
+"zh": "只在主程序",
+"files": [
+"studio/pad.py",
+"web/pad.js"
+]
+},
+{
+"id": "r5183",
+"kind": "run",
+"zh": "只在主程序跑着时才在",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5184",
+"kind": "run",
+"zh": "只让",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5185",
+"kind": "run",
+"zh": "可能没在跑，或者这版",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5186",
+"kind": "run",
+"zh": "可能没把卸力转给主程序（看日志里",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5187",
+"kind": "run",
+"zh": "吗？",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5188",
+"kind": "run",
+"zh": "回的不是对象：",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5189",
+"kind": "run",
+"zh": "在",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5190",
+"kind": "run",
+"zh": "在「鸭子记着的手柄」里点「忘掉」，手柄重新进配对状态再配。还不行：官方说",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5191",
+"kind": "run",
+"zh": "在关",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5192",
+"kind": "run",
+"zh": "在有的板上会这样，先改回去、只暂停",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5193",
+"kind": "run",
+"zh": "在跑（它把手柄的键转给主程序）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5194",
+"kind": "run",
+"zh": "在跑；按键读不到（旁路没开），没法再核对",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5195",
+"kind": "run",
+"zh": "地址格式不对：要像",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5196",
+"kind": "run",
+"zh": "处理手柄按键时",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5197",
+"kind": "run",
+"zh": "多半是别的程序（配置服务、另一个",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5198",
+"kind": "run",
+"zh": "多半是手柄已经退出配对状态：再按配对键、灯快闪时重试。每次都这样：看",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5199",
+"kind": "run",
+"zh": "多秒内是正常的（这块板",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5200",
+"kind": "run",
+"zh": "大约开机",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5201",
+"kind": "run",
+"zh": "官方建议",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5202",
+"kind": "run",
+"zh": "官方说这是",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5203",
+"kind": "run",
+"zh": "官方说这通常是",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5204",
+"kind": "run",
+"zh": "官方默认（读",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5205",
+"kind": "run",
+"zh": "小助手回的不是",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5206",
+"kind": "run",
+"zh": "小助手是旧版，不认",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5207",
+"kind": "run",
+"zh": "小助手（官方",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5208",
+"kind": "run",
+"zh": "已经退出：",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5209",
+"kind": "run",
+"zh": "常见原因是手柄已经配给了别的设备：",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5210",
+"kind": "run",
+"zh": "开始测急停：先确认它上着力，再等你短按",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5211",
+"kind": "run",
+"zh": "开着",
+"files": [
+"studio/pad.py",
+"web/pad.js"
+]
+},
+{
+"id": "r5212",
+"kind": "run",
+"zh": "急停测过了：松开",
+"files": [
+"studio/pad.py",
+"web/pad.js"
+]
+},
+{
+"id": "r5213",
+"kind": "run",
+"zh": "手柄从",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5214",
+"kind": "run",
+"zh": "手柄只记一个主机，先在电脑或手机上配一次再删掉；",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5215",
+"kind": "run",
+"zh": "手柄连上了，但",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5216",
+"kind": "run",
+"zh": "手柄（",
+"files": [
+"studio/pad.py",
+"web/pad.js"
+]
+},
+{
+"id": "r5217",
+"kind": "run",
+"zh": "打开了手柄：",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5218",
+"kind": "run",
+"zh": "打开了这个手柄（读得到按键）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5219",
+"kind": "run",
+"zh": "打开它…",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5220",
+"kind": "run",
+"zh": "打开的是另一只手柄",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5221",
+"kind": "run",
+"zh": "扭矩就关了：可能是顶上的卸力、摔倒保护或别的程序",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5222",
+"kind": "run",
+"zh": "把手柄切到",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5223",
+"kind": "run",
+"zh": "拒绝了订阅：",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5224",
+"kind": "run",
+"zh": "按",
+"files": [
+"studio/pad.py",
+"studio/robotd.py"
+]
+},
+{
+"id": "r5225",
+"kind": "run",
+"zh": "按一下手柄的",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5226",
+"kind": "run",
+"zh": "按下",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5227",
+"kind": "run",
+"zh": "按了",
+"files": [
+"studio/pad.py",
+"studio/robotd.py",
+"web/pad.js"
+]
+},
+{
+"id": "r5228",
+"kind": "run",
+"zh": "按住满",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5229",
+"kind": "run",
+"zh": "按手柄",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5230",
+"kind": "run",
+"zh": "按的是",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5231",
+"kind": "run",
+"zh": "搜索、配对会占蓝牙，正在用的手柄可能卡住不松、鸭子照旧走。先停下（点「停下（站好）」或手柄",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5232",
+"kind": "run",
+"zh": "新版小助手会调官方",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5233",
+"kind": "run",
+"zh": "旁路开着、在发按键（",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5234",
+"kind": "run",
+"zh": "旁路没出现",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5235",
+"kind": "run",
+"zh": "旁路看到的；",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5236",
+"kind": "run",
+"zh": "旁路）：",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5237",
+"kind": "run",
+"zh": "旁路）：要先在这页看到手柄图跟着你按的键动",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5238",
+"kind": "run",
+"zh": "是",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5239",
+"kind": "run",
+"zh": "是「视图」键，",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5240",
+"kind": "run",
+"zh": "有的鸭子关着",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5241",
+"kind": "run",
+"zh": "松开",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5242",
+"kind": "run",
+"zh": "松开（按了",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5243",
+"kind": "run",
+"zh": "模式再试，或者换一个手柄",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5244",
+"kind": "run",
+"zh": "正在搜索",
+"files": [
+"studio/pad.py",
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5245",
+"kind": "run",
+"zh": "正在重启，等它起来…",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5246",
+"kind": "run",
+"zh": "步亮了再按",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5247",
+"kind": "run",
+"zh": "没删掉：",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5248",
+"kind": "run",
+"zh": "没在跑",
+"files": [
+"studio/pad.py",
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5249",
+"kind": "run",
+"zh": "没在跑，等它起来…",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5250",
+"kind": "run",
+"zh": "没开",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5251",
+"kind": "run",
+"zh": "没开旁路；网页上看不到实时按键，手柄本身照常能用",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5252",
+"kind": "run",
+"zh": "没打开它：多半是没有输入设备。忘掉它、重新进配对状态再配",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5253",
+"kind": "run",
+"zh": "没收到主程序的回读",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5254",
+"kind": "run",
+"zh": "没有新版小助手做不了，可能配不上。",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5255",
+"kind": "run",
+"zh": "没有权限用蓝牙",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5256",
+"kind": "run",
+"zh": "没有配对的权限",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5257",
+"kind": "run",
+"zh": "没权限读",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5258",
+"kind": "run",
+"zh": "没核对。开着的话蓝牙手柄和它的急停都不管用",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5259",
+"kind": "run",
+"zh": "没能打开「可绑定」（要",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5260",
+"kind": "run",
+"zh": "没认到这个手柄（读不到按键）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5261",
+"kind": "run",
+"zh": "注册代理失败：关掉会话，换一个新的再试一次",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5262",
+"kind": "run",
+"zh": "测急停时",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5263",
+"kind": "run",
+"zh": "测急停的指令只有",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5264",
+"kind": "run",
+"zh": "点「直接配（自动挑）」，交给",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5265",
+"kind": "run",
+"zh": "的另一种情况：试",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5266",
+"kind": "run",
+"zh": "的手柄状态",
+"files": [
+"studio/pad.py",
+"web/pad.js"
+]
+},
+{
+"id": "r5267",
+"kind": "run",
+"zh": "的手柄状态恢复了",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5268",
+"kind": "run",
+"zh": "的按键旁路（",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5269",
+"kind": "run",
+"zh": "的时候扭矩已经关了：卸力不是松开",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5270",
+"kind": "run",
+"zh": "的时候没读到扭矩（",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5271",
+"kind": "run",
+"zh": "的用户加进",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5272",
+"kind": "run",
+"zh": "的问题，导出诊断包发出来；先用顶上的卸力或手柄",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5273",
+"kind": "run",
+"zh": "的问题，导出诊断包发出来；刷新手柄页会重新起一个",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5274",
+"kind": "run",
+"zh": "的问题，导出诊断包发出来；同一种错只记这一次",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5275",
+"kind": "run",
+"zh": "的问题；急停本身测过了，只是总览清单上没记下",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5276",
+"kind": "run",
+"zh": "码，鸭子没法输",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5277",
+"kind": "run",
+"zh": "秒后重连",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5278",
+"kind": "run",
+"zh": "秒才出来），等一分钟再点「重试」。一直这样就重启鸭子。",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5279",
+"kind": "run",
+"zh": "秒里",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5280",
+"kind": "run",
+"zh": "站起来，再点「再测一次」",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5281",
+"kind": "run",
+"zh": "第一台鸭子平时关着它：在鸭子上运行",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5282",
+"kind": "run",
+"zh": "等它确认卸力后，按",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5283",
+"kind": "run",
+"zh": "策略在跑",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5284",
+"kind": "run",
+"zh": "类",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5285",
+"kind": "run",
+"zh": "组，或者先用",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5286",
+"kind": "run",
+"zh": "组：",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5287",
+"kind": "run",
+"zh": "自己找",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5288",
+"kind": "run",
+"zh": "自己找正在配对状态的手柄",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5289",
+"kind": "run",
+"zh": "自己配：",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5290",
+"kind": "run",
+"zh": "蓝牙被系统关掉了（",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5291",
+"kind": "run",
+"zh": "要",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5292",
+"kind": "run",
+"zh": "触发的，这次不算",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5293",
+"kind": "run",
+"zh": "认到手柄",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5294",
+"kind": "run",
+"zh": "让它站起来，再点「再测一次」",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5295",
+"kind": "run",
+"zh": "试",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5296",
+"kind": "run",
+"zh": "语音服务尚未配置，请检查",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5297",
+"kind": "run",
+"zh": "读不到手柄按键（",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5298",
+"kind": "run",
+"zh": "读手柄按键的线程出错，",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5299",
+"kind": "run",
+"zh": "调试模式：",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5300",
+"kind": "run",
+"zh": "跑着时才起。先让主程序跑起来；还不行看日志里",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5301",
+"kind": "run",
+"zh": "还会坐下）。先点「停下（站好）」再忘掉",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5302",
+"kind": "run",
+"zh": "还在确认它上着力：等第",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5303",
+"kind": "run",
+"zh": "还在配对",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5304",
+"kind": "run",
+"zh": "还没按",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5305",
+"kind": "run",
+"zh": "这个手柄正连着、鸭子在走：忘掉它，鸭子会马上停下（我们改过的",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5306",
+"kind": "run",
+"zh": "这个手柄要输",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5307",
+"kind": "run",
+"zh": "这台电脑的",
+"files": [
+"studio/pad.py",
+"studio/rpc.py"
+]
+},
+{
+"id": "r5308",
+"kind": "run",
+"zh": "这块板配新手柄前要先暂停",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5309",
+"kind": "run",
+"zh": "这块板配新手柄要先停",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5310",
+"kind": "run",
+"zh": "这类先连接，连上会自己配对",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5311",
+"kind": "run",
+"zh": "这类只记最后配的那台。",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5312",
+"kind": "run",
+"zh": "连上了，但",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5313",
+"kind": "run",
+"zh": "连接被鸭子自己放弃了（",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5314",
+"kind": "run",
+"zh": "连着，但",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5315",
+"kind": "run",
+"zh": "那几行）。先用顶上的「卸力」或者关电源",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5316",
+"kind": "run",
+"zh": "那边上一次配对还没做完（它停不了），大约还要",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5317",
+"kind": "run",
+"zh": "那边断开了：",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5318",
+"kind": "run",
+"zh": "那边的配对会自己做完（最多一两分钟），做完之前不能再配",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5319",
+"kind": "run",
+"zh": "配",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5320",
+"kind": "run",
+"zh": "配好了：",
+"files": [
+"studio/pad.py",
+"web/pad.js"
+]
+},
+{
+"id": "r5321",
+"kind": "run",
+"zh": "配对会自己做完（最多一两分钟），做完之前不能再配",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5322",
+"kind": "run",
+"zh": "配对校验失败（",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5323",
+"kind": "run",
+"zh": "配对（只认",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5324",
+"kind": "run",
+"zh": "配对：先点「停下」",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5325",
+"kind": "run",
+"zh": "配对：等它做完，或者先点「停下」",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5326",
+"kind": "run",
+"zh": "配手柄。现在先用",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5327",
+"kind": "run",
+"zh": "配置出错：",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5328",
+"kind": "run",
+"zh": "里也还没连上",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5329",
+"kind": "run",
+"zh": "重装官方固件",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5330",
+"kind": "run",
+"zh": "重装小助手，或者在鸭子上运行",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5331",
+"kind": "run",
+"zh": "重装新版小助手以后就能走官方",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5332",
+"kind": "run",
+"zh": "键唤醒手柄，网页会尝试恢复连接。仍读不到按键时检查手柄模式和日志；提示钥匙不匹配时再忘掉重配",
+"files": [
+"studio/pad.py"
+]
+}
+]

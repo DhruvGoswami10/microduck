@@ -1,0 +1,17 @@
+remaining-final-154612.jsonl: GOOD
+  seconds                150.0
+  frames                 4829
+  rate_hz                32.2
+  gaps                   0
+  max_gap_s              0.075
+  missed_ticks           15
+  missed_pct             0.2
+  policy_s               {'held': 98.8, 'walk': 48.2, 'kick_left': 0.5, 'kick_right': 0.5, 'homing': 2.0}
+  falls                  3
+  lean_first10s_deg      7.6
+  lean_by_policy_deg     {'held': -86.4, 'walk': 1.2, 'kick_left': -5.1, 'kick_right': -3.5, 'homing': -74.4}
+  odom_path_m            12.35
+  odom_yaw_change_deg    -234.8
+  cpu_max_c              83.9
+  cpu_min_mhz            816
+  cpu_throttled_pct      9

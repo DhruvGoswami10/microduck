@@ -1,0 +1,10 @@
+{
+"file": "web/index.html",
+"static": [
+"Studio 需要打开 JavaScript。"
+],
+"patterns": [],
+"runs": [
+"需要打开"
+]
+}

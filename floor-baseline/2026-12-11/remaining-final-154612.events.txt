@@ -1,0 +1,36 @@
+held preflight robot_t=1171.419 policy=held pitch=+7.6 roll=-2.7 fallen=False
+enable response: {'accepted': True, 'reason': 'enabled — driving'}
+walk ready at zero input robot_t=1174.983 policy=walk pitch=+1.7 roll=+0.5 fallen=False
+reverse command robot_t=1174.983 policy=walk pitch=+1.7 roll=+0.5 fallen=False
+reverse release robot_t=1176.242 policy=walk pitch=+1.1 roll=+0.3 fallen=False
+reverse peak applied: [-0.07999990192028539, 0.0, 1e-323]
+reverse stable, fall_detected=False robot_t=1177.541 policy=walk pitch=+1.3 roll=+0.2 fallen=False
+side_left command robot_t=1177.541 policy=walk pitch=+1.3 roll=+0.2 fallen=False
+side_left release robot_t=1178.701 policy=walk pitch=+1.3 roll=+0.2 fallen=False
+side_left peak applied: [-2.571097718653889e-08, 0.05999977551334851, 1e-323]
+side_left stable, fall_detected=False robot_t=1180.001 policy=walk pitch=+1.3 roll=+0.2 fallen=False
+side_right command robot_t=1180.001 policy=walk pitch=+1.3 roll=+0.2 fallen=False
+side_right release robot_t=1181.181 policy=walk pitch=+1.6 roll=+0.2 fallen=False
+side_right peak applied: [-3.864532785108043e-20, -0.059999856328485326, 1e-323]
+side_right stable, fall_detected=False robot_t=1182.461 policy=walk pitch=+1.4 roll=+0.1 fallen=False
+turn_left command robot_t=1182.461 policy=walk pitch=+1.4 roll=+0.1 fallen=False
+turn_left release robot_t=1183.521 policy=walk pitch=-5.2 roll=-0.6 fallen=False
+turn_left peak applied: [-4.6469221418761185e-32, -3.0130016182598947e-08, 0.37999652893361135]
+turn_left stable, fall_detected=False robot_t=1185.821 policy=walk pitch=+0.3 roll=-1.5 fallen=False
+turn_right command robot_t=1185.821 policy=walk pitch=+0.3 roll=-1.5 fallen=False
+turn_right release robot_t=1186.880 policy=walk pitch=-0.2 roll=-6.6 fallen=False
+turn_right peak applied: [-1.947032485739764e-48, -1.2624295934448405e-24, -0.3799956611670141]
+turn_right stable, fall_detected=False robot_t=1192.204 policy=walk pitch=+0.5 roll=-1.3 fallen=False
+kick_left command robot_t=1192.204 policy=walk pitch=+0.5 roll=-1.3 fallen=False
+kick_left response: {'accepted': True}
+kick_left phase robot_t=1192.240 policy=kick_left pitch=+0.4 roll=-1.3 fallen=False
+kick_left phase robot_t=1192.722 policy=walk pitch=-4.1 roll=-1.9 fallen=False
+kick_left settled robot_t=1198.221 policy=walk pitch=+1.3 roll=-3.8 fallen=False
+kick_left peak tilt=114.3° gyro=10.18 rad/s fall_flag=True modes=['kick_left', 'walk']
+kick_right command robot_t=1198.221 policy=walk pitch=+1.3 roll=-3.8 fallen=False
+kick_right response: {'accepted': True}
+kick_right phase robot_t=1198.241 policy=kick_right pitch=+1.4 roll=-3.8 fallen=False
+kick_right phase robot_t=1198.741 policy=walk pitch=-1.7 roll=+12.4 fallen=False
+ABORT: kick_right did not settle within 8.5 s
+zero intent: {'accepted': True}
+zero intent, posture requires checking robot_t=1207.101 policy=walk pitch=+14.5 roll=+4.7 fallen=False

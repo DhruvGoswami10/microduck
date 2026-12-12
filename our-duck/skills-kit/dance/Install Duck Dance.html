@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install Duck Dance</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 17px/1.55 system-ui, sans-serif; margin: 8vh auto; max-width: 37rem; padding: 0 1.25rem; }
+  h1 { line-height: 1.1; }
+  ol { padding-inline-start: 1.4rem; }
+  li { margin-block: .65rem; }
+  .bookmark { background: #175849; border-radius: .6rem; color: white; display: inline-block; font-weight: 650; padding: .5rem .9rem; }
+  .copy { font: inherit; margin-inline-start: .65rem; }
+  textarea { box-sizing: border-box; display: block; margin-block-start: .8rem; width: 100%; }
+  [hidden] { display: none; }
+</style>
+<main>
+  <h1>Duck Dance</h1>
+  <p>A ten-second routine with head nods, side tilts, and beak chatter for Microduck Studio.</p>
+  <ol>
+    <li>Drag <strong>Save Duck Dance</strong> to your bookmarks bar, or copy its URL into a new bookmark.</li>
+    <li>Open your duck’s Studio, sign in, and click the bookmark. It saves the routine and enables <strong>J</strong> in that tab. Click it again after reloading Studio.</li>
+    <li>With the duck standing steady, use <strong>Start walking</strong> in Remote Control to enable the motion policy. Hold <strong>J</strong> or the <strong>Duck Dance</strong> button in <strong>Combo Actions</strong> (组合动作). Release to stop.</li>
+  </ol>
+  <p><a id="bookmark" class="bookmark">Save Duck Dance</a><button id="copy" class="copy" type="button">Copy bookmark URL</button></p>
+  <p id="message" role="status"></p>
+  <textarea id="url" hidden readonly aria-label="Bookmark URL" rows="4"></textarea>
+</main>
+<script type="application/json" id="combo">
+{
+  "id": "classic-duck-dance-v1",
+  "name": "Duck Dance",
+  "steps": [
+    {"do": "nod", "times": 2},
+    {"do": "tilt", "side": "left", "ms": 550},
+    {"do": "chatter", "times": 2},
+    {"do": "tilt", "side": "right", "ms": 550},
+    {"do": "shake", "times": 2},
+    {"do": "nod", "times": 1},
+    {"do": "mouth", "open": 0.72, "ms": 380},
+    {"do": "chatter", "times": 3},
+    {"do": "tilt", "side": "left", "ms": 650},
+    {"do": "tilt", "side": "right", "ms": 650},
+    {"do": "nod", "times": 2},
+    {"do": "mouth", "open": 0.55, "ms": 380}
+  ]
+}
+</script>
+<script>
+  function saveDance(combo) {
+    if (!['http:', 'https:'].includes(location.protocol) || !document.querySelector('script[src="app.js"]')) {
+      alert('Open your duck’s Microduck Studio and sign in, then click this bookmark again.');
+      return;
+    }
+
+    function danceButton() {
+      const matching = Array.from(document.querySelectorAll('.pd-page button.pd-hold')).filter(button =>
+        button.querySelector('b')?.firstChild?.textContent.trim() === combo.name);
+      return matching.length === 1 ? matching[0] : null;
+    }
+
+    const installed = Symbol.for('microduck.duck-dance-key');
+    if (!window[installed]) {
+      let heldButton = null;
+      const sendKey = (button, type) => button.dispatchEvent(new KeyboardEvent(type, {
+        key: 'Enter', code: 'Enter', bubbles: true,
+      }));
+      function release() {
+        if (!heldButton) return;
+        const button = heldButton;
+        heldButton = null;
+        sendKey(button, 'keyup');
+      }
+      window.addEventListener('keydown', event => {
+        if (event.code === 'Escape' || event.code === 'Space') release();
+        const editing = event.target?.closest?.('input, textarea, select, [contenteditable]:not([contenteditable="false"]), [role="textbox"]');
+        if (event.code !== 'KeyJ' || heldButton || editing || event.repeat || event.defaultPrevented || event.isComposing ||
+            event.ctrlKey || event.altKey || event.metaKey || event.shiftKey || !window.__pad?.active || !document.hasFocus()) return;
+        const button = danceButton();
+        if (!button || button.disabled || button.classList.contains('pd-held') || button.getAttribute('aria-keyshortcuts') === 'J') return;
+        event.preventDefault();
+        heldButton = button;
+        sendKey(button, 'keydown');
+      }, true);
+      window.addEventListener('keyup', event => {
+        if (event.code !== 'KeyJ' || !heldButton) return;
+        event.preventDefault();
+        release();
+      }, true);
+      window.addEventListener('blur', release);
+      window.addEventListener('pagehide', release);
+      window.__pad?.subscribe(({ active }) => { if (!active) release(); });
+      document.addEventListener('visibilitychange', () => { if (document.visibilityState !== 'visible') release(); });
+      window[installed] = true;
+    }
+
+    if (danceButton()) {
+      alert('Duck Dance is ready. Hold J in Remote Control while its button is enabled.');
+      return;
+    }
+
+    const endpoint = new URL('/ws', location.href);
+    endpoint.protocol = location.protocol === 'https:' ? 'wss:' : 'ws:';
+    const socket = new WebSocket(endpoint);
+    const id = 'save-duck-dance';
+    let finished = false;
+    let sent = false;
+    const timeout = setTimeout(() => finish('Studio timed out. Check its connection and retry.'), 6000);
+
+    function finish(message) {
+      if (finished) return;
+      finished = true;
+      clearTimeout(timeout);
+      socket.close();
+      alert(message);
+    }
+
+    socket.addEventListener('message', event => {
+      let response;
+      try { response = JSON.parse(event.data); } catch { return; }
+      if (response?.t === 'hello' && !sent) {
+        sent = true;
+        socket.send(JSON.stringify({ t: 'cmd', id, name: 'pad.op', args: { op: 'combo_save', combo } }));
+      } else if (response?.t === 'result' && response.id === id) {
+        const saved = response.ok && response.data?.saved === combo.id;
+        finish(saved ? 'Duck Dance saved. Hold J in Remote Control while its button is enabled.' :
+          (response.reason || 'Studio could not save Duck Dance.'));
+      }
+    });
+    socket.addEventListener('close', event => finish(event.code === 4401 ?
+      'Sign in to Studio, then click the bookmark again.' : 'Studio disconnected before confirming the save.'));
+  }
+
+  const combo = JSON.parse(document.getElementById('combo').textContent);
+  const url = 'javascript:' + encodeURIComponent(`(${saveDance.toString()})(${JSON.stringify(combo)});void 0;`);
+  const bookmark = document.getElementById('bookmark');
+  const message = document.getElementById('message');
+  bookmark.href = url;
+  bookmark.addEventListener('click', event => {
+    event.preventDefault();
+    message.textContent = 'Add this link to your bookmarks and use it while signed in to Studio.';
+  });
+  document.getElementById('copy').addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(url);
+      message.textContent = 'Copied. Paste the URL into a new bookmark.';
+    } catch {
+      const field = document.getElementById('url');
+      field.value = url;
+      field.hidden = false;
+      field.select();
+      message.textContent = 'Copy the selected URL into a new bookmark.';
+    }
+  });
+</script>
+</html>

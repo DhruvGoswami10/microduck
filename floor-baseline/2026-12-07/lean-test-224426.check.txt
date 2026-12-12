@@ -1,0 +1,17 @@
+lean-test-224426.jsonl: GOOD
+  seconds                180.0
+  frames                 5760
+  rate_hz                32.0
+  gaps                   0
+  max_gap_s              0.057
+  missed_ticks           124
+  missed_pct             1.38
+  policy_s               {'walk': 180.0}
+  falls                  8
+  lean_first10s_deg      -1.5
+  lean_by_policy_deg     {'walk': -0.5}
+  odom_path_m            27.17
+  odom_yaw_change_deg    -219.2
+  cpu_max_c              75.6
+  cpu_min_mhz            1800
+  cpu_throttled_pct      0

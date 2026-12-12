@@ -1,0 +1,8017 @@
+[
+{
+"id": "r5333",
+"kind": "run",
+"zh": "键把它打开，它会自己连上",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5334",
+"kind": "run",
+"zh": "页面点了停",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5335",
+"kind": "run",
+"zh": "页面点了停下；",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5336",
+"kind": "run",
+"zh": "页面点了停下；小助手那边的",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5337",
+"kind": "run",
+"zh": "鸭子上没有",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5338",
+"kind": "run",
+"zh": "鸭子上的蓝牙服务",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5339",
+"kind": "run",
+"zh": "鸭子上的配置服务",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5340",
+"kind": "run",
+"zh": "鸭子的蓝牙还没准备好（找不到",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5341",
+"kind": "run",
+"zh": "（忘掉：",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5342",
+"kind": "run",
+"zh": "（改完要重启鸭子）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5343",
+"kind": "run",
+"zh": "（没权限）",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5344",
+"kind": "run",
+"zh": "）正占着。等一会儿再试；一直这样就重启鸭子",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5345",
+"kind": "run",
+"zh": "）自己找正在配对状态的手柄",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5346",
+"kind": "run",
+"zh": "），再搜索",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5347",
+"kind": "run",
+"zh": "），改用",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5348",
+"kind": "run",
+"zh": "），配上了也可能存不下钥匙",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5349",
+"kind": "run",
+"zh": "）；不影响站和走",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5350",
+"kind": "run",
+"zh": "，不读蓝牙手柄",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5351",
+"kind": "run",
+"zh": "，再点「重试」",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5352",
+"kind": "run",
+"zh": "，列不出附近的设备",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5353",
+"kind": "run",
+"zh": "，地址改用",
+"files": [
+"studio/pad.py",
+"studio/rpc.py"
+]
+},
+{
+"id": "r5354",
+"kind": "run",
+"zh": "，改完重启鸭子",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5355",
+"kind": "run",
+"zh": "，改用",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5356",
+"kind": "run",
+"zh": "，确认它装着；或者在鸭子上运行",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5357",
+"kind": "run",
+"zh": "，跳过检查",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5358",
+"kind": "run",
+"zh": "：会先停",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5359",
+"kind": "run",
+"zh": "：在鸭子上运行",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5360",
+"kind": "run",
+"zh": "：改走",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5361",
+"kind": "run",
+"zh": "：改走后备配对",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5362",
+"kind": "run",
+"zh": "：新版小助手会做；没有新版小助手时可能配不上，",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5363",
+"kind": "run",
+"zh": "：新版小助手会停",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5364",
+"kind": "run",
+"zh": "：这块板会把蓝牙弄丢，要重启才回来（官方",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "r5365",
+"kind": "run",
+"zh": "；以后装了「小助手」就能在网页上点",
+"files": [
+"studio/pad.py"
+]
+},
+{
+"id": "s5366",
+"kind": "static",
+"zh": "」是内置的，换个编号",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "s5367",
+"kind": "static",
+"zh": "不要",
+"files": [
+"studio/pad_combo.py",
+"studio/phone_bridge.py"
+]
+},
+{
+"id": "s5368",
+"kind": "static",
+"zh": "不认识的一步：",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "s5369",
+"kind": "static",
+"zh": "不认识的声音：",
+"files": [
+"studio/pad_combo.py",
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5370",
+"kind": "static",
+"zh": "低头捡",
+"files": [
+"studio/pad_combo.py",
+"web/pad.js"
+]
+},
+{
+"id": "s5371",
+"kind": "static",
+"zh": "停",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "s5372",
+"kind": "static",
+"zh": "停一下",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "s5373",
+"kind": "static",
+"zh": "停的时间",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "s5374",
+"kind": "static",
+"zh": "兴奋",
+"files": [
+"studio/pad_combo.py",
+"web/pad.js"
+]
+},
+{
+"id": "s5375",
+"kind": "static",
+"zh": "叫一声",
+"files": [
+"studio/pad_combo.py",
+"studio/phone_bridge.py",
+"web/audio-interaction.js"
+]
+},
+{
+"id": "s5376",
+"kind": "static",
+"zh": "叫一声（",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "s5377",
+"kind": "static",
+"zh": "告别",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "s5378",
+"kind": "static",
+"zh": "咕咕（撒娇）",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "s5379",
+"kind": "static",
+"zh": "嘎（叫一声）",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "s5380",
+"kind": "static",
+"zh": "坐下 / 站起会改变姿势，不能放进组合动作：用「坐下」按钮",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "s5381",
+"kind": "static",
+"zh": "坐下 ↔ 站起",
+"files": [
+"studio/pad_combo.py",
+"web/pad.js"
+]
+},
+{
+"id": "s5382",
+"kind": "static",
+"zh": "大叫",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "s5383",
+"kind": "static",
+"zh": "太长了：大约",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "s5384",
+"kind": "static",
+"zh": "左右各踢一脚",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "s5385",
+"kind": "static",
+"zh": "开心",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "s5386",
+"kind": "static",
+"zh": "张嘴",
+"files": [
+"studio/pad_combo.py",
+"studio/phone_bridge.py",
+"web/pad.js"
+]
+},
+{
+"id": "s5387",
+"kind": "static",
+"zh": "张嘴的大小",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "s5388",
+"kind": "static",
+"zh": "张嘴的时间",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "s5389",
+"kind": "static",
+"zh": "打招呼",
+"files": [
+"studio/pad_combo.py",
+"studio/phone_bridge.py",
+"web/audio-interaction.js"
+]
+},
+{
+"id": "s5390",
+"kind": "static",
+"zh": "技能",
+"files": [
+"studio/pad_combo.py",
+"studio/pad_drive.py",
+"web/pad.js"
+]
+},
+{
+"id": "s5391",
+"kind": "static",
+"zh": "技能名只能是小写字母、数字、下划线",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "s5392",
+"kind": "static",
+"zh": "摇头",
+"files": [
+"studio/pad_combo.py",
+"studio/phone_bridge.py",
+"web/audio-interaction.js"
+]
+},
+{
+"id": "s5393",
+"kind": "static",
+"zh": "摇头（No）",
+"files": [
+"studio/pad_combo.py",
+"web/pad.js"
+]
+},
+{
+"id": "s5394",
+"kind": "static",
+"zh": "文件坏了的话删掉它，重新编",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "s5395",
+"kind": "static",
+"zh": "次数",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "s5396",
+"kind": "static",
+"zh": "歪头",
+"files": [
+"studio/pad_combo.py",
+"studio/phone_bridge.py",
+"web/audio-interaction.js"
+]
+},
+{
+"id": "s5397",
+"kind": "static",
+"zh": "歪头只能 left / right",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "s5398",
+"kind": "static",
+"zh": "歪头的时间",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "s5399",
+"kind": "static",
+"zh": "每一步要是 {\"do\": …} 这样的对象",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "s5400",
+"kind": "static",
+"zh": "点头",
+"files": [
+"studio/pad_combo.py",
+"studio/phone_bridge.py",
+"web/audio-interaction.js"
+]
+},
+{
+"id": "s5401",
+"kind": "static",
+"zh": "点头（Yes）",
+"files": [
+"studio/pad_combo.py",
+"web/pad.js"
+]
+},
+{
+"id": "s5402",
+"kind": "static",
+"zh": "疑问",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "s5403",
+"kind": "static",
+"zh": "秒，最多",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "s5404",
+"kind": "static",
+"zh": "组合动作要是对象",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "s5405",
+"kind": "static",
+"zh": "编号只能是小写字母、数字、- 和 _（最多 24 个）",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "s5406",
+"kind": "static",
+"zh": "自主模式（开关）",
+"files": [
+"studio/pad_combo.py",
+"web/pad.js"
+]
+},
+{
+"id": "s5407",
+"kind": "static",
+"zh": "自己编的组合动作读不出来，先不用",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "s5408",
+"kind": "static",
+"zh": "至少要有一步",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "s5409",
+"kind": "static",
+"zh": "要起个名字",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "s5410",
+"kind": "static",
+"zh": "说话（嘴一张一合）",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "s5411",
+"kind": "static",
+"zh": "跳过一条不对的组合动作",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "s5412",
+"kind": "static",
+"zh": "轮滑起身",
+"files": [
+"studio/pad_combo.py",
+"web/pad.js"
+]
+},
+{
+"id": "s5413",
+"kind": "static",
+"zh": "追激光（开关）",
+"files": [
+"studio/pad_combo.py",
+"web/pad.js"
+]
+},
+{
+"id": "s5414",
+"kind": "static",
+"zh": "（只有",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "s5415",
+"kind": "static",
+"zh": "（只能是",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "s5416",
+"kind": "static",
+"zh": "（右）",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "s5417",
+"kind": "static",
+"zh": "（左）",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "p5418",
+"kind": "pattern",
+"zh": "{0} {1} 次",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "p5419",
+"kind": "pattern",
+"zh": "{0}要是数字",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "p5420",
+"kind": "pattern",
+"zh": "「{0}」是内置的，换个编号",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "p5421",
+"kind": "pattern",
+"zh": "不认识的一步：{0}（只能是 {1}）",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "p5422",
+"kind": "pattern",
+"zh": "不认识的声音：{0}（只有 {1}）",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "p5423",
+"kind": "pattern",
+"zh": "停 {0} 秒",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "p5424",
+"kind": "pattern",
+"zh": "叫一声（{0}）",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "p5425",
+"kind": "pattern",
+"zh": "太长了：大约 {0} 秒，最多 {1} 秒",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "p5426",
+"kind": "pattern",
+"zh": "最多 {0} 步",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "r5427",
+"kind": "run",
+"zh": "摇头（",
+"files": [
+"studio/pad_combo.py",
+"web/pad.js"
+]
+},
+{
+"id": "r5428",
+"kind": "run",
+"zh": "歪头只能",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "r5429",
+"kind": "run",
+"zh": "每一步要是",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "r5430",
+"kind": "run",
+"zh": "点头（",
+"files": [
+"studio/pad_combo.py",
+"web/pad.js"
+]
+},
+{
+"id": "r5431",
+"kind": "run",
+"zh": "站起会改变姿势，不能放进组合动作：用「坐下」按钮",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "r5432",
+"kind": "run",
+"zh": "编号只能是小写字母、数字、",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "r5433",
+"kind": "run",
+"zh": "这样的对象",
+"files": [
+"studio/pad_combo.py"
+]
+},
+{
+"id": "s5434",
+"kind": "static",
+"zh": "Studio 没配小助手",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "s5435",
+"kind": "static",
+"zh": "Studio 里点了忘掉",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "s5436",
+"kind": "static",
+"zh": "主程序不在（",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "s5437",
+"kind": "static",
+"zh": "分钟",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "s5438",
+"kind": "static",
+"zh": "刚搜索 / 配对完",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "s5439",
+"kind": "static",
+"zh": "存手柄现场时 Studio 出错",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "s5440",
+"kind": "static",
+"zh": "导出诊断包会带上；也可以直接看 Studio 的 state/pad-diag/",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "s5441",
+"kind": "static",
+"zh": "小助手不可用（没装，或者 sudo 没放行）",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "s5442",
+"kind": "static",
+"zh": "小助手回的是",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "s5443",
+"kind": "static",
+"zh": "小助手太旧，不认 pad-diag（重装 deploy/install.sh）",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "s5444",
+"kind": "static",
+"zh": "小助手没回结果：",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "s5445",
+"kind": "static",
+"zh": "小时",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "s5446",
+"kind": "static",
+"zh": "手柄断开了（连了",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "s5447",
+"kind": "static",
+"zh": "手柄现场记录出错（手柄本身不受影响）",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "s5448",
+"kind": "static",
+"zh": "手柄还连着，但手柄服务 padd 掉了",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "s5449",
+"kind": "static",
+"zh": "手柄连接记录写不进去",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "s5450",
+"kind": "static",
+"zh": "手柄配对没成功（",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "s5451",
+"kind": "static",
+"zh": "秒内已经存过一份",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "s5452",
+"kind": "static",
+"zh": "调小助手出错：",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "s5453",
+"kind": "static",
+"zh": "这是 Studio 的问题；同一种错只记这一次",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "s5454",
+"kind": "static",
+"zh": "连了不到",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "s5455",
+"kind": "static",
+"zh": "），Studio 这边知道的已存：",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "s5456",
+"kind": "static",
+"zh": "，没抓到蓝牙和手柄日志（",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "s5457",
+"kind": "static",
+"zh": "，蓝牙和手柄日志已存：",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "p5458",
+"kind": "pattern",
+"zh": "{0} 分钟",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "p5459",
+"kind": "pattern",
+"zh": "{0} 小时",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "p5460",
+"kind": "pattern",
+"zh": "{0} 小时 {1} 分钟",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "p5461",
+"kind": "pattern",
+"zh": "{0} 秒",
+"files": [
+"studio/pad_diaglog.py",
+"web/actions.js",
+"web/pad.js"
+]
+},
+{
+"id": "p5462",
+"kind": "pattern",
+"zh": "{0} 秒内已经存过一份",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "p5463",
+"kind": "pattern",
+"zh": "{0}，没抓到蓝牙和手柄日志（{1}），Studio 这边知道的已存：{2}",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "p5464",
+"kind": "pattern",
+"zh": "{0}，蓝牙和手柄日志已存：{1}",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "p5465",
+"kind": "pattern",
+"zh": "主程序不在（{0}）",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "p5466",
+"kind": "pattern",
+"zh": "小助手回的是 {0}",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "p5467",
+"kind": "pattern",
+"zh": "小助手没回结果：{0}",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "p5468",
+"kind": "pattern",
+"zh": "手柄断开了（连了 {0}）",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "p5469",
+"kind": "pattern",
+"zh": "手柄还连着，但手柄服务 padd 掉了 {0}（{1}）",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "p5470",
+"kind": "pattern",
+"zh": "手柄配对没成功（{0}）",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "p5471",
+"kind": "pattern",
+"zh": "调小助手出错：{0}: {1}",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "p5472",
+"kind": "pattern",
+"zh": "连了不到 {0} 秒",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "r5473",
+"kind": "run",
+"zh": "刚搜索",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "r5474",
+"kind": "run",
+"zh": "存手柄现场时",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "r5475",
+"kind": "run",
+"zh": "导出诊断包会带上；也可以直接看",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "r5476",
+"kind": "run",
+"zh": "小助手不可用（没装，或者",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "r5477",
+"kind": "run",
+"zh": "手柄还连着，但手柄服务",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "r5478",
+"kind": "run",
+"zh": "掉了",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "r5479",
+"kind": "run",
+"zh": "没放行）",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "r5480",
+"kind": "run",
+"zh": "没配小助手",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "r5481",
+"kind": "run",
+"zh": "的问题；同一种错只记这一次",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "r5482",
+"kind": "run",
+"zh": "这边知道的已存：",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "r5483",
+"kind": "run",
+"zh": "配对完",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "r5484",
+"kind": "run",
+"zh": "里点了忘掉",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "r5485",
+"kind": "run",
+"zh": "（重装",
+"files": [
+"studio/pad_diaglog.py"
+]
+},
+{
+"id": "s5486",
+"kind": "static",
+"zh": "%，先充电再玩；没电它不会自己坐下",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5487",
+"kind": "static",
+"zh": "%，先充电再玩；没电它到 6.6 V 会自己坐下关机",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5488",
+"kind": "static",
+"zh": "1 秒后再试",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5489",
+"kind": "static",
+"zh": "Studio 还没收到主程序的状态",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5490",
+"kind": "static",
+"zh": "Studio 连上主程序：发了一次 robot.pose {\"active\": false}（清掉上一次可能留下的身体模式）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5491",
+"kind": "static",
+"zh": "configd 说手柄连着、padd 在跑",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5492",
+"kind": "static",
+"zh": "configd 读不到，按键也读不到（",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5493",
+"kind": "static",
+"zh": "held / down 只能是 lt、rt、x",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5494",
+"kind": "static",
+"zh": "padd 旁路看到实体手柄",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5495",
+"kind": "static",
+"zh": "padd 正在用的（它的回执",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5496",
+"kind": "static",
+"zh": "padd 的幅度设置（",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5497",
+"kind": "static",
+"zh": "padd 的配置（",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5498",
+"kind": "static",
+"zh": "rad 的按",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5499",
+"kind": "static",
+"zh": "「停」没发出去",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5500",
+"kind": "static",
+"zh": "「停」没发出去（鸭子 0.5 秒收不到也会自己停）：",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5501",
+"kind": "static",
+"zh": "」出错",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5502",
+"kind": "static",
+"zh": "」这只鸭子用不了：",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5503",
+"kind": "static",
+"zh": "」（也在动嘴）：等它做完",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5504",
+"kind": "static",
+"zh": "」（也在动嘴）：等它做完或者先松开",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5505",
+"kind": "static",
+"zh": "」（也在动头）：等它做完或者先松开",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5506",
+"kind": "static",
+"zh": "」，后端判的是「",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5507",
+"kind": "static",
+"zh": "」，没发",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5508",
+"kind": "static",
+"zh": "」：叫一声",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5509",
+"kind": "static",
+"zh": "上一个指令还没回话，等一下",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5510",
+"kind": "static",
+"zh": "不支持绑定的按键：",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5511",
+"kind": "static",
+"zh": "不认识的动作：",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5512",
+"kind": "static",
+"zh": "不认识的模式：",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5513",
+"kind": "static",
+"zh": "不认识的键：",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5514",
+"kind": "static",
+"zh": "个，先删掉几个",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5515",
+"kind": "static",
+"zh": "主程序 robotd 不在？嘴、头没收到也不危险：robotd 自己不动",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5516",
+"kind": "static",
+"zh": "主程序 robotd 不在？看总览页",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5517",
+"kind": "static",
+"zh": "主程序报错：",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5518",
+"kind": "static",
+"zh": "主程序收下了，但没真的执行：",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5519",
+"kind": "static",
+"zh": "主程序没把走路策略开起来（可能还在回中或者没扶正）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5520",
+"kind": "static",
+"zh": "主程序没接受（没说原因）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5521",
+"kind": "static",
+"zh": "主程序没接受：",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5522",
+"kind": "static",
+"zh": "主程序没有提供这个按键的绑定信息，请等待刷新",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5523",
+"kind": "static",
+"zh": "主程序现在是只读的（调试模式），动作都不接受",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5524",
+"kind": "static",
+"zh": "了",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5525",
+"kind": "static",
+"zh": "做完了",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5526",
+"kind": "static",
+"zh": "停下（站好）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5527",
+"kind": "static",
+"zh": "停下：先把速度清零",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5528",
+"kind": "static",
+"zh": "停了",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5529",
+"kind": "static",
+"zh": "停了：",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5530",
+"kind": "static",
+"zh": "其他",
+"files": [
+"studio/pad_drive.py",
+"web/pad.js"
+]
+},
+{
+"id": "s5531",
+"kind": "static",
+"zh": "刚卸了力：",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5532",
+"kind": "static",
+"zh": "删了组合动作",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5533",
+"kind": "static",
+"zh": "动作「",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5534",
+"kind": "static",
+"zh": "动作会话已经改变，旧停止请求已丢弃",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5535",
+"kind": "static",
+"zh": "动作会话已经改变，旧动作请求已丢弃",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5536",
+"kind": "static",
+"zh": "动作会话已经改变，旧命令请求已丢弃",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5537",
+"kind": "static",
+"zh": "动作会话已经改变，旧指令已丢弃",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5538",
+"kind": "static",
+"zh": "动作会话已经改变，旧按键请求已丢弃",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5539",
+"kind": "static",
+"zh": "动作会话已经改变，旧摇杆请求已丢弃",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5540",
+"kind": "static",
+"zh": "动作会话已经改变，旧模式请求已丢弃",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5541",
+"kind": "static",
+"zh": "动作会话已经结束，坐站请求已取消",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5542",
+"kind": "static",
+"zh": "动作录制或播放会话中，请先结束会话再切换模式",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5543",
+"kind": "static",
+"zh": "动作结束时没能回正 / 合嘴",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5544",
+"kind": "static",
+"zh": "原来那个页面的摇杆、按键、动作马上就不管用了",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5545",
+"kind": "static",
+"zh": "发 sit_toggle 主程序又要策略在跑才收。先把它扶起来放平再点「站起来」，或者用手柄 Start",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5546",
+"kind": "static",
+"zh": "叫一声：",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5547",
+"kind": "static",
+"zh": "后端已经退出了",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5548",
+"kind": "static",
+"zh": "回执格式不明确",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5549",
+"kind": "static",
+"zh": "回执超时",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5550",
+"kind": "static",
+"zh": "回正没发出去（0.6 秒后再试一次）：",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5551",
+"kind": "static",
+"zh": "在调舵机",
+"files": [
+"studio/pad_drive.py",
+"studio/tune.py"
+]
+},
+{
+"id": "s5552",
+"kind": "static",
+"zh": "在走：先松开摇杆，等它停下",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5553",
+"kind": "static",
+"zh": "坐下",
+"files": [
+"studio/pad_drive.py",
+"studio/phone_bridge.py",
+"web/audio-interaction.js"
+]
+},
+{
+"id": "s5554",
+"kind": "static",
+"zh": "坐下要策略在跑（官方规定）：先点「开始走」，再点坐下",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5555",
+"kind": "static",
+"zh": "坐着、但策略没在跑（多半是坐着时卸了力）：网页现在站不起来——发 init 会跟坐下的锁存打架，",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5556",
+"kind": "static",
+"zh": "坐着又没在跑策略：看「站起来」那里的说明",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5557",
+"kind": "static",
+"zh": "坐着：先点「站起来」",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5558",
+"kind": "static",
+"zh": "坐着：先站起来",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5559",
+"kind": "static",
+"zh": "头 / 身体没能回正",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5560",
+"kind": "static",
+"zh": "头可能还歪着、嘴可能还张着：再按一次那个动作，或者让它坐下再站起来",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5561",
+"kind": "static",
+"zh": "头回正",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5562",
+"kind": "static",
+"zh": "头模式",
+"files": [
+"studio/pad_drive.py",
+"web/pad.js"
+]
+},
+{
+"id": "s5563",
+"kind": "static",
+"zh": "头模式开着、摇杆在管头：先按 Y 回到走路",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5564",
+"kind": "static",
+"zh": "姿势读不出来",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5565",
+"kind": "static",
+"zh": "存了组合动作「",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5566",
+"kind": "static",
+"zh": "它可能卡住了：看日志里 robotd 那几行，必要时卸力",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5567",
+"kind": "static",
+"zh": "它还在回站姿，等一秒",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5568",
+"kind": "static",
+"zh": "它还在回站姿，等一秒再点",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5569",
+"kind": "static",
+"zh": "官方默认",
+"files": [
+"studio/pad_drive.py",
+"web/pad.js"
+]
+},
+{
+"id": "s5570",
+"kind": "static",
+"zh": "官方默认（padd.service 里没改）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5571",
+"kind": "static",
+"zh": "官方默认（头 2.5 rad、嘴 100%）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5572",
+"kind": "static",
+"zh": "官方默认（读不到 padd 的配置）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5573",
+"kind": "static",
+"zh": "实体手柄连着，网页摇杆只跟着它动、不发指令",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5574",
+"kind": "static",
+"zh": "实体手柄连着：图上只跟着它显示，网页上按的不收（跟实体手柄抢会被它每 0.1 秒发的指令盖掉）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5575",
+"kind": "static",
+"zh": "实体手柄连着：它每一拍都发一次嘴和速度，会盖掉动作。先把手柄关掉",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5576",
+"kind": "static",
+"zh": "实体手柄连着：网页摇杆只跟着它动、只显示，打不开（打开了也会被它每 0.1 秒发的「停」盖掉）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5577",
+"kind": "static",
+"zh": "实体手柄连着：网页摇杆现在只跟着它动、不发指令（padd 哪怕没人碰也每 0.1 秒发一次「停」，",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5578",
+"kind": "static",
+"zh": "实时状态已过期，等待主程序重新同步",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5579",
+"kind": "static",
+"zh": "已关闭",
+"files": [
+"studio/pad_drive.py",
+"web/pad.js",
+"web/sensors.js"
+]
+},
+{
+"id": "s5580",
+"kind": "static",
+"zh": "已开启",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5581",
+"kind": "static",
+"zh": "已经「准备好走」了：推摇杆就走",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5582",
+"kind": "static",
+"zh": "已经坐着了",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5583",
+"kind": "static",
+"zh": "已经是",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5584",
+"kind": "static",
+"zh": "已经达到目标姿态",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5585",
+"kind": "static",
+"zh": "开关状态必须是 true 或 false",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5586",
+"kind": "static",
+"zh": "开始做动作「",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5587",
+"kind": "static",
+"zh": "开始走",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5588",
+"kind": "static",
+"zh": "当前主程序不支持",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5589",
+"kind": "static",
+"zh": "当前页面没有走路控制权，未发送停止帧",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5590",
+"kind": "static",
+"zh": "恢复默认",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5591",
+"kind": "static",
+"zh": "手柄映射／回中确认中，动作输出已暂停，网页卸力仍可使用",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5592",
+"kind": "static",
+"zh": "手柄页的后台线程出错（按住的键、看门狗）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5593",
+"kind": "static",
+"zh": "扭矩关了（软了）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5594",
+"kind": "static",
+"zh": "技能：",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5595",
+"kind": "static",
+"zh": "按下（",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5596",
+"kind": "static",
+"zh": "按住 3 秒：切到",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5597",
+"kind": "static",
+"zh": "按住 3 秒：走路 ⇄ 轮滑",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5598",
+"kind": "static",
+"zh": "接管了",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5599",
+"kind": "static",
+"zh": "接管了遥控（原来是",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5600",
+"kind": "static",
+"zh": "摇杆不是有限的数",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5601",
+"kind": "static",
+"zh": "摇杆要是数字",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5602",
+"kind": "static",
+"zh": "文件不在",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5603",
+"kind": "static",
+"zh": "方向盘 6 秒没动静，换了人",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5604",
+"kind": "static",
+"zh": "旧的",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5605",
+"kind": "static",
+"zh": "旧的指令（已经松手了）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5606",
+"kind": "static",
+"zh": "旧的（这个页面后来又回到了手柄页）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5607",
+"kind": "static",
+"zh": "旧的（这个页面后来又离开 / 回来过）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5608",
+"kind": "static",
+"zh": "旧的（这个页面后来又离开过手柄页）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5609",
+"kind": "static",
+"zh": "最多存",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5610",
+"kind": "static",
+"zh": "松开了",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5611",
+"kind": "static",
+"zh": "模式对不上：后端现在是「",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5612",
+"kind": "static",
+"zh": "正在做「",
+"files": [
+"studio/pad_drive.py",
+"web/pad.js"
+]
+},
+{
+"id": "s5613",
+"kind": "static",
+"zh": "正在卸力，等它确认完再说",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5614",
+"kind": "static",
+"zh": "正在按着 LT / RT 张嘴：先松开",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5615",
+"kind": "static",
+"zh": "正在推摇杆：等它松手，或者点「接管」",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5616",
+"kind": "static",
+"zh": "正在搜索 / 配对手柄（会占蓝牙）：等它做完再开始走",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5617",
+"kind": "static",
+"zh": "正在调舵机：主程序停着（舵机页的会话还开着）。点页面顶上的「交还主程序」才交还",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5618",
+"kind": "static",
+"zh": "正在遥控（",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5619",
+"kind": "static",
+"zh": "没做完：",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5620",
+"kind": "static",
+"zh": "没做完：发不出去（",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5621",
+"kind": "static",
+"zh": "没发出去：",
+"files": [
+"studio/pad_drive.py",
+"studio/robotd.py"
+]
+},
+{
+"id": "s5622",
+"kind": "static",
+"zh": "没有这个自己编的组合动作（内置的删不了）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5623",
+"kind": "static",
+"zh": "没说",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5624",
+"kind": "static",
+"zh": "点了停下",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5625",
+"kind": "static",
+"zh": "状态刚变了，再按一次（现在按 Start 会「",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5626",
+"kind": "static",
+"zh": "状态刚变了，再按住一次（现在会",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5627",
+"kind": "static",
+"zh": "现在不能按这个",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5628",
+"kind": "static",
+"zh": "现在不能遥控：",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5629",
+"kind": "static",
+"zh": "现在做不了",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5630",
+"kind": "static",
+"zh": "的摇杆",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5631",
+"kind": "static",
+"zh": "看手柄的后台线程出错了（",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5632",
+"kind": "static",
+"zh": "离开了手柄区",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5633",
+"kind": "static",
+"zh": "离开了手柄区：",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5634",
+"kind": "static",
+"zh": "秒了）。要接管就点「接管」",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5635",
+"kind": "static",
+"zh": "秒内不接受让它动的指令（防止刚卸力又被顶起来）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5636",
+"kind": "static",
+"zh": "秒没动静，已自动松开）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5637",
+"kind": "static",
+"zh": "秒没回话：它可能卡住了",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5638",
+"kind": "static",
+"zh": "秒没报还在",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5639",
+"kind": "static",
+"zh": "秒没有新的一帧（页面卡住了？）：",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5640",
+"kind": "static",
+"zh": "秒没说「还按着」（松手、切页或断网）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5641",
+"kind": "static",
+"zh": "站着（保持）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5642",
+"kind": "static",
+"zh": "站着（准备好走了）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5643",
+"kind": "static",
+"zh": "站起来",
+"files": [
+"studio/pad_drive.py",
+"studio/phone_bridge.py",
+"studio/tune.py"
+]
+},
+{
+"id": "s5644",
+"kind": "static",
+"zh": "策略停了",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5645",
+"kind": "static",
+"zh": "策略停了（现在",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5646",
+"kind": "static",
+"zh": "策略没在跑：先点「开始走」（或者按手柄 Start 两次）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5647",
+"kind": "static",
+"zh": "策略没在跑：摇杆不会让头 / 身体动（Y / B 照样能切；点「开始走」以后才管用）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5648",
+"kind": "static",
+"zh": "策略离开准备好走的状态",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5649",
+"kind": "static",
+"zh": "算",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5650",
+"kind": "static",
+"zh": "绑定目标必须是字符串或空",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5651",
+"kind": "static",
+"zh": "绑的「",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5652",
+"kind": "static",
+"zh": "网页手柄",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5653",
+"kind": "static",
+"zh": "网页手柄 Start →",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5654",
+"kind": "static",
+"zh": "网页手柄 Start：不能按（",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5655",
+"kind": "static",
+"zh": "网页手柄 Start：页面以为是「",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5656",
+"kind": "static",
+"zh": "网页手柄 十字上（按住 3 秒）→ 切到",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5657",
+"kind": "static",
+"zh": "网页手柄 十字上：不能切（",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5658",
+"kind": "static",
+"zh": "网页手柄 十字右 → 重启全部舵机",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5659",
+"kind": "static",
+"zh": "网页手柄 十字右：不能按（",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5660",
+"kind": "static",
+"zh": "网页手柄的",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5661",
+"kind": "static",
+"zh": "网页的会被盖掉）。要用网页遥控，先把手柄关掉",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5662",
+"kind": "static",
+"zh": "网页遥控开始开（",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5663",
+"kind": "static",
+"zh": "网页遥控换人：",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5664",
+"kind": "static",
+"zh": "网页遥控松开了",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5665",
+"kind": "static",
+"zh": "网页遥控松开了（",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5666",
+"kind": "static",
+"zh": "自主模式",
+"files": [
+"studio/pad_drive.py",
+"web/pad.js"
+]
+},
+{
+"id": "s5667",
+"kind": "static",
+"zh": "表情",
+"files": [
+"studio/pad_drive.py",
+"web/pad.js"
+]
+},
+{
+"id": "s5668",
+"kind": "static",
+"zh": "被",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5669",
+"kind": "static",
+"zh": "被别的页面接管了",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5670",
+"kind": "static",
+"zh": "被更新的指令替掉了，或者已经松手",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5671",
+"kind": "static",
+"zh": "装了滑轮、切到轮滑模式才用（手柄十字上按住 3 秒切换）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5672",
+"kind": "static",
+"zh": "要「准备好走」（策略在跑）才能做：先点「开始走」",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5673",
+"kind": "static",
+"zh": "要站好不动（回到站姿、没在做技能）才能切",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5674",
+"kind": "static",
+"zh": "试了 3 次都没发出去：",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5675",
+"kind": "static",
+"zh": "读不出它现在的姿势（",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5676",
+"kind": "static",
+"zh": "读不到它是不是坐着（robot.policies 读不到或者太旧）：等几秒再点。猜错了会让坐着的鸭子站起来",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5677",
+"kind": "static",
+"zh": "读不到现在是走路还是轮滑（robot.policies 读不到）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5678",
+"kind": "static",
+"zh": "读不到这只鸭子有哪些技能（robot.policies 只在运动模式下问）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5679",
+"kind": "static",
+"zh": "调试模式",
+"files": [
+"studio/pad_drive.py",
+"studio/tune.py"
+]
+},
+{
+"id": "s5680",
+"kind": "static",
+"zh": "调试模式：主程序这时只读，动作都不接受",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5681",
+"kind": "static",
+"zh": "走路",
+"files": [
+"studio/pad_drive.py",
+"studio/tune.py",
+"web/actions.js"
+]
+},
+{
+"id": "s5682",
+"kind": "static",
+"zh": "身体回到标称、退出身体模式",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5683",
+"kind": "static",
+"zh": "身体模式",
+"files": [
+"studio/pad_drive.py",
+"web/pad.js"
+]
+},
+{
+"id": "s5684",
+"kind": "static",
+"zh": "身体模式留着的话鸭子推不走，按一下手柄 B 两次、或者卸力再站起来",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5685",
+"kind": "static",
+"zh": "轮滑",
+"files": [
+"studio/pad_drive.py",
+"web/pad.js"
+]
+},
+{
+"id": "s5686",
+"kind": "static",
+"zh": "软了",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5687",
+"kind": "static",
+"zh": "软件 / 主程序更新保护仍在，旧动作请求已取消",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5688",
+"kind": "static",
+"zh": "软着：先点「站起来」",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5689",
+"kind": "static",
+"zh": "软着：只有声音，嘴不会动（站好了才动嘴）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5690",
+"kind": "static",
+"zh": "还在站起来，站稳了再点",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5691",
+"kind": "static",
+"zh": "这个键被关掉了（robotd.toml 的 [pad] 里设成了空）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5692",
+"kind": "static",
+"zh": "这个页面不在手柄区",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5693",
+"kind": "static",
+"zh": "这个页面不在手柄这一块（滚走了、切到别的页，或者还没滚到）：滚到手柄那里再按",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5694",
+"kind": "static",
+"zh": "这只鸭子没有「",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5695",
+"kind": "static",
+"zh": "这只鸭子没有声音：音频关了，或者声音包是空的（在鸭子上运行 sounds ensure-bank）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5696",
+"kind": "static",
+"zh": "这只鸭子没有这个技能（原文：",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5697",
+"kind": "static",
+"zh": "这只鸭子没装坐下 / 站起的模型",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5698",
+"kind": "static",
+"zh": "这只鸭子没装坐下的模型（sitstand）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5699",
+"kind": "static",
+"zh": "这只鸭子没装走路的策略：没有可切的",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5700",
+"kind": "static",
+"zh": "这只鸭子没装轮滑模型：切不了，还是走路",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5701",
+"kind": "static",
+"zh": "这只鸭子没配技能",
+"files": [
+"studio/pad_drive.py",
+"web/pad.js"
+]
+},
+{
+"id": "s5702",
+"kind": "static",
+"zh": "这是 Studio 的问题，导出诊断包发出来；线程会接着跑",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5703",
+"kind": "static",
+"zh": "连接中断",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5704",
+"kind": "static",
+"zh": "追激光",
+"files": [
+"studio/pad_drive.py",
+"web/pad.js"
+]
+},
+{
+"id": "s5705",
+"kind": "static",
+"zh": "退出",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5706",
+"kind": "static",
+"zh": "速度不是有限的数",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5707",
+"kind": "static",
+"zh": "速度要是数字",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5708",
+"kind": "static",
+"zh": "配套实体手柄只支持技能绑定；自主和追激光请使用网页开关",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5709",
+"kind": "static",
+"zh": "里的 padd 不认（只能有 mouth_percent、head_rad 两项，头只认 0.5 / 1.0 / 2.5，嘴 0–100），按前面的",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5710",
+"kind": "static",
+"zh": "重启全部舵机：鸭子先软下来（扶住），之后按 Start 站回来",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5711",
+"kind": "static",
+"zh": "重启舵机（主程序先全身卸力）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5712",
+"kind": "static",
+"zh": "页面 0.45 秒没说还按着（松手、切页或断网）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5713",
+"kind": "static",
+"zh": "页面已经断开",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5714",
+"kind": "static",
+"zh": "页面已经离开",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5715",
+"kind": "static",
+"zh": "页面断了",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5716",
+"kind": "static",
+"zh": "页面断了（",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5717",
+"kind": "static",
+"zh": "页面断开了",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5718",
+"kind": "static",
+"zh": "页面离开了",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5719",
+"kind": "static",
+"zh": "鸭子 0.5 秒收不到指令也会自己停（robotd 的 deadman）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5720",
+"kind": "static",
+"zh": "（关掉了）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5721",
+"kind": "static",
+"zh": "（关闭此键）",
+"files": [
+"studio/pad_drive.py",
+"web/pad.js"
+]
+},
+{
+"id": "s5722",
+"kind": "static",
+"zh": "（原来的",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5723",
+"kind": "static",
+"zh": "（坐着：sit_toggle）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5724",
+"kind": "static",
+"zh": "（读不到 pad.bindings）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5725",
+"kind": "static",
+"zh": "（软着：嘴不会动，站好了才动）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5726",
+"kind": "static",
+"zh": "），刷新手柄页会重来",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5727",
+"kind": "static",
+"zh": "），按前面的",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5728",
+"kind": "static",
+"zh": "）：先回到走路，再按一次",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5729",
+"kind": "static",
+"zh": "）：等它做完或者先松开",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5730",
+"kind": "static",
+"zh": "）：网页遥控松开、发一次「停」",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5731",
+"kind": "static",
+"zh": "，「开始走」用不了",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5732",
+"kind": "static",
+"zh": "，坐不了",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5733",
+"kind": "static",
+"zh": "，头超过",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5734",
+"kind": "static",
+"zh": "，没在走",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5735",
+"kind": "static",
+"zh": "，超过上限的按上限算",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5736",
+"kind": "static",
+"zh": "：不能按（",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5737",
+"kind": "static",
+"zh": "：先站起来、点「开始走」",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5738",
+"kind": "static",
+"zh": "：退出",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5739",
+"kind": "static",
+"zh": "；看不懂的参数没用：",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5740",
+"kind": "pattern",
+"zh": "configd 读不到，按键也读不到（{0}）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5741",
+"kind": "pattern",
+"zh": "padd 正在用的（它的回执 {0}）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5742",
+"kind": "pattern",
+"zh": "padd 的幅度设置（{0}）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5743",
+"kind": "pattern",
+"zh": "padd 的配置（{0}）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5744",
+"kind": "pattern",
+"zh": "{0}接管了遥控（原来是 {1}）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5745",
+"kind": "pattern",
+"zh": "{0}正在推摇杆：等它松手，或者点「接管」",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5746",
+"kind": "pattern",
+"zh": "{0}正在遥控（{1} 秒了）。要接管就点「接管」",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5747",
+"kind": "pattern",
+"zh": "{0}的摇杆 {1} 秒没有新的一帧（页面卡住了？）：",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5748",
+"kind": "pattern",
+"zh": "{0}离开了手柄区：{1}",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5749",
+"kind": "pattern",
+"zh": "{0}：退出",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5750",
+"kind": "pattern",
+"zh": "「停」没发出去（鸭子 0.5 秒收不到也会自己停）：{0}",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5751",
+"kind": "pattern",
+"zh": "不支持绑定的按键：{0}",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5752",
+"kind": "pattern",
+"zh": "不认识的动作：{0}",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5753",
+"kind": "pattern",
+"zh": "不认识的声音：{0}",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5754",
+"kind": "pattern",
+"zh": "不认识的模式：{0}",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5755",
+"kind": "pattern",
+"zh": "不认识的键：{0}",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5756",
+"kind": "pattern",
+"zh": "主程序 {0} 秒没回话",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5757",
+"kind": "pattern",
+"zh": "主程序 {0} 秒没回话：它可能卡住了",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5758",
+"kind": "pattern",
+"zh": "主程序报错：{0}",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5759",
+"kind": "pattern",
+"zh": "主程序收下了，但没真的执行：{0}",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5760",
+"kind": "pattern",
+"zh": "主程序没接受：{0}",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5761",
+"kind": "pattern",
+"zh": "停了：{0}",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5762",
+"kind": "pattern",
+"zh": "刚卸了力：{0} 秒内不接受让它动的指令（防止刚卸力又被顶起来）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5763",
+"kind": "pattern",
+"zh": "删了组合动作 {0}",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5764",
+"kind": "pattern",
+"zh": "动作「{0}」{1}",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5765",
+"kind": "pattern",
+"zh": "动作「{0}」出错",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5766",
+"kind": "pattern",
+"zh": "动作「{0}」：{1}",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5767",
+"kind": "pattern",
+"zh": "动作「{0}」：叫一声",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5768",
+"kind": "pattern",
+"zh": "叫一声：{0}",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5769",
+"kind": "pattern",
+"zh": "后端已经退出了{0}",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5770",
+"kind": "pattern",
+"zh": "后端已经退出了{0}（{1}）：先回到走路，再按一次",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5771",
+"kind": "pattern",
+"zh": "回正没发出去（0.6 秒后再试一次）：{0}",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5772",
+"kind": "pattern",
+"zh": "存了组合动作「{0}」",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5773",
+"kind": "pattern",
+"zh": "已经是{0}了",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5774",
+"kind": "pattern",
+"zh": "开始做动作「{0}」（{1}）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5775",
+"kind": "pattern",
+"zh": "当前主程序不支持{0}",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5776",
+"kind": "pattern",
+"zh": "手柄按键绑定：{0} → {1}",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5777",
+"kind": "pattern",
+"zh": "技能：{0}",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5778",
+"kind": "pattern",
+"zh": "按住 3 秒：切到{0}",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5779",
+"kind": "pattern",
+"zh": "最多存 {0} 个，先删掉几个",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5780",
+"kind": "pattern",
+"zh": "模式对不上：后端现在是「{0}」",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5781",
+"kind": "pattern",
+"zh": "正在做「{0}」（{1}）：等它做完或者先松开",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5782",
+"kind": "pattern",
+"zh": "正在做「{0}」（也在动嘴）：等它做完",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5783",
+"kind": "pattern",
+"zh": "正在做「{0}」（也在动嘴）：等它做完或者先松开",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5784",
+"kind": "pattern",
+"zh": "正在做「{0}」（也在动头）：等它做完或者先松开",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5785",
+"kind": "pattern",
+"zh": "没做完：{0}",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5786",
+"kind": "pattern",
+"zh": "没做完：发不出去（{0}）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5787",
+"kind": "pattern",
+"zh": "没发出去：{0}",
+"files": [
+"studio/pad_drive.py",
+"studio/robotd.py"
+]
+},
+{
+"id": "p5788",
+"kind": "pattern",
+"zh": "状态刚变了，再按一次（现在按 Start 会「{0}」）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5789",
+"kind": "pattern",
+"zh": "状态刚变了，再按住一次（现在会{0}）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5790",
+"kind": "pattern",
+"zh": "现在{0}，「开始走」用不了",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5791",
+"kind": "pattern",
+"zh": "现在{0}，坐不了",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5792",
+"kind": "pattern",
+"zh": "现在{0}，没在走",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5793",
+"kind": "pattern",
+"zh": "现在{0}：先站起来、点「开始走」",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5794",
+"kind": "pattern",
+"zh": "现在不能遥控：{0}",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5795",
+"kind": "pattern",
+"zh": "电量只剩 {0}%，先充电再玩；没电它不会自己坐下",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5796",
+"kind": "pattern",
+"zh": "电量只剩 {0}%，先充电再玩；没电它到 6.6 V 会自己坐下关机",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5797",
+"kind": "pattern",
+"zh": "看手柄的后台线程出错了（{0}），刷新手柄页会重来",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5798",
+"kind": "pattern",
+"zh": "第 {0}/{1} 步",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5799",
+"kind": "pattern",
+"zh": "策略停了（现在{0}）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5800",
+"kind": "pattern",
+"zh": "绑的「{0}」这只鸭子用不了：{1}",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5801",
+"kind": "pattern",
+"zh": "网页手柄 Start → {0}",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5802",
+"kind": "pattern",
+"zh": "网页手柄 Start → {0}（{1}）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5803",
+"kind": "pattern",
+"zh": "网页手柄 Start：不能按（{0}）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5804",
+"kind": "pattern",
+"zh": "网页手柄 Start：页面以为是「{0}」，后端判的是「{1}」，没发",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5805",
+"kind": "pattern",
+"zh": "网页手柄 {0} → {1}",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5806",
+"kind": "pattern",
+"zh": "网页手柄 {0} → {1}（{2}）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5807",
+"kind": "pattern",
+"zh": "网页手柄 {0} 停了：{1}",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5808",
+"kind": "pattern",
+"zh": "网页手柄 {0} 按下（{1}）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5809",
+"kind": "pattern",
+"zh": "网页手柄 {0} 松开了",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5810",
+"kind": "pattern",
+"zh": "网页手柄 {0}：不能按（{1}）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5811",
+"kind": "pattern",
+"zh": "网页手柄 十字上（按住 3 秒）→ 切到{0}",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5812",
+"kind": "pattern",
+"zh": "网页手柄 十字上：不能切（{0}）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5813",
+"kind": "pattern",
+"zh": "网页手柄 十字右：不能按（{0}）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5814",
+"kind": "pattern",
+"zh": "网页手柄的 {0} 没发出去",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5815",
+"kind": "pattern",
+"zh": "网页遥控开始开（{0}，robot.move）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5816",
+"kind": "pattern",
+"zh": "网页遥控换人：{0}（原来的 {1} {2} 秒没动静，已自动松开）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5817",
+"kind": "pattern",
+"zh": "网页遥控松开了（{0}）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5818",
+"kind": "pattern",
+"zh": "被 {0} 接管了",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5819",
+"kind": "pattern",
+"zh": "读不出它现在的姿势（{0}）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5820",
+"kind": "pattern",
+"zh": "这只鸭子没有「{0}」",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5821",
+"kind": "pattern",
+"zh": "这只鸭子没有这个技能（原文：{0}）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5822",
+"kind": "pattern",
+"zh": "退出{0}",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5823",
+"kind": "pattern",
+"zh": "退出{0}（{1}）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5824",
+"kind": "pattern",
+"zh": "页面 {0} 秒没报还在{1}",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5825",
+"kind": "pattern",
+"zh": "页面 {0} 秒没说「还按着」（松手、切页或断网）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5826",
+"kind": "pattern",
+"zh": "页面断了（{0}）：网页遥控松开、发一次「停」",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5827",
+"kind": "pattern",
+"zh": "，头超过 {0} rad 的按 {1} 算",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5828",
+"kind": "pattern",
+"zh": "；{0} 读不出来（{1}），按前面的",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5829",
+"kind": "pattern",
+"zh": "；{0} 里的 padd 不认（只能有 mouth_percent、head_rad 两项，头只认 0.5 / 1.0 / 2.5，嘴 0–100），按前面的",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "p5830",
+"kind": "pattern",
+"zh": "；看不懂的参数没用：{0}",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5831",
+"kind": "run",
+"zh": "、嘴",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5832",
+"kind": "run",
+"zh": "「停」没发出去（鸭子",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5833",
+"kind": "run",
+"zh": "不在？嘴、头没收到也不危险：",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5834",
+"kind": "run",
+"zh": "不在？看总览页",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5835",
+"kind": "run",
+"zh": "不认（只能有",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5836",
+"kind": "run",
+"zh": "两次、或者卸力再站起来",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5837",
+"kind": "run",
+"zh": "两次）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5838",
+"kind": "run",
+"zh": "两项，头只认",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5839",
+"kind": "run",
+"zh": "主程序又要策略在跑才收。先把它扶起来放平再点「站起来」，或者用手柄",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5840",
+"kind": "run",
+"zh": "主程序更新保护仍在，旧动作请求已取消",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5841",
+"kind": "run",
+"zh": "会「",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5842",
+"kind": "run",
+"zh": "会自己坐下关机",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5843",
+"kind": "run",
+"zh": "会跟坐下的锁存打架，",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5844",
+"kind": "run",
+"zh": "切到",
+"files": [
+"studio/pad_drive.py",
+"web/pad.js"
+]
+},
+{
+"id": "r5845",
+"kind": "run",
+"zh": "动作结束时没能回正",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5846",
+"kind": "run",
+"zh": "十字上（按住",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5847",
+"kind": "run",
+"zh": "十字上：不能切（",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5848",
+"kind": "run",
+"zh": "十字右：不能按（",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5849",
+"kind": "run",
+"zh": "发",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5850",
+"kind": "run",
+"zh": "只在运动模式下问）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5851",
+"kind": "run",
+"zh": "合嘴",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5852",
+"kind": "run",
+"zh": "哪怕没人碰也每",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5853",
+"kind": "run",
+"zh": "回来过）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5854",
+"kind": "run",
+"zh": "回正没发出去（",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5855",
+"kind": "run",
+"zh": "在跑",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5856",
+"kind": "run",
+"zh": "坐着、但策略没在跑（多半是坐着时卸了力）：网页现在站不起来——发",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5857",
+"kind": "run",
+"zh": "头模式开着、摇杆在管头：先按",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5858",
+"kind": "run",
+"zh": "它可能卡住了：看日志里",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5859",
+"kind": "run",
+"zh": "官方默认（",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5860",
+"kind": "run",
+"zh": "官方默认（头",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5861",
+"kind": "run",
+"zh": "官方默认（读不到",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5862",
+"kind": "run",
+"zh": "实体手柄连着：图上只跟着它显示，网页上按的不收（跟实体手柄抢会被它每",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5863",
+"kind": "run",
+"zh": "实体手柄连着：网页摇杆只跟着它动、只显示，打不开（打开了也会被它每",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5864",
+"kind": "run",
+"zh": "实体手柄连着：网页摇杆现在只跟着它动、不发指令（",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5865",
+"kind": "run",
+"zh": "开关状态必须是",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5866",
+"kind": "run",
+"zh": "张嘴：先松开",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5867",
+"kind": "run",
+"zh": "按住",
+"files": [
+"studio/pad_drive.py",
+"web/pad.js"
+]
+},
+{
+"id": "r5868",
+"kind": "run",
+"zh": "方向盘",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5869",
+"kind": "run",
+"zh": "旁路看到实体手柄",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5870",
+"kind": "run",
+"zh": "旧的（这个页面后来又离开",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5871",
+"kind": "run",
+"zh": "次都没发出去：",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5872",
+"kind": "run",
+"zh": "正在按着",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5873",
+"kind": "run",
+"zh": "正在用的（它的回执",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5874",
+"kind": "run",
+"zh": "照样能切；点「开始走」以后才管用）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5875",
+"kind": "run",
+"zh": "状态刚变了，再按一次（现在按",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5876",
+"kind": "run",
+"zh": "的幅度设置（",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5877",
+"kind": "run",
+"zh": "的按",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5878",
+"kind": "run",
+"zh": "的配置（",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5879",
+"kind": "run",
+"zh": "的配置）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5880",
+"kind": "run",
+"zh": "的问题，导出诊断包发出来；线程会接着跑",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5881",
+"kind": "run",
+"zh": "秒切换）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5882",
+"kind": "run",
+"zh": "秒发一次「停」，",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5883",
+"kind": "run",
+"zh": "秒发的「停」盖掉）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5884",
+"kind": "run",
+"zh": "秒发的指令盖掉）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5885",
+"kind": "run",
+"zh": "秒后再试一次）：",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5886",
+"kind": "run",
+"zh": "秒收不到也会自己停）：",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5887",
+"kind": "run",
+"zh": "秒收不到指令也会自己停（",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5888",
+"kind": "run",
+"zh": "秒没动静，换了人",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5889",
+"kind": "run",
+"zh": "秒没说还按着（松手、切页或断网）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5890",
+"kind": "run",
+"zh": "秒：切到",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5891",
+"kind": "run",
+"zh": "秒：走路",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5892",
+"kind": "run",
+"zh": "站回来",
+"files": [
+"studio/pad_drive.py",
+"web/pad.js"
+]
+},
+{
+"id": "r5893",
+"kind": "run",
+"zh": "站起的模型",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5894",
+"kind": "run",
+"zh": "策略没在跑：先点「开始走」（或者按手柄",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5895",
+"kind": "run",
+"zh": "策略没在跑：摇杆不会让头",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5896",
+"kind": "run",
+"zh": "自己不动",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5897",
+"kind": "run",
+"zh": "装了滑轮、切到轮滑模式才用（手柄十字上按住",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5898",
+"kind": "run",
+"zh": "试了",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5899",
+"kind": "run",
+"zh": "说手柄连着、",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5900",
+"kind": "run",
+"zh": "读不到它是不是坐着（",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5901",
+"kind": "run",
+"zh": "读不到或者太旧）：等几秒再点。猜错了会让坐着的鸭子站起来",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5902",
+"kind": "run",
+"zh": "读不到现在是走路还是轮滑（",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5903",
+"kind": "run",
+"zh": "读不到这只鸭子有哪些技能（",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5904",
+"kind": "run",
+"zh": "读不到，按键也读不到（",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5905",
+"kind": "run",
+"zh": "身体动（",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5906",
+"kind": "run",
+"zh": "身体模式留着的话鸭子推不走，按一下手柄",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5907",
+"kind": "run",
+"zh": "身体没能回正",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5908",
+"kind": "run",
+"zh": "还没收到主程序的状态",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5909",
+"kind": "run",
+"zh": "这个键被关掉了（",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5910",
+"kind": "run",
+"zh": "这只鸭子没有声音：音频关了，或者声音包是空的（在鸭子上运行",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5911",
+"kind": "run",
+"zh": "这只鸭子没装坐下",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5912",
+"kind": "run",
+"zh": "这只鸭子没装坐下的模型（",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5913",
+"kind": "run",
+"zh": "连上主程序：发了一次",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5914",
+"kind": "run",
+"zh": "那几行，必要时卸力",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5915",
+"kind": "run",
+"zh": "配对手柄（会占蓝牙）：等它做完再开始走",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5916",
+"kind": "run",
+"zh": "里没改）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5917",
+"kind": "run",
+"zh": "里的",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5918",
+"kind": "run",
+"zh": "里设成了空）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5919",
+"kind": "run",
+"zh": "重启全部舵机",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5920",
+"kind": "run",
+"zh": "重启全部舵机：鸭子先软下来（扶住），之后按",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5921",
+"kind": "run",
+"zh": "（坐着：",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5922",
+"kind": "run",
+"zh": "（清掉上一次可能留下的身体模式）",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5923",
+"kind": "run",
+"zh": "（读不到",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5924",
+"kind": "run",
+"zh": "，先充电再玩；没电它不会自己坐下",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5925",
+"kind": "run",
+"zh": "，先充电再玩；没电它到",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5926",
+"kind": "run",
+"zh": "，嘴",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "r5927",
+"kind": "run",
+"zh": "：页面以为是「",
+"files": [
+"studio/pad_drive.py"
+]
+},
+{
+"id": "s5928",
+"kind": "static",
+"zh": "A（下）",
+"files": [
+"studio/pad_mapping.py",
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s5929",
+"kind": "static",
+"zh": "B（右）",
+"files": [
+"studio/pad_mapping.py",
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s5930",
+"kind": "static",
+"zh": "Select／返回",
+"files": [
+"studio/pad_mapping.py",
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s5931",
+"kind": "static",
+"zh": "Start／开始",
+"files": [
+"studio/pad_mapping.py",
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s5932",
+"kind": "static",
+"zh": "X（左）",
+"files": [
+"studio/pad_mapping.py",
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s5933",
+"kind": "static",
+"zh": "Y（上）",
+"files": [
+"studio/pad_mapping.py",
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s5934",
+"kind": "static",
+"zh": "不支持这个映射操作",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "s5935",
+"kind": "static",
+"zh": "先完成必需项：",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "s5936",
+"kind": "static",
+"zh": "十字上",
+"files": [
+"studio/pad_mapping.py",
+"studio/tune.py",
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s5937",
+"kind": "static",
+"zh": "十字右",
+"files": [
+"studio/pad_mapping.py",
+"studio/tune.py",
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s5938",
+"kind": "static",
+"zh": "十字左",
+"files": [
+"studio/pad_mapping.py",
+"studio/tune.py",
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s5939",
+"kind": "static",
+"zh": "原始输入有中断，请先松开手柄，再重新学习这一项",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "s5940",
+"kind": "static",
+"zh": "右摇杆上下",
+"files": [
+"studio/pad_mapping.py",
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s5941",
+"kind": "static",
+"zh": "右摇杆左右",
+"files": [
+"studio/pad_mapping.py",
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s5942",
+"kind": "static",
+"zh": "同时检测到多个键，请松开后重新学习这一项",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "s5943",
+"kind": "static",
+"zh": "名称请填 1–60 个字",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "s5944",
+"kind": "static",
+"zh": "尚未配置手柄映射服务",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "s5945",
+"kind": "static",
+"zh": "左摇杆上下",
+"files": [
+"studio/pad_mapping.py",
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s5946",
+"kind": "static",
+"zh": "左摇杆左右",
+"files": [
+"studio/pad_mapping.py",
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s5947",
+"kind": "static",
+"zh": "已取消，保留原映射；松开所有键并让摇杆回中",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "s5948",
+"kind": "static",
+"zh": "已恢复默认映射，请松开所有键并让摇杆回中",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "s5949",
+"kind": "static",
+"zh": "已有页面正在重新映射，请先完成或取消",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "s5950",
+"kind": "static",
+"zh": "已识别，可继续选择下一项",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "s5951",
+"kind": "static",
+"zh": "手柄动作输出已暂停；先松开所有按键，摇杆回中",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "s5952",
+"kind": "static",
+"zh": "手柄已断开或切换，请取消后重新开始",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "s5953",
+"kind": "static",
+"zh": "手柄已断开或切换，请取消后重新开始映射",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "s5954",
+"kind": "static",
+"zh": "手柄映射服务接口不匹配，请更新配套 padd",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "s5955",
+"kind": "static",
+"zh": "手柄映射状态不完整，请重试",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "s5956",
+"kind": "static",
+"zh": "手柄服务回包过大",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "s5957",
+"kind": "static",
+"zh": "手柄程序尚未支持这版映射功能，请更新配套 padd",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "s5958",
+"kind": "static",
+"zh": "手柄程序拒绝了本次操作",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "s5959",
+"kind": "static",
+"zh": "手柄程序未确认暂停输出，不能开始学习",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "s5960",
+"kind": "static",
+"zh": "摇杆需要两个方向都推到尽头，再松手回中",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "s5961",
+"kind": "static",
+"zh": "映射会话已结束；所有按键松开、摇杆回中后恢复控制",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "s5962",
+"kind": "static",
+"zh": "映射已保存；松开所有键、摇杆回中后恢复控制",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "s5963",
+"kind": "static",
+"zh": "映射配置过大",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "s5964",
+"kind": "static",
+"zh": "暂时连不上手柄映射服务；请确认已安装配套新版 padd，然后重试",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "s5965",
+"kind": "static",
+"zh": "检测到多个轴在动，请只操作目标摇杆方向，再重录",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "s5966",
+"kind": "static",
+"zh": "死区范围为 2%–30%",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "s5967",
+"kind": "static",
+"zh": "行程还不完整，请推到尽头再回中",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "s5968",
+"kind": "static",
+"zh": "请从手柄页面开始映射",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "s5969",
+"kind": "static",
+"zh": "请先松开所有按键，再点击目标键学习",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "s5970",
+"kind": "static",
+"zh": "请先松手，让摇杆回中／扳机释放，再确认",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "s5971",
+"kind": "static",
+"zh": "请先校准这个轴",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "s5972",
+"kind": "static",
+"zh": "请先确认当前轴或取消本项学习",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "s5973",
+"kind": "static",
+"zh": "请选择一个标准按键或摇杆轴",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "s5974",
+"kind": "static",
+"zh": "还未识别到单独的摇杆轴，请按提示重录",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "s5975",
+"kind": "static",
+"zh": "还没有读到实体手柄，请先连接手柄",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "s5976",
+"kind": "static",
+"zh": "这个映射会话由另一个页面操作，请回到原页面",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "s5977",
+"kind": "static",
+"zh": "这个是必需控制，请完成学习",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "s5978",
+"kind": "static",
+"zh": "这个输入已用于",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "s5979",
+"kind": "static",
+"zh": "驱动保存回读不一致，请保留暂停状态并重试",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "s5980",
+"kind": "static",
+"zh": "，请先重录或清除原绑定",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "p5981",
+"kind": "pattern",
+"zh": "{0} 已识别，可继续选择下一项",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "p5982",
+"kind": "pattern",
+"zh": "这个输入已用于 {0}，请先重录或清除原绑定",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "r5983",
+"kind": "run",
+"zh": "个字",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "r5984",
+"kind": "run",
+"zh": "名称请填",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "r5985",
+"kind": "run",
+"zh": "手柄映射服务接口不匹配，请更新配套",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "r5986",
+"kind": "run",
+"zh": "手柄程序尚未支持这版映射功能，请更新配套",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "r5987",
+"kind": "run",
+"zh": "暂时连不上手柄映射服务；请确认已安装配套新版",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "r5988",
+"kind": "run",
+"zh": "死区范围为",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "r5989",
+"kind": "run",
+"zh": "（上）",
+"files": [
+"studio/pad_mapping.py",
+"web/pad-mapping.js"
+]
+},
+{
+"id": "r5990",
+"kind": "run",
+"zh": "（下）",
+"files": [
+"studio/pad_mapping.py",
+"web/pad-mapping.js"
+]
+},
+{
+"id": "r5991",
+"kind": "run",
+"zh": "，然后重试",
+"files": [
+"studio/pad_mapping.py"
+]
+},
+{
+"id": "r5992",
+"kind": "run",
+"zh": "／开始",
+"files": [
+"studio/pad_mapping.py",
+"web/pad-mapping.js"
+]
+},
+{
+"id": "r5993",
+"kind": "run",
+"zh": "／返回",
+"files": [
+"studio/pad_mapping.py",
+"web/pad-mapping.js"
+]
+},
+{
+"id": "s5994",
+"kind": "static",
+"zh": "低头",
+"files": [
+"studio/phone_bridge.py"
+]
+},
+{
+"id": "s5995",
+"kind": "static",
+"zh": "你好",
+"files": [
+"studio/phone_bridge.py"
+]
+},
+{
+"id": "s5996",
+"kind": "static",
+"zh": "偏头",
+"files": [
+"studio/phone_bridge.py"
+]
+},
+{
+"id": "s5997",
+"kind": "static",
+"zh": "停下",
+"files": [
+"studio/phone_bridge.py",
+"web/audio-interaction.js"
+]
+},
+{
+"id": "s5998",
+"kind": "static",
+"zh": "别",
+"files": [
+"studio/phone_bridge.py"
+]
+},
+{
+"id": "s5999",
+"kind": "static",
+"zh": "前进",
+"files": [
+"studio/phone_bridge.py"
+]
+},
+{
+"id": "s6000",
+"kind": "static",
+"zh": "叫一下",
+"files": [
+"studio/phone_bridge.py"
+]
+},
+{
+"id": "s6001",
+"kind": "static",
+"zh": "叫两声",
+"files": [
+"studio/phone_bridge.py"
+]
+},
+{
+"id": "s6002",
+"kind": "static",
+"zh": "坐一坐",
+"files": [
+"studio/phone_bridge.py"
+]
+},
+{
+"id": "s6003",
+"kind": "static",
+"zh": "开口",
+"files": [
+"studio/phone_bridge.py"
+]
+},
+{
+"id": "s6004",
+"kind": "static",
+"zh": "开步",
+"files": [
+"studio/phone_bridge.py"
+]
+},
+{
+"id": "s6005",
+"kind": "static",
+"zh": "往前",
+"files": [
+"studio/phone_bridge.py"
+]
+},
+{
+"id": "s6006",
+"kind": "static",
+"zh": "捡东西",
+"files": [
+"studio/phone_bridge.py",
+"web/actions.js"
+]
+},
+{
+"id": "s6007",
+"kind": "static",
+"zh": "站住",
+"files": [
+"studio/phone_bridge.py"
+]
+},
+{
+"id": "s6008",
+"kind": "static",
+"zh": "站起",
+"files": [
+"studio/phone_bridge.py"
+]
+},
+{
+"id": "s6009",
+"kind": "static",
+"zh": "翻跟头",
+"files": [
+"studio/phone_bridge.py"
+]
+},
+{
+"id": "s6010",
+"kind": "static",
+"zh": "翻身",
+"files": [
+"studio/phone_bridge.py"
+]
+},
+{
+"id": "s6011",
+"kind": "static",
+"zh": "请",
+"files": [
+"studio/phone_bridge.py"
+]
+},
+{
+"id": "s6012",
+"kind": "static",
+"zh": "走一下",
+"files": [
+"studio/phone_bridge.py"
+]
+},
+{
+"id": "s6013",
+"kind": "static",
+"zh": "走一小步",
+"files": [
+"studio/phone_bridge.py",
+"web/audio-interaction.js"
+]
+},
+{
+"id": "s6014",
+"kind": "static",
+"zh": "走一步",
+"files": [
+"studio/phone_bridge.py"
+]
+},
+{
+"id": "s6015",
+"kind": "static",
+"zh": "走两步",
+"files": [
+"studio/phone_bridge.py"
+]
+},
+{
+"id": "s6016",
+"kind": "static",
+"zh": "起来",
+"files": [
+"studio/phone_bridge.py"
+]
+},
+{
+"id": "s6017",
+"kind": "static",
+"zh": "起立",
+"files": [
+"studio/phone_bridge.py"
+]
+},
+{
+"id": "s6018",
+"kind": "static",
+"zh": "起身",
+"files": [
+"studio/phone_bridge.py"
+]
+},
+{
+"id": "s6019",
+"kind": "static",
+"zh": "迈一步",
+"files": [
+"studio/phone_bridge.py"
+]
+},
+{
+"id": "s6020",
+"kind": "static",
+"zh": "鸭鸭",
+"files": [
+"studio/phone_bridge.py"
+]
+},
+{
+"id": "s6021",
+"kind": "static",
+"zh": "Studio 还没核对过",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6022",
+"kind": "static",
+"zh": "busStatus 回读",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6023",
+"kind": "static",
+"zh": "configd 的",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6024",
+"kind": "static",
+"zh": "configd 轮询",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6025",
+"kind": "static",
+"zh": "ok · 接口 v",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6026",
+"kind": "static",
+"zh": "state 回读",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6027",
+"kind": "static",
+"zh": "· 组",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6028",
+"kind": "static",
+"zh": "」出错，1 秒后重启",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6029",
+"kind": "static",
+"zh": "一般能用；哪个功能出错，会在那个功能上报出来",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6030",
+"kind": "static",
+"zh": "不影响站和走；页面上标定那一项显示「不知道」",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6031",
+"kind": "static",
+"zh": "个页面在看）",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6032",
+"kind": "static",
+"zh": "主程序可能正在启动；一直这样，看 robotd 日志",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6033",
+"kind": "static",
+"zh": "主程序回来了（断了",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6034",
+"kind": "static",
+"zh": "主程序按计划停着，不是出错",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6035",
+"kind": "static",
+"zh": "主程序没回好 hello",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6036",
+"kind": "static",
+"zh": "主程序没回好这项查询",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6037",
+"kind": "static",
+"zh": "主程序没接受卸力：",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6038",
+"kind": "static",
+"zh": "主程序没有 calibration-status，改读标定文件",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6039",
+"kind": "static",
+"zh": "主程序版本",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6040",
+"kind": "static",
+"zh": "主程序的接口版本是",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6041",
+"kind": "static",
+"zh": "主程序返回的总线状态不完整",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6042",
+"kind": "static",
+"zh": "偶尔一次不要紧；一直这样，看主板温度和 robotd 日志",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6043",
+"kind": "static",
+"zh": "写的",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6044",
+"kind": "static",
+"zh": "卸力 8 秒还没确认",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6045",
+"kind": "static",
+"zh": "卸力已确认（按下到确认",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6046",
+"kind": "static",
+"zh": "卸力（2 秒没确认，补发一次）",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6047",
+"kind": "static",
+"zh": "只读显示和卸力照常；以后的运动按钮会先置灰",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6048",
+"kind": "static",
+"zh": "可读写",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6049",
+"kind": "static",
+"zh": "台架模式：不连主程序 robotd",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6050",
+"kind": "static",
+"zh": "后台任务「",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6051",
+"kind": "static",
+"zh": "启动步骤订阅",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6052",
+"kind": "static",
+"zh": "回的不是 model_api（",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6053",
+"kind": "static",
+"zh": "失败：",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6054",
+"kind": "static",
+"zh": "实时状态 3 秒没来新帧，重新订阅",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6055",
+"kind": "static",
+"zh": "实时状态订阅",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6056",
+"kind": "static",
+"zh": "实时状态订阅断了",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6057",
+"kind": "static",
+"zh": "已发出，等回读确认",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6058",
+"kind": "static",
+"zh": "开始订阅实时状态（",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6059",
+"kind": "static",
+"zh": "恢复了",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6060",
+"kind": "static",
+"zh": "恢复跟主程序的轮询（",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6061",
+"kind": "static",
+"zh": "按了 8 秒还没确认卸力",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6062",
+"kind": "static",
+"zh": "新连接直接查",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6063",
+"kind": "static",
+"zh": "暂停",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6064",
+"kind": "static",
+"zh": "暂停跟主程序的轮询（",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6065",
+"kind": "static",
+"zh": "有的鸭子关掉了 configd；不影响站和走，只是手柄那一栏显示「不知道」",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6066",
+"kind": "static",
+"zh": "标定状态",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6067",
+"kind": "static",
+"zh": "次）",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6068",
+"kind": "static",
+"zh": "没人在看了，停止订阅",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6069",
+"kind": "static",
+"zh": "没权限（把用户加进 robot 组）",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6070",
+"kind": "static",
+"zh": "版本",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6071",
+"kind": "static",
+"zh": "用户",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6072",
+"kind": "static",
+"zh": "等待本次连接的新状态",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6073",
+"kind": "static",
+"zh": "等待这次连接的总线状态",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6074",
+"kind": "static",
+"zh": "结束）",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6075",
+"kind": "static",
+"zh": "舵机可能还顶着：用手柄 − 或者关电源；把诊断包发出来",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6076",
+"kind": "static",
+"zh": "要停住它：用手柄 − 或者关电源",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6077",
+"kind": "static",
+"zh": "订阅请求没发出去：",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6078",
+"kind": "static",
+"zh": "读不到标定状态",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6079",
+"kind": "static",
+"zh": "跟主程序的轮询连接重连过：当成新连上，重新 hello、重读标定状态",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6080",
+"kind": "static",
+"zh": "轮询",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6081",
+"kind": "static",
+"zh": "这是 Studio 自己的 bug，请把诊断包发出来",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6082",
+"kind": "static",
+"zh": "这项查询恢复了",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6083",
+"kind": "static",
+"zh": "连上主程序（接口 v",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6084",
+"kind": "static",
+"zh": "连不上主程序 robotd",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6085",
+"kind": "static",
+"zh": "鸭子主程序没在跑，或者正在重启（重启约 2 秒）。注意：停掉 robotd 不会卸力，舵机可能还顶着",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6086",
+"kind": "static",
+"zh": "（后来那次",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6087",
+"kind": "static",
+"zh": "（回执里没有 accepted 字段，以回读为准）",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6088",
+"kind": "static",
+"zh": "（查不到：",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6089",
+"kind": "static",
+"zh": "（连续第",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6090",
+"kind": "static",
+"zh": "，Studio 按",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6091",
+"kind": "static",
+"zh": "，版本",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "p6092",
+"kind": "pattern",
+"zh": "configd 的 {0} 恢复了",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "p6093",
+"kind": "pattern",
+"zh": "configd 的 {0} 读不到",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "p6094",
+"kind": "pattern",
+"zh": "ok · 接口 v{0} 版本 {1}",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "p6095",
+"kind": "pattern",
+"zh": "{0} · 组 {1}",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "p6096",
+"kind": "pattern",
+"zh": "{0}（连续第 {1} 次）",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "p6097",
+"kind": "pattern",
+"zh": "主程序回来了（断了 {0} 秒）",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "p6098",
+"kind": "pattern",
+"zh": "主程序没接受卸力：{0}",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "p6099",
+"kind": "pattern",
+"zh": "主程序版本 {0} Studio 还没核对过",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "p6100",
+"kind": "pattern",
+"zh": "主程序的接口版本是 {0}，Studio 按 {1} 写的",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "p6101",
+"kind": "pattern",
+"zh": "卸力已确认（按下到确认 {0} ms）",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "p6102",
+"kind": "pattern",
+"zh": "后台任务「{0}」出错，1 秒后重启",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "p6103",
+"kind": "pattern",
+"zh": "回的不是 model_api（{0}）",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "p6104",
+"kind": "pattern",
+"zh": "失败：{0}",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "p6105",
+"kind": "pattern",
+"zh": "开始订阅实时状态（{0} Hz，{1} 个页面在看）",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "p6106",
+"kind": "pattern",
+"zh": "恢复跟主程序的轮询（{0}结束）",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "p6107",
+"kind": "pattern",
+"zh": "暂停跟主程序的轮询（{0}）",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "p6108",
+"kind": "pattern",
+"zh": "订阅请求没发出去：{0}: {1}",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "p6109",
+"kind": "pattern",
+"zh": "连上主程序（接口 v{0}，版本 {1}）",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "p6110",
+"kind": "pattern",
+"zh": "（后来那次{0}）",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "p6111",
+"kind": "pattern",
+"zh": "（查不到：{0}）",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "r6112",
+"kind": "run",
+"zh": "、重读标定状态",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "r6113",
+"kind": "run",
+"zh": "」出错，",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "r6114",
+"kind": "run",
+"zh": "主程序可能正在启动；一直这样，看",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "r6115",
+"kind": "run",
+"zh": "主程序没回好",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "r6116",
+"kind": "run",
+"zh": "偶尔一次不要紧；一直这样，看主板温度和",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "r6117",
+"kind": "run",
+"zh": "卸力（",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "r6118",
+"kind": "run",
+"zh": "台架模式：不连主程序",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "r6119",
+"kind": "run",
+"zh": "回的不是",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "r6120",
+"kind": "run",
+"zh": "字段，以回读为准）",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "r6121",
+"kind": "run",
+"zh": "或者关电源",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "r6122",
+"kind": "run",
+"zh": "或者关电源；把诊断包发出来",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "r6123",
+"kind": "run",
+"zh": "接口",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "r6124",
+"kind": "run",
+"zh": "有的鸭子关掉了",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "r6125",
+"kind": "run",
+"zh": "没权限（把用户加进",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "r6126",
+"kind": "run",
+"zh": "秒后重启",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "r6127",
+"kind": "run",
+"zh": "秒没来新帧，重新订阅",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "r6128",
+"kind": "run",
+"zh": "秒没确认，补发一次）",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "r6129",
+"kind": "run",
+"zh": "秒还没确认",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "r6130",
+"kind": "run",
+"zh": "秒还没确认卸力",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "r6131",
+"kind": "run",
+"zh": "秒）。注意：停掉",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "r6132",
+"kind": "run",
+"zh": "组",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "r6133",
+"kind": "run",
+"zh": "组）",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "r6134",
+"kind": "run",
+"zh": "舵机可能还顶着：用手柄",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "r6135",
+"kind": "run",
+"zh": "要停住它：用手柄",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "r6136",
+"kind": "run",
+"zh": "跟主程序的轮询连接重连过：当成新连上，重新",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "r6137",
+"kind": "run",
+"zh": "还没核对过",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "r6138",
+"kind": "run",
+"zh": "连上主程序（接口",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "r6139",
+"kind": "run",
+"zh": "连不上主程序",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "r6140",
+"kind": "run",
+"zh": "鸭子主程序没在跑，或者正在重启（重启约",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "r6141",
+"kind": "run",
+"zh": "（回执里没有",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "r6142",
+"kind": "run",
+"zh": "，改读标定文件",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "r6143",
+"kind": "run",
+"zh": "，请把诊断包发出来",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "r6144",
+"kind": "run",
+"zh": "；不影响站和走，只是手柄那一栏显示「不知道」",
+"files": [
+"studio/robotd.py"
+]
+},
+{
+"id": "s6145",
+"kind": "static",
+"zh": "不在（主程序没在跑）",
+"files": [
+"studio/rpc.py"
+]
+},
+{
+"id": "s6146",
+"kind": "static",
+"zh": "地址要写成 unix:/路径 或 tcp:主机:端口，现在是",
+"files": [
+"studio/rpc.py"
+]
+},
+{
+"id": "s6147",
+"kind": "static",
+"zh": "次重连",
+"files": [
+"studio/rpc.py"
+]
+},
+{
+"id": "s6148",
+"kind": "static",
+"zh": "跟主程序的",
+"files": [
+"studio/rpc.py"
+]
+},
+{
+"id": "s6149",
+"kind": "static",
+"zh": "连接恢复",
+"files": [
+"studio/rpc.py"
+]
+},
+{
+"id": "p6150",
+"kind": "pattern",
+"zh": "{0} 不在（主程序没在跑）",
+"files": [
+"studio/rpc.py"
+]
+},
+{
+"id": "p6151",
+"kind": "pattern",
+"zh": "{0}：{1} 秒没连上",
+"files": [
+"studio/rpc.py"
+]
+},
+{
+"id": "p6152",
+"kind": "pattern",
+"zh": "地址要写成 unix:/路径 或 tcp:主机:端口，现在是 {0}",
+"files": [
+"studio/rpc.py"
+]
+},
+{
+"id": "p6153",
+"kind": "pattern",
+"zh": "第 {0} 次重连",
+"files": [
+"studio/rpc.py"
+]
+},
+{
+"id": "p6154",
+"kind": "pattern",
+"zh": "跟主程序的 {0} 连接恢复",
+"files": [
+"studio/rpc.py"
+]
+},
+{
+"id": "r6155",
+"kind": "run",
+"zh": "主机",
+"files": [
+"studio/rpc.py"
+]
+},
+{
+"id": "r6156",
+"kind": "run",
+"zh": "地址要写成",
+"files": [
+"studio/rpc.py"
+]
+},
+{
+"id": "r6157",
+"kind": "run",
+"zh": "端口，现在是",
+"files": [
+"studio/rpc.py"
+]
+},
+{
+"id": "r6158",
+"kind": "run",
+"zh": "路径",
+"files": [
+"studio/rpc.py"
+]
+},
+{
+"id": "s6159",
+"kind": "static",
+"zh": "ToF JSON 含有非有限数值",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "s6160",
+"kind": "static",
+"zh": "ToF 帧尺寸必须为 8×8",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "s6161",
+"kind": "static",
+"zh": "ToF 帧序号不正确",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "s6162",
+"kind": "static",
+"zh": "ToF 帧时间不正确",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "s6163",
+"kind": "static",
+"zh": "ToF 帧需要 64 个有界整数距离和状态",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "s6164",
+"kind": "static",
+"zh": "ToF 数据无效：",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "s6165",
+"kind": "static",
+"zh": "ToF 服务拒绝订阅：",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "s6166",
+"kind": "static",
+"zh": "ToF 服务未在线：",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "s6167",
+"kind": "static",
+"zh": "ToF 服务没有及时回应",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "s6168",
+"kind": "static",
+"zh": "ToF 服务返回的",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "s6169",
+"kind": "static",
+"zh": "ToF 服务返回的尺寸或频率不正确",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "s6170",
+"kind": "static",
+"zh": "ToF 服务连接已断开",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "s6171",
+"kind": "static",
+"zh": "ToF 订阅回复序号不正确",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "s6172",
+"kind": "static",
+"zh": "ToF 订阅必须返回 tof.frame 通知",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "s6173",
+"kind": "static",
+"zh": "ToF 订阅没有被接受",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "s6174",
+"kind": "static",
+"zh": "hello 失败",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "s6175",
+"kind": "static",
+"zh": "不正确",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "s6176",
+"kind": "static",
+"zh": "摄像头服务 hello 回复格式不正确",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "s6177",
+"kind": "static",
+"zh": "摄像头服务 hello 没有有效的 API 版本",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "s6178",
+"kind": "static",
+"zh": "摄像头服务回复无效：",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "s6179",
+"kind": "static",
+"zh": "摄像头服务拒绝 hello：",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "s6180",
+"kind": "static",
+"zh": "摄像头服务未在线或连接已断开",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "s6181",
+"kind": "static",
+"zh": "摄像头服务没有及时回应",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "s6182",
+"kind": "static",
+"zh": "摄像头来源配置无法读取，仍可尝试连接视频",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "s6183",
+"kind": "static",
+"zh": "摄像头来源配置未知，等待视频元数据确认",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "s6184",
+"kind": "static",
+"zh": "摄像头（配置，尚未验证）",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "s6185",
+"kind": "static",
+"zh": "服务返回了无效 JSON",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "s6186",
+"kind": "static",
+"zh": "服务返回的消息格式不正确",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "s6187",
+"kind": "static",
+"zh": "服务连接已断开",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "s6188",
+"kind": "static",
+"zh": "未找到摄像头来源配置，仍可尝试连接视频",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "s6189",
+"kind": "static",
+"zh": "未配置 ToF 服务",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "s6190",
+"kind": "static",
+"zh": "未配置摄像头服务探测",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "s6191",
+"kind": "static",
+"zh": "未配置摄像头来源，等待视频元数据确认",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "s6192",
+"kind": "static",
+"zh": "本机不支持 Unix socket，开发时请配置 tcp: 地址",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "s6193",
+"kind": "static",
+"zh": "来源未知（等待视频确认）",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "s6194",
+"kind": "static",
+"zh": "正在等待 ToF 第一帧",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "s6195",
+"kind": "static",
+"zh": "测试画面（配置）",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "s6196",
+"kind": "static",
+"zh": "消息没有完整结束",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "s6197",
+"kind": "static",
+"zh": "消息超过 64 KiB",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "s6198",
+"kind": "static",
+"zh": "订阅失败",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "s6199",
+"kind": "static",
+"zh": "连接 ToF 服务超时",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "s6200",
+"kind": "static",
+"zh": "配置仅含旧版 media.camera，当前运行端会忽略它；等待视频元数据确认",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "p6201",
+"kind": "pattern",
+"zh": "ToF JSON 含有非有限数值 {0}",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "p6202",
+"kind": "pattern",
+"zh": "ToF 数据无效：{0}",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "p6203",
+"kind": "pattern",
+"zh": "ToF 服务拒绝订阅：{0}",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "p6204",
+"kind": "pattern",
+"zh": "ToF 服务未在线：{0}",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "p6205",
+"kind": "pattern",
+"zh": "ToF 服务返回的 {0} 不正确",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "p6206",
+"kind": "pattern",
+"zh": "{0} 服务返回了无效 JSON",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "p6207",
+"kind": "pattern",
+"zh": "{0} 服务返回的消息格式不正确",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "p6208",
+"kind": "pattern",
+"zh": "{0} 服务连接已断开",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "p6209",
+"kind": "pattern",
+"zh": "{0} 消息没有完整结束",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "p6210",
+"kind": "pattern",
+"zh": "{0} 消息超过 64 KiB",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "p6211",
+"kind": "pattern",
+"zh": "摄像头服务回复无效：{0}",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "p6212",
+"kind": "pattern",
+"zh": "摄像头服务拒绝 hello：{0}",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "r6213",
+"kind": "run",
+"zh": "个有界整数距离和状态",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "r6214",
+"kind": "run",
+"zh": "含有非有限数值",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "r6215",
+"kind": "run",
+"zh": "回复格式不正确",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "r6216",
+"kind": "run",
+"zh": "失败",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "r6217",
+"kind": "run",
+"zh": "帧尺寸必须为",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "r6218",
+"kind": "run",
+"zh": "帧序号不正确",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "r6219",
+"kind": "run",
+"zh": "帧时间不正确",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "r6220",
+"kind": "run",
+"zh": "帧需要",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "r6221",
+"kind": "run",
+"zh": "摄像头服务",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "r6222",
+"kind": "run",
+"zh": "摄像头服务拒绝",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "r6223",
+"kind": "run",
+"zh": "数据无效：",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "r6224",
+"kind": "run",
+"zh": "服务",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "r6225",
+"kind": "run",
+"zh": "服务拒绝订阅：",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "r6226",
+"kind": "run",
+"zh": "服务未在线：",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "r6227",
+"kind": "run",
+"zh": "服务没有及时回应",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "r6228",
+"kind": "run",
+"zh": "服务超时",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "r6229",
+"kind": "run",
+"zh": "服务返回了无效",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "r6230",
+"kind": "run",
+"zh": "服务返回的",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "r6231",
+"kind": "run",
+"zh": "服务返回的尺寸或频率不正确",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "r6232",
+"kind": "run",
+"zh": "本机不支持",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "r6233",
+"kind": "run",
+"zh": "正在等待",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "r6234",
+"kind": "run",
+"zh": "没有有效的",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "r6235",
+"kind": "run",
+"zh": "消息超过",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "r6236",
+"kind": "run",
+"zh": "第一帧",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "r6237",
+"kind": "run",
+"zh": "订阅回复序号不正确",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "r6238",
+"kind": "run",
+"zh": "订阅必须返回",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "r6239",
+"kind": "run",
+"zh": "订阅没有被接受",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "r6240",
+"kind": "run",
+"zh": "通知",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "r6241",
+"kind": "run",
+"zh": "配置仅含旧版",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "r6242",
+"kind": "run",
+"zh": "，开发时请配置",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "r6243",
+"kind": "run",
+"zh": "，当前运行端会忽略它；等待视频元数据确认",
+"files": [
+"studio/sensors.py"
+]
+},
+{
+"id": "s6244",
+"kind": "static",
+"zh": "ToF 服务启动失败，继续设置摄像头",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "s6245",
+"kind": "static",
+"zh": "关着的摄像头 / ToF 服务没关掉",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "s6246",
+"kind": "static",
+"zh": "内核已识别 IMX219，视频来源已设为摄像头",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "s6247",
+"kind": "static",
+"zh": "多半是排线没插好：关机重插，再开机",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "s6248",
+"kind": "static",
+"zh": "已",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "s6249",
+"kind": "static",
+"zh": "已为 ToF 服务启用开机启动，测距状态可在 ToF 页查看",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "s6250",
+"kind": "static",
+"zh": "已选择摄像头来源，视频服务已启动。",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "s6251",
+"kind": "static",
+"zh": "开机没扫到",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "s6252",
+"kind": "static",
+"zh": "开机没扫到摄像头，视频服务没开。",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "s6253",
+"kind": "static",
+"zh": "开机认到了摄像头，但真实画面起不来，已退回测试画面。关机重插排线，再开机。",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "s6254",
+"kind": "static",
+"zh": "扫到了摄像头，但视频服务没打开",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "s6255",
+"kind": "static",
+"zh": "扫到了摄像头，但视频服务没打开。",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "s6256",
+"kind": "static",
+"zh": "扫到了摄像头，视频服务已打开",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "s6257",
+"kind": "static",
+"zh": "接好后重启，或在网页上点打开再扫一次",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "s6258",
+"kind": "static",
+"zh": "服务已停、开机不启动",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "s6259",
+"kind": "static",
+"zh": "没",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "s6260",
+"kind": "static",
+"zh": "没扫到",
+"files": [
+"studio/sensors_auto.py",
+"web/sensors.js"
+]
+},
+{
+"id": "s6261",
+"kind": "static",
+"zh": "没扫到 ToF",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "s6262",
+"kind": "static",
+"zh": "没扫到 ToF，ToF 服务没开。接好后重启，或再点一次打开。",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "s6263",
+"kind": "static",
+"zh": "没扫到摄像头，视频服务没开。关机接好排线再开机。",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "s6264",
+"kind": "static",
+"zh": "没扫到的摄像头 / ToF 服务没停掉",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "s6265",
+"kind": "static",
+"zh": "点了打开，没扫到",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "s6266",
+"kind": "static",
+"zh": "等待小助手完成当前操作后自动设置传感器。",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "s6267",
+"kind": "static",
+"zh": "自动设摄像头 / ToF 没成功",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "s6268",
+"kind": "static",
+"zh": "认到了摄像头，但视频服务用真实画面起不来，已退回测试画面",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "s6269",
+"kind": "static",
+"zh": "软件更新完成后自动设置传感器。",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "s6270",
+"kind": "static",
+"zh": "软件正在更新：装完再开关",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "s6271",
+"kind": "static",
+"zh": "这只鸭子没有中控的状态目录，记不住开关",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "s6272",
+"kind": "static",
+"zh": "鸭子上的小助手不可用，开关不了服务",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "s6273",
+"kind": "static",
+"zh": "，服务也没关掉",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "s6274",
+"kind": "static",
+"zh": "，服务也没关掉（",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "s6275",
+"kind": "static",
+"zh": "：服务停着，下次开机再扫",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "p6276",
+"kind": "pattern",
+"zh": "{0}{1}没成功",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "p6277",
+"kind": "pattern",
+"zh": "{0}已{1}",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "p6278",
+"kind": "pattern",
+"zh": "{0}没{1}（{2}）",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "p6279",
+"kind": "pattern",
+"zh": "开机没扫到{0}，{1}服务已停、开机不启动",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "p6280",
+"kind": "pattern",
+"zh": "没扫到{0}，服务也没关掉",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "p6281",
+"kind": "pattern",
+"zh": "没扫到{0}，服务也没关掉（{1}）",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "p6282",
+"kind": "pattern",
+"zh": "点了打开，没扫到{0}：服务停着，下次开机再扫",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "r6283",
+"kind": "run",
+"zh": "关着的摄像头",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "r6284",
+"kind": "run",
+"zh": "内核已识别",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "r6285",
+"kind": "run",
+"zh": "已为",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "r6286",
+"kind": "run",
+"zh": "服务启动失败，继续设置摄像头",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "r6287",
+"kind": "run",
+"zh": "服务启用开机启动，测距状态可在",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "r6288",
+"kind": "run",
+"zh": "服务没停掉",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "r6289",
+"kind": "run",
+"zh": "服务没关掉",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "r6290",
+"kind": "run",
+"zh": "服务没开。接好后重启，或再点一次打开。",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "r6291",
+"kind": "run",
+"zh": "没扫到的摄像头",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "r6292",
+"kind": "run",
+"zh": "自动设摄像头",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "r6293",
+"kind": "run",
+"zh": "页查看",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "r6294",
+"kind": "run",
+"zh": "，视频来源已设为摄像头",
+"files": [
+"studio/sensors_auto.py"
+]
+},
+{
+"id": "s6295",
+"kind": "static",
+"zh": "authorized_keys 是个软链接，不敢改",
+"files": [
+"studio/sshkeys.py"
+]
+},
+{
+"id": "s6296",
+"kind": "static",
+"zh": "~/.ssh 是个软链接，不敢往里写",
+"files": [
+"studio/sshkeys.py"
+]
+},
+{
+"id": "s6297",
+"kind": "static",
+"zh": "只有类型、没有钥匙本身：把那一整行都贴进来",
+"files": [
+"studio/sshkeys.py"
+]
+},
+{
+"id": "s6298",
+"kind": "static",
+"zh": "只贴一行：一把公钥就是一整行（ssh-ed25519 AAAA… 注释）",
+"files": [
+"studio/sshkeys.py"
+]
+},
+{
+"id": "s6299",
+"kind": "static",
+"zh": "太长了，不像一把公钥",
+"files": [
+"studio/sshkeys.py"
+]
+},
+{
+"id": "s6300",
+"kind": "static",
+"zh": "开头要是 ssh-ed25519、ssh-rsa 或 ecdsa-sha2-… 这类公钥类型（贴 .pub 文件的内容；前面不能带选项）",
+"files": [
+"studio/sshkeys.py"
+]
+},
+{
+"id": "s6301",
+"kind": "static",
+"zh": "指纹不对",
+"files": [
+"studio/sshkeys.py"
+]
+},
+{
+"id": "s6302",
+"kind": "static",
+"zh": "没贴东西",
+"files": [
+"studio/sshkeys.py"
+]
+},
+{
+"id": "s6303",
+"kind": "static",
+"zh": "要贴一行公钥文字",
+"files": [
+"studio/sshkeys.py"
+]
+},
+{
+"id": "s6304",
+"kind": "static",
+"zh": "这是私钥！私钥别给任何人，贴 .pub 结尾那个文件的内容",
+"files": [
+"studio/sshkeys.py"
+]
+},
+{
+"id": "s6305",
+"kind": "static",
+"zh": "钥匙内容跟开头写的类型对不上：可能没复制全",
+"files": [
+"studio/sshkeys.py"
+]
+},
+{
+"id": "s6306",
+"kind": "static",
+"zh": "钥匙那一段不是有效的 base64：可能没复制全",
+"files": [
+"studio/sshkeys.py"
+]
+},
+{
+"id": "s6307",
+"kind": "static",
+"zh": "钥匙那一段太短：可能没复制全",
+"files": [
+"studio/sshkeys.py"
+]
+},
+{
+"id": "r6308",
+"kind": "run",
+"zh": "只贴一行：一把公钥就是一整行（",
+"files": [
+"studio/sshkeys.py"
+]
+},
+{
+"id": "r6309",
+"kind": "run",
+"zh": "开头要是",
+"files": [
+"studio/sshkeys.py"
+]
+},
+{
+"id": "r6310",
+"kind": "run",
+"zh": "文件的内容；前面不能带选项）",
+"files": [
+"studio/sshkeys.py"
+]
+},
+{
+"id": "r6311",
+"kind": "run",
+"zh": "是个软链接，不敢往里写",
+"files": [
+"studio/sshkeys.py"
+]
+},
+{
+"id": "r6312",
+"kind": "run",
+"zh": "是个软链接，不敢改",
+"files": [
+"studio/sshkeys.py"
+]
+},
+{
+"id": "r6313",
+"kind": "run",
+"zh": "注释）",
+"files": [
+"studio/sshkeys.py"
+]
+},
+{
+"id": "r6314",
+"kind": "run",
+"zh": "结尾那个文件的内容",
+"files": [
+"studio/sshkeys.py"
+]
+},
+{
+"id": "r6315",
+"kind": "run",
+"zh": "这是私钥！私钥别给任何人，贴",
+"files": [
+"studio/sshkeys.py"
+]
+},
+{
+"id": "r6316",
+"kind": "run",
+"zh": "这类公钥类型（贴",
+"files": [
+"studio/sshkeys.py"
+]
+},
+{
+"id": "r6317",
+"kind": "run",
+"zh": "钥匙那一段不是有效的",
+"files": [
+"studio/sshkeys.py"
+]
+},
+{
+"id": "r6318",
+"kind": "run",
+"zh": "：可能没复制全",
+"files": [
+"studio/sshkeys.py"
+]
+},
+{
+"id": "s6319",
+"kind": "static",
+"zh": "D 大于 0：在鸭子上还没试过",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "s6320",
+"kind": "static",
+"zh": "Microduck Studio 导出的鸭子档案（给训练用）。读不到的写 null；重量是人填的。",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "s6321",
+"kind": "static",
+"zh": "P 大于 10：比常用的硬，可能会抖",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "s6322",
+"kind": "static",
+"zh": "V167 原版（P 用走路合同的）",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "s6323",
+"kind": "static",
+"zh": "个字、不能有换行",
+"files": [
+"studio/tune.py"
+]
+},
+{
+"id": "s6324",
+"kind": "static",
+"zh": "主程序按计划停着（舵机页接管着总线）",
+"files": [
+"studio/tune.py"
+]
+}
+]

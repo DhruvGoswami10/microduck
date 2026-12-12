@@ -1,0 +1,469 @@
+{
+ "source": "scene_backlash.xml",
+ "note": "orientation-only kinematics; exported 2026-12-08 per Dhruv",
+ "bodies": [
+  {
+   "name": "world",
+   "parent": 0,
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "joints": []
+  },
+  {
+   "name": "trunk_base",
+   "parent": 0,
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "joints": []
+  },
+  {
+   "name": "yaw2roll",
+   "parent": 1,
+   "quat": [
+    0.0,
+    -0.7071067811865475,
+    -0.7071067811865475,
+    -0.0
+   ],
+   "joints": [
+    {
+     "name": "left_hip_yaw",
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "passive_left_hip_yaw_backlash",
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "hip_l",
+   "parent": 2,
+   "quat": [
+    0.7071067811865475,
+    -0.7071067811865475,
+    0.0,
+    -0.0
+   ],
+   "joints": [
+    {
+     "name": "left_hip_roll",
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "passive_left_hip_roll_backlash",
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "upper_leg_left",
+   "parent": 3,
+   "quat": [
+    0.5,
+    -0.5,
+    0.5,
+    -0.5
+   ],
+   "joints": [
+    {
+     "name": "left_hip_pitch",
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "passive_left_hip_pitch_backlash",
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "leg",
+   "parent": 4,
+   "quat": [
+    0.0,
+    0.7071067811865475,
+    0.7071067811865475,
+    0.0
+   ],
+   "joints": [
+    {
+     "name": "left_knee",
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "passive_left_knee_backlash",
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ankle_left",
+   "parent": 5,
+   "quat": [
+    0.0,
+    -1.0,
+    -0.0,
+    0.0
+   ],
+   "joints": [
+    {
+     "name": "left_ankle",
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "passive_left_ankle_backlash",
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "neck",
+   "parent": 1,
+   "quat": [
+    0.0,
+    0.0,
+    0.7071067811865475,
+    -0.7071067811865475
+   ],
+   "joints": [
+    {
+     "name": "neck_pitch",
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "passive_neck_pitch_backlash",
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "neck_pitch",
+   "parent": 7,
+   "quat": [
+    0.0,
+    1.0,
+    -0.0,
+    -0.0
+   ],
+   "joints": [
+    {
+     "name": "head_pitch",
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "passive_head_pitch_backlash",
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "yaw_roll_motion",
+   "parent": 8,
+   "quat": [
+    0.0,
+    -0.0,
+    -0.7071067811865475,
+    -0.7071067811865475
+   ],
+   "joints": [
+    {
+     "name": "head_yaw",
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "passive_head_yaw_backlash",
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "jaw_soft",
+   "parent": 9,
+   "quat": [
+    0.7071067811865475,
+    0.0,
+    -0.7071067811865475,
+    -0.0
+   ],
+   "joints": [
+    {
+     "name": "head_roll",
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "passive_head_roll_backlash",
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "bearing_roll",
+   "parent": 1,
+   "quat": [
+    0.0,
+    -0.7071067811865475,
+    -0.7071067811865475,
+    0.0
+   ],
+   "joints": [
+    {
+     "name": "right_hip_yaw",
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "passive_right_hip_yaw_backlash",
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "hip_l_2",
+   "parent": 11,
+   "quat": [
+    0.0,
+    0.0,
+    0.7071067811865475,
+    0.7071067811865475
+   ],
+   "joints": [
+    {
+     "name": "right_hip_roll",
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "passive_right_hip_roll_backlash",
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "upper_leg_right",
+   "parent": 12,
+   "quat": [
+    0.5,
+    -0.5,
+    0.5,
+    -0.5
+   ],
+   "joints": [
+    {
+     "name": "right_hip_pitch",
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "passive_right_hip_pitch_backlash",
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "leg_2",
+   "parent": 13,
+   "quat": [
+    0.0,
+    1.0,
+    -0.0,
+    -0.0
+   ],
+   "joints": [
+    {
+     "name": "right_knee",
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "passive_right_knee_backlash",
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ankle_right",
+   "parent": 14,
+   "quat": [
+    0.0,
+    -0.7071067811865475,
+    -0.7071067811865475,
+    0.0
+   ],
+   "joints": [
+    {
+     "name": "right_ankle",
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "passive_right_ankle_backlash",
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    }
+   ]
+  }
+ ],
+ "imu_site": {
+  "body": 1,
+  "quat": [
+   1.0,
+   -0.0,
+   -0.0,
+   -0.0
+  ]
+ },
+ "feet": [
+  "ankle_left",
+  "ankle_right"
+ ],
+ "stand_joints": {
+  "left_hip_yaw": 0.0,
+  "passive_left_hip_yaw_backlash": 0.0,
+  "left_hip_roll": -0.08726646259971647,
+  "passive_left_hip_roll_backlash": 0.0,
+  "left_hip_pitch": -0.457924,
+  "passive_left_hip_pitch_backlash": 0.0,
+  "left_knee": -0.00494,
+  "passive_left_knee_backlash": 0.0,
+  "left_ankle": 0.452984,
+  "passive_left_ankle_backlash": 0.0,
+  "neck_pitch": 0.3490658503988659,
+  "passive_neck_pitch_backlash": 0.0,
+  "head_pitch": 0.3490658503988659,
+  "passive_head_pitch_backlash": 0.0,
+  "head_yaw": 0.0,
+  "passive_head_yaw_backlash": 0.0,
+  "head_roll": 0.0,
+  "passive_head_roll_backlash": 0.0,
+  "right_hip_yaw": 0.0,
+  "passive_right_hip_yaw_backlash": 0.0,
+  "right_hip_roll": 0.08726646259971647,
+  "passive_right_hip_roll_backlash": 0.0,
+  "right_hip_pitch": 0.457924,
+  "passive_right_hip_pitch_backlash": 0.0,
+  "right_knee": 0.00494,
+  "passive_right_knee_backlash": 0.0,
+  "right_ankle": -0.452984,
+  "passive_right_ankle_backlash": 0.0
+ },
+ "stand_trunk_quat": [
+  1.0,
+  0.0,
+  0.0,
+  0.0
+ ]
+}

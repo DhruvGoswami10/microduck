@@ -1,0 +1,24 @@
+# Twin robotd params (added 2026-12-08 per Dhruv). Mirrors the duck where we know it:
+# HD-1910 self-trained deployment (feetech protocol, HAT port, 50 Hz) so robotd loads the walk's
+# own contract exactly as the duck does; the bus itself is replaced by --sim.
+# Slots as the duck reported them on 7 Dec: getup (stand) unbound, pick bound; walk = kissqy 1cbf8730.
+[bus]
+port = "/dev/ttyS2"
+protocol = "feetech"
+
+[control]
+hz = 50
+
+[policy]
+enabled = true
+mode = "walk"
+walk = "@POL@/walk/policy.onnx"
+stand = "none"
+sitstand = "@POL@/sitstand/policy.onnx"
+ground_pick = "@POL@/ground_pick/policy.onnx"
+roulade = "@POL@/roulade/policy.onnx"
+kick_left = "none"
+kick_right = "none"
+
+[audio]
+enabled = false

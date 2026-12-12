@@ -1,0 +1,34 @@
+{
+ "what": "Mass per MJCF body of Dhruv's duck (Feetech HD-1910 replica), grams. Applied by tasks/dhruv_duck.py; inertia scaled by the same ratio, COM kept.",
+ "source": "Microduck Lab/06 Training/duck_model/apply_measurements.py from body_masses_estimate.json and the scale readings below",
+ "generated": "2026-12-07",
+ "status": "TOTAL MEASURED 823 g with battery (2026-12-07, Dhruv's kitchen scale, 1 g steps). Measured too: battery 103 g, each servo 22.5 g + 1.5 g lead. Everything else keeps its estimated share, scaled x0.910 to hit the total. The head and legs were not weighed separately.",
+ "measured": {
+  "total_g": 823.0,
+  "battery_g": 103.0,
+  "servo_body_g": 22.5,
+  "servo_lead_g": 1.5,
+  "date": "2026-12-07",
+  "how": "Dhruv's kitchen scale, 1 g steps"
+ },
+ "other_items_scale": 0.9104,
+ "added": "2026-11-30 per Dhruv; replaced 2026-12-07 per Dhruv with his measurements",
+ "total_g": 823.0,
+ "bodies": {
+  "trunk_base": 216.67,
+  "yaw2roll": 33.63,
+  "hip_l": 9.31,
+  "upper_leg_left": 59.27,
+  "leg": 28.84,
+  "ankle_left": 31.19,
+  "neck": 50.49,
+  "neck_pitch": 9.66,
+  "yaw_roll_motion": 37.05,
+  "jaw_soft": 185.05,
+  "bearing_roll": 33.63,
+  "hip_l_2": 9.31,
+  "upper_leg_right": 59.25,
+  "leg_2": 28.84,
+  "ankle_right": 30.79
+ }
+}

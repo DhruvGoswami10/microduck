@@ -1,0 +1,17 @@
+repaired-hip-160017.jsonl: GOOD
+  seconds                57.3
+  frames                 1796
+  rate_hz                31.3
+  gaps                   0
+  max_gap_s              0.056
+  missed_ticks           2
+  missed_pct             0.07
+  policy_s               {'held': 57.4}
+  falls                  0
+  lean_first10s_deg      4.1
+  lean_by_policy_deg     {'held': 4.1}
+  odom_path_m            0.26
+  odom_yaw_change_deg    0.2
+  cpu_max_c              75.0
+  cpu_min_mhz            816
+  cpu_throttled_pct      9

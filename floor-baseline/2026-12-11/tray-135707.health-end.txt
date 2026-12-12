@@ -1,0 +1,22 @@
+robot     unavailable — cannot reach robotd at /run/robotd.sock: No such file or directory (os error 2)
+central   not signed in: reachable on its own network only · `robotctl account login`
+
+software
+  updaterd  unavailable — cannot reach updaterd at /run/updaterd.sock: No such file or directory (os error 2)
+  robotd    unavailable — cannot reach robotd at /run/robotd.sock: No such file or directory (os error 2)
+  configd   0.15.1 (rev 1fa8438)
+
+units
+  updaterd  stopped
+  robotd    stopped
+  configd   active · 0.15.1-dev.local.1791003732.g1fa8438 (rev 1fa8438)
+  btd       active · 0.15.1-dev.local.1791003732.g1fa8438 (rev 1fa8438)
+  padd      stopped
+  mediad    active · 0.15.1 (not a release) (rev 1fa8438)
+  tofd      stopped
+
+! updaterd could not be asked what it is running: cannot reach updaterd at /run/updaterd.sock: No such file or directory (os error 2)
+Nothing is listening at that path. Is the service running, and is this the socket it was told to use?  systemctl status updaterd
+
+! robotd could not be asked what it is running: cannot reach robotd at /run/robotd.sock: No such file or directory (os error 2)
+Nothing is listening at that path. Is the service running, and is this the socket it was told to use?  systemctl status robotd

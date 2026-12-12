@@ -1,0 +1,4 @@
+{"event": "test ended", "detail": "Physical HOME preflight unavailable: {'joint_tolerance_deg': 5.0, 'max_joint_error_deg': 1.7207066280170387, 'ready': False, 'reason': '\u673a\u8eab\u672a\u76f4\u7acb\uff08\u503e\u659c\u8d85\u8fc7 10\u00b0 \u6216 IMU \u65e0\u6548\uff09', 'stable_samples': 0, 'tilt_deg': 87.53496295623118, 'tilt_tolerance_deg': 10.0}, torque=True"}
+{"event": "live pose check", "t": 322.385356757, "policy": "held", "fallen": true, "torque": true, "still_fallen": true}
+{"event": "relax on floor", "reply": {"accepted": true}}
+{"event": "post-relax", "t": 322.845839147, "fallen": true, "limp": true, "torque": false}
